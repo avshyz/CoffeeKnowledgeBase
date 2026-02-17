@@ -1,4 +1,4 @@
-# V60 + Melodrip (11 recipes)
+# V60 - Low Agitation (13 recipes)
 
 ### Brewing Emerging Origins of Coffee
 [Watch on YouTube](https://youtube.com/watch?v=jtmxH3ED9Nw)
@@ -95,35 +95,32 @@
 8. When bed almost fully drains (~1:45-2:00), melodrip at 5-7ml/s to 255g (1:17).
 9. Total brew time ~3:20-3:30.
 
-### How to: Dynamic and High Clarity V60
-[Watch on YouTube](https://youtube.com/watch?v=JpfFHv0KTrs)
+### How to Brew Dank and Funky Processed Coffees (low agitation / blender burrs)
+[Watch on YouTube](https://youtube.com/watch?v=RopFTZ4swu8)
 
-**Tags:** `pourover`, `v60`, `melodrip`, `wet-wdt`, `high-agitation`
+**Tags:** `pourover`, `v60`, `low-agitation`
 
 | Parameter | Value |
 |-----------|-------|
-| Brewer | Timemore Crystal Eye 01 |
+| Brewer | V60 / UFO Dripper |
 | Dose | 15g |
-| Yield | 250g |
-| Ratio | 1:16 to 1:17 |
-| Grind | Quite fine; ~5-5.5 on ZP6 for paper filters, under 5 for nonwoven. On Flatmax LM: setting 8 for paper, 7 for nonwoven |
-| Temp | 94C (94-98C range; kettle off during brew for natural temp decline) |
-| Time | ~3:20-3:30 on paper filters; ~2:20-2:30 on nonwoven |
+| Yield | 255g |
+| Ratio | 1:17 |
+| Grind | Normal filter grind on hand grinder / Comandante (lower clarity, blender-style burrs) |
+| Temp | 92-93C (198F) recommended; turn kettle off and let decline |
+| Time | ~230s |
 | Pours | 3 |
 
-> **Notes:** 1. Use fast-flowing paper filters (e.g. Cafec T90) or nonwoven filters.
-2. Set kettle to 94C, then turn kettle OFF before brewing for natural temperature decline.
-3. Pour 1 (bloom): Pour 60g quickly at 12-15 ml/s.
-4. Immediately wet WDT -- push coffee from edges inward, agitate, and swirl slightly to ensure full saturation.
-5. Wait until 60 seconds.
-6. Pour 2: At 1:00, use melodrip held very close to the coffee bed.
-7. Pour in circular motions to create a spinning/swirling effect that pushes fines to the sides.
-8. Pour up to ~170g at ~12 ml/s.
-9. The circular motion close to the bed simulates swirling the brewer.
-10. Pour 3: When water has nearly drained to the bed, do the final melodrip pour in the same close circular motion up to 245-250g.
-11. Let draw down fully.
-12. The bed should look flat with fines and chaff pushed to the upper edges -- this indicates correct technique.
-13. Do not swirl or tap the brewer.
+> **Notes:** 1. Preferred approach for deeply processed / co-fermented coffees.
+2. Use lower clarity / blender burr grinder (hand grinder, Comandante) rather than high clarity (EK, ZP6, SSP).
+3. Pour 60g bloom, minimal agitation, let bloom sit ~30s.
+4. Slow center pour at ~2-3ml/s to ~170g.
+5. Slow center pour to 255g.
+6. No swirl.
+7. Three pours total.
+8. Lower temperature is the single biggest impact variable for processed coffees.
+9. Lower agitation produces rounder, sweeter cup; processing stays pleasant rather than turning bitter.
+10. Coffee is loud enough from processing to punch through without aggressive extraction.
 
 ### How to: High Clarity and Big Body V60 ft. Flower Child Coffee
 [Watch on YouTube](https://youtube.com/watch?v=HF2kCe5DRR0)
@@ -156,29 +153,78 @@
 13. The slow T92 filters and low agitation create long brew times (5+ min).
 14. Do not agitate the bed; fines should naturally push to the sides.
 
-### Tasting Our Recipes ft. Flower Child Coffee Servio Botina Collab (Brian's recipe)
-[Watch on YouTube](https://youtube.com/watch?v=7gexfAJE1xA)
+### POUR OVER GUIDE: Asia Roasting Project Coffees (Sweet brews)
+[Watch on YouTube](https://youtube.com/watch?v=KGaL1w5487Y)
 
-**Tags:** `pourover`, `v60`, `melodrip`, `wet-wdt`, `high-agitation`
+**Tags:** `pourover`, `v60`, `low-agitation`
 
 | Parameter | Value |
 |-----------|-------|
-| Brewer | V60 + Melodrip |
-| Dose | 17g |
-| Yield | ~270g |
+| Brewer | V60 |
+| Dose | 15g |
+| Yield | 250g |
 | Ratio | 1:17 |
-| Temp | 212F (100C) |
-| Time | ~3:30 |
+| Grind | Finer side but not ultra-fine; slightly coarser than ultra-light roast grind |
+| Temp | 92C |
+| Time | ~3-4 min total |
 | Pours | 3 |
 
-> **Notes:** 1. Use XBloom fast-flow paper filters.
-2. Pour 60g bloom with heavy agitation/stir.
-3. Wet WDT to push grounds into bed.
-4. Let sit ~1 min with kettle off.
-5. Melodrip pour to ~170g at ~10 ml/s, pouring close to the bed in circular motion to push fines to edges.
-6. Let bed nearly drain.
-7. Melodrip pour to ~270g at same rate.
-8. Fines should be trapped along upper edges of filter.
+> **Notes:** 1. Bloom to 60g with a slow flow rate and low agitation.
+2. Let the bloom sit for about 1 minute.
+3. When the slurry draws down to around 130g, do the second pour to 150g at a slow flow rate.
+4. When it draws down again, do the third pour to 250g, still pouring slowly.
+5. Give a light swirl and a light tap.
+6. Let it drain.
+7. The key is low agitation throughout and slow flow rate to maximize sweetness.
+8. No wet WDT.
+9. Cone-shaped drippers preferred.
+
+### POUR OVER GUIDE: Asia Roasting Project Coffees (Transparency brews)
+[Watch on YouTube](https://youtube.com/watch?v=KGaL1w5487Y)
+
+**Tags:** `pourover`, `v60`, `low-agitation`, `transparency`
+
+| Parameter | Value |
+|-----------|-------|
+| Brewer | V60 |
+| Dose | 15g |
+| Yield | 270-285g |
+| Ratio | 1:18-1:19 |
+| Grind | Slightly coarser than the sweet-brew grind to compensate for larger ratio |
+| Temp | 90C |
+| Time | ~3-4 min total |
+| Pours | 2 |
+
+> **Notes:** 1. Bloom to 60g with a slow flow rate and low agitation.
+2. Let the bloom sit for about 1 minute.
+3. After bloom, do a single very slow continuous pour all the way to 270-285g.
+4. Pour even slower than the sweet-brew method.
+5. Do not swirl or tap at the end; just let the water drain through naturally.
+6. The larger ratio and lower temperature push transparency, allowing you to taste the roast profile more clearly.
+7. Best suited for brighter, cleaner coffees (e.g. Face Up, Mojo).
+8. Cone-shaped drippers preferred.
+
+### The Most Expensive Coffee She's Roasted + GIVEAWAY
+[Watch on YouTube](https://youtube.com/watch?v=AcOaWZLUbxs)
+
+**Tags:** `pourover`, `v60`, `low-agitation`
+
+| Parameter | Value |
+|-----------|-------|
+| Brewer | V60 |
+| Dose | 15g |
+| Yield | 255g |
+| Ratio | 1:17 |
+| Grind | Not specified (Z1 grinder, high clarity setting) |
+| Temp | 95C |
+| Pours | 2 |
+
+> **Notes:** 1. Use 2-pour high clarity recipe.
+2. Pour 60g bloom, let sit for extended time (coffee was very fresh, needs longer bloom to degas).
+3. Pour remaining water very slowly at ~2-2.5 ml/s through Melodrip or slow kettle pour.
+4. Use zero bypass.
+5. Water column should become visibly clearer as solubles are extracted.
+6. Use low agitation throughout.
 
 ### The most expensive & rarest coffee we have brewed - Okinawa Typica Natural - Nakayama Coffee Farm
 [Watch on YouTube](https://youtube.com/watch?v=CrMQjdQEQM4)
