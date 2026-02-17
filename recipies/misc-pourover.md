@@ -1,4 +1,4 @@
-# Misc Pourover (33 recipes)
+# Misc Pourover (30 recipes)
 
 ### Our New Favorite Dripper (Harry's Recipe)
 [Watch on YouTube](https://youtube.com/watch?v=zzpbmsLVbHo)
@@ -75,86 +75,6 @@
 7. Can dilute with water to open up flavors and acidity.
 8. Produces a dry puck.
 9. Pressure is under 1 bar.
-
-### Brewing Emerging Origins of Coffee
-[Watch on YouTube](https://youtube.com/watch?v=jtmxH3ED9Nw)
-
-**Tags:** `pourover`, `v60`, `melodrip`, `wet-wdt`, `low-agitation`
-
-| Parameter | Value |
-|-----------|-------|
-| Brewer | Timemore Crystal Eye + Melodrip |
-| Dose | 15g |
-| Yield | 240g |
-| Ratio | 1:16 |
-| Grind | Medium-fine (high clarity 98mm grinder, shorter contact time target) |
-| Temp | 90C |
-| Time | ~2:15 |
-| Pours | 3 |
-
-> **Notes:** 1. Use fast-flow paper filters (XBoom or similar).
-2. Set kettle to 90C and turn off before brewing.
-3. Pour 60g bloom fast (~15ml/s).
-4. Wet WDT to saturate all grounds.
-5. Let bloom sit until 1:00.
-6. Melodrip at ~5-8ml/s in circular pattern close to the bed up to ~170g.
-7. When water almost fully drains through, melodrip again at ~5-8ml/s in same circular pattern to 240g.
-8. Circular motion near bed pushes fines to edges of brewer (similar effect to swirling).
-9. Keep ratio at 1:15-1:16 for newer-origin coffees; do not stretch ratio too high.
-
-### DEFINITIVE BEST OF PANAMA V-04 TASTING
-[Watch on YouTube](https://youtube.com/watch?v=A3Hc85cOhww)
-
-**Tags:** `pourover`, `v60`, `melodrip`, `low-agitation`
-
-| Parameter | Value |
-|-----------|-------|
-| Brewer | Timemore Crystal Eye + Melodrip |
-| Dose | 15g |
-| Yield | 245ml |
-| Ratio | 1:16.3 |
-| Temp | 94C (kettle off, declining between pours) |
-| Time | ~2:35 |
-| Pours | 3 |
-
-> **Notes:** 1. Set kettle to 94C and turn off before brewing.
-2. Bloom with 60g, wet WDT to agitate and saturate grounds.
-3. Let bloom sit.
-4. Use melodrip for three pours total with lower agitation.
-5. Let kettle decline in temperature naturally between pours for increased sweetness.
-6. Pour up to 245ml.
-7. Total brew time ~2:35.
-8. Flow is fast and consistent.
-
-### How to: Dynamic and High Clarity V60
-[Watch on YouTube](https://youtube.com/watch?v=JpfFHv0KTrs)
-
-**Tags:** `pourover`, `v60`, `melodrip`, `wet-wdt`, `high-agitation`
-
-| Parameter | Value |
-|-----------|-------|
-| Brewer | Timemore Crystal Eye 01 |
-| Dose | 15g |
-| Yield | 250g |
-| Ratio | 1:16 to 1:17 |
-| Grind | Quite fine; ~5-5.5 on ZP6 for paper filters, under 5 for nonwoven. On Flatmax LM: setting 8 for paper, 7 for nonwoven |
-| Temp | 94C (94-98C range; kettle off during brew for natural temp decline) |
-| Time | ~3:20-3:30 on paper filters; ~2:20-2:30 on nonwoven |
-| Pours | 3 |
-
-> **Notes:** 1. Use fast-flowing paper filters (e.g. Cafec T90) or nonwoven filters.
-2. Set kettle to 94C, then turn kettle OFF before brewing for natural temperature decline.
-3. Pour 1 (bloom): Pour 60g quickly at 12-15 ml/s.
-4. Immediately wet WDT -- push coffee from edges inward, agitate, and swirl slightly to ensure full saturation.
-5. Wait until 60 seconds.
-6. Pour 2: At 1:00, use melodrip held very close to the coffee bed.
-7. Pour in circular motions to create a spinning/swirling effect that pushes fines to the sides.
-8. Pour up to ~170g at ~12 ml/s.
-9. The circular motion close to the bed simulates swirling the brewer.
-10. Pour 3: When water has nearly drained to the bed, do the final melodrip pour in the same close circular motion up to 245-250g.
-11. Let draw down fully.
-12. The bed should look flat with fines and chaff pushed to the upper edges -- this indicates correct technique.
-13. Do not swirl or tap the brewer.
 
 ### Hario V60 Mugen: Noob Friendly Pour-Over Dripper (Hario recipe)
 [Watch on YouTube](https://youtube.com/watch?v=F3oAq1d9ff4)
