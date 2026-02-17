@@ -72,7 +72,7 @@
 ### DISCORD Collab Ecuador Gesha Natural - Monta Coffee (Leesburg, VA) Pour Over Brew Guide
 [Watch on YouTube](https://youtube.com/watch?v=tMlzMcInX7g)
 
-**Tags:** `pourover`, `v60`, `melodrip`, `wet-wdt`
+**Tags:** `pourover`, `v60`, `melodrip`, `wet-wdt`, `low-agitation`
 
 | Parameter | Value |
 |-----------|-------|

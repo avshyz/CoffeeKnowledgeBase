@@ -8,8 +8,12 @@
 - `raw_transcripts/` — 375 SRT subtitle files. Filename pattern: `Title [videoID].en.srt`.
 - `recipies/` — extracted recipes as markdown, split by brewer:
   - `recipes.md` — index with links to all brewer files
-  - `v60.md`, `decent-de1.md`, `orea.md`, etc. — brewers with 5+ recipes get their own file
-  - `misc-espresso.md` — espresso recipes from brewers with <5 recipes
+  - `v60/` — V60 recipes clustered by style: `high-agitation.md`, `low-agitation.md`, `misc.md` (standard + iced), with `index.md`
+  - `decent-de1.md`, `orea.md`, `april-brewer.md`, `ufo-dripper.md` — brewers with 5+ recipes get their own file
+  - `espresso-lever.md` — lever machines (Flair, La Pavoni, Cafelat Robot, etc.)
+  - `espresso-portable.md` — portable espresso (Picopresso, Staresso, Nomad, etc.)
+  - `espresso-machine.md` — pump/profiling machines (Gaggia, Mavam, generic)
+  - `aeropress.md` — AeroPress recipes
   - `misc-pourover.md` — pourover recipes from brewers with <5 recipes
 
 ## Data flow
