@@ -1,0 +1,2056 @@
+1
+00:00:00,000 --> 00:00:04,000
+sup nerds today i'm talking about the
+
+2
+00:00:02,320 --> 00:00:06,000
+dating lab suite and the reason why i'm
+
+3
+00:00:04,000 --> 00:00:08,800
+talking about this now is that it is
+
+4
+00:00:06,000 --> 00:00:11,519
+currently my benchmark grinder in both
+
+5
+00:00:08,800 --> 00:00:13,440
+filter and in espresso and i want to see
+
+6
+00:00:11,519 --> 00:00:16,240
+if my opinion changes for the rest of
+
+7
+00:00:13,440 --> 00:00:18,320
+2021 all the way into 2022 uh because
+
+8
+00:00:16,240 --> 00:00:21,359
+i'm getting a ton of other grinders and
+
+9
+00:00:18,320 --> 00:00:23,439
+i want to see if my favorite changes so
+
+10
+00:00:21,359 --> 00:00:26,000
+i don't have the lab suite here with me
+
+11
+00:00:23,439 --> 00:00:28,640
+anymore behind me i have a boring nisha
+
+12
+00:00:26,000 --> 00:00:29,920
+zero uh the lab suite was on loan from
+
+13
+00:00:28,640 --> 00:00:31,519
+angel investor of the youtube channel
+
+14
+00:00:29,920 --> 00:00:33,360
+brandon thank you so much for lending
+
+15
+00:00:31,519 --> 00:00:35,200
+that grinder for me for a fairly long
+
+16
+00:00:33,360 --> 00:00:37,200
+time i now want to talk about dating
+
+17
+00:00:35,200 --> 00:00:39,200
+grinders kind of my familiarity with
+
+18
+00:00:37,200 --> 00:00:40,640
+them or lack of familiar with them and
+
+19
+00:00:39,200 --> 00:00:42,480
+how that kind of leads to a purchase
+
+20
+00:00:40,640 --> 00:00:44,800
+decision then i want to spend a fair
+
+21
+00:00:42,480 --> 00:00:47,360
+amount of time talking about flavors and
+
+22
+00:00:44,800 --> 00:00:50,079
+comparisons of the lab suite mainly the
+
+23
+00:00:47,360 --> 00:00:51,760
+lab sweet 80 millimeter caspers to a ton
+
+24
+00:00:50,079 --> 00:00:53,039
+of other burst sets that i've tried and
+
+25
+00:00:51,760 --> 00:00:55,600
+i also want to talk about which i think
+
+26
+00:00:53,039 --> 00:00:57,600
+is more important than the flavors is
+
+27
+00:00:55,600 --> 00:01:00,000
+owning one of them using one of them
+
+28
+00:00:57,600 --> 00:01:01,680
+what is it like to have a lab suite as
+
+29
+00:01:00,000 --> 00:01:03,920
+your main grinder where i see dating
+
+30
+00:01:01,680 --> 00:01:06,640
+grinders is actually at phil's coffee
+
+31
+00:01:03,920 --> 00:01:09,280
+which is a bay area or west coast chain
+
+32
+00:01:06,640 --> 00:01:11,119
+more basic they haven't been mojito i
+
+33
+00:01:09,280 --> 00:01:12,720
+will defend that thing to death but
+
+34
+00:01:11,119 --> 00:01:15,280
+that's where i see those dating grinders
+
+35
+00:01:12,720 --> 00:01:17,600
+i don't see them in fancy specialty
+
+36
+00:01:15,280 --> 00:01:20,080
+third wave coffee shops i see more
+
+37
+00:01:17,600 --> 00:01:21,920
+malcony grinders compacts those types of
+
+38
+00:01:20,080 --> 00:01:23,439
+grinders in these enthusiast communities
+
+39
+00:01:21,920 --> 00:01:25,200
+when people are talking about high-end
+
+40
+00:01:23,439 --> 00:01:27,759
+grinders i'm not talking about niche
+
+41
+00:01:25,200 --> 00:01:29,920
+zeros and df64s i'm talking about end
+
+42
+00:01:27,759 --> 00:01:32,079
+game expensive grinders you don't really
+
+43
+00:01:29,920 --> 00:01:34,159
+see people talk about lab suite all that
+
+44
+00:01:32,079 --> 00:01:35,119
+often when people say hey what grinder
+
+45
+00:01:34,159 --> 00:01:36,159
+should i buy you people people are like
+
+46
+00:01:35,119 --> 00:01:38,720
+oh you should buy an ultra you should
+
+47
+00:01:36,159 --> 00:01:40,000
+buy a p 100 you should buy p64 you
+
+48
+00:01:38,720 --> 00:01:42,079
+should buy all of these but i did want
+
+49
+00:01:40,000 --> 00:01:44,159
+to elaborate on this a little bit more
+
+50
+00:01:42,079 --> 00:01:46,320
+in the enthusiast community and i want
+
+51
+00:01:44,159 --> 00:01:48,479
+you to think about enthusiast you know
+
+52
+00:01:46,320 --> 00:01:51,360
+at least for me i know so many people
+
+53
+00:01:48,479 --> 00:01:53,600
+with monoliths ultras p100s and all of
+
+54
+00:01:51,360 --> 00:01:55,600
+that if i wanted to get one of those
+
+55
+00:01:53,600 --> 00:01:58,240
+grinders in and try one of them or go to
+
+56
+00:01:55,600 --> 00:02:00,719
+a friend's house i can do that i only
+
+57
+00:01:58,240 --> 00:02:02,399
+know one guy with the lab suite mainly
+
+58
+00:02:00,719 --> 00:02:03,280
+because maybe it's way more hyped to buy
+
+59
+00:02:02,399 --> 00:02:04,880
+one of those crankers there's a
+
+60
+00:02:03,280 --> 00:02:06,880
+pre-order system it's crazy to get one
+
+61
+00:02:04,880 --> 00:02:09,360
+of these end game grinders and that
+
+62
+00:02:06,880 --> 00:02:11,120
+might be why enthusiasts online don't
+
+63
+00:02:09,360 --> 00:02:13,599
+really recommend the lab sweet so much
+
+64
+00:02:11,120 --> 00:02:15,680
+because it's so hard to actually try one
+
+65
+00:02:13,599 --> 00:02:17,360
+adding on to that too it's a commercial
+
+66
+00:02:15,680 --> 00:02:18,879
+grinder so it's like how many guys are
+
+67
+00:02:17,360 --> 00:02:20,879
+going out there and saying i want to buy
+
+68
+00:02:18,879 --> 00:02:22,640
+a commercial grinder i want to stick it
+
+69
+00:02:20,879 --> 00:02:24,640
+in my house and i want to use it not
+
+70
+00:02:22,640 --> 00:02:27,200
+that many people especially when all
+
+71
+00:02:24,640 --> 00:02:29,840
+these more attractive home high-end
+
+72
+00:02:27,200 --> 00:02:32,560
+end-game grinders exist when you look at
+
+73
+00:02:29,840 --> 00:02:34,800
+the pricing of a lab suite it is still
+
+74
+00:02:32,560 --> 00:02:37,120
+up there although i will say the used
+
+75
+00:02:34,800 --> 00:02:39,680
+market for lab suites is really strong
+
+76
+00:02:37,120 --> 00:02:41,200
+in fact you can get a lab suite for sub
+
+77
+00:02:39,680 --> 00:02:43,360
+2000 and i think that's something you
+
+78
+00:02:41,200 --> 00:02:45,920
+should really consider but now let me
+
+79
+00:02:43,360 --> 00:02:48,319
+talk about flavors comparisons of bird
+
+80
+00:02:45,920 --> 00:02:50,239
+sets all of that on the screen here are
+
+81
+00:02:48,319 --> 00:02:52,239
+all the birds that i've tried and i'll
+
+82
+00:02:50,239 --> 00:02:53,599
+be comparing the lab suite to a few of
+
+83
+00:02:52,239 --> 00:02:56,319
+these but first i want to start off by
+
+84
+00:02:53,599 --> 00:02:59,040
+talking about the niche zero and the 64
+
+85
+00:02:56,319 --> 00:03:00,640
+millimeter ssp multi-purpose brew burs
+
+86
+00:02:59,040 --> 00:03:02,560
+there's one main property of the 64
+
+87
+00:03:00,640 --> 00:03:04,879
+millimeter ssp multi-purpose burs that i
+
+88
+00:03:02,560 --> 00:03:07,680
+absolutely love they're clarity monsters
+
+89
+00:03:04,879 --> 00:03:09,200
+they will present to you what the notes
+
+90
+00:03:07,680 --> 00:03:10,800
+on the bag say for example if it's
+
+91
+00:03:09,200 --> 00:03:13,040
+supposed to taste like oranges you will
+
+92
+00:03:10,800 --> 00:03:14,879
+most likely be able to taste oranges for
+
+93
+00:03:13,040 --> 00:03:17,280
+me the main reason why i like ssp
+
+94
+00:03:14,879 --> 00:03:19,120
+multipurpose versus the 64 mil is that i
+
+95
+00:03:17,280 --> 00:03:21,680
+for one do really like clarity but it's
+
+96
+00:03:19,120 --> 00:03:24,159
+really how the acidity is presented to
+
+97
+00:03:21,680 --> 00:03:26,159
+you or the clarity or those notes are
+
+98
+00:03:24,159 --> 00:03:29,040
+presented to you whenever you take a sip
+
+99
+00:03:26,159 --> 00:03:31,280
+of the espresso or filter for me this is
+
+100
+00:03:29,040 --> 00:03:33,680
+what the ssp multipurpose are doing when
+
+101
+00:03:31,280 --> 00:03:36,400
+you take a sip the acidity is presented
+
+102
+00:03:33,680 --> 00:03:38,000
+sharp in the center of your tongue it
+
+103
+00:03:36,400 --> 00:03:41,200
+then kind of fizzles out it's kind of
+
+104
+00:03:38,000 --> 00:03:44,640
+very like sparkly fizzly very sharp
+
+105
+00:03:41,200 --> 00:03:46,879
+crisp acidity presentation i love that i
+
+106
+00:03:44,640 --> 00:03:48,799
+really do it because if i'm drinking a
+
+107
+00:03:46,879 --> 00:03:49,599
+coffee that has acidic notes or things
+
+108
+00:03:48,799 --> 00:03:51,599
+that i
+
+109
+00:03:49,599 --> 00:03:53,680
+really prefer for example oranges it's
+
+110
+00:03:51,599 --> 00:03:55,599
+like a sharp sharp hit of clarity it's
+
+111
+00:03:53,680 --> 00:03:57,519
+like maybe a super peak and you're just
+
+112
+00:03:55,599 --> 00:03:59,680
+like oh it tastes like what it says on
+
+113
+00:03:57,519 --> 00:04:01,519
+the bag and it tastes amazing you just
+
+114
+00:03:59,680 --> 00:04:03,680
+get so much information there so much
+
+115
+00:04:01,519 --> 00:04:05,120
+clarity it can be overwhelming for some
+
+116
+00:04:03,680 --> 00:04:06,480
+folks and that's why people don't like
+
+117
+00:04:05,120 --> 00:04:08,879
+them so much and they opt for something
+
+118
+00:04:06,480 --> 00:04:11,360
+like the uh high uniformity for me what
+
+119
+00:04:08,879 --> 00:04:13,760
+is missing and lacking in these burrs
+
+120
+00:04:11,360 --> 00:04:15,280
+are the body or really the aftertaste is
+
+121
+00:04:13,760 --> 00:04:17,280
+that you get that sharp hit of clarity
+
+122
+00:04:15,280 --> 00:04:19,600
+and then sometimes it's like whoa okay
+
+123
+00:04:17,280 --> 00:04:21,840
+that's it it goes away and then you're
+
+124
+00:04:19,600 --> 00:04:23,360
+kind of just left with sometimes dryness
+
+125
+00:04:21,840 --> 00:04:25,919
+and really it's not really that dry but
+
+126
+00:04:23,360 --> 00:04:28,479
+it's like it's like not as smooth of a
+
+127
+00:04:25,919 --> 00:04:30,160
+transition as i would have liked that's
+
+128
+00:04:28,479 --> 00:04:32,240
+a personal preference that's kind of the
+
+129
+00:04:30,160 --> 00:04:34,960
+conclusion of 64 mil ssp multi-purpose
+
+130
+00:04:32,240 --> 00:04:38,080
+spurs for me is that in espresso super
+
+131
+00:04:34,960 --> 00:04:40,639
+high clarity espresso very very sharp
+
+132
+00:04:38,080 --> 00:04:43,759
+presentation and filter but sometimes
+
+133
+00:04:40,639 --> 00:04:46,400
+the aftertaste is just not as smooth or
+
+134
+00:04:43,759 --> 00:04:48,639
+presentable to me and in espresso i feel
+
+135
+00:04:46,400 --> 00:04:51,360
+i felt like the 64 ml ssb multi-purpose
+
+136
+00:04:48,639 --> 00:04:53,440
+bears just don't provide the thick body
+
+137
+00:04:51,360 --> 00:04:55,040
+that i actually really like in the niche
+
+138
+00:04:53,440 --> 00:04:56,240
+zero now let's talk about the niche zero
+
+139
+00:04:55,040 --> 00:04:58,320
+what do i like about nichiren what do i
+
+140
+00:04:56,240 --> 00:05:01,919
+not like about new cereal so the niche
+
+141
+00:04:58,320 --> 00:05:04,000
+zero to me and maybe controversial
+
+142
+00:05:01,919 --> 00:05:07,280
+opinion here i think the niche zero
+
+143
+00:05:04,000 --> 00:05:09,280
+makes very boring coffee it's good but
+
+144
+00:05:07,280 --> 00:05:10,160
+it tastes all like chocolate i wish
+
+145
+00:05:09,280 --> 00:05:12,320
+there was something more i wish there
+
+146
+00:05:10,160 --> 00:05:15,600
+was something more interesting something
+
+147
+00:05:12,320 --> 00:05:17,919
+else going on but it's just a good cup
+
+148
+00:05:15,600 --> 00:05:19,840
+you always get a good cup but it's like
+
+149
+00:05:17,919 --> 00:05:22,400
+eh filter i'm not even gonna talk about
+
+150
+00:05:19,840 --> 00:05:25,199
+filter we all know niche zero filter is
+
+151
+00:05:22,400 --> 00:05:27,120
+not the best but in espresso this is
+
+152
+00:05:25,199 --> 00:05:31,120
+what's so good about the new cereal
+
+153
+00:05:27,120 --> 00:05:33,280
+high body espresso that that thick body
+
+154
+00:05:31,120 --> 00:05:36,639
+that you would want in a large conical
+
+155
+00:05:33,280 --> 00:05:38,800
+burst set that is what is missing in the
+
+156
+00:05:36,639 --> 00:05:41,919
+ssp multipurpose verse i also really
+
+157
+00:05:38,800 --> 00:05:44,639
+like how the acidity in the niche zero
+
+158
+00:05:41,919 --> 00:05:47,280
+or at least the body is so smooth it's
+
+159
+00:05:44,639 --> 00:05:49,199
+like you drink that espresso it's smooth
+
+160
+00:05:47,280 --> 00:05:50,960
+and that's something that i feel like is
+
+161
+00:05:49,199 --> 00:05:53,120
+a little bit lacking on the espresso
+
+162
+00:05:50,960 --> 00:05:54,639
+side with the ssp multi-purpose spurs
+
+163
+00:05:53,120 --> 00:05:56,080
+now why did i tell you about the niche
+
+164
+00:05:54,639 --> 00:05:58,479
+why did i tell you about the small spurs
+
+165
+00:05:56,080 --> 00:06:01,440
+that's pretty obvious because to me the
+
+166
+00:05:58,479 --> 00:06:05,199
+lab suite combines the best properties
+
+167
+00:06:01,440 --> 00:06:06,639
+of both of those burst sets into one
+
+168
+00:06:05,199 --> 00:06:08,720
+let me say that again it takes the best
+
+169
+00:06:06,639 --> 00:06:12,720
+properties s is multipurpose high
+
+170
+00:06:08,720 --> 00:06:16,160
+clarity and in the knee zero high body
+
+171
+00:06:12,720 --> 00:06:18,400
+slams them together into one burset and
+
+172
+00:06:16,160 --> 00:06:20,880
+to me it's like the swiss army knife it
+
+173
+00:06:18,400 --> 00:06:22,800
+works in both filter and espresso high
+
+174
+00:06:20,880 --> 00:06:25,280
+body high clarity in filter high body
+
+175
+00:06:22,800 --> 00:06:26,960
+high clarity and espresso and let me
+
+176
+00:06:25,280 --> 00:06:29,199
+elaborate a little now the reason why i
+
+177
+00:06:26,960 --> 00:06:31,759
+find the lab suit so so preferable to me
+
+178
+00:06:29,199 --> 00:06:34,319
+is that when you take a sip of a filter
+
+179
+00:06:31,759 --> 00:06:37,199
+cup for example of the lab suite the way
+
+180
+00:06:34,319 --> 00:06:39,199
+the acidity is super clear it's even i
+
+181
+00:06:37,199 --> 00:06:41,680
+would say more clear than the ssp
+
+182
+00:06:39,199 --> 00:06:44,479
+multi-purpose but it's that aftertaste
+
+183
+00:06:41,680 --> 00:06:47,919
+it's how the acidity transitions out is
+
+184
+00:06:44,479 --> 00:06:50,160
+that it it coats your tongue and then it
+
+185
+00:06:47,919 --> 00:06:53,520
+goes out smooth like a conical bur like
+
+186
+00:06:50,160 --> 00:06:56,479
+that niche zero smooth so high clarity
+
+187
+00:06:53,520 --> 00:06:59,120
+then smooth instead of high clarity peak
+
+188
+00:06:56,479 --> 00:07:01,759
+or really no clarity in the niche zero
+
+189
+00:06:59,120 --> 00:07:05,520
+and mainly just high body and it just
+
+190
+00:07:01,759 --> 00:07:08,319
+does this in everything you drink and i
+
+191
+00:07:05,520 --> 00:07:10,319
+love that it's like whoa i can drink
+
+192
+00:07:08,319 --> 00:07:11,759
+anything it's gonna have high body it's
+
+193
+00:07:10,319 --> 00:07:14,560
+gonna have high clarity and those are
+
+194
+00:07:11,759 --> 00:07:17,360
+two properties that i absolutely love
+
+195
+00:07:14,560 --> 00:07:19,360
+about the lab suite you can brew under
+
+196
+00:07:17,360 --> 00:07:21,520
+so many different conditions you can
+
+197
+00:07:19,360 --> 00:07:24,000
+push really fine grinds without any sort
+
+198
+00:07:21,520 --> 00:07:26,000
+of astringency it's just like it works i
+
+199
+00:07:24,000 --> 00:07:28,000
+can extract more i can use my light
+
+200
+00:07:26,000 --> 00:07:29,919
+roast and it won't over extract and it
+
+201
+00:07:28,000 --> 00:07:31,840
+won't taste bad and that's really
+
+202
+00:07:29,919 --> 00:07:33,039
+awesome practically speaking the grounds
+
+203
+00:07:31,840 --> 00:07:36,080
+coming out of lab sweet are just
+
+204
+00:07:33,039 --> 00:07:38,639
+stupidly uniform it's really difficult
+
+205
+00:07:36,080 --> 00:07:40,880
+to make bad coffee with the lab sweet
+
+206
+00:07:38,639 --> 00:07:43,440
+also to mention when it comes to
+
+207
+00:07:40,880 --> 00:07:45,199
+sweetness oh yeah these birds are sweet
+
+208
+00:07:43,440 --> 00:07:47,360
+for those of you who have tried 64
+
+209
+00:07:45,199 --> 00:07:48,879
+millimeter ssp multi-purpose burs you're
+
+210
+00:07:47,360 --> 00:07:50,560
+getting that really nice clarity and
+
+211
+00:07:48,879 --> 00:07:52,400
+sometimes you're getting mild sweetness
+
+212
+00:07:50,560 --> 00:07:54,560
+i would argue think about all of those
+
+213
+00:07:52,400 --> 00:07:57,039
+properties but just kind of turned up
+
+214
+00:07:54,560 --> 00:07:59,599
+more that's what the lab suite is but
+
+215
+00:07:57,039 --> 00:08:01,599
+it's not overpowering it's way more but
+
+216
+00:07:59,599 --> 00:08:04,800
+it's not overpowering where it feels
+
+217
+00:08:01,599 --> 00:08:07,199
+like it is dry or it's gone it then
+
+218
+00:08:04,800 --> 00:08:09,039
+transitions smoothly into what you would
+
+219
+00:08:07,199 --> 00:08:12,639
+prefer in something like the niche zero
+
+220
+00:08:09,039 --> 00:08:15,120
+or a big conical and that's so cool i'm
+
+221
+00:08:12,639 --> 00:08:17,680
+like yes give me more of this that's for
+
+222
+00:08:15,120 --> 00:08:20,560
+me what i love about the lab suite it
+
+223
+00:08:17,680 --> 00:08:23,199
+tastes so good uh it's it's sweet high
+
+224
+00:08:20,560 --> 00:08:25,440
+clarity high body you can't go wrong
+
+225
+00:08:23,199 --> 00:08:27,039
+with that flavor profile in my opinion
+
+226
+00:08:25,440 --> 00:08:29,360
+for a lot of people the other 80
+
+227
+00:08:27,039 --> 00:08:32,800
+millimeter burst that i've tried was the
+
+228
+00:08:29,360 --> 00:08:34,719
+80 millimeter ssp ultra low fine spur i
+
+229
+00:08:32,800 --> 00:08:37,760
+just added another ditting i tried it
+
+230
+00:08:34,719 --> 00:08:40,080
+side by side and it was super similar to
+
+231
+00:08:37,760 --> 00:08:42,719
+me the way that the 80 millimeter ssp
+
+232
+00:08:40,080 --> 00:08:44,880
+bur presented acidity was very similar
+
+233
+00:08:42,719 --> 00:08:47,040
+to the lab sweepers so instead of the
+
+234
+00:08:44,880 --> 00:08:49,360
+acidity being i if i were to try to use
+
+235
+00:08:47,040 --> 00:08:52,080
+my hands and show you the difference is
+
+236
+00:08:49,360 --> 00:08:54,640
+is that the lapsy birds were much more
+
+237
+00:08:52,080 --> 00:08:55,839
+peaky in terms of clarity so the thing
+
+238
+00:08:54,640 --> 00:08:57,360
+is you would get that hit of clarity
+
+239
+00:08:55,839 --> 00:08:58,959
+then it would really spread around your
+
+240
+00:08:57,360 --> 00:09:00,160
+tongue and it'd be nice and smooth
+
+241
+00:08:58,959 --> 00:09:01,920
+transition
+
+242
+00:09:00,160 --> 00:09:03,839
+similar very very similar properties in
+
+243
+00:09:01,920 --> 00:09:06,080
+the ultra low fines version but just not
+
+244
+00:09:03,839 --> 00:09:08,720
+as peaky not as high clarity in my
+
+245
+00:09:06,080 --> 00:09:10,399
+opinion or not or not as acidic i think
+
+246
+00:09:08,720 --> 00:09:11,920
+that's a very preferable property it's
+
+247
+00:09:10,399 --> 00:09:14,640
+actually very similar to something like
+
+248
+00:09:11,920 --> 00:09:17,200
+ssp multipurpose versus ssp high
+
+249
+00:09:14,640 --> 00:09:19,440
+uniformity in the 64 millimeter burst
+
+250
+00:09:17,200 --> 00:09:21,600
+set or really i would say it's more
+
+251
+00:09:19,440 --> 00:09:24,000
+niche like now i did make a video
+
+252
+00:09:21,600 --> 00:09:25,360
+talking about what is it like to have a
+
+253
+00:09:24,000 --> 00:09:26,800
+commercial grinder at home what are the
+
+254
+00:09:25,360 --> 00:09:29,279
+pros and cons but let me talk
+
+255
+00:09:26,800 --> 00:09:31,440
+specifically about the lab suite the lab
+
+256
+00:09:29,279 --> 00:09:33,600
+suite is really pushing against your
+
+257
+00:09:31,440 --> 00:09:36,800
+pain threshold as an enthusiast it's
+
+258
+00:09:33,600 --> 00:09:39,120
+it's big it's messy it's loud but i
+
+259
+00:09:36,800 --> 00:09:40,880
+think you have to consider the quality
+
+260
+00:09:39,120 --> 00:09:42,640
+of coffee here so that there's a balance
+
+261
+00:09:40,880 --> 00:09:45,360
+it's like what how much are you willing
+
+262
+00:09:42,640 --> 00:09:48,080
+to sacrifice to get that amazing coffee
+
+263
+00:09:45,360 --> 00:09:50,320
+but also maybe a potentially very loud
+
+264
+00:09:48,080 --> 00:09:52,320
+and messy experience it's not as bad as
+
+265
+00:09:50,320 --> 00:09:54,160
+an ek i know if you've used an ek you
+
+266
+00:09:52,320 --> 00:09:56,560
+know that if you eat those beans in
+
+267
+00:09:54,160 --> 00:09:58,480
+there it goes crazy there's a ton of
+
+268
+00:09:56,560 --> 00:10:00,959
+static a ton of fines a ton of just
+
+269
+00:09:58,480 --> 00:10:03,600
+crazy stuff happens with an ek the lab
+
+270
+00:10:00,959 --> 00:10:05,600
+suite is still like that so you can rdt
+
+271
+00:10:03,600 --> 00:10:07,839
+you can do all this stuff but there's
+
+272
+00:10:05,600 --> 00:10:10,880
+still going to be high exchange still
+
+273
+00:10:07,839 --> 00:10:12,959
+losing about like 1 1.3 ish grams like
+
+274
+00:10:10,880 --> 00:10:14,800
+kind of in that range it's not too bad
+
+275
+00:10:12,959 --> 00:10:16,079
+to be honest because livestream i'm
+
+276
+00:10:14,800 --> 00:10:18,000
+willing to take that trade because the
+
+277
+00:10:16,079 --> 00:10:19,920
+burs are so good there is the grinds
+
+278
+00:10:18,000 --> 00:10:22,480
+knocker and what would happen is if you
+
+279
+00:10:19,920 --> 00:10:24,480
+didn't already even if you did rdt a lot
+
+280
+00:10:22,480 --> 00:10:26,320
+of fines and just like that chaff and
+
+281
+00:10:24,480 --> 00:10:28,480
+all that stuff would just get stuck to
+
+282
+00:10:26,320 --> 00:10:29,839
+that chute there so then you would be
+
+283
+00:10:28,480 --> 00:10:31,279
+sometimes be brewing with all these
+
+284
+00:10:29,839 --> 00:10:32,959
+random finds
+
+285
+00:10:31,279 --> 00:10:34,880
+if you actually decide to use the
+
+286
+00:10:32,959 --> 00:10:37,120
+knocker the the lap suite is just kind
+
+287
+00:10:34,880 --> 00:10:39,600
+of a box and you have to keep in mind
+
+288
+00:10:37,120 --> 00:10:42,000
+that this is a grinder that is 50 to 60
+
+289
+00:10:39,600 --> 00:10:43,760
+pounds it's a pretty heavy grinder
+
+290
+00:10:42,000 --> 00:10:45,920
+moving this from point to point b is a
+
+291
+00:10:43,760 --> 00:10:48,640
+little bit painful it's not something
+
+292
+00:10:45,920 --> 00:10:50,560
+like an ek-43 or ek-43s where you can
+
+293
+00:10:48,640 --> 00:10:52,160
+kind of just hug the grinder you can't
+
+294
+00:10:50,560 --> 00:10:53,760
+do that with the lab so you actually
+
+295
+00:10:52,160 --> 00:10:55,440
+have to like it's slippery it's like
+
+296
+00:10:53,760 --> 00:10:57,279
+what the heck how do i carry this
+
+297
+00:10:55,440 --> 00:10:59,600
+grinder sometimes you just leave the
+
+298
+00:10:57,279 --> 00:11:02,320
+grinder there and then you you just bump
+
+299
+00:10:59,600 --> 00:11:04,720
+it and grinds just fly out you got to be
+
+300
+00:11:02,320 --> 00:11:06,399
+careful and there is a tray but make
+
+301
+00:11:04,720 --> 00:11:08,240
+sure you have like brushes and
+
+302
+00:11:06,399 --> 00:11:10,079
+everything to keep that space clean
+
+303
+00:11:08,240 --> 00:11:11,760
+while the lobster looks very small in
+
+304
+00:11:10,079 --> 00:11:13,040
+photos it's probably one of the smallest
+
+305
+00:11:11,760 --> 00:11:15,600
+commercial grinders you can purchase out
+
+306
+00:11:13,040 --> 00:11:18,240
+there that's any good it is still super
+
+307
+00:11:15,600 --> 00:11:19,680
+tall so here's this brief photo of the
+
+308
+00:11:18,240 --> 00:11:23,200
+lab suite next to a bunch of other
+
+309
+00:11:19,680 --> 00:11:25,200
+grinders and with that hopper it is it's
+
+310
+00:11:23,200 --> 00:11:26,640
+tall so i use the lab suite as a
+
+311
+00:11:25,200 --> 00:11:29,279
+multiverse grinder for a few months i
+
+312
+00:11:26,640 --> 00:11:31,600
+used it in fairfilter and i use it for
+
+313
+00:11:29,279 --> 00:11:33,680
+espresso so switching between filter and
+
+314
+00:11:31,600 --> 00:11:35,440
+espresso there are some slight nuances
+
+315
+00:11:33,680 --> 00:11:37,760
+with uh with how the labs work so
+
+316
+00:11:35,440 --> 00:11:39,839
+basically there's a dial on the side and
+
+317
+00:11:37,760 --> 00:11:41,600
+that gives you the whole entire range so
+
+318
+00:11:39,839 --> 00:11:44,640
+you can go from super coarse cold brew
+
+319
+00:11:41,600 --> 00:11:46,880
+brewing all the way to espresso fine all
+
+320
+00:11:44,640 --> 00:11:48,800
+you have to do actually to calibrate is
+
+321
+00:11:46,880 --> 00:11:50,800
+you just unscrew that and then you have
+
+322
+00:11:48,800 --> 00:11:53,040
+a little dial on the inside that you can
+
+323
+00:11:50,800 --> 00:11:54,240
+adjust it is a stepless adjustment but
+
+324
+00:11:53,040 --> 00:11:55,600
+you're gonna need to really figure out
+
+325
+00:11:54,240 --> 00:11:57,040
+like do you drink more espresso do you
+
+326
+00:11:55,600 --> 00:11:59,120
+drink filter because we want to get
+
+327
+00:11:57,040 --> 00:12:01,040
+really really intricate dialing in
+
+328
+00:11:59,120 --> 00:12:02,800
+you're going to lose range depending on
+
+329
+00:12:01,040 --> 00:12:04,720
+how fine and coarse you make the burs go
+
+330
+00:12:02,800 --> 00:12:07,279
+so for example the way i had that lab
+
+331
+00:12:04,720 --> 00:12:09,680
+suite setup was more for filter so for
+
+332
+00:12:07,279 --> 00:12:12,000
+for an espresso dialing in the range
+
+333
+00:12:09,680 --> 00:12:13,839
+that i had was probably between one and
+
+334
+00:12:12,000 --> 00:12:16,320
+one and a half and it's a stepless
+
+335
+00:12:13,839 --> 00:12:18,720
+adjustment so adjusting that was like
+
+336
+00:12:16,320 --> 00:12:20,800
+really trying to make my adjustments
+
+337
+00:12:18,720 --> 00:12:23,200
+like this like going on the dial and and
+
+338
+00:12:20,800 --> 00:12:25,120
+it was a pain sometimes but i think
+
+339
+00:12:23,200 --> 00:12:26,959
+that's just kind of the nature of a lot
+
+340
+00:12:25,120 --> 00:12:28,959
+of these commercial grinders especially
+
+341
+00:12:26,959 --> 00:12:31,120
+if they're commercial grinders that can
+
+342
+00:12:28,959 --> 00:12:32,800
+be used for a variety of brewings like
+
+343
+00:12:31,120 --> 00:12:35,440
+you just gotta kind of deal with that
+
+344
+00:12:32,800 --> 00:12:36,720
+stuff uh in in dialing in it's like yeah
+
+345
+00:12:35,440 --> 00:12:38,880
+it's not the most friendly thing now let
+
+346
+00:12:36,720 --> 00:12:40,720
+me also talk about using the grinder so
+
+347
+00:12:38,880 --> 00:12:43,040
+it's pretty awesome you lift the hopper
+
+348
+00:12:40,720 --> 00:12:44,480
+up you throw your beans in the inside's
+
+349
+00:12:43,040 --> 00:12:47,600
+all like metal in the hopper and you
+
+350
+00:12:44,480 --> 00:12:49,839
+hear this super satisfying like clinging
+
+351
+00:12:47,600 --> 00:12:52,000
+noise like boom yes you know you put the
+
+352
+00:12:49,839 --> 00:12:53,920
+beans in there sounds super satisfying
+
+353
+00:12:52,000 --> 00:12:56,160
+and when you run the grinder it just
+
+354
+00:12:53,920 --> 00:12:58,639
+shreds those beans up so pick your
+
+355
+00:12:56,160 --> 00:13:01,200
+poison here when terms of grinding noise
+
+356
+00:12:58,639 --> 00:13:04,160
+it is a fairly loud grinder but it's
+
+357
+00:13:01,200 --> 00:13:05,519
+only loud for two seconds like not that
+
+358
+00:13:04,160 --> 00:13:07,360
+long compared to something like the
+
+359
+00:13:05,519 --> 00:13:09,519
+niche so it's like would you rather have
+
+360
+00:13:07,360 --> 00:13:11,519
+a medium noise for a really long time or
+
+361
+00:13:09,519 --> 00:13:13,360
+do you have high noise for a really low
+
+362
+00:13:11,519 --> 00:13:16,360
+time that's kind of things you should
+
+363
+00:13:13,360 --> 00:13:16,360
+consider
+
+364
+00:13:44,880 --> 00:13:48,480
+i did actually just most of the time
+
+365
+00:13:46,560 --> 00:13:50,399
+grind directly into the portafilter but
+
+366
+00:13:48,480 --> 00:13:52,800
+i did have to make sure that my
+
+367
+00:13:50,399 --> 00:13:54,399
+portafilter had a dosing funnel
+
+368
+00:13:52,800 --> 00:13:56,000
+otherwise things would just fly
+
+369
+00:13:54,399 --> 00:13:58,560
+everywhere it's at the end of the day a
+
+370
+00:13:56,000 --> 00:14:00,000
+commercial grinder and it makes amazing
+
+371
+00:13:58,560 --> 00:14:01,519
+coffee now that you've heard me talk
+
+372
+00:14:00,000 --> 00:14:03,680
+about the wonderful flavors of the
+
+373
+00:14:01,519 --> 00:14:05,519
+labsuit and obviously living with one of
+
+374
+00:14:03,680 --> 00:14:07,600
+these things let me offer some
+
+375
+00:14:05,519 --> 00:14:09,839
+alternatives to the lab suite the first
+
+376
+00:14:07,600 --> 00:14:11,920
+alternative i want to talk about is just
+
+377
+00:14:09,839 --> 00:14:14,079
+buy the burst take those burrs and stick
+
+378
+00:14:11,920 --> 00:14:16,160
+them in something like the eg one a much
+
+379
+00:14:14,079 --> 00:14:18,079
+more livable grinder in my opinion the
+
+380
+00:14:16,160 --> 00:14:20,320
+eg1 can be a cleaner grinder than the
+
+381
+00:14:18,079 --> 00:14:22,639
+last suite to use but depends on how
+
+382
+00:14:20,320 --> 00:14:25,519
+your workflow and your rdt and rpms are
+
+383
+00:14:22,639 --> 00:14:28,240
+running the uh eg1 at the second grinder
+
+384
+00:14:25,519 --> 00:14:31,360
+you should totally consider is the
+
+385
+00:14:28,240 --> 00:14:33,360
+levercraft ultra that grinder has an 80
+
+386
+00:14:31,360 --> 00:14:35,440
+millimeter carrier that you could stick
+
+387
+00:14:33,360 --> 00:14:38,079
+the lapseat burs in and that is a
+
+388
+00:14:35,440 --> 00:14:41,199
+grinder that is much quieter it's
+
+389
+00:14:38,079 --> 00:14:43,839
+stupidly quiet compared to live suite uh
+
+390
+00:14:41,199 --> 00:14:47,279
+oh and then from memes you can buy a bun
+
+391
+00:14:43,839 --> 00:14:49,920
+g1 g2 g3 g4 make a godzilla stick these
+
+392
+00:14:47,279 --> 00:14:51,440
+80 millimeter burs in as well uh but but
+
+393
+00:14:49,920 --> 00:14:53,440
+that might be i mean maybe i'll do that
+
+394
+00:14:51,440 --> 00:14:55,199
+i don't know if i can but yeah that's
+
+395
+00:14:53,440 --> 00:14:57,680
+like a meme pick now because the lap
+
+396
+00:14:55,199 --> 00:15:00,079
+sweepers are so good in my opinion i've
+
+397
+00:14:57,680 --> 00:15:02,480
+only found one grinder that is the
+
+398
+00:15:00,079 --> 00:15:05,199
+closest to the lab sweet furs and that
+
+399
+00:15:02,480 --> 00:15:07,120
+is the cafetec monolith mc4 the mc4 just
+
+400
+00:15:05,199 --> 00:15:09,199
+does everything the labsuit does just as
+
+401
+00:15:07,120 --> 00:15:11,440
+well with the exception of filter coffee
+
+402
+00:15:09,199 --> 00:15:13,360
+in espresso high body high clarity
+
+403
+00:15:11,440 --> 00:15:15,680
+amazing acidity presentation coats your
+
+404
+00:15:13,360 --> 00:15:17,680
+tongue super smooth transition i love
+
+405
+00:15:15,680 --> 00:15:19,040
+love love it gave me a lot of purchase
+
+406
+00:15:17,680 --> 00:15:20,880
+validation when i benchmarked it with
+
+407
+00:15:19,040 --> 00:15:22,720
+brandon against lapsey i had the mc4
+
+408
+00:15:20,880 --> 00:15:25,279
+next to the lab suite what is different
+
+409
+00:15:22,720 --> 00:15:26,959
+between the mc4 and lab suite is filter
+
+410
+00:15:25,279 --> 00:15:29,120
+brewing i much preferred the filter cups
+
+411
+00:15:26,959 --> 00:15:31,600
+out of the lab suite compared to the mc4
+
+412
+00:15:29,120 --> 00:15:33,920
+though the properties were the same the
+
+413
+00:15:31,600 --> 00:15:35,920
+mc4 just felt a bit harsher very
+
+414
+00:15:33,920 --> 00:15:37,360
+enjoyable cut from the mc4 but maybe
+
+415
+00:15:35,920 --> 00:15:39,920
+because it's conical it just felt a
+
+416
+00:15:37,360 --> 00:15:41,839
+little less smooth it felt a little bit
+
+417
+00:15:39,920 --> 00:15:44,160
+harsher at least in terms of that
+
+418
+00:15:41,839 --> 00:15:46,800
+aftertaste compared to lab sweet but it
+
+419
+00:15:44,160 --> 00:15:49,120
+is the closest that i have found to in
+
+420
+00:15:46,800 --> 00:15:50,959
+terms of not being the lab sweet burs to
+
+421
+00:15:49,120 --> 00:15:52,959
+tasting like the lab sleepers okay now
+
+422
+00:15:50,959 --> 00:15:55,759
+let's be real here spending two grand on
+
+423
+00:15:52,959 --> 00:15:58,800
+a grinder is not viable as much as i
+
+424
+00:15:55,759 --> 00:16:00,880
+love the mc4 it just is not a viable
+
+425
+00:15:58,800 --> 00:16:02,399
+grinder for a lot of people to buy and i
+
+426
+00:16:00,880 --> 00:16:04,320
+really hate to say this but i haven't
+
+427
+00:16:02,399 --> 00:16:06,079
+found another burst set that just does
+
+428
+00:16:04,320 --> 00:16:08,880
+what the lab suite does it's like those
+
+429
+00:16:06,079 --> 00:16:10,880
+burs are magical so if you do want a
+
+430
+00:16:08,880 --> 00:16:13,040
+cheaper alternative to the lab suite
+
+431
+00:16:10,880 --> 00:16:14,399
+maybe consider actually building a bunzo
+
+432
+00:16:13,040 --> 00:16:16,240
+don't actually do that that's a terrible
+
+433
+00:16:14,399 --> 00:16:19,279
+idea but there are two burst sets that
+
+434
+00:16:16,240 --> 00:16:21,600
+are coming out one is the option o 64
+
+435
+00:16:19,279 --> 00:16:24,480
+millimeter burs those look like
+
+436
+00:16:21,600 --> 00:16:26,480
+basically baby dating lab sweet birds
+
+437
+00:16:24,480 --> 00:16:29,279
+i'm 100 gonna pick those up i'm very
+
+438
+00:16:26,480 --> 00:16:30,880
+excited for those and the ode v tubers
+
+439
+00:16:29,279 --> 00:16:33,120
+i'm not saying this clever fellow but i
+
+440
+00:16:30,880 --> 00:16:34,959
+think that's something worth considering
+
+441
+00:16:33,120 --> 00:16:36,720
+and you'll see me talk about those spurs
+
+442
+00:16:34,959 --> 00:16:38,560
+in the future both of those birds i'm
+
+443
+00:16:36,720 --> 00:16:40,399
+totally picking up those option overs
+
+444
+00:16:38,560 --> 00:16:42,880
+now this is what i will recommend for
+
+445
+00:16:40,399 --> 00:16:44,000
+people who do not want to spend too much
+
+446
+00:16:42,880 --> 00:16:45,839
+money depending where you are in your
+
+447
+00:16:44,000 --> 00:16:47,839
+coffee journey you probably shouldn't be
+
+448
+00:16:45,839 --> 00:16:49,680
+considering a lab suite anyway unless
+
+449
+00:16:47,839 --> 00:16:51,600
+you already have other grinders like
+
+450
+00:16:49,680 --> 00:16:54,959
+other good grinders i probably would not
+
+451
+00:16:51,600 --> 00:16:56,959
+jump from something like a niche or a 64
+
+452
+00:16:54,959 --> 00:16:58,480
+masters to multi-purpose to a lap suite
+
+453
+00:16:56,959 --> 00:17:00,480
+i'd probably get something else then you
+
+454
+00:16:58,480 --> 00:17:02,399
+get the lab suite because like you just
+
+455
+00:17:00,480 --> 00:17:04,000
+don't know yet i would consider doing
+
+456
+00:17:02,399 --> 00:17:05,679
+this as splitting up the money or your
+
+457
+00:17:04,000 --> 00:17:07,600
+budget that you had if you're gonna buy
+
+458
+00:17:05,679 --> 00:17:09,439
+a lap suite i personally think you
+
+459
+00:17:07,600 --> 00:17:10,880
+should just buy two grinders so you
+
+460
+00:17:09,439 --> 00:17:12,400
+should buy a grinder that provides you
+
+461
+00:17:10,880 --> 00:17:14,799
+high clarity and you buy grinder that
+
+462
+00:17:12,400 --> 00:17:16,880
+provides you high body for me that's a
+
+463
+00:17:14,799 --> 00:17:18,720
+grinder that can fit 64 millimeter burs
+
+464
+00:17:16,880 --> 00:17:20,559
+in it and something like the knee zero
+
+465
+00:17:18,720 --> 00:17:22,720
+or a big conical so that way you can
+
+466
+00:17:20,559 --> 00:17:24,480
+kind of be like this is what i like in
+
+467
+00:17:22,720 --> 00:17:26,240
+hot in high body this is why i like in
+
+468
+00:17:24,480 --> 00:17:28,079
+high clarity and you can really
+
+469
+00:17:26,240 --> 00:17:30,000
+determine your next purchase i hate that
+
+470
+00:17:28,079 --> 00:17:32,160
+that's a stop gap but i personally feel
+
+471
+00:17:30,000 --> 00:17:34,640
+like a grinder that already fits 64
+
+472
+00:17:32,160 --> 00:17:36,960
+millimeter burrs is already getting you
+
+473
+00:17:34,640 --> 00:17:38,640
+like 90 percent of the way to what a lab
+
+474
+00:17:36,960 --> 00:17:40,559
+suite and many of these undergrinders
+
+475
+00:17:38,640 --> 00:17:42,559
+are doing and kind of what just gives
+
+476
+00:17:40,559 --> 00:17:45,360
+you the experience of oh this is what
+
+477
+00:17:42,559 --> 00:17:47,919
+high body is is a big conical burst head
+
+478
+00:17:45,360 --> 00:17:49,600
+and in the 64 millimeter world maybe a
+
+479
+00:17:47,919 --> 00:17:51,440
+burst set that you should consider is
+
+480
+00:17:49,600 --> 00:17:54,160
+actually the 64 millimeter high
+
+481
+00:17:51,440 --> 00:17:57,200
+uniformly burst which kind of are a tick
+
+482
+00:17:54,160 --> 00:17:59,520
+more closer to high clarity like the ssp
+
+483
+00:17:57,200 --> 00:18:01,919
+multi-purpose spurs but veer more
+
+484
+00:17:59,520 --> 00:18:03,840
+towards what a big conical tastes like
+
+485
+00:18:01,919 --> 00:18:06,480
+that's it that's my take on the dating
+
+486
+00:18:03,840 --> 00:18:09,679
+lab suite i love that grinder i love the
+
+487
+00:18:06,480 --> 00:18:11,280
+burrs and the they're absolutely magical
+
+488
+00:18:09,679 --> 00:18:12,640
+what people all say online is true with
+
+489
+00:18:11,280 --> 00:18:14,480
+this grinder
+
+490
+00:18:12,640 --> 00:18:17,679
+the burrs are so good
+
+491
+00:18:14,480 --> 00:18:20,240
+but it's a commercial grinder and i just
+
+492
+00:18:17,679 --> 00:18:23,120
+am not sure if that's something that you
+
+493
+00:18:20,240 --> 00:18:25,760
+should do i did it for a while and it
+
+494
+00:18:23,120 --> 00:18:27,919
+was not the greatest experience i'm
+
+495
+00:18:25,760 --> 00:18:30,000
+maybe a little bit light here but yeah i
+
+496
+00:18:27,919 --> 00:18:31,440
+just didn't really like it soup too much
+
+497
+00:18:30,000 --> 00:18:34,559
+about it's like yeah this thing's huge
+
+498
+00:18:31,440 --> 00:18:37,360
+it's loud it's messy and that's really
+
+499
+00:18:34,559 --> 00:18:39,919
+why i went and got a kafitec mc-4s the
+
+500
+00:18:37,360 --> 00:18:41,360
+mc4 has most of the properties that the
+
+501
+00:18:39,919 --> 00:18:44,240
+lab suite does
+
+502
+00:18:41,360 --> 00:18:46,640
+but it's much cleaner it's much quieter
+
+503
+00:18:44,240 --> 00:18:48,400
+and it's just much easier to work with
+
+504
+00:18:46,640 --> 00:18:50,480
+but if you can find a lap suite for a
+
+505
+00:18:48,400 --> 00:18:51,440
+really cheap price or you can find those
+
+506
+00:18:50,480 --> 00:18:53,520
+spurs
+
+507
+00:18:51,440 --> 00:18:56,240
+you should seriously consider picking it
+
+508
+00:18:53,520 --> 00:18:58,160
+up i would just suggest you try those
+
+509
+00:18:56,240 --> 00:19:00,799
+burrs out because they're absolutely
+
+510
+00:18:58,160 --> 00:19:02,400
+magical but that's it that's my take on
+
+511
+00:19:00,799 --> 00:19:04,000
+the lab suite thank you for spending the
+
+512
+00:19:02,400 --> 00:19:06,160
+time to watch the video let me know if
+
+513
+00:19:04,000 --> 00:19:08,480
+you have any questions and i'll see you
+
+514
+00:19:06,160 --> 00:19:08,480
+soon
+

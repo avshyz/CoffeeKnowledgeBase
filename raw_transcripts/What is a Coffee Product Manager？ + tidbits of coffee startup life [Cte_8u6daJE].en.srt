@@ -1,0 +1,3740 @@
+1
+00:00:00,080 --> 00:00:07,359
+all right this is a fun one so I'm here
+
+2
+00:00:03,679 --> 00:00:09,800
+with my friend Alex Kaplan we have the
+
+3
+00:00:07,359 --> 00:00:12,000
+same job yeah fulltime so we have our
+
+4
+00:00:09,800 --> 00:00:14,360
+full-time jobs we both work in coffee
+
+5
+00:00:12,000 --> 00:00:16,800
+and I thought it would be very fun to
+
+6
+00:00:14,360 --> 00:00:20,840
+provide this type of perspective we both
+
+7
+00:00:16,800 --> 00:00:23,400
+work uh at two coffee startups I work at
+
+8
+00:00:20,840 --> 00:00:25,680
+a company called exloo we make a coffee
+
+9
+00:00:23,400 --> 00:00:28,640
+machine and I run the coffee product
+
+10
+00:00:25,680 --> 00:00:31,080
+there and amongst many other things uh
+
+11
+00:00:28,640 --> 00:00:33,360
+and what do you do I have the same job
+
+12
+00:00:31,080 --> 00:00:36,200
+so I am the head of coffee product at a
+
+13
+00:00:33,360 --> 00:00:38,520
+startup called cometer uh so another fun
+
+14
+00:00:36,200 --> 00:00:41,079
+coffee startup just like Bryan's yeah
+
+15
+00:00:38,520 --> 00:00:43,960
+and it's been really interesting because
+
+16
+00:00:41,079 --> 00:00:46,600
+we do the same type of work and the
+
+17
+00:00:43,960 --> 00:00:47,760
+industry is incredibly small so you run
+
+18
+00:00:46,600 --> 00:00:49,640
+into people and you're like wait a
+
+19
+00:00:47,760 --> 00:00:51,800
+second you you sound like you do the
+
+20
+00:00:49,640 --> 00:00:53,680
+exact same thing as me at both of our
+
+21
+00:00:51,800 --> 00:00:55,120
+startups we both have a very kind of
+
+22
+00:00:53,680 --> 00:00:57,680
+similar goals just different approaches
+
+23
+00:00:55,120 --> 00:01:00,199
+to it um and you know I wanted for us to
+
+24
+00:00:57,680 --> 00:01:02,000
+just kind of come together and and talk
+
+25
+00:01:00,199 --> 00:01:03,760
+a little bit about this perspective of
+
+26
+00:01:02,000 --> 00:01:07,080
+coffee um cuz I think a lot of people
+
+27
+00:01:03,760 --> 00:01:09,280
+think about roles and jobs in coffee um
+
+28
+00:01:07,080 --> 00:01:11,400
+being very retail Focus you know like
+
+29
+00:01:09,280 --> 00:01:13,640
+work as a baristo work as a roster work
+
+30
+00:01:11,400 --> 00:01:15,040
+at open up a coffee shop um but in this
+
+31
+00:01:13,640 --> 00:01:18,119
+industry there are actually a lot of
+
+32
+00:01:15,040 --> 00:01:20,680
+other roles um that do work with coffee
+
+33
+00:01:18,119 --> 00:01:22,200
+but aren't quote unquote coffee roles or
+
+34
+00:01:20,680 --> 00:01:23,759
+you're not touching coffee every single
+
+35
+00:01:22,200 --> 00:01:27,400
+day and you'll kind of find out as we
+
+36
+00:01:23,759 --> 00:01:31,920
+start talking product like yes we do
+
+37
+00:01:27,400 --> 00:01:31,920
+product but we do a million other things
+
+38
+00:01:37,840 --> 00:01:43,840
+up here yeah yeah uh it's pretty funny
+
+39
+00:01:41,479 --> 00:01:46,719
+story so I have been really into coffee
+
+40
+00:01:43,840 --> 00:01:49,000
+for about 10 years now uh I grew up here
+
+41
+00:01:46,719 --> 00:01:51,719
+in New York City and it all started when
+
+42
+00:01:49,000 --> 00:01:53,520
+my high school physics teacher started a
+
+43
+00:01:51,719 --> 00:01:55,119
+small coffee Club to show kids how to
+
+44
+00:01:53,520 --> 00:01:57,600
+roast coffee and so he brought in a
+
+45
+00:01:55,119 --> 00:01:59,159
+beore and some beans from sweet Maria
+
+46
+00:01:57,600 --> 00:02:01,000
+and we meet at 7:00 a.m. on Thursdays
+
+47
+00:01:59,159 --> 00:02:02,759
+before school started and we'd roast
+
+48
+00:02:01,000 --> 00:02:04,920
+coffee and I wasn't even really into
+
+49
+00:02:02,759 --> 00:02:06,600
+coffee at the time I was really into
+
+50
+00:02:04,920 --> 00:02:08,399
+physics and so I joined this club to
+
+51
+00:02:06,600 --> 00:02:10,599
+spend more time with a physics teacher
+
+52
+00:02:08,399 --> 00:02:12,160
+but as we uh started roasting coffee I
+
+53
+00:02:10,599 --> 00:02:13,400
+discovered how fun it was how great
+
+54
+00:02:12,160 --> 00:02:14,879
+coffee smelled when it was freshly
+
+55
+00:02:13,400 --> 00:02:16,760
+roasted and then I would take all that
+
+56
+00:02:14,879 --> 00:02:18,760
+freshly roasted coffee and serve it to
+
+57
+00:02:16,760 --> 00:02:20,080
+all the teachers in the school and
+
+58
+00:02:18,760 --> 00:02:22,120
+people love it when you serve them
+
+59
+00:02:20,080 --> 00:02:23,599
+really good coffee uh so I kind of fell
+
+60
+00:02:22,120 --> 00:02:25,480
+in love with it then and I just like
+
+61
+00:02:23,599 --> 00:02:26,879
+fell down the rabbit hole as we all do I
+
+62
+00:02:25,480 --> 00:02:28,840
+started you know as a high schooler
+
+63
+00:02:26,879 --> 00:02:30,519
+roasting coffee with friends we sold
+
+64
+00:02:28,840 --> 00:02:32,280
+like a subscription to parents and to
+
+65
+00:02:30,519 --> 00:02:35,000
+teachers um and then when I got to
+
+66
+00:02:32,280 --> 00:02:37,000
+college I started a student run Cafe on
+
+67
+00:02:35,000 --> 00:02:38,920
+campus uh that was like the goal was to
+
+68
+00:02:37,000 --> 00:02:40,440
+be a specialty coffee shop that have
+
+69
+00:02:38,920 --> 00:02:42,080
+really great coffee but still the great
+
+70
+00:02:40,440 --> 00:02:44,400
+like Vibes of being run by student
+
+71
+00:02:42,080 --> 00:02:45,720
+Baristas and and with all the uh stuff
+
+72
+00:02:44,400 --> 00:02:47,440
+by students and then I got some funding
+
+73
+00:02:45,720 --> 00:02:50,360
+from school to study coffee somewhat
+
+74
+00:02:47,440 --> 00:02:52,680
+professionally so in the summer after my
+
+75
+00:02:50,360 --> 00:02:55,319
+uh junior year I got funding to study
+
+76
+00:02:52,680 --> 00:02:58,040
+for and take the queue and then live on
+
+77
+00:02:55,319 --> 00:03:00,080
+a coffee Farm in C Columbia uh with a
+
+78
+00:02:58,040 --> 00:03:02,680
+project called raw material the Farm is
+
+79
+00:03:00,080 --> 00:03:04,680
+called L Phoenix and so I got my qader
+
+80
+00:03:02,680 --> 00:03:07,599
+and then I worked in production on the
+
+81
+00:03:04,680 --> 00:03:08,920
+farm for about 6 weeks in C as well uh
+
+82
+00:03:07,599 --> 00:03:10,680
+running a lot of really cool
+
+83
+00:03:08,920 --> 00:03:12,480
+fermentation experiments so that was
+
+84
+00:03:10,680 --> 00:03:14,840
+kind of my background um and then I got
+
+85
+00:03:12,480 --> 00:03:16,080
+introduced to cometer initially uh while
+
+86
+00:03:14,840 --> 00:03:17,560
+I was still in school through an
+
+87
+00:03:16,080 --> 00:03:19,680
+investor who kind of knew me as this
+
+88
+00:03:17,560 --> 00:03:21,080
+coffee guy on campus because I was doing
+
+89
+00:03:19,680 --> 00:03:22,239
+all this coffee stuff I ran the coffee
+
+90
+00:03:21,080 --> 00:03:23,920
+shop I was always doing tastings and
+
+91
+00:03:22,239 --> 00:03:26,200
+everything and so I tasted some early
+
+92
+00:03:23,920 --> 00:03:28,519
+versions of Comer right after it debuted
+
+93
+00:03:26,200 --> 00:03:29,879
+at the sca Expo and like many people in
+
+94
+00:03:28,519 --> 00:03:31,120
+coffee at that time I was super
+
+95
+00:03:29,879 --> 00:03:33,840
+impressed and I thought it was really
+
+96
+00:03:31,120 --> 00:03:36,200
+amazing that these K cup pods like had
+
+97
+00:03:33,840 --> 00:03:38,920
+any of the elements of specialty coffee
+
+98
+00:03:36,200 --> 00:03:40,280
+um so I got to meet the team and uh and
+
+99
+00:03:38,920 --> 00:03:42,760
+it's been super fun ever since yes so I
+
+100
+00:03:40,280 --> 00:03:44,599
+joined cometer in 2020 um while I was
+
+101
+00:03:42,760 --> 00:03:46,319
+still in school graduated kind of during
+
+102
+00:03:44,599 --> 00:03:47,760
+covid and then have been working there
+
+103
+00:03:46,319 --> 00:03:50,400
+ever since as our head of coffee and
+
+104
+00:03:47,760 --> 00:03:51,840
+products yeah so um that's yeah that's
+
+105
+00:03:50,400 --> 00:03:54,720
+like an absolutely amazing Story I mean
+
+106
+00:03:51,840 --> 00:03:56,519
+you're a coffee guy yeah my background
+
+107
+00:03:54,720 --> 00:03:57,959
+is I haven't been in coffee for 10 years
+
+108
+00:03:56,519 --> 00:03:59,959
+but I kind of I come from this home
+
+109
+00:03:57,959 --> 00:04:01,840
+Enthusiast space where I really started
+
+110
+00:03:59,959 --> 00:04:04,519
+to get into coffee because of covid in
+
+111
+00:04:01,840 --> 00:04:06,640
+college I was going to graduate uh in
+
+112
+00:04:04,519 --> 00:04:07,840
+2020 I got a little bit early in 2019
+
+113
+00:04:06,640 --> 00:04:10,200
+but I was supposed to be in financial
+
+114
+00:04:07,840 --> 00:04:11,760
+industry Co happened killed my entire
+
+115
+00:04:10,200 --> 00:04:14,480
+job prospects you know you get your job
+
+116
+00:04:11,760 --> 00:04:16,720
+offer rended and it's glorious um and a
+
+117
+00:04:14,480 --> 00:04:18,639
+lot of things happen um and I ended up
+
+118
+00:04:16,720 --> 00:04:21,359
+in coffee I mean prior to that I bought
+
+119
+00:04:18,639 --> 00:04:25,120
+a gaja classic and a baratza set to 270
+
+120
+00:04:21,359 --> 00:04:27,400
+in a late is 2019 and my kind of thing
+
+121
+00:04:25,120 --> 00:04:30,360
+was like oh you know all I have to do is
+
+122
+00:04:27,400 --> 00:04:32,680
+say is spend $1,000 and I can save
+
+123
+00:04:30,360 --> 00:04:34,600
+and make you know make my lattes at home
+
+124
+00:04:32,680 --> 00:04:36,400
+uh it kind of rabbit hold I I was on
+
+125
+00:04:34,600 --> 00:04:38,000
+unemployment for a while uh but I kind
+
+126
+00:04:36,400 --> 00:04:42,039
+of hustled and started an e-commerce
+
+127
+00:04:38,000 --> 00:04:43,800
+shop um and I translated that into a job
+
+128
+00:04:42,039 --> 00:04:45,240
+at at fellow products so I was at fellow
+
+129
+00:04:43,800 --> 00:04:47,039
+products running their e-commerce and
+
+130
+00:04:45,240 --> 00:04:48,280
+doing a bunch of different work my I
+
+131
+00:04:47,039 --> 00:04:50,080
+think my official title is e-commerce
+
+132
+00:04:48,280 --> 00:04:52,479
+coordinator helped kind of Kickstart
+
+133
+00:04:50,080 --> 00:04:54,440
+their video program uh been doing the
+
+134
+00:04:52,479 --> 00:04:57,120
+YouTube stuff and the YouTube stuff has
+
+135
+00:04:54,440 --> 00:04:59,000
+helped you know me get into places but
+
+136
+00:04:57,120 --> 00:05:02,039
+uh actually doing this YouTube stuff was
+
+137
+00:04:59,000 --> 00:05:03,520
+what led uh xlum to kind of look at and
+
+138
+00:05:02,039 --> 00:05:05,360
+say hey wait this guy actually kind of
+
+139
+00:05:03,520 --> 00:05:07,400
+knows what he's talking about and they
+
+140
+00:05:05,360 --> 00:05:09,560
+reached out to me and they wanted to
+
+141
+00:05:07,400 --> 00:05:12,280
+build a US team and they wanted somebody
+
+142
+00:05:09,560 --> 00:05:14,120
+to who was very familiar with coffee or
+
+143
+00:05:12,280 --> 00:05:15,400
+at least very familiar with consumer
+
+144
+00:05:14,120 --> 00:05:17,240
+coffee right you know how do people buy
+
+145
+00:05:15,400 --> 00:05:18,840
+stuff how do we sell things and and
+
+146
+00:05:17,240 --> 00:05:21,960
+whatnot uh how do we sell our coffee
+
+147
+00:05:18,840 --> 00:05:23,880
+machine um and they they ended up uh you
+
+148
+00:05:21,960 --> 00:05:25,919
+know I ended up working for them uh so
+
+149
+00:05:23,880 --> 00:05:28,319
+I've been full-time there for about a
+
+150
+00:05:25,919 --> 00:05:30,800
+year and a half now um it's a much
+
+151
+00:05:28,319 --> 00:05:33,400
+younger company than comment here but um
+
+152
+00:05:30,800 --> 00:05:36,120
+you know we for me a big reason why I'm
+
+153
+00:05:33,400 --> 00:05:38,120
+working there is because uh I think
+
+154
+00:05:36,120 --> 00:05:40,360
+Brewing is a very complicated thing I
+
+155
+00:05:38,120 --> 00:05:42,840
+mean I make a lot of videos on Brewing
+
+156
+00:05:40,360 --> 00:05:43,960
+um and Brewing is a very complex thing
+
+157
+00:05:42,840 --> 00:05:45,319
+especially if you're trying to
+
+158
+00:05:43,960 --> 00:05:47,479
+communicate value in coffee right we're
+
+159
+00:05:45,319 --> 00:05:48,840
+trying to like we can spend all the time
+
+160
+00:05:47,479 --> 00:05:51,400
+in the world on the marketing on the
+
+161
+00:05:48,840 --> 00:05:52,520
+packaging on telling you what is good
+
+162
+00:05:51,400 --> 00:05:53,639
+about a coffee what the work the
+
+163
+00:05:52,520 --> 00:05:55,440
+producer and rooster and all that
+
+164
+00:05:53,639 --> 00:05:57,840
+happens but if you cannot actually taste
+
+165
+00:05:55,440 --> 00:05:59,840
+that then this entire beautiful story
+
+166
+00:05:57,840 --> 00:06:01,120
+and and communication of value in coffee
+
+167
+00:05:59,840 --> 00:06:03,479
+kind of falls apart but anyway that's
+
+168
+00:06:01,120 --> 00:06:04,960
+like a separate conversation yeah um I
+
+169
+00:06:03,479 --> 00:06:06,280
+mean I think we agree on that which is
+
+170
+00:06:04,960 --> 00:06:09,039
+like it's really hard to make really
+
+171
+00:06:06,280 --> 00:06:10,160
+great coffee and even with all the right
+
+172
+00:06:09,039 --> 00:06:12,039
+equipment and everything it's really
+
+173
+00:06:10,160 --> 00:06:14,400
+easy to mess it up often and one thing
+
+174
+00:06:12,039 --> 00:06:15,960
+I've been surprised by is like the more
+
+175
+00:06:14,400 --> 00:06:17,479
+kind of experienced and Senior the
+
+176
+00:06:15,960 --> 00:06:19,319
+person is in coffee the more they're
+
+177
+00:06:17,479 --> 00:06:21,639
+focused on the basics of like how do we
+
+178
+00:06:19,319 --> 00:06:23,840
+get people just like really simple to
+
+179
+00:06:21,639 --> 00:06:26,520
+enjoy like you know a regular cup of
+
+180
+00:06:23,840 --> 00:06:28,360
+coffee yeah so we we kind of that that's
+
+181
+00:06:26,520 --> 00:06:30,000
+also why Alex and I kind of mesh really
+
+182
+00:06:28,360 --> 00:06:31,599
+well together is because we really share
+
+183
+00:06:30,000 --> 00:06:34,199
+a lot of the same values in coffee which
+
+184
+00:06:31,599 --> 00:06:35,919
+is like we just want people to
+
+185
+00:06:34,199 --> 00:06:38,360
+understand that this coffee stuff should
+
+186
+00:06:35,919 --> 00:06:41,840
+be valuable right so now let's kind of
+
+187
+00:06:38,360 --> 00:06:45,080
+talk about jobs like what do you do for
+
+188
+00:06:41,840 --> 00:06:46,599
+work what is that's a great question so
+
+189
+00:06:45,080 --> 00:06:48,880
+I I think let's talk a little bit about
+
+190
+00:06:46,599 --> 00:06:51,160
+what does your daytoday look like and
+
+191
+00:06:48,880 --> 00:06:53,280
+then what are some of like the key
+
+192
+00:06:51,160 --> 00:06:55,240
+things that you have to work on or they
+
+193
+00:06:53,280 --> 00:06:56,840
+or your company expects of you yeah I
+
+194
+00:06:55,240 --> 00:06:58,199
+mean I think we're similar in the sense
+
+195
+00:06:56,840 --> 00:07:00,240
+because we both work at a startup
+
+196
+00:06:58,199 --> 00:07:02,720
+there's like a million things going on
+
+197
+00:07:00,240 --> 00:07:04,639
+and so every day is very different um
+
+198
+00:07:02,720 --> 00:07:06,240
+but I've been lucky to work at Comer
+
+199
+00:07:04,639 --> 00:07:08,360
+since pretty early on when we were just
+
+200
+00:07:06,240 --> 00:07:10,000
+getting started so my role has evolved a
+
+201
+00:07:08,360 --> 00:07:11,599
+lot over the years but I've kind of
+
+202
+00:07:10,000 --> 00:07:13,479
+tried to keep this thread of like
+
+203
+00:07:11,599 --> 00:07:15,720
+focusing on the coffee throughout the
+
+204
+00:07:13,479 --> 00:07:17,599
+whole time so I started out uh working
+
+205
+00:07:15,720 --> 00:07:19,720
+primarily with our roasting Partners
+
+206
+00:07:17,599 --> 00:07:22,240
+when I joined we had five Roasters uh
+
+207
+00:07:19,720 --> 00:07:24,120
+now we're up to 13 and um you know
+
+208
+00:07:22,240 --> 00:07:25,960
+communicating with them trying to Source
+
+209
+00:07:24,120 --> 00:07:27,360
+really great lots of coffee and for a
+
+210
+00:07:25,960 --> 00:07:29,560
+long time kind of curating what would go
+
+211
+00:07:27,360 --> 00:07:31,000
+into the commenter boxes so if you shop
+
+212
+00:07:29,560 --> 00:07:33,120
+by roast level you can get a really nice
+
+213
+00:07:31,000 --> 00:07:34,639
+mix of coffees from different Roasters
+
+214
+00:07:33,120 --> 00:07:36,120
+um we recently just launched the ability
+
+215
+00:07:34,639 --> 00:07:37,879
+to kind of choose your own coffees with
+
+216
+00:07:36,120 --> 00:07:39,520
+cometer and so it's been really fun
+
+217
+00:07:37,879 --> 00:07:41,080
+building out that Marketplace of all
+
+218
+00:07:39,520 --> 00:07:42,879
+these different coffees with great
+
+219
+00:07:41,080 --> 00:07:44,159
+stories behind them and like letting
+
+220
+00:07:42,879 --> 00:07:46,440
+people kind of choose more and learn
+
+221
+00:07:44,159 --> 00:07:48,240
+about the coffees in addition to that I
+
+222
+00:07:46,440 --> 00:07:50,159
+work on like a million other things uh
+
+223
+00:07:48,240 --> 00:07:51,879
+like like any startup so I'm doing a lot
+
+224
+00:07:50,159 --> 00:07:54,199
+of our our field marketing efforts right
+
+225
+00:07:51,879 --> 00:07:55,800
+now or giving out samples of coffee in
+
+226
+00:07:54,199 --> 00:07:57,560
+different places to kind of help you
+
+227
+00:07:55,800 --> 00:08:00,759
+know show people what great coffee can
+
+228
+00:07:57,560 --> 00:08:02,400
+taste like um you know uh I I work on
+
+229
+00:08:00,759 --> 00:08:04,759
+our website a little bit I work with our
+
+230
+00:08:02,400 --> 00:08:07,680
+coffee and supply chain team pretty
+
+231
+00:08:04,759 --> 00:08:09,599
+extensively um but it a million things
+
+232
+00:08:07,680 --> 00:08:11,960
+come up every day so you're you're even
+
+233
+00:08:09,599 --> 00:08:14,199
+the guy in the ads right yeah I do some
+
+234
+00:08:11,960 --> 00:08:16,840
+of our ads we just did a cool uh factory
+
+235
+00:08:14,199 --> 00:08:18,960
+tour that we'll be publishing soon um
+
+236
+00:08:16,840 --> 00:08:20,840
+but uh yeah million things yeah so
+
+237
+00:08:18,960 --> 00:08:22,039
+that's kind of very typical because like
+
+238
+00:08:20,840 --> 00:08:23,520
+you know I I think there were a lot of
+
+239
+00:08:22,039 --> 00:08:25,400
+videos that you guys might have seen
+
+240
+00:08:23,520 --> 00:08:27,919
+them it's like day in a life of a
+
+241
+00:08:25,400 --> 00:08:30,479
+product manager at you know big tech
+
+242
+00:08:27,919 --> 00:08:32,360
+company and it's like
+
+243
+00:08:30,479 --> 00:08:34,839
+yeah we got to do road maps and we got
+
+244
+00:08:32,360 --> 00:08:37,599
+to plan things out and we have to do all
+
+245
+00:08:34,839 --> 00:08:38,919
+that but uh unlike those companies
+
+246
+00:08:37,599 --> 00:08:40,519
+because our companies are very small we
+
+247
+00:08:38,919 --> 00:08:42,800
+don't have like a I don't have like 200
+
+248
+00:08:40,519 --> 00:08:44,839
+Engineers I can hand a task to and an
+
+249
+00:08:42,800 --> 00:08:47,200
+idea and and have them you know do
+
+250
+00:08:44,839 --> 00:08:49,800
+something with it I have to propose the
+
+251
+00:08:47,200 --> 00:08:52,160
+idea and also execute right and make
+
+252
+00:08:49,800 --> 00:08:53,399
+sure all the stakeholders all are
+
+253
+00:08:52,160 --> 00:08:54,959
+involved and everything's well
+
+254
+00:08:53,399 --> 00:08:57,200
+communicated and things actually happen
+
+255
+00:08:54,959 --> 00:08:59,600
+but um at least um your your company how
+
+256
+00:08:57,200 --> 00:09:02,760
+many people are at cometeer right now
+
+257
+00:08:59,600 --> 00:09:04,640
+cometer uh is you know like 50 60-ish
+
+258
+00:09:02,760 --> 00:09:06,440
+people right now uh we have a big
+
+259
+00:09:04,640 --> 00:09:08,120
+warehouse and and Manufacturing facility
+
+260
+00:09:06,440 --> 00:09:09,920
+outside of Boston where we brew and
+
+261
+00:09:08,120 --> 00:09:11,440
+freeze all the coffee and then we also
+
+262
+00:09:09,920 --> 00:09:13,279
+have you know teams for marketing and
+
+263
+00:09:11,440 --> 00:09:15,640
+product and Tech and data and all that
+
+264
+00:09:13,279 --> 00:09:18,200
+stuff as well okay yeah so uh my compan
+
+265
+00:09:15,640 --> 00:09:20,640
+a little bit smaller around 20 to 30
+
+266
+00:09:18,200 --> 00:09:23,519
+people um but the team is kind of split
+
+267
+00:09:20,640 --> 00:09:25,519
+between us and China and I think um
+
+268
+00:09:23,519 --> 00:09:28,360
+talking about working at a startup it's
+
+269
+00:09:25,519 --> 00:09:30,399
+it's it is very fast-paced and often
+
+270
+00:09:28,360 --> 00:09:31,959
+times if you propose the idea you're
+
+271
+00:09:30,399 --> 00:09:34,079
+going to be the one that needs to do
+
+272
+00:09:31,959 --> 00:09:36,320
+right ex so um I'll quickly talk a
+
+273
+00:09:34,079 --> 00:09:38,760
+little bit about my dayto day uh so my
+
+274
+00:09:36,320 --> 00:09:41,680
+my dayto day uh has is actually a lot
+
+275
+00:09:38,760 --> 00:09:43,600
+you've just I mean we have same a lot of
+
+276
+00:09:41,680 --> 00:09:45,600
+things you described are very similar to
+
+277
+00:09:43,600 --> 00:09:46,760
+exactly what I do um but but maybe you
+
+278
+00:09:45,600 --> 00:09:49,200
+know we're a little bit earlier than you
+
+279
+00:09:46,760 --> 00:09:51,480
+are so currently what I do a lot of is
+
+280
+00:09:49,200 --> 00:09:54,680
+is talking to roaster figuring out SKS
+
+281
+00:09:51,480 --> 00:09:56,760
+figuring out um what types of launches
+
+282
+00:09:54,680 --> 00:09:58,600
+to have um I've kind of built our
+
+283
+00:09:56,760 --> 00:10:02,120
+Marketplace to focus a little bit more
+
+284
+00:09:58,600 --> 00:10:04,560
+on limited releases and focus kind rapid
+
+285
+00:10:02,120 --> 00:10:06,760
+releasees kind of build hype and what
+
+286
+00:10:04,560 --> 00:10:08,760
+anding out things hey these are regular
+
+287
+00:10:06,760 --> 00:10:10,480
+CES they come subscriptions we have to
+
+288
+00:10:08,760 --> 00:10:12,480
+manage those subscriptions the skews
+
+289
+00:10:10,480 --> 00:10:14,959
+also change due to seasonality and so on
+
+290
+00:10:12,480 --> 00:10:16,720
+and so forth um and then in our product
+
+291
+00:10:14,959 --> 00:10:17,920
+we also have something like this where
+
+292
+00:10:16,720 --> 00:10:19,640
+we have to make sure we're printing the
+
+293
+00:10:17,920 --> 00:10:21,959
+right Lids we have to do make sure all
+
+294
+00:10:19,640 --> 00:10:24,160
+of this looks good um and then a bunch
+
+295
+00:10:21,959 --> 00:10:27,160
+of limited releases uh that is what my
+
+296
+00:10:24,160 --> 00:10:28,560
+regular job generally is um so you know
+
+297
+00:10:27,160 --> 00:10:31,120
+I try to plan things out at least a
+
+298
+00:10:28,560 --> 00:10:33,880
+month ahead uh if people from work are
+
+299
+00:10:31,120 --> 00:10:37,000
+watching this sometimes that happens but
+
+300
+00:10:33,880 --> 00:10:39,320
+we've had the chance of of having I mean
+
+301
+00:10:37,000 --> 00:10:41,240
+it's an Ever rotating amount of Roasters
+
+302
+00:10:39,320 --> 00:10:42,920
+but um we're able to work with very
+
+303
+00:10:41,240 --> 00:10:44,480
+small roosters very big Roasters but
+
+304
+00:10:42,920 --> 00:10:46,399
+kind of right now a lot of the small
+
+305
+00:10:44,480 --> 00:10:49,399
+Roasters is is the fun stuff for me at
+
+306
+00:10:46,399 --> 00:10:51,800
+least so um I created actually a skew
+
+307
+00:10:49,399 --> 00:10:53,560
+after myself um where but I curate
+
+308
+00:10:51,800 --> 00:10:55,920
+coffee for like a subscription when it's
+
+309
+00:10:53,560 --> 00:10:57,519
+kind of hilarious for for me that is
+
+310
+00:10:55,920 --> 00:10:59,000
+what the regular job is but on top of
+
+311
+00:10:57,519 --> 00:11:01,000
+that I have a million different things
+
+312
+00:10:59,000 --> 00:11:02,639
+uh actually funnily enough I am doing
+
+313
+00:11:01,000 --> 00:11:04,600
+I'm in New York right now and I am doing
+
+314
+00:11:02,639 --> 00:11:06,519
+literally doing field marketing work so
+
+315
+00:11:04,600 --> 00:11:08,240
+I'm uh we have this new machine the xlo
+
+316
+00:11:06,519 --> 00:11:10,440
+studio a new product launch and we're
+
+317
+00:11:08,240 --> 00:11:12,839
+going all around the states and
+
+318
+00:11:10,440 --> 00:11:14,320
+basically showing off the machines so
+
+319
+00:11:12,839 --> 00:11:17,360
+it's interesting because it's like both
+
+320
+00:11:14,320 --> 00:11:19,200
+of us have this daytoday stuff these are
+
+321
+00:11:17,360 --> 00:11:21,880
+expected things like there are other
+
+322
+00:11:19,200 --> 00:11:24,600
+stakeholders and other teams who are
+
+323
+00:11:21,880 --> 00:11:26,600
+like you know you're it's you you need
+
+324
+00:11:24,600 --> 00:11:28,279
+to decide this thing I need to decide
+
+325
+00:11:26,600 --> 00:11:29,920
+this thing and then without us having
+
+326
+00:11:28,279 --> 00:11:31,480
+that then like people you know we the qu
+
+327
+00:11:29,920 --> 00:11:32,800
+blocker for this oh Alex didn't do
+
+328
+00:11:31,480 --> 00:11:34,200
+something ban didn't do something like
+
+329
+00:11:32,800 --> 00:11:36,399
+you know I mean the thing about it
+
+330
+00:11:34,200 --> 00:11:38,079
+that's that's super fun for me is like
+
+331
+00:11:36,399 --> 00:11:39,720
+uh when we kind of choose a coffee or
+
+332
+00:11:38,079 --> 00:11:41,040
+buy a coffee or plan something out
+
+333
+00:11:39,720 --> 00:11:43,000
+there's like a ton of people who that
+
+334
+00:11:41,040 --> 00:11:44,440
+can impact and because we're working at
+
+335
+00:11:43,000 --> 00:11:46,360
+these startups which have like these big
+
+336
+00:11:44,440 --> 00:11:47,800
+Ambitions for for selling tons of coffee
+
+337
+00:11:46,360 --> 00:11:49,519
+to tons of people you know when we're
+
+338
+00:11:47,800 --> 00:11:51,040
+looking at SKS there's like potentially
+
+339
+00:11:49,519 --> 00:11:53,160
+hundreds thousands of people who can try
+
+340
+00:11:51,040 --> 00:11:54,560
+that coffee and we can get it to them um
+
+341
+00:11:53,160 --> 00:11:56,279
+and so the scale of impact is like
+
+342
+00:11:54,560 --> 00:11:58,040
+really exciting for me uh in terms of
+
+343
+00:11:56,279 --> 00:12:00,120
+like the coffee sourcing and producing
+
+344
+00:11:58,040 --> 00:12:02,800
+and everything C here why why don't we
+
+345
+00:12:00,120 --> 00:12:04,920
+just show off all right so here's a
+
+346
+00:12:02,800 --> 00:12:06,399
+comer capsule the main idea of Comer as
+
+347
+00:12:04,920 --> 00:12:09,000
+you were saying very hard to make good
+
+348
+00:12:06,399 --> 00:12:11,200
+coffee so we try to do that for you the
+
+349
+00:12:09,000 --> 00:12:12,680
+part that I think you guys will like is
+
+350
+00:12:11,200 --> 00:12:15,199
+the Brewing technology is very
+
+351
+00:12:12,680 --> 00:12:17,880
+complicated Comer is a flash frozen
+
+352
+00:12:15,199 --> 00:12:20,600
+capsule of specialty coffee extract we
+
+353
+00:12:17,880 --> 00:12:22,480
+Brew it at a TDS of 13.5 and then flash
+
+354
+00:12:20,600 --> 00:12:24,760
+frees it with liquid nitrogen sealed
+
+355
+00:12:22,480 --> 00:12:26,800
+with nitrogen gas airtight seal and as
+
+356
+00:12:24,760 --> 00:12:28,839
+long as it stays Frozen you know you can
+
+357
+00:12:26,800 --> 00:12:30,440
+measure with gcms the volatile aromatic
+
+358
+00:12:28,839 --> 00:12:32,279
+compound and they stay really fresh over
+
+359
+00:12:30,440 --> 00:12:35,320
+time but the crazy part is like how do
+
+360
+00:12:32,279 --> 00:12:36,639
+you brew coffee at a 13.5 TDS with a
+
+361
+00:12:35,320 --> 00:12:38,800
+really great extraction yield and like
+
+362
+00:12:36,639 --> 00:12:40,639
+extraction profile and so like imagine
+
+363
+00:12:38,800 --> 00:12:43,000
+you were in a room and you had unlimited
+
+364
+00:12:40,639 --> 00:12:44,839
+basically like resources ideas and like
+
+365
+00:12:43,000 --> 00:12:46,760
+engineering prowess to to figure out how
+
+366
+00:12:44,839 --> 00:12:48,160
+to brew these huge scales of coffee and
+
+367
+00:12:46,760 --> 00:12:50,440
+so we have like you know these giant
+
+368
+00:12:48,160 --> 00:12:51,880
+water chemistry systems James Hoffman
+
+369
+00:12:50,440 --> 00:12:53,880
+has a video you can just watch that
+
+370
+00:12:51,880 --> 00:12:56,440
+video you want to see but on a Roller
+
+371
+00:12:53,880 --> 00:12:57,600
+Mill but in that video yeah yeah uh and
+
+372
+00:12:56,440 --> 00:12:59,320
+like you know we have a laser particle
+
+373
+00:12:57,600 --> 00:13:01,560
+analyzer and then we have our custo
+
+374
+00:12:59,320 --> 00:13:03,959
+extractors and what comes out is this
+
+375
+00:13:01,560 --> 00:13:05,680
+super rich coffee extract it's never
+
+376
+00:13:03,959 --> 00:13:07,720
+concentrated or freeze dry just brood
+
+377
+00:13:05,680 --> 00:13:11,120
+strong and then flash frozen so here is
+
+378
+00:13:07,720 --> 00:13:13,199
+a frozen cometer capsule yeah um and I
+
+379
+00:13:11,120 --> 00:13:14,440
+also do want to me mention like this
+
+380
+00:13:13,199 --> 00:13:16,000
+here you know you guys are seeing this
+
+381
+00:13:14,440 --> 00:13:18,440
+here but there's actually a lot of work
+
+382
+00:13:16,000 --> 00:13:20,880
+that goes into I need to mention this
+
+383
+00:13:18,440 --> 00:13:23,000
+right so like you know things like this
+
+384
+00:13:20,880 --> 00:13:24,760
+so um did you have to work on packag I
+
+385
+00:13:23,000 --> 00:13:26,720
+had to work on my packaging big time oh
+
+386
+00:13:24,760 --> 00:13:28,399
+yeah packaging is always a challenge cuz
+
+387
+00:13:26,720 --> 00:13:30,160
+it's like what do you put on the box
+
+388
+00:13:28,399 --> 00:13:33,440
+that will be like interesting but not
+
+389
+00:13:30,160 --> 00:13:35,120
+super confusing and useful and um yeah
+
+390
+00:13:33,440 --> 00:13:37,440
+and then also it's like okay so this is
+
+391
+00:13:35,120 --> 00:13:39,760
+a sleeve oh this is printed yeah we got
+
+392
+00:13:37,440 --> 00:13:42,399
+matte print sleeve it's also has to be
+
+393
+00:13:39,760 --> 00:13:44,240
+waterproof for shipping and um and
+
+394
+00:13:42,399 --> 00:13:46,199
+automatable for folding and sealing and
+
+395
+00:13:44,240 --> 00:13:47,959
+everything so yeah so that's that's like
+
+396
+00:13:46,199 --> 00:13:50,680
+the thing is you know you look at this
+
+397
+00:13:47,959 --> 00:13:51,920
+so what we do at my company is we print
+
+398
+00:13:50,680 --> 00:13:54,160
+I I mean I've see this here too is like
+
+399
+00:13:51,920 --> 00:13:56,360
+you know you you got the the generic lid
+
+400
+00:13:54,160 --> 00:13:58,199
+right for you need to like do you can't
+
+401
+00:13:56,360 --> 00:13:59,560
+do the lids for do custom lids for
+
+402
+00:13:58,199 --> 00:14:02,279
+everything but you can do the
+
+403
+00:13:59,560 --> 00:14:03,959
+customization here on the outer sleeve
+
+404
+00:14:02,279 --> 00:14:06,040
+um and I think you guys do also print on
+
+405
+00:14:03,959 --> 00:14:08,480
+the side now yep so each capsule on the
+
+406
+00:14:06,040 --> 00:14:10,160
+side will say the coffee the roast level
+
+407
+00:14:08,480 --> 00:14:11,880
+um and the Best Buy Date which is three
+
+408
+00:14:10,160 --> 00:14:13,399
+years after the Brewing date yeah but
+
+409
+00:14:11,880 --> 00:14:14,920
+it's like um you know it's always fun
+
+410
+00:14:13,399 --> 00:14:16,160
+when you like work on the same things
+
+411
+00:14:14,920 --> 00:14:17,279
+and it just comes in different forms
+
+412
+00:14:16,160 --> 00:14:20,079
+we're looking I'm like oh you know you
+
+413
+00:14:17,279 --> 00:14:22,440
+had to do XY and Z thing too and so it's
+
+414
+00:14:20,079 --> 00:14:24,639
+exactly like that um when we talk about
+
+415
+00:14:22,440 --> 00:14:26,199
+like you know the core product right CU
+
+416
+00:14:24,639 --> 00:14:28,440
+that is still what we're supposed to be
+
+417
+00:14:26,199 --> 00:14:30,160
+doing at our companies so we got a de
+
+418
+00:14:28,440 --> 00:14:32,480
+cuz it's night time here's black cat
+
+419
+00:14:30,160 --> 00:14:34,040
+espresso from andell um this one's a
+
+420
+00:14:32,480 --> 00:14:36,000
+little melted cuz we left it sitting out
+
+421
+00:14:34,040 --> 00:14:37,639
+but you got theck there got our Frozen
+
+422
+00:14:36,000 --> 00:14:39,680
+Puck and we'll just do you know about 8
+
+423
+00:14:37,639 --> 00:14:41,639
+ounces of hot water because it's already
+
+424
+00:14:39,680 --> 00:14:43,000
+brewed you're not changing any of the
+
+425
+00:14:41,639 --> 00:14:46,519
+compounds in there you're just changing
+
+426
+00:14:43,000 --> 00:14:48,920
+the strength so you can do um uh you
+
+427
+00:14:46,519 --> 00:14:49,880
+know higher TDS lower TDS I actually
+
+428
+00:14:48,920 --> 00:14:52,519
+really like doing like kind of
+
+429
+00:14:49,880 --> 00:14:54,440
+intermediate TDS like four or five um
+
+430
+00:14:52,519 --> 00:14:56,800
+that are like kind of like espresso But
+
+431
+00:14:54,440 --> 00:14:59,320
+A Little Bit Stronger Yeah and and the
+
+432
+00:14:56,800 --> 00:15:01,480
+fun thing with this is you can put it in
+
+433
+00:14:59,320 --> 00:15:04,759
+milk too so I know I got a lot of
+
+434
+00:15:01,480 --> 00:15:06,639
+friends actually who um I have told them
+
+435
+00:15:04,759 --> 00:15:07,839
+just get this it's easy cuz there's a
+
+436
+00:15:06,639 --> 00:15:10,120
+lot of people want to make lattes at
+
+437
+00:15:07,839 --> 00:15:11,959
+home and honestly lattes lattes are a
+
+438
+00:15:10,120 --> 00:15:13,480
+big investment if you think about it
+
+439
+00:15:11,959 --> 00:15:15,480
+well even espresso right so like for
+
+440
+00:15:13,480 --> 00:15:17,560
+espresso I don't make espresso at home
+
+441
+00:15:15,480 --> 00:15:19,079
+cuz it's like really hard but you can
+
+442
+00:15:17,560 --> 00:15:21,000
+leave the capsules in your fridge they
+
+443
+00:15:19,079 --> 00:15:22,519
+stay fresh in the fridge for a week and
+
+444
+00:15:21,000 --> 00:15:25,880
+then I like to shake it so you get like
+
+445
+00:15:22,519 --> 00:15:28,199
+a fake cremma and then oh you kind of
+
+446
+00:15:25,880 --> 00:15:30,000
+just pour that out and so that's a 135
+
+447
+00:15:28,199 --> 00:15:32,399
+TDS which was a little little strong so
+
+448
+00:15:30,000 --> 00:15:35,160
+I'll usually add like one capsules worth
+
+449
+00:15:32,399 --> 00:15:38,000
+of hot water and then I honestly think
+
+450
+00:15:35,160 --> 00:15:40,959
+this is better dialed in than like
+
+451
+00:15:38,000 --> 00:15:43,160
+oh not not to not to knock on stuff but
+
+452
+00:15:40,959 --> 00:15:44,959
+yeah that that's the one thing with um
+
+453
+00:15:43,160 --> 00:15:47,800
+this approach here is because the
+
+454
+00:15:44,959 --> 00:15:49,440
+Brewing is so good then it's just
+
+455
+00:15:47,800 --> 00:15:51,399
+insanely consistent right when we had to
+
+456
+00:15:49,440 --> 00:15:52,560
+convince roers to work with us basically
+
+457
+00:15:51,399 --> 00:15:54,519
+all we had to do is just send them
+
+458
+00:15:52,560 --> 00:15:55,600
+samples of their coffee in the capsules
+
+459
+00:15:54,519 --> 00:15:57,319
+and they be like oh yeah that that
+
+460
+00:15:55,600 --> 00:15:59,199
+tastes like you know black or something
+
+461
+00:15:57,319 --> 00:16:01,160
+we're drinking a decaf right now but uh
+
+462
+00:15:59,199 --> 00:16:06,199
+and it's black cat I mean you guys know
+
+463
+00:16:01,160 --> 00:16:06,199
+I am a big inell fan so all right Cheers
+
+464
+00:16:07,920 --> 00:16:14,040
+Cheers it it tastes like black tastes
+
+465
+00:16:11,480 --> 00:16:16,279
+exactly what T what it's like what it's
+
+466
+00:16:14,040 --> 00:16:18,880
+supposed to taste um and these are also
+
+467
+00:16:16,279 --> 00:16:20,480
+fully recyclable so X Bloom pods very
+
+468
+00:16:18,880 --> 00:16:21,920
+compostable which is really cool these
+
+469
+00:16:20,480 --> 00:16:23,079
+are made of aluminum so they recycle
+
+470
+00:16:21,920 --> 00:16:25,240
+really well no coffee grounds or
+
+471
+00:16:23,079 --> 00:16:26,920
+anything yeah but um yeah so you know
+
+472
+00:16:25,240 --> 00:16:29,040
+we're sipping on this but like I think
+
+473
+00:16:26,920 --> 00:16:31,800
+we both have the the oh we're going to
+
+474
+00:16:29,040 --> 00:16:33,319
+do a demo of our product down to T but
+
+475
+00:16:31,800 --> 00:16:35,000
+like yeah you know stuff that I've been
+
+476
+00:16:33,319 --> 00:16:36,880
+working on now is yeah I got that
+
+477
+00:16:35,000 --> 00:16:39,440
+day-to-day stuff and I've been making a
+
+478
+00:16:36,880 --> 00:16:40,839
+lot of instructional videos like we just
+
+479
+00:16:39,440 --> 00:16:43,040
+launched this machine and we just got
+
+480
+00:16:40,839 --> 00:16:44,680
+people you know it's like not it's not
+
+481
+00:16:43,040 --> 00:16:46,800
+even well produced it looks exactly like
+
+482
+00:16:44,680 --> 00:16:48,959
+these types of videos um but it's like
+
+483
+00:16:46,800 --> 00:16:50,639
+we need to because the group of
+
+484
+00:16:48,959 --> 00:16:52,040
+customers is pretty small and yeah we're
+
+485
+00:16:50,639 --> 00:16:53,240
+trying to grow it but it's like the
+
+486
+00:16:52,040 --> 00:16:54,639
+right type of person oh they're willing
+
+487
+00:16:53,240 --> 00:16:56,639
+to sit down and watch like a 5 to 10
+
+488
+00:16:54,639 --> 00:16:59,040
+minute long video on how to use the
+
+489
+00:16:56,639 --> 00:17:01,759
+coffee machine some of that dayto day is
+
+490
+00:16:59,040 --> 00:17:03,880
+like everywhere how do you kind of
+
+491
+00:17:01,759 --> 00:17:05,360
+balance balance that like what is your
+
+492
+00:17:03,880 --> 00:17:07,039
+like you like your calendar you're like
+
+493
+00:17:05,360 --> 00:17:08,600
+oh I got like a million things to
+
+494
+00:17:07,039 --> 00:17:10,520
+do well so the way I think about like
+
+495
+00:17:08,600 --> 00:17:12,799
+working in product generally and in
+
+496
+00:17:10,520 --> 00:17:14,319
+coffee and specifically is like product
+
+497
+00:17:12,799 --> 00:17:16,120
+is the great link between like the
+
+498
+00:17:14,319 --> 00:17:18,199
+customer and the company so like what do
+
+499
+00:17:16,120 --> 00:17:20,480
+people want to get and how do we create
+
+500
+00:17:18,199 --> 00:17:22,319
+something they're going to love and so a
+
+501
+00:17:20,480 --> 00:17:24,199
+lot of product is like talking to
+
+502
+00:17:22,319 --> 00:17:26,120
+customers and understanding what they
+
+503
+00:17:24,199 --> 00:17:28,000
+care about what they want more of what
+
+504
+00:17:26,120 --> 00:17:30,000
+they don't care about and trying to like
+
+505
+00:17:28,000 --> 00:17:31,320
+tailor it to that so like this this uh
+
+506
+00:17:30,000 --> 00:17:32,880
+build your own box Marketplace we been
+
+507
+00:17:31,320 --> 00:17:34,240
+working on for a while that was like the
+
+508
+00:17:32,880 --> 00:17:37,000
+number one request for a really long
+
+509
+00:17:34,240 --> 00:17:38,440
+time so it's really cool to like take
+
+510
+00:17:37,000 --> 00:17:40,679
+feedback from customers and then like
+
+511
+00:17:38,440 --> 00:17:42,000
+Implement that um and then like deliver
+
+512
+00:17:40,679 --> 00:17:43,280
+that and keep updating it and working on
+
+513
+00:17:42,000 --> 00:17:45,600
+it and I think that's to me like a lot
+
+514
+00:17:43,280 --> 00:17:47,160
+of the core of product work with coffee
+
+515
+00:17:45,600 --> 00:17:49,080
+specifically I think the thing that's so
+
+516
+00:17:47,160 --> 00:17:50,720
+cool about like our jobs is there's very
+
+517
+00:17:49,080 --> 00:17:52,960
+few people who get like tons of feedback
+
+518
+00:17:50,720 --> 00:17:54,480
+on like 50 plus different coffees and
+
+519
+00:17:52,960 --> 00:17:55,840
+like understand like what kinds of
+
+520
+00:17:54,480 --> 00:17:58,200
+coffees are these people actually
+
+521
+00:17:55,840 --> 00:18:00,320
+enjoying and we are like very privileged
+
+522
+00:17:58,200 --> 00:18:02,320
+to get like so much data on so many cool
+
+523
+00:18:00,320 --> 00:18:04,760
+coffees um like we did the you know
+
+524
+00:18:02,320 --> 00:18:06,840
+James Hoffman Great American tast so we
+
+525
+00:18:04,760 --> 00:18:08,280
+had 5,000 people taste four coffees side
+
+526
+00:18:06,840 --> 00:18:11,400
+by side and like say which ones they
+
+527
+00:18:08,280 --> 00:18:12,919
+liked um and uh so I think that's kind
+
+528
+00:18:11,400 --> 00:18:14,360
+of like the core of product and the
+
+529
+00:18:12,919 --> 00:18:16,280
+thing that I like about that in coffee
+
+530
+00:18:14,360 --> 00:18:18,159
+is you know I I work as a Breer as a
+
+531
+00:18:16,280 --> 00:18:19,760
+rooster or anything and you make one cup
+
+532
+00:18:18,159 --> 00:18:22,360
+at a time and you can sometimes tell if
+
+533
+00:18:19,760 --> 00:18:24,520
+people like it or not but um it's not
+
+534
+00:18:22,360 --> 00:18:25,679
+that many people and like most of the
+
+535
+00:18:24,520 --> 00:18:27,960
+decisions are usually just made by a
+
+536
+00:18:25,679 --> 00:18:29,360
+green buyer at a cupping table um based
+
+537
+00:18:27,960 --> 00:18:30,559
+on you know what they think is like
+
+538
+00:18:29,360 --> 00:18:32,600
+really great coffee and working with
+
+539
+00:18:30,559 --> 00:18:34,080
+great producers um but it's it's hard to
+
+540
+00:18:32,600 --> 00:18:36,000
+make that feedback loop with the End
+
+541
+00:18:34,080 --> 00:18:37,679
+customer really tight um and often
+
+542
+00:18:36,000 --> 00:18:38,799
+there's like a huge delay in that for us
+
+543
+00:18:37,679 --> 00:18:40,640
+I think we have like a really cool
+
+544
+00:18:38,799 --> 00:18:41,720
+position of being super integrated into
+
+545
+00:18:40,640 --> 00:18:43,400
+the company and the coffee and the
+
+546
+00:18:41,720 --> 00:18:46,039
+customer right and and at least
+
+547
+00:18:43,400 --> 00:18:48,400
+specifically at my company uh it's it's
+
+548
+00:18:46,039 --> 00:18:50,159
+fast it's like oh if I want the so for
+
+549
+00:18:48,400 --> 00:18:51,640
+example uh at least on xlin we have
+
+550
+00:18:50,159 --> 00:18:53,400
+currently a limited release it happens
+
+551
+00:18:51,640 --> 00:18:55,159
+every two weeks currently it might
+
+552
+00:18:53,400 --> 00:18:56,400
+probably go down to every single week
+
+553
+00:18:55,159 --> 00:18:57,679
+but it's like there's a lot of things
+
+554
+00:18:56,400 --> 00:18:59,000
+that go into that it's like you know I
+
+555
+00:18:57,679 --> 00:19:00,360
+picked the coffee then I need to make
+
+556
+00:18:59,000 --> 00:19:01,480
+sure the copy is good I need to look at
+
+557
+00:19:00,360 --> 00:19:03,600
+the pricing I need to look at the
+
+558
+00:19:01,480 --> 00:19:05,600
+numbers I then a lot of the times
+
+559
+00:19:03,600 --> 00:19:08,880
+because I mean one thing that I have
+
+560
+00:19:05,600 --> 00:19:10,440
+learned it with this company is that I
+
+561
+00:19:08,880 --> 00:19:11,600
+mean I've met mentioned this in videos
+
+562
+00:19:10,440 --> 00:19:13,480
+before but the industry is quite
+
+563
+00:19:11,600 --> 00:19:15,039
+unstructured so it's like you know
+
+564
+00:19:13,480 --> 00:19:17,039
+people don't actually look at emails all
+
+565
+00:19:15,039 --> 00:19:18,799
+that often that's my my take right now
+
+566
+00:19:17,039 --> 00:19:20,520
+you got to like Instagram DM some of
+
+567
+00:19:18,799 --> 00:19:22,960
+these roers like I'm literally trying to
+
+568
+00:19:20,520 --> 00:19:25,480
+give these roers money I am trying to
+
+569
+00:19:22,960 --> 00:19:28,120
+give them money and I have to like jump
+
+570
+00:19:25,480 --> 00:19:30,559
+through hoops to accomplish this task
+
+571
+00:19:28,120 --> 00:19:32,440
+right um because so and and that's just
+
+572
+00:19:30,559 --> 00:19:33,640
+another take on like because some of
+
+573
+00:19:32,440 --> 00:19:35,200
+these business are so small like the
+
+574
+00:19:33,640 --> 00:19:37,600
+scale like if I'm trying to buy coffee
+
+575
+00:19:35,200 --> 00:19:38,960
+from a rooster is like a oneman shop
+
+576
+00:19:37,600 --> 00:19:40,919
+sometimes and he's got to make sure his
+
+577
+00:19:38,960 --> 00:19:43,559
+business is good and then let alone
+
+578
+00:19:40,919 --> 00:19:46,039
+entertain my requests right so it's like
+
+579
+00:19:43,559 --> 00:19:49,200
+we we kind of like are are able to
+
+580
+00:19:46,039 --> 00:19:51,360
+really take these ideas and and make and
+
+581
+00:19:49,200 --> 00:19:53,600
+really make them happen and a lot of the
+
+582
+00:19:51,360 --> 00:19:56,320
+times it's like actually in specifically
+
+583
+00:19:53,600 --> 00:19:58,200
+in this coffee for my role and probably
+
+584
+00:19:56,320 --> 00:20:00,440
+most likely for yours is like having the
+
+585
+00:19:58,200 --> 00:20:02,840
+actual coffe knowledge and being able to
+
+586
+00:20:00,440 --> 00:20:04,720
+speak the lingo and and and relate to
+
+587
+00:20:02,840 --> 00:20:07,200
+the rter it really actually speeds up
+
+588
+00:20:04,720 --> 00:20:09,480
+efficiency on getting the work done um
+
+589
+00:20:07,200 --> 00:20:11,159
+but at the same time too that also
+
+590
+00:20:09,480 --> 00:20:12,679
+attracts like you all your co-workers
+
+591
+00:20:11,159 --> 00:20:14,559
+will be like hey you know just have that
+
+592
+00:20:12,679 --> 00:20:16,559
+guy do it because he knows he knows
+
+593
+00:20:14,559 --> 00:20:18,440
+what's up oh the coffee guy like let do
+
+594
+00:20:16,559 --> 00:20:20,840
+it right um actually one thing we should
+
+595
+00:20:18,440 --> 00:20:22,679
+talk a little bit about is as a company
+
+596
+00:20:20,840 --> 00:20:25,679
+starts to grow you you definitely start
+
+597
+00:20:22,679 --> 00:20:27,080
+to attract people who like it's kind of
+
+598
+00:20:25,679 --> 00:20:28,280
+a mix a split of there are very
+
+599
+00:20:27,080 --> 00:20:30,120
+passionate people about coffee and then
+
+600
+00:20:28,280 --> 00:20:31,720
+you know people who are very passionate
+
+601
+00:20:30,120 --> 00:20:34,039
+it's like it's like a split what's kind
+
+602
+00:20:31,720 --> 00:20:35,600
+of your your take on that yeah this is I
+
+603
+00:20:34,039 --> 00:20:37,840
+think the biggest culture shock thing
+
+604
+00:20:35,600 --> 00:20:38,919
+for like the coffee people we work with
+
+605
+00:20:37,840 --> 00:20:40,440
+is like there are all these people who
+
+606
+00:20:38,919 --> 00:20:41,760
+don't know anything about coffee and so
+
+607
+00:20:40,440 --> 00:20:43,480
+like a lot of the times if we have
+
+608
+00:20:41,760 --> 00:20:45,080
+someone new on marketing or Finance or
+
+609
+00:20:43,480 --> 00:20:46,720
+something like that they're you know
+
+610
+00:20:45,080 --> 00:20:48,960
+they've never made a pourover before and
+
+611
+00:20:46,720 --> 00:20:50,760
+so a large part of I think like building
+
+612
+00:20:48,960 --> 00:20:52,000
+the culture of a company is like what do
+
+613
+00:20:50,760 --> 00:20:53,760
+we care about how do we get people
+
+614
+00:20:52,000 --> 00:20:55,240
+excited about it so you know another one
+
+615
+00:20:53,760 --> 00:20:57,679
+of the many things I do is like run kind
+
+616
+00:20:55,240 --> 00:20:58,880
+of coffee education workshops where like
+
+617
+00:20:57,679 --> 00:21:00,640
+okay guys like these are natural
+
+618
+00:20:58,880 --> 00:21:02,280
+processes these are wash processes this
+
+619
+00:21:00,640 --> 00:21:03,960
+is a pourover like this is brewing and
+
+620
+00:21:02,280 --> 00:21:05,640
+so we do a lot of seminars on stuff like
+
+621
+00:21:03,960 --> 00:21:08,120
+that to try to get people excited about
+
+622
+00:21:05,640 --> 00:21:10,400
+it um but I think that a lot of it is
+
+623
+00:21:08,120 --> 00:21:12,600
+just innate based on like what people
+
+624
+00:21:10,400 --> 00:21:14,679
+actually enjoy and so if you can help
+
+625
+00:21:12,600 --> 00:21:16,440
+people like discover something they like
+
+626
+00:21:14,679 --> 00:21:17,679
+like the thing that I love about cometer
+
+627
+00:21:16,440 --> 00:21:19,840
+is like so many of these people who
+
+628
+00:21:17,679 --> 00:21:21,559
+don't know about about coffee will start
+
+629
+00:21:19,840 --> 00:21:23,000
+on like the dark roasts and then like
+
+630
+00:21:21,559 --> 00:21:24,159
+maybe get a mix of some different ones
+
+631
+00:21:23,000 --> 00:21:25,320
+and then like get the medium Roose and
+
+632
+00:21:24,159 --> 00:21:26,880
+then get the light Rose and then be like
+
+633
+00:21:25,320 --> 00:21:29,400
+okay I only want like the really fancy
+
+634
+00:21:26,880 --> 00:21:31,679
+ones now and so like bring people along
+
+635
+00:21:29,400 --> 00:21:33,200
+that Journey uh we we do it at the
+
+636
+00:21:31,679 --> 00:21:35,360
+company we try to do it with customers
+
+637
+00:21:33,200 --> 00:21:36,960
+as well like that's I think a big part
+
+638
+00:21:35,360 --> 00:21:38,600
+of it but it's uh you know there's
+
+639
+00:21:36,960 --> 00:21:40,120
+there's definitely like a starting up
+
+640
+00:21:38,600 --> 00:21:42,000
+period yeah I mean that's that's the
+
+641
+00:21:40,120 --> 00:21:43,760
+also thing too you know with these are
+
+642
+00:21:42,000 --> 00:21:46,240
+startups so naturally you're going to
+
+643
+00:21:43,760 --> 00:21:47,240
+try to attract you know best talent or
+
+644
+00:21:46,240 --> 00:21:49,000
+like you're going to attract like the
+
+645
+00:21:47,240 --> 00:21:50,320
+people who believe in the vision but
+
+646
+00:21:49,000 --> 00:21:52,840
+yeah you know even at my company You
+
+647
+00:21:50,320 --> 00:21:54,919
+observe people that like they're maybe
+
+648
+00:21:52,840 --> 00:21:56,200
+at the beginning journey of their coffee
+
+649
+00:21:54,919 --> 00:21:58,080
+right they're like oh yeah I do drink
+
+650
+00:21:56,200 --> 00:21:59,919
+coffee um and it's been kind of
+
+651
+00:21:58,080 --> 00:22:02,440
+interesting because it's like you and I
+
+652
+00:21:59,919 --> 00:22:04,240
+are like at the tippy top and we're like
+
+653
+00:22:02,440 --> 00:22:06,279
+that is what we do every single day and
+
+654
+00:22:04,240 --> 00:22:07,440
+we're like deep in the game and I don't
+
+655
+00:22:06,279 --> 00:22:09,919
+know maybe for me I'm like kind of
+
+656
+00:22:07,440 --> 00:22:11,799
+expect people to like be be more into it
+
+657
+00:22:09,919 --> 00:22:13,880
+but but at times you need to train them
+
+658
+00:22:11,799 --> 00:22:15,559
+and it's been very fun to see like some
+
+659
+00:22:13,880 --> 00:22:18,240
+of your co-workers like get deep in the
+
+660
+00:22:15,559 --> 00:22:20,799
+game and you're like who now it's fun um
+
+661
+00:22:18,240 --> 00:22:24,880
+I do want to mention a bit about is is
+
+662
+00:22:20,799 --> 00:22:27,799
+just like non coffee focused roles in
+
+663
+00:22:24,880 --> 00:22:29,360
+the industry um I mean I I think now
+
+664
+00:22:27,799 --> 00:22:30,679
+with the newer startups coming around
+
+665
+00:22:29,360 --> 00:22:32,559
+there a lot of different startups is
+
+666
+00:22:30,679 --> 00:22:34,880
+like you're naturally and and also after
+
+667
+00:22:32,559 --> 00:22:36,559
+Co you're I think we're now naturally
+
+668
+00:22:34,880 --> 00:22:39,320
+attracting a lot of talent that comes
+
+669
+00:22:36,559 --> 00:22:41,520
+from other Industries and I think these
+
+670
+00:22:39,320 --> 00:22:43,200
+my perspective has always been that
+
+671
+00:22:41,520 --> 00:22:45,000
+these people coming outside of coffee
+
+672
+00:22:43,200 --> 00:22:48,000
+are like we need these people we need
+
+673
+00:22:45,000 --> 00:22:50,159
+these like fresh perspectives um but at
+
+674
+00:22:48,000 --> 00:22:52,279
+the same time I do feel like some coffee
+
+675
+00:22:50,159 --> 00:22:54,520
+people are like maybe there it's the
+
+676
+00:22:52,279 --> 00:22:55,880
+gate stuff is happening at times and I
+
+677
+00:22:54,520 --> 00:22:58,520
+also do sometimes feel like some of that
+
+678
+00:22:55,880 --> 00:23:01,000
+gayy stuff does happen even with
+
+679
+00:22:58,520 --> 00:23:03,279
+companies and it's kind of like a weird
+
+680
+00:23:01,000 --> 00:23:05,679
+balance that we're seeing and I don't
+
+681
+00:23:03,279 --> 00:23:06,559
+know that's just like my my pulse right
+
+682
+00:23:05,679 --> 00:23:09,120
+now in
+
+683
+00:23:06,559 --> 00:23:11,520
+2024 um I think less of it's happening
+
+684
+00:23:09,120 --> 00:23:13,400
+every single like 6 months it feels like
+
+685
+00:23:11,520 --> 00:23:15,279
+that like it just takes time like it
+
+686
+00:23:13,400 --> 00:23:16,840
+takes time to make people understand
+
+687
+00:23:15,279 --> 00:23:18,760
+that like hey you know if you do want to
+
+688
+00:23:16,840 --> 00:23:20,159
+run a roas like that's a business at the
+
+689
+00:23:18,760 --> 00:23:21,840
+end of the day and you might need to
+
+690
+00:23:20,159 --> 00:23:23,080
+work with different partners and so on
+
+691
+00:23:21,840 --> 00:23:24,640
+and so forth I don't know I have like
+
+692
+00:23:23,080 --> 00:23:27,520
+two thoughts on that so one is like the
+
+693
+00:23:24,640 --> 00:23:29,640
+people who are not in coffee often know
+
+694
+00:23:27,520 --> 00:23:32,080
+way more about how to run successful
+
+695
+00:23:29,640 --> 00:23:33,520
+businesses than coffee people um because
+
+696
+00:23:32,080 --> 00:23:36,480
+like coffee people are mostly like
+
+697
+00:23:33,520 --> 00:23:38,039
+Artisans and passionate like creative
+
+698
+00:23:36,480 --> 00:23:39,799
+artists who like just care about making
+
+699
+00:23:38,039 --> 00:23:41,640
+something amazing and are not always as
+
+700
+00:23:39,799 --> 00:23:43,640
+good at like putting together the whole
+
+701
+00:23:41,640 --> 00:23:45,840
+product that can sell it really well but
+
+702
+00:23:43,640 --> 00:23:47,480
+on the flip side that what that speaks
+
+703
+00:23:45,840 --> 00:23:50,279
+to is like you know especially coffee
+
+704
+00:23:47,480 --> 00:23:52,039
+has been around 25 30ish years or so and
+
+705
+00:23:50,279 --> 00:23:54,120
+it's still like a really small segment
+
+706
+00:23:52,039 --> 00:23:55,480
+of the coffee market and the vast
+
+707
+00:23:54,120 --> 00:23:57,559
+majority of people still are not
+
+708
+00:23:55,480 --> 00:23:59,760
+drinking specialty coffee and we still
+
+709
+00:23:57,559 --> 00:24:02,000
+have a lot of work left to do to I think
+
+710
+00:23:59,760 --> 00:24:04,279
+like try to get people to this amazing
+
+711
+00:24:02,000 --> 00:24:05,520
+coffee like deliciousness land and
+
+712
+00:24:04,279 --> 00:24:07,600
+that's where I think like we really need
+
+713
+00:24:05,520 --> 00:24:09,799
+the help of people who are more focused
+
+714
+00:24:07,600 --> 00:24:12,520
+on like that education that Journey
+
+715
+00:24:09,799 --> 00:24:13,840
+broadening the scope of it and um you
+
+716
+00:24:12,520 --> 00:24:15,600
+know like the more people we can get
+
+717
+00:24:13,840 --> 00:24:17,159
+into specialty coffee the more people
+
+718
+00:24:15,600 --> 00:24:18,279
+are going to Value great coffee are
+
+719
+00:24:17,159 --> 00:24:19,880
+going to be interested in where their
+
+720
+00:24:18,279 --> 00:24:22,080
+coffee is from and honestly just like
+
+721
+00:24:19,880 --> 00:24:23,279
+drink really great cups so I think like
+
+722
+00:24:22,080 --> 00:24:24,400
+we really need to be focusing on
+
+723
+00:24:23,279 --> 00:24:25,480
+broadening the reach and that's where
+
+724
+00:24:24,400 --> 00:24:26,799
+like a lot of these Partners can help a
+
+725
+00:24:25,480 --> 00:24:28,880
+lot do you want to talk more about like
+
+726
+00:24:26,799 --> 00:24:30,520
+startup stuff I think I think there's
+
+727
+00:24:28,880 --> 00:24:32,720
+like maybe a bit of a misunderstanding
+
+728
+00:24:30,520 --> 00:24:35,520
+of like coffee startups these days
+
+729
+00:24:32,720 --> 00:24:36,679
+there's like um there's Comer which gets
+
+730
+00:24:35,520 --> 00:24:39,679
+some
+
+731
+00:24:36,679 --> 00:24:41,960
+Flack yeah I'm so sorry no that's okay
+
+732
+00:24:39,679 --> 00:24:44,360
+this man got dunked on in these
+
+733
+00:24:41,960 --> 00:24:46,240
+articles like I think that it's it's
+
+734
+00:24:44,360 --> 00:24:48,240
+very challenging to start a startup so
+
+735
+00:24:46,240 --> 00:24:49,600
+like I think one like thing about the
+
+736
+00:24:48,240 --> 00:24:51,799
+coffee startups is like the vast
+
+737
+00:24:49,600 --> 00:24:54,559
+majority of coffee startups fail or or
+
+738
+00:24:51,799 --> 00:24:56,000
+all startups oh yeah right so and I
+
+739
+00:24:54,559 --> 00:24:57,399
+don't think that like and and many of
+
+740
+00:24:56,000 --> 00:24:58,840
+them attract a lot of funding and like
+
+741
+00:24:57,399 --> 00:24:59,960
+try to grow very quickly
+
+742
+00:24:58,840 --> 00:25:04,080
+and
+
+743
+00:24:59,960 --> 00:25:07,120
+thinkes way and I know we have many but
+
+744
+00:25:04,080 --> 00:25:10,440
+that toow theal coffee world is like
+
+745
+00:25:07,120 --> 00:25:12,120
+very valuable and you know we are like
+
+746
+00:25:10,440 --> 00:25:14,000
+mostly trying to just amplify the work
+
+747
+00:25:12,120 --> 00:25:16,120
+of like really good Roasters as you guys
+
+748
+00:25:14,000 --> 00:25:17,399
+are and like I think we're all kind of
+
+749
+00:25:16,120 --> 00:25:19,000
+rowing in the same direction which is
+
+750
+00:25:17,399 --> 00:25:21,080
+like let's go more people drinking and
+
+751
+00:25:19,000 --> 00:25:22,760
+appreciating specialty coffee like so
+
+752
+00:25:21,080 --> 00:25:25,159
+this is something that I have also
+
+753
+00:25:22,760 --> 00:25:27,480
+observed and I and I think I've seen a
+
+754
+00:25:25,159 --> 00:25:30,039
+recent shift in the past few years of of
+
+755
+00:25:27,480 --> 00:25:31,640
+founders of these roasies maybe I was
+
+756
+00:25:30,039 --> 00:25:33,720
+too young to have experienced like very
+
+757
+00:25:31,640 --> 00:25:35,360
+the very like snobby and gatekeeping
+
+758
+00:25:33,720 --> 00:25:37,480
+although you know of course coffee is to
+
+759
+00:25:35,360 --> 00:25:41,039
+an extent gatekeeping because it's just
+
+760
+00:25:37,480 --> 00:25:43,080
+like specialty Artisan people um I feel
+
+761
+00:25:41,039 --> 00:25:45,399
+I have experienced a little bit less of
+
+762
+00:25:43,080 --> 00:25:47,360
+that now where I think people have this
+
+763
+00:25:45,399 --> 00:25:49,520
+bigger perspective now it's like wait a
+
+764
+00:25:47,360 --> 00:25:52,600
+second we're all in the same boat we're
+
+765
+00:25:49,520 --> 00:25:54,520
+all in specialty coffee and if you know
+
+766
+00:25:52,600 --> 00:25:57,240
+if one company does well like it's like
+
+767
+00:25:54,520 --> 00:25:59,399
+the rising tide lifts all whatever that
+
+768
+00:25:57,240 --> 00:26:01,559
+quote is it's like that and and I think
+
+769
+00:25:59,399 --> 00:26:03,520
+I'm now starting to see a little bit of
+
+770
+00:26:01,559 --> 00:26:05,399
+a shift from some of these heads of
+
+771
+00:26:03,520 --> 00:26:07,039
+coffee some of these um you know
+
+772
+00:26:05,399 --> 00:26:10,480
+Founders and and that's why you know
+
+773
+00:26:07,039 --> 00:26:13,159
+they're working with other companies
+
+774
+00:26:10,480 --> 00:26:16,000
+like our companies to to help grow their
+
+775
+00:26:13,159 --> 00:26:18,000
+business and it's been interesting to to
+
+776
+00:26:16,000 --> 00:26:20,399
+kind of see that shift a little but it
+
+777
+00:26:18,000 --> 00:26:22,600
+but yeah know I totally like it's hard
+
+778
+00:26:20,399 --> 00:26:23,679
+to do this the person who I think so
+
+779
+00:26:22,600 --> 00:26:25,679
+I've learned the most probably from
+
+780
+00:26:23,679 --> 00:26:26,960
+anyone in coffee from George Howell okay
+
+781
+00:26:25,679 --> 00:26:29,919
+which is like so cool because like you
+
+782
+00:26:26,960 --> 00:26:32,360
+gotta think George Howell in the 1980s
+
+783
+00:26:29,919 --> 00:26:34,360
+is buying specialty coffee from nna
+
+784
+00:26:32,360 --> 00:26:36,320
+Knudson who invented the term specialty
+
+785
+00:26:34,360 --> 00:26:38,279
+coffee like at the Coffee Connection in
+
+786
+00:26:36,320 --> 00:26:40,279
+Boston this is pre- Starbucks this is
+
+787
+00:26:38,279 --> 00:26:41,720
+like pre- anything and he creates like
+
+788
+00:26:40,279 --> 00:26:43,440
+the most successful chain of like
+
+789
+00:26:41,720 --> 00:26:45,880
+specialty coffee shops like ever in the
+
+790
+00:26:43,440 --> 00:26:47,919
+Northeast he sells it to Starbucks and
+
+791
+00:26:45,880 --> 00:26:50,039
+then during a 10year non-compete with
+
+792
+00:26:47,919 --> 00:26:52,640
+Starbucks founds the cup of excellence
+
+793
+00:26:50,039 --> 00:26:54,640
+and like creates this whole idea of like
+
+794
+00:26:52,640 --> 00:26:56,919
+estate grown coffee starts George Hall
+
+795
+00:26:54,640 --> 00:26:57,919
+coffees in 2004 and basically his entire
+
+796
+00:26:56,919 --> 00:27:00,159
+time has just been focused on like
+
+797
+00:26:57,919 --> 00:27:01,840
+innovation coffee help start he like
+
+798
+00:27:00,159 --> 00:27:04,039
+basically helped co- found the VST
+
+799
+00:27:01,840 --> 00:27:05,360
+refractometer snapchilled and he was
+
+800
+00:27:04,039 --> 00:27:07,760
+like really early helping us out with
+
+801
+00:27:05,360 --> 00:27:09,279
+Comer and his whole like shtick his
+
+802
+00:27:07,760 --> 00:27:10,919
+entire life has just been like how do we
+
+803
+00:27:09,279 --> 00:27:12,559
+get more people to appreciate coffee
+
+804
+00:27:10,919 --> 00:27:14,640
+let's try to leverage technology and
+
+805
+00:27:12,559 --> 00:27:16,000
+like great customer experiences to do it
+
+806
+00:27:14,640 --> 00:27:17,799
+and this is you know someone who who
+
+807
+00:27:16,000 --> 00:27:19,960
+knows more about coffee than I may ever
+
+808
+00:27:17,799 --> 00:27:21,360
+will like in my entire life has more
+
+809
+00:27:19,960 --> 00:27:23,039
+direct trade relationships than like
+
+810
+00:27:21,360 --> 00:27:25,159
+anyone has some of the best coffees
+
+811
+00:27:23,039 --> 00:27:26,520
+still to this day with like the mamudo
+
+812
+00:27:25,159 --> 00:27:28,480
+and um I really appreciate his
+
+813
+00:27:26,520 --> 00:27:30,399
+perspective on this and I think that
+
+814
+00:27:28,480 --> 00:27:33,320
+some of the Nuance sometimes gets lost
+
+815
+00:27:30,399 --> 00:27:35,720
+what do you think the next few years of
+
+816
+00:27:33,320 --> 00:27:37,679
+specialty look like yeah I mean it's
+
+817
+00:27:35,720 --> 00:27:40,200
+such an exciting time in specialty so
+
+818
+00:27:37,679 --> 00:27:42,720
+like here's my big hope in specialty is
+
+819
+00:27:40,200 --> 00:27:44,919
+the like I think people will start to
+
+820
+00:27:42,720 --> 00:27:47,200
+care about what coffee actually tastes
+
+821
+00:27:44,919 --> 00:27:49,080
+like this has I think been the missing
+
+822
+00:27:47,200 --> 00:27:51,039
+piece for a long time it's like there's
+
+823
+00:27:49,080 --> 00:27:53,559
+been a lot of stuff around like really
+
+824
+00:27:51,039 --> 00:27:55,200
+nice latte art or fancy cafes like if
+
+825
+00:27:53,559 --> 00:27:57,519
+you think about specialty coffee from
+
+826
+00:27:55,200 --> 00:27:59,120
+2005 to 2015 I think a lot of it was
+
+827
+00:27:57,519 --> 00:28:02,399
+just like going to a fancy coffee shop
+
+828
+00:27:59,120 --> 00:28:05,840
+and ordering a $6 pourover that was like
+
+829
+00:28:02,399 --> 00:28:07,480
+almost always Brew terribly um but like
+
+830
+00:28:05,840 --> 00:28:08,840
+I what I've seen personally is this
+
+831
+00:28:07,480 --> 00:28:11,279
+growing trend of people who actually
+
+832
+00:28:08,840 --> 00:28:13,640
+like taste coffee and care about what it
+
+833
+00:28:11,279 --> 00:28:15,200
+tastes like so like Luca coffee notes on
+
+834
+00:28:13,640 --> 00:28:16,880
+Instagram yeah one of my favorite
+
+835
+00:28:15,200 --> 00:28:19,039
+accounts because like this is someone
+
+836
+00:28:16,880 --> 00:28:21,240
+who is like okay the sophisticated
+
+837
+00:28:19,039 --> 00:28:23,120
+consumers are here and we are going to
+
+838
+00:28:21,240 --> 00:28:25,720
+demand that like coffee actually tastes
+
+839
+00:28:23,120 --> 00:28:27,679
+good and like roast defects and aged
+
+840
+00:28:25,720 --> 00:28:29,919
+beans and like production flaws like
+
+841
+00:28:27,679 --> 00:28:31,279
+shouldn't be acceptable for products
+
+842
+00:28:29,919 --> 00:28:32,880
+that consider themselves premium and
+
+843
+00:28:31,279 --> 00:28:35,600
+price themselves as such I think that's
+
+844
+00:28:32,880 --> 00:28:37,840
+a big one the one that I'm hoping that
+
+845
+00:28:35,600 --> 00:28:40,240
+I'm trying to work on is is people
+
+846
+00:28:37,840 --> 00:28:41,919
+accepting and I think this is kind of
+
+847
+00:28:40,240 --> 00:28:44,360
+kind of a thing that also goes with the
+
+848
+00:28:41,919 --> 00:28:45,799
+taste is also the price yeah is is I
+
+849
+00:28:44,360 --> 00:28:48,480
+kind of want both of these to go up at
+
+850
+00:28:45,799 --> 00:28:50,480
+the same time because um you know you
+
+851
+00:28:48,480 --> 00:28:53,039
+guys if you're an Enthusiast you
+
+852
+00:28:50,480 --> 00:28:55,760
+understand that some coffee is to an
+
+853
+00:28:53,039 --> 00:28:57,559
+extent valuable right like you need as
+
+854
+00:28:55,760 --> 00:28:59,640
+you pay more money as a even as an end
+
+855
+00:28:57,559 --> 00:29:00,880
+consumer you get better coffees and
+
+856
+00:28:59,640 --> 00:29:02,559
+hopefully they roasted well hopefully
+
+857
+00:29:00,880 --> 00:29:05,159
+they're brewed well hopefully you know
+
+858
+00:29:02,559 --> 00:29:06,399
+things go all right everywhere but I
+
+859
+00:29:05,159 --> 00:29:07,880
+think I'm now starting to see a trend
+
+860
+00:29:06,399 --> 00:29:10,480
+where consumers are starting to
+
+861
+00:29:07,880 --> 00:29:13,640
+understand like hey you know I think
+
+862
+00:29:10,480 --> 00:29:16,480
+coffee it's like I don't accept the 10
+
+863
+00:29:13,640 --> 00:29:19,080
+cents cup of coffee anymore I accept
+
+864
+00:29:16,480 --> 00:29:20,880
+like the $2 to $5 and then you know
+
+865
+00:29:19,080 --> 00:29:22,000
+hopefully it goes up I mean the thing
+
+866
+00:29:20,880 --> 00:29:23,279
+that I've always I've always thought
+
+867
+00:29:22,000 --> 00:29:26,640
+that was interesting with commenter and
+
+868
+00:29:23,279 --> 00:29:29,960
+honestly like very admirable is you guys
+
+869
+00:29:26,640 --> 00:29:32,320
+have made people go from 10 cents
+
+870
+00:29:29,960 --> 00:29:34,799
+folders to $2 a cup that's a huge
+
+871
+00:29:32,320 --> 00:29:37,880
+increase right that's like crazy I think
+
+872
+00:29:34,799 --> 00:29:39,799
+like the taste and price hand inand go
+
+873
+00:29:37,880 --> 00:29:41,320
+together because it's still it's like
+
+874
+00:29:39,799 --> 00:29:42,399
+still all tied to taste at the end of
+
+875
+00:29:41,320 --> 00:29:44,600
+the day it's like everything is still
+
+876
+00:29:42,399 --> 00:29:48,000
+tied to people need to understand that
+
+877
+00:29:44,600 --> 00:29:49,840
+it should taste better and the and I I I
+
+878
+00:29:48,000 --> 00:29:51,399
+don't know I just hope people like enjoy
+
+879
+00:29:49,840 --> 00:29:53,840
+that right I we like to say the proof is
+
+880
+00:29:51,399 --> 00:29:55,320
+in the cup and so like as more people
+
+881
+00:29:53,840 --> 00:29:57,559
+develop that awareness as we increase
+
+882
+00:29:55,320 --> 00:30:00,200
+education I think like that's we have to
+
+883
+00:29:57,559 --> 00:30:02,320
+deliver the value that will command the
+
+884
+00:30:00,200 --> 00:30:04,760
+price so like you know there have been
+
+885
+00:30:02,320 --> 00:30:06,919
+people charging $50 a cup for a while
+
+886
+00:30:04,760 --> 00:30:09,279
+but I think that like now the value is
+
+887
+00:30:06,919 --> 00:30:10,960
+really starting to be there yeah to to
+
+888
+00:30:09,279 --> 00:30:12,799
+to earn those higher prices from
+
+889
+00:30:10,960 --> 00:30:14,840
+customers and like in our roles as
+
+890
+00:30:12,799 --> 00:30:16,360
+product managers you know we can price
+
+891
+00:30:14,840 --> 00:30:17,880
+stuff whatever we want but like a lot of
+
+892
+00:30:16,360 --> 00:30:19,279
+times we won't sell and if you sell
+
+893
+00:30:17,880 --> 00:30:20,760
+something really expensive that's like
+
+894
+00:30:19,279 --> 00:30:22,640
+not very good you lose a lot of trust
+
+895
+00:30:20,760 --> 00:30:25,080
+for the consumer and so like I think the
+
+896
+00:30:22,640 --> 00:30:26,840
+really important thing is like what is
+
+897
+00:30:25,080 --> 00:30:27,960
+valuable in coffee how do we communicate
+
+898
+00:30:26,840 --> 00:30:29,679
+to that to customers and how do we
+
+899
+00:30:27,960 --> 00:30:32,159
+deliver them more stuff like that that
+
+900
+00:30:29,679 --> 00:30:34,000
+they're going to enjoy over time yeah um
+
+901
+00:30:32,159 --> 00:30:36,200
+but yeah I mean we we've been talking a
+
+902
+00:30:34,000 --> 00:30:37,720
+bit about a lot of stuff I mean that's
+
+903
+00:30:36,200 --> 00:30:39,080
+the thing is it's like yeah you know we
+
+904
+00:30:37,720 --> 00:30:41,679
+wanted to talk about what is it like to
+
+905
+00:30:39,080 --> 00:30:44,240
+do product at a coffee startup or in the
+
+906
+00:30:41,679 --> 00:30:45,919
+coffee industry right but as you find
+
+907
+00:30:44,240 --> 00:30:47,000
+out and this is kind of if you do want
+
+908
+00:30:45,919 --> 00:30:48,960
+to work in the industry you find out you
+
+909
+00:30:47,000 --> 00:30:50,720
+know a lot of us are just innately
+
+910
+00:30:48,960 --> 00:30:51,919
+passionate about like you see we're
+
+911
+00:30:50,720 --> 00:30:52,960
+talking about a lot of stuff so you know
+
+912
+00:30:51,919 --> 00:30:54,600
+we hope I hope that was really
+
+913
+00:30:52,960 --> 00:30:57,679
+interesting for you all but you know you
+
+914
+00:30:54,600 --> 00:31:00,120
+also get a glimpse into uh what do
+
+915
+00:30:57,679 --> 00:31:01,960
+people people do on this side of the
+
+916
+00:31:00,120 --> 00:31:05,120
+industry um and it's just very funny
+
+917
+00:31:01,960 --> 00:31:08,039
+that we both have the same roles and um
+
+918
+00:31:05,120 --> 00:31:10,080
+I I'm just like always very happy to be
+
+919
+00:31:08,039 --> 00:31:11,159
+able to to feature this type of stuff on
+
+920
+00:31:10,080 --> 00:31:13,000
+because it's like you know it's just
+
+921
+00:31:11,159 --> 00:31:14,919
+different and this is the perspective
+
+922
+00:31:13,000 --> 00:31:18,080
+that I you know the world I live in and
+
+923
+00:31:14,919 --> 00:31:19,360
+I want to show uh that off um and if you
+
+924
+00:31:18,080 --> 00:31:20,880
+guys have any questions you know let us
+
+925
+00:31:19,360 --> 00:31:23,559
+know but otherwise you know here's like
+
+926
+00:31:20,880 --> 00:31:25,600
+a glimpse into what we do we end up
+
+927
+00:31:23,559 --> 00:31:27,960
+doing everything yeah but I want to
+
+928
+00:31:25,600 --> 00:31:30,519
+thank Alex here for uh being on camera
+
+929
+00:31:27,960 --> 00:31:32,000
+and talking to us about what he does and
+
+930
+00:31:30,519 --> 00:31:34,960
+his background and all of that I think
+
+931
+00:31:32,000 --> 00:31:37,559
+it it's just a very nice perspective to
+
+932
+00:31:34,960 --> 00:31:39,159
+have hope you guys enjoyed that and I
+
+933
+00:31:37,559 --> 00:31:41,519
+want to thank Alex for being part of
+
+934
+00:31:39,159 --> 00:31:44,519
+this thanks Brian awesome all right all
+
+935
+00:31:41,519 --> 00:31:44,519
+right see you guys bye
+

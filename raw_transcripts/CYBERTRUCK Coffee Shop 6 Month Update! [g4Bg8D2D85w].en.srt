@@ -1,0 +1,840 @@
+1
+00:00:00,919 --> 00:00:07,359
+all
+
+2
+00:00:01,720 --> 00:00:10,000
+right hello hello B we are here at the
+
+3
+00:00:07,359 --> 00:00:11,599
+Moon w f Market cyber truck setup um
+
+4
+00:00:10,000 --> 00:00:12,599
+it's been about 6 months let's do a
+
+5
+00:00:11,599 --> 00:00:15,839
+quick update a lot of things have
+
+6
+00:00:12,599 --> 00:00:18,359
+changed um kind of layouts uh gear
+
+7
+00:00:15,839 --> 00:00:20,760
+workflow so on and so forth uh M's been
+
+8
+00:00:18,359 --> 00:00:23,119
+here every weekend pretty much so you
+
+9
+00:00:20,760 --> 00:00:24,400
+know he can give you guys the quick run
+
+10
+00:00:23,119 --> 00:00:26,640
+through but we we've gradually
+
+11
+00:00:24,400 --> 00:00:29,000
+documented changes of this this is I
+
+12
+00:00:26,640 --> 00:00:31,359
+would say the biggest change we've had
+
+13
+00:00:29,000 --> 00:00:33,079
+in the last few videos so let's go ahead
+
+14
+00:00:31,359 --> 00:00:34,559
+and go through that yeah it's been a
+
+15
+00:00:33,079 --> 00:00:36,800
+while I feel like every week we've been
+
+16
+00:00:34,559 --> 00:00:38,920
+trying to incrementally improve it um
+
+17
+00:00:36,800 --> 00:00:42,719
+first of all we've had a lot more
+
+18
+00:00:38,920 --> 00:00:45,280
+customers now and a lot of like yeah
+
+19
+00:00:42,719 --> 00:00:46,719
+just like customers that repeat and come
+
+20
+00:00:45,280 --> 00:00:49,160
+back to back and we're super
+
+21
+00:00:46,719 --> 00:00:51,600
+appreciative of that and um so I think
+
+22
+00:00:49,160 --> 00:00:54,199
+we were starting around like 200 drinks
+
+23
+00:00:51,600 --> 00:00:58,000
+a day now we're about I think I our Peak
+
+24
+00:00:54,199 --> 00:00:59,719
+like 280 um for our 4-Hour service um
+
+25
+00:00:58,000 --> 00:01:02,000
+but yeah lots of small changes to try to
+
+26
+00:00:59,719 --> 00:01:03,760
+make more efficient uh We've brought on
+
+27
+00:01:02,000 --> 00:01:05,560
+a full team of Baristas now that are
+
+28
+00:01:03,760 --> 00:01:08,640
+going to follow us to the the shop when
+
+29
+00:01:05,560 --> 00:01:09,799
+we have one um so yeah super exciting we
+
+30
+00:01:08,640 --> 00:01:11,680
+can probably walk around and can go
+
+31
+00:01:09,799 --> 00:01:14,000
+through like each of the changes let's
+
+32
+00:01:11,680 --> 00:01:15,799
+do that um maybe let's start that side
+
+33
+00:01:14,000 --> 00:01:18,000
+and then we can cover the truck stuff
+
+34
+00:01:15,799 --> 00:01:20,280
+first the wrap is still looking nice
+
+35
+00:01:18,000 --> 00:01:23,119
+after all this time the wrap is good
+
+36
+00:01:20,280 --> 00:01:27,960
+it's easy to keep clean the Burrs are
+
+37
+00:01:23,119 --> 00:01:31,159
+still looking great that ABS is you know
+
+38
+00:01:27,960 --> 00:01:33,159
+fantastic um biggest Chang probably is
+
+39
+00:01:31,159 --> 00:01:36,200
+uh we have a different machine on from
+
+40
+00:01:33,159 --> 00:01:37,799
+the last time so we have a cesso MVP
+
+41
+00:01:36,200 --> 00:01:41,159
+Hydra which we'll probably cover in a
+
+42
+00:01:37,799 --> 00:01:42,880
+different video soon um but that's been
+
+43
+00:01:41,159 --> 00:01:45,560
+great it's been great it's part of our
+
+44
+00:01:42,880 --> 00:01:48,799
+rotation program with voltage uh coffee
+
+45
+00:01:45,560 --> 00:01:52,079
+Supply um there's some small truck
+
+46
+00:01:48,799 --> 00:01:54,560
+changes one is uh actually a really cool
+
+47
+00:01:52,079 --> 00:01:58,079
+feature that Tesla released which is um
+
+48
+00:01:54,560 --> 00:02:00,479
+Auto leveling so now we're actually
+
+49
+00:01:58,079 --> 00:02:02,560
+pretty flat here but we do some
+
+50
+00:02:00,479 --> 00:02:04,320
+where we're on a driveway that's sloped
+
+51
+00:02:02,560 --> 00:02:06,719
+or some other event where we're tilted
+
+52
+00:02:04,320 --> 00:02:09,640
+in some random angle which is not nice
+
+53
+00:02:06,719 --> 00:02:11,640
+for Grinders or espresso machine but
+
+54
+00:02:09,640 --> 00:02:13,599
+yeah now there's a a camp mode that they
+
+55
+00:02:11,640 --> 00:02:15,680
+came out with in a software release so
+
+56
+00:02:13,599 --> 00:02:18,280
+it can change the air suspension in each
+
+57
+00:02:15,680 --> 00:02:21,319
+corner and auto level um which is
+
+58
+00:02:18,280 --> 00:02:23,519
+amazing um but yeah other small updates
+
+59
+00:02:21,319 --> 00:02:26,599
+we used to carry around Jerry cans we
+
+60
+00:02:23,519 --> 00:02:29,200
+have a uh more permanent water tank that
+
+61
+00:02:26,599 --> 00:02:31,959
+fits the curve there in the back now um
+
+62
+00:02:29,200 --> 00:02:35,480
+so that's like 13 gallons logo 3D
+
+63
+00:02:31,959 --> 00:02:39,480
+printed on that uh 3D cut with a router
+
+64
+00:02:35,480 --> 00:02:42,560
+yeah or or yeah three routed out yeah um
+
+65
+00:02:39,480 --> 00:02:44,879
+and uh yeah here is uh obviously the
+
+66
+00:02:42,560 --> 00:02:47,560
+cesso setup where you have to run all of
+
+67
+00:02:44,879 --> 00:02:50,319
+these different things for man this is
+
+68
+00:02:47,560 --> 00:02:52,400
+such a such a sick looking machine yeah
+
+69
+00:02:50,319 --> 00:02:55,319
+so we were still able to you know swap
+
+70
+00:02:52,400 --> 00:02:57,480
+that machine out really easily but very
+
+71
+00:02:55,319 --> 00:02:59,879
+different machine it has external pumps
+
+72
+00:02:57,480 --> 00:03:03,120
+this time versus the uh the cafe racer
+
+73
+00:02:59,879 --> 00:03:04,480
+so a little different packaging um but
+
+74
+00:03:03,120 --> 00:03:06,840
+yeah let's keep going around we can
+
+75
+00:03:04,480 --> 00:03:08,640
+cover the other stuff that's changed
+
+76
+00:03:06,840 --> 00:03:11,080
+I'll just close this a little bit and
+
+77
+00:03:08,640 --> 00:03:13,400
+you're still using the same base same
+
+78
+00:03:11,080 --> 00:03:15,319
+materials you just you know swapable
+
+79
+00:03:13,400 --> 00:03:16,920
+base that's the whole idea so the wood
+
+80
+00:03:15,319 --> 00:03:18,680
+insert came out with the machine and
+
+81
+00:03:16,920 --> 00:03:21,599
+then we mounted this on a different one
+
+82
+00:03:18,680 --> 00:03:24,040
+and dropped it in so yeah it was great
+
+83
+00:03:21,599 --> 00:03:26,879
+um we're running way more equipment
+
+84
+00:03:24,040 --> 00:03:28,760
+these days so we have I think three
+
+85
+00:03:26,879 --> 00:03:30,439
+fridges now so we have a big Dometic
+
+86
+00:03:28,760 --> 00:03:32,840
+Fridge instead of using coers and Ice
+
+87
+00:03:30,439 --> 00:03:34,720
+every time uh that's keeping all of our
+
+88
+00:03:32,840 --> 00:03:36,239
+milk you know
+
+89
+00:03:34,720 --> 00:03:40,599
+cold
+
+90
+00:03:36,239 --> 00:03:43,280
+um let's let's walk through here a lot
+
+91
+00:03:40,599 --> 00:03:47,239
+of people
+
+92
+00:03:43,280 --> 00:03:50,480
+yep um we used to have one espresso
+
+93
+00:03:47,239 --> 00:03:52,480
+option and we had maybe two or three
+
+94
+00:03:50,480 --> 00:03:54,159
+pourover options I think we're up to
+
+95
+00:03:52,480 --> 00:03:57,599
+like 11 different coffees we're serving
+
+96
+00:03:54,159 --> 00:04:00,959
+now so uh on the back there we have
+
+97
+00:03:57,599 --> 00:04:03,040
+three grinders next to the machine um
+
+98
+00:04:00,959 --> 00:04:05,680
+a light roast right now it's a wash
+
+99
+00:04:03,040 --> 00:04:08,280
+Ethiopian our Leo taga that we just sold
+
+100
+00:04:05,680 --> 00:04:09,920
+out of um we have our Guatemala medium
+
+101
+00:04:08,280 --> 00:04:12,280
+roast and we actually have our Panama
+
+102
+00:04:09,920 --> 00:04:15,280
+CCD dark roast so you get the full
+
+103
+00:04:12,280 --> 00:04:17,639
+spectrum of options now with uh yeah
+
+104
+00:04:15,280 --> 00:04:20,040
+malcone Grinders Fado Grinders we have a
+
+105
+00:04:17,639 --> 00:04:23,840
+Eureka there as well yeah they all fit
+
+106
+00:04:20,040 --> 00:04:25,240
+on that uh fold out uh section yeah
+
+107
+00:04:23,840 --> 00:04:28,720
+platform we definitely don't have a lot
+
+108
+00:04:25,240 --> 00:04:31,240
+of inches left to give on the platform
+
+109
+00:04:28,720 --> 00:04:35,320
+three uh and we have a decaf one on the
+
+110
+00:04:31,240 --> 00:04:36,880
+side there too um but yeah and then the
+
+111
+00:04:35,320 --> 00:04:40,000
+uh the power comes around this side
+
+112
+00:04:36,880 --> 00:04:42,680
+where we updated our pourover bar so um
+
+113
+00:04:40,000 --> 00:04:46,280
+still husky cart but still husky here I
+
+114
+00:04:42,680 --> 00:04:49,639
+made a little wood facade for it that um
+
+115
+00:04:46,280 --> 00:04:52,880
+holds our little smelly tubes from
+
+116
+00:04:49,639 --> 00:04:56,800
+squeaky um these are great people get a
+
+117
+00:04:52,880 --> 00:04:56,800
+a little whiff of some of them play
+
+118
+00:04:56,880 --> 00:05:01,840
+music um but it allows us you know get
+
+119
+00:04:59,759 --> 00:05:04,320
+people excited and to give them an idea
+
+120
+00:05:01,840 --> 00:05:05,919
+of what they're about to about to taste
+
+121
+00:05:04,320 --> 00:05:08,919
+helps them make decisions too cuz we're
+
+122
+00:05:05,919 --> 00:05:10,440
+we're trying to serve both wash natural
+
+123
+00:05:08,919 --> 00:05:13,759
+but also like highly processed stuff
+
+124
+00:05:10,440 --> 00:05:15,440
+from Wilton so um this is really good
+
+125
+00:05:13,759 --> 00:05:16,919
+we're still doing the duo comparisons
+
+126
+00:05:15,440 --> 00:05:19,520
+and this is really nice you know you're
+
+127
+00:05:16,919 --> 00:05:21,960
+serving coffee to the the masses so you
+
+128
+00:05:19,520 --> 00:05:24,400
+have regular coffees but you also have
+
+129
+00:05:21,960 --> 00:05:25,880
+you know incredible coffees like this
+
+130
+00:05:24,400 --> 00:05:27,440
+and uh that's that's the nice thing is
+
+131
+00:05:25,880 --> 00:05:28,800
+there's always something for everybody
+
+132
+00:05:27,440 --> 00:05:30,319
+right even when it comes to black coffee
+
+133
+00:05:28,800 --> 00:05:32,600
+but of course you know seasonal drinks
+
+134
+00:05:30,319 --> 00:05:34,680
+and so on so yeah yeah people get the
+
+135
+00:05:32,600 --> 00:05:37,160
+dark roast Americano and they can also
+
+136
+00:05:34,680 --> 00:05:38,600
+get the nguse ultra light you know it's
+
+137
+00:05:37,160 --> 00:05:40,960
+it's quite a
+
+138
+00:05:38,600 --> 00:05:42,960
+range um but yeah we'll we'll keep going
+
+139
+00:05:40,960 --> 00:05:45,440
+around you got some better cabling I'm
+
+140
+00:05:42,960 --> 00:05:46,919
+noticing on the floor little safer safer
+
+141
+00:05:45,440 --> 00:05:49,840
+mats and all of that it's all the
+
+142
+00:05:46,919 --> 00:05:53,680
+wirings better this orange cable is
+
+143
+00:05:49,840 --> 00:05:55,400
+crazy yeah so this is a um instead of
+
+144
+00:05:53,680 --> 00:05:57,639
+running you know I think it was like
+
+145
+00:05:55,400 --> 00:05:59,639
+five different extension cords all over
+
+146
+00:05:57,639 --> 00:06:02,440
+the place this is one single daisy chain
+
+147
+00:05:59,639 --> 00:06:04,360
+cord with super thick gauge cabling so
+
+148
+00:06:02,440 --> 00:06:06,440
+everything just plugs in there and that
+
+149
+00:06:04,360 --> 00:06:09,240
+goes off of the 110 that goes off of the
+
+150
+00:06:06,440 --> 00:06:11,759
+110 yep in the back seat uh runs
+
+151
+00:06:09,240 --> 00:06:15,080
+everything yeah we've done some stuff in
+
+152
+00:06:11,759 --> 00:06:17,520
+terms of workflow so we have like
+
+153
+00:06:15,080 --> 00:06:20,599
+little this is actually my cupping table
+
+154
+00:06:17,520 --> 00:06:22,120
+at home but we have a system where we'll
+
+155
+00:06:20,599 --> 00:06:23,960
+dose out the syrups and we'll put it on
+
+156
+00:06:22,120 --> 00:06:27,120
+here and we'll kind of just rotate the
+
+157
+00:06:23,960 --> 00:06:30,560
+drinks through um we got the 3D printed
+
+158
+00:06:27,120 --> 00:06:32,560
+custom 3D cracking
+
+159
+00:06:30,560 --> 00:06:35,080
+custom because it's custom it's custom
+
+160
+00:06:32,560 --> 00:06:37,560
+everything's custom we iterate
+
+161
+00:06:35,080 --> 00:06:40,960
+quickly um but yeah that's pretty much
+
+162
+00:06:37,560 --> 00:06:43,199
+it um we still have other fridges here
+
+163
+00:06:40,960 --> 00:06:46,759
+but uh yeah everything's been optimized
+
+164
+00:06:43,199 --> 00:06:47,880
+a bit so much faster setup time um more
+
+165
+00:06:46,759 --> 00:06:50,479
+efficient
+
+166
+00:06:47,880 --> 00:06:51,919
+workflow uh mainly just a ton of
+
+167
+00:06:50,479 --> 00:06:53,720
+different options now that we can serve
+
+168
+00:06:51,919 --> 00:06:55,240
+our customers especially with the MVP
+
+169
+00:06:53,720 --> 00:06:59,000
+Hydra we're pulling light Roose shots a
+
+170
+00:06:55,240 --> 00:07:00,560
+lot better too um and yeah we have had a
+
+171
+00:06:59,000 --> 00:07:02,879
+lot of Happy customers and a lot of
+
+172
+00:07:00,560 --> 00:07:06,720
+great feedback and we're trying to make
+
+173
+00:07:02,879 --> 00:07:09,039
+it even better yeah all right well that
+
+174
+00:07:06,720 --> 00:07:11,080
+is the current build out right now we'll
+
+175
+00:07:09,039 --> 00:07:13,080
+have some closer videos on you know each
+
+176
+00:07:11,080 --> 00:07:14,840
+of these components at a later date
+
+177
+00:07:13,080 --> 00:07:16,919
+especially the MVP Hydra and some of
+
+178
+00:07:14,840 --> 00:07:18,680
+those Grinders there just cuz um you
+
+179
+00:07:16,919 --> 00:07:21,120
+know I think it's it's it's amazing to
+
+180
+00:07:18,680 --> 00:07:23,720
+be able to power an entire I mean you
+
+181
+00:07:21,120 --> 00:07:25,280
+you guys are arguably doing a coffee
+
+182
+00:07:23,720 --> 00:07:28,000
+shop here like this is a commercial
+
+183
+00:07:25,280 --> 00:07:30,639
+coffee shop in three parking spaces four
+
+184
+00:07:28,000 --> 00:07:32,319
+parking spaces uh technically it's two
+
+185
+00:07:30,639 --> 00:07:34,800
+stalls it's actually our Oney year
+
+186
+00:07:32,319 --> 00:07:36,440
+anniversary oh yeah that's true too yeah
+
+187
+00:07:34,800 --> 00:07:38,759
+we've been at this farmers market a year
+
+188
+00:07:36,440 --> 00:07:40,960
+now so it's pretty crazy to think that
+
+189
+00:07:38,759 --> 00:07:44,319
+we came from just that tiny little cart
+
+190
+00:07:40,960 --> 00:07:46,919
+with one GS3 on it
+
+191
+00:07:44,319 --> 00:07:49,319
+uming well yeah for like a
+
+192
+00:07:46,919 --> 00:07:51,879
+day um but yeah now we have pretty much
+
+193
+00:07:49,319 --> 00:07:53,560
+a full coffee shop and I don't know we
+
+194
+00:07:51,879 --> 00:07:54,840
+keep throwing more equipment in here and
+
+195
+00:07:53,560 --> 00:07:56,720
+it seems to work so and then you guys
+
+196
+00:07:54,840 --> 00:07:59,199
+are actually going to have a coffee shop
+
+197
+00:07:56,720 --> 00:08:00,639
+at some point which we will show off we
+
+198
+00:07:59,199 --> 00:08:02,039
+we're go through the build out of that
+
+199
+00:08:00,639 --> 00:08:04,080
+like we've gotten through here it'll be
+
+200
+00:08:02,039 --> 00:08:06,080
+fun you guys will see that but yeah
+
+201
+00:08:04,080 --> 00:08:09,039
+otherwise yeah this is the setup right
+
+202
+00:08:06,080 --> 00:08:11,319
+now um follow along online and you know
+
+203
+00:08:09,039 --> 00:08:12,800
+if you ever can make it out in person
+
+204
+00:08:11,319 --> 00:08:15,080
+catch this set up it'll be a lot of fun
+
+205
+00:08:12,800 --> 00:08:17,280
+you can get some Cofe made by me and you
+
+206
+00:08:15,080 --> 00:08:19,240
+know get his Ro and all of that yeah
+
+207
+00:08:17,280 --> 00:08:20,560
+yeah looking forward to serving you guys
+
+208
+00:08:19,240 --> 00:08:22,240
+um we have a lot of exciting stuff
+
+209
+00:08:20,560 --> 00:08:26,080
+coming so all right see you guys later
+
+210
+00:08:22,240 --> 00:08:26,080
+thank you see you
+

@@ -1,0 +1,760 @@
+1
+00:00:00,080 --> 00:00:02,639
+today i want to talk about an
+
+2
+00:00:01,120 --> 00:00:05,839
+interesting topic at least to me which
+
+3
+00:00:02,639 --> 00:00:08,480
+is grinders profiling the compromises of
+
+4
+00:00:05,839 --> 00:00:10,960
+profiling as well as how understanding
+
+5
+00:00:08,480 --> 00:00:13,280
+what those compromises are can help you
+
+6
+00:00:10,960 --> 00:00:15,839
+dial in espresso better so let's start
+
+7
+00:00:13,280 --> 00:00:17,520
+off with profiling and grinders and i'll
+
+8
+00:00:15,839 --> 00:00:18,720
+use the neutral as an example because i
+
+9
+00:00:17,520 --> 00:00:20,800
+think a lot of people have this grinder
+
+10
+00:00:18,720 --> 00:00:22,800
+so it's very easy for me to articulate a
+
+11
+00:00:20,800 --> 00:00:25,599
+lot of this with something like the knee
+
+12
+00:00:22,800 --> 00:00:27,760
+zero it's generally regarded as a very
+
+13
+00:00:25,599 --> 00:00:29,760
+traditional espresso grinder
+
+14
+00:00:27,760 --> 00:00:31,760
+for me it makes things taste like
+
+15
+00:00:29,760 --> 00:00:34,399
+chocolate it's not a very clear coffee
+
+16
+00:00:31,760 --> 00:00:36,160
+grinder but that doesn't mean you can't
+
+17
+00:00:34,399 --> 00:00:37,440
+make the niche very clear you could
+
+18
+00:00:36,160 --> 00:00:39,840
+actually make the niche taste like a
+
+19
+00:00:37,440 --> 00:00:42,399
+completely different coffee grinder
+
+20
+00:00:39,840 --> 00:00:44,239
+using the power of profiling as it turns
+
+21
+00:00:42,399 --> 00:00:46,719
+out the way we introduce water into the
+
+22
+00:00:44,239 --> 00:00:48,719
+espresso puck can massively change the
+
+23
+00:00:46,719 --> 00:00:50,640
+end result in cup if i wanted to make a
+
+24
+00:00:48,719 --> 00:00:53,039
+grinder like the nichiro tastes very
+
+25
+00:00:50,640 --> 00:00:55,920
+clear all i would have to do is pick a
+
+26
+00:00:53,039 --> 00:00:58,000
+profile that is more clarity optimized
+
+27
+00:00:55,920 --> 00:00:59,520
+for example something like a turbo shot
+
+28
+00:00:58,000 --> 00:01:01,600
+so that's really where this discussion
+
+29
+00:00:59,520 --> 00:01:03,440
+of compromises begins and i think
+
+30
+00:01:01,600 --> 00:01:06,560
+understanding this is going to be very
+
+31
+00:01:03,440 --> 00:01:08,720
+helpful so if i turbo shot the niche 0
+
+32
+00:01:06,560 --> 00:01:10,640
+it suddenly becomes like a completely
+
+33
+00:01:08,720 --> 00:01:12,799
+different grinder becomes much clearer
+
+34
+00:01:10,640 --> 00:01:15,759
+but i compromise on something what i
+
+35
+00:01:12,799 --> 00:01:17,920
+compromise on texture on mouth feel on
+
+36
+00:01:15,759 --> 00:01:20,159
+all the things that i actually really
+
+37
+00:01:17,920 --> 00:01:22,799
+like on the about the niche zero it's
+
+38
+00:01:20,159 --> 00:01:24,960
+gone suddenly because i am now getting a
+
+39
+00:01:22,799 --> 00:01:26,720
+much clearer shots because the grind
+
+40
+00:01:24,960 --> 00:01:28,479
+says much different the profile is much
+
+41
+00:01:26,720 --> 00:01:31,040
+different that traditional style of
+
+42
+00:01:28,479 --> 00:01:33,680
+espresso with this grinder i get that
+
+43
+00:01:31,040 --> 00:01:36,240
+massive amount of texture get that gray
+
+44
+00:01:33,680 --> 00:01:39,040
+mouthfeel but i lose all of those nice
+
+45
+00:01:36,240 --> 00:01:41,040
+clarity properties that the turbo shot
+
+46
+00:01:39,040 --> 00:01:43,759
+has so that's really where i think
+
+47
+00:01:41,040 --> 00:01:46,320
+understanding the range at which your
+
+48
+00:01:43,759 --> 00:01:49,280
+grinder can perform at given a specific
+
+49
+00:01:46,320 --> 00:01:51,680
+profile is very important because all
+
+50
+00:01:49,280 --> 00:01:54,320
+really what you have to do is pick a
+
+51
+00:01:51,680 --> 00:01:58,320
+profile pick a style of profile and
+
+52
+00:01:54,320 --> 00:02:00,640
+understand how your grinder performs in
+
+53
+00:01:58,320 --> 00:02:02,960
+that extreme so if i go back to this
+
+54
+00:02:00,640 --> 00:02:05,439
+example of a turbo shot in a traditional
+
+55
+00:02:02,960 --> 00:02:08,800
+shot what i would recommend you do is
+
+56
+00:02:05,439 --> 00:02:11,120
+just take the same coffee turbo it and
+
+57
+00:02:08,800 --> 00:02:13,920
+go the max turbo you possibly could go
+
+58
+00:02:11,120 --> 00:02:15,280
+see how clear of a shot you can get and
+
+59
+00:02:13,920 --> 00:02:17,280
+then taste that compared to a more
+
+60
+00:02:15,280 --> 00:02:20,720
+traditionally dialed in espresso
+
+61
+00:02:17,280 --> 00:02:24,319
+basically what is maximum turbo extreme
+
+62
+00:02:20,720 --> 00:02:26,720
+clearest what do i gain what do i lose
+
+63
+00:02:24,319 --> 00:02:28,400
+versus what is traditional what is
+
+64
+00:02:26,720 --> 00:02:31,440
+normal really what do you gain and what
+
+65
+00:02:28,400 --> 00:02:33,920
+do you lose compared to the turbo shot
+
+66
+00:02:31,440 --> 00:02:36,640
+so understanding that range is
+
+67
+00:02:33,920 --> 00:02:38,319
+incredibly helpful when you are dialing
+
+68
+00:02:36,640 --> 00:02:40,800
+in coffees if i continue with this
+
+69
+00:02:38,319 --> 00:02:43,519
+example say i use a light roast coffee
+
+70
+00:02:40,800 --> 00:02:44,800
+well if i dial it in traditionally it
+
+71
+00:02:43,519 --> 00:02:46,400
+probably will taste like chocolate it
+
+72
+00:02:44,800 --> 00:02:49,280
+probably tastes fine
+
+73
+00:02:46,400 --> 00:02:52,319
+but it won't be very clear but because i
+
+74
+00:02:49,280 --> 00:02:54,319
+know how clear this grinder can get and
+
+75
+00:02:52,319 --> 00:02:57,519
+i can say hey wait a second i'm missing
+
+76
+00:02:54,319 --> 00:02:59,599
+a little bit all i have to do is figure
+
+77
+00:02:57,519 --> 00:03:01,200
+out how far i'm willing to go on the
+
+78
+00:02:59,599 --> 00:03:03,599
+turbo end maybe you don't actually have
+
+79
+00:03:01,200 --> 00:03:04,400
+to veer so much into one style of
+
+80
+00:03:03,599 --> 00:03:06,400
+profile
+
+81
+00:03:04,400 --> 00:03:08,480
+where you actually compromise on
+
+82
+00:03:06,400 --> 00:03:11,200
+something completely maybe you only need
+
+83
+00:03:08,480 --> 00:03:12,800
+to go a little bit into a styler profile
+
+84
+00:03:11,200 --> 00:03:15,280
+where you bring in just enough clarity
+
+85
+00:03:12,800 --> 00:03:17,599
+to satisfy your preferences but you are
+
+86
+00:03:15,280 --> 00:03:19,280
+willing to sacrifice a little bit of
+
+87
+00:03:17,599 --> 00:03:21,280
+that traditional texture at least an
+
+88
+00:03:19,280 --> 00:03:22,959
+example of turbo versus traditional so i
+
+89
+00:03:21,280 --> 00:03:24,799
+think that's really cool because we're
+
+90
+00:03:22,959 --> 00:03:27,599
+using the same equipment we're using the
+
+91
+00:03:24,799 --> 00:03:30,560
+same coffee but it tastes so different
+
+92
+00:03:27,599 --> 00:03:32,400
+and all we kind of have to do is without
+
+93
+00:03:30,560 --> 00:03:36,000
+buying a completely separate grinder is
+
+94
+00:03:32,400 --> 00:03:38,159
+we just figure out where on the range we
+
+95
+00:03:36,000 --> 00:03:39,680
+end up on maybe we don't actually have
+
+96
+00:03:38,159 --> 00:03:41,280
+to go full turbo maybe we don't have to
+
+97
+00:03:39,680 --> 00:03:43,920
+be interested maybe there is a good
+
+98
+00:03:41,280 --> 00:03:46,480
+compromise in between that will work
+
+99
+00:03:43,920 --> 00:03:49,360
+well for your taste and that's something
+
+100
+00:03:46,480 --> 00:03:52,560
+that i think is really worth exploring
+
+101
+00:03:49,360 --> 00:03:55,920
+and keeping in mind when you are dialing
+
+102
+00:03:52,560 --> 00:03:59,120
+in new coffee is try the same coffee on
+
+103
+00:03:55,920 --> 00:04:00,959
+an extreme with a profile that you want
+
+104
+00:03:59,120 --> 00:04:03,200
+to explore say something like a turbo
+
+105
+00:04:00,959 --> 00:04:04,959
+shot and then try it on a traditional
+
+106
+00:04:03,200 --> 00:04:06,560
+profile then figure out what's missing
+
+107
+00:04:04,959 --> 00:04:09,439
+in each of those shots and then
+
+108
+00:04:06,560 --> 00:04:10,959
+gradually bring them together and find
+
+109
+00:04:09,439 --> 00:04:12,799
+out what you really like fortunately
+
+110
+00:04:10,959 --> 00:04:14,720
+there's no silver bullet to all of this
+
+111
+00:04:12,799 --> 00:04:16,959
+it really depends on what equipment you
+
+112
+00:04:14,720 --> 00:04:18,799
+have what grinder you're using does your
+
+113
+00:04:16,959 --> 00:04:21,519
+machine even have the ability to profile
+
+114
+00:04:18,799 --> 00:04:23,759
+this won't necessarily solve all of your
+
+115
+00:04:21,519 --> 00:04:25,520
+problems but this will help you get a
+
+116
+00:04:23,759 --> 00:04:28,080
+little bit closer to what you may
+
+117
+00:04:25,520 --> 00:04:29,520
+actually prefer in cup with a given
+
+118
+00:04:28,080 --> 00:04:31,520
+coffee there are other things worth
+
+119
+00:04:29,520 --> 00:04:34,320
+mentioning you might actually just be
+
+120
+00:04:31,520 --> 00:04:36,160
+limited based on your grinder the
+
+121
+00:04:34,320 --> 00:04:38,560
+grinder is very important in all of this
+
+122
+00:04:36,160 --> 00:04:41,120
+and it is helpful to have profiling but
+
+123
+00:04:38,560 --> 00:04:43,680
+sometimes profiling can't save a grinder
+
+124
+00:04:41,120 --> 00:04:46,160
+profiling is not a be it an end-all
+
+125
+00:04:43,680 --> 00:04:48,400
+solve while profiling can do all these
+
+126
+00:04:46,160 --> 00:04:50,720
+different amazing properties to a coffee
+
+127
+00:04:48,400 --> 00:04:52,960
+grinder and the end result in cup
+
+128
+00:04:50,720 --> 00:04:55,759
+if you don't have a good coffee grinder
+
+129
+00:04:52,960 --> 00:04:58,160
+then profiling might not be the solution
+
+130
+00:04:55,759 --> 00:04:59,840
+you might actually just be limited based
+
+131
+00:04:58,160 --> 00:05:02,320
+on your hardware so i kind of want you
+
+132
+00:04:59,840 --> 00:05:05,280
+to understand that another interesting
+
+133
+00:05:02,320 --> 00:05:06,720
+thing that i want to mention is actually
+
+134
+00:05:05,280 --> 00:05:08,639
+more expensive grinders this is
+
+135
+00:05:06,720 --> 00:05:10,160
+something worth talking about because
+
+136
+00:05:08,639 --> 00:05:12,080
+with more expensive grinders you
+
+137
+00:05:10,160 --> 00:05:13,520
+actually compromise less there is a much
+
+138
+00:05:12,080 --> 00:05:15,120
+larger sweet spot with these grinders
+
+139
+00:05:13,520 --> 00:05:17,759
+and what is very fascinating with all of
+
+140
+00:05:15,120 --> 00:05:20,000
+this to me right now is that in this
+
+141
+00:05:17,759 --> 00:05:22,479
+exact comparison here i can make denise
+
+142
+00:05:20,000 --> 00:05:25,680
+0 be pretty clear actually like really
+
+143
+00:05:22,479 --> 00:05:28,080
+clear if i really tried using profiling
+
+144
+00:05:25,680 --> 00:05:29,759
+but if i do a very traditional style
+
+145
+00:05:28,080 --> 00:05:31,199
+shot on something like this kaffir tech
+
+146
+00:05:29,759 --> 00:05:33,759
+mc4
+
+147
+00:05:31,199 --> 00:05:36,639
+it is already just as clear if not
+
+148
+00:05:33,759 --> 00:05:39,120
+clearer and i don't compromise anywhere
+
+149
+00:05:36,639 --> 00:05:42,560
+on the texture i get the massive clarity
+
+150
+00:05:39,120 --> 00:05:45,120
+i get the texture and i don't lose out
+
+151
+00:05:42,560 --> 00:05:47,600
+on the texture like i do here now what's
+
+152
+00:05:45,120 --> 00:05:49,440
+interesting to also note is well then i
+
+153
+00:05:47,600 --> 00:05:52,400
+can just turbo this grinder then i can
+
+154
+00:05:49,440 --> 00:05:54,240
+get to an even clearer result than this
+
+155
+00:05:52,400 --> 00:05:55,520
+will ever possibly get but that's
+
+156
+00:05:54,240 --> 00:05:57,199
+something we're thinking about and it
+
+157
+00:05:55,520 --> 00:05:59,039
+kind of makes sense because if you spend
+
+158
+00:05:57,199 --> 00:06:02,080
+a lot of money on coffee grinders your
+
+159
+00:05:59,039 --> 00:06:03,759
+experience should lack compromises
+
+160
+00:06:02,080 --> 00:06:05,039
+although there are definitely are
+
+161
+00:06:03,759 --> 00:06:07,360
+compromises
+
+162
+00:06:05,039 --> 00:06:09,919
+with these expensive grinders at least
+
+163
+00:06:07,360 --> 00:06:11,600
+in the experience the workflow i hope
+
+164
+00:06:09,919 --> 00:06:13,600
+that was really interesting to you all
+
+165
+00:06:11,600 --> 00:06:15,680
+profiling is something that can bring
+
+166
+00:06:13,600 --> 00:06:17,840
+out many different properties of your
+
+167
+00:06:15,680 --> 00:06:20,560
+coffee grinder but i would argue that
+
+168
+00:06:17,840 --> 00:06:24,000
+it's not a be it or end all solve rather
+
+169
+00:06:20,560 --> 00:06:26,960
+it's a tool to help you adjust your one
+
+170
+00:06:24,000 --> 00:06:29,520
+expectations and to the properties in
+
+171
+00:06:26,960 --> 00:06:31,520
+cup to be closer to what you may be
+
+172
+00:06:29,520 --> 00:06:33,440
+looking for and understanding what the
+
+173
+00:06:31,520 --> 00:06:34,400
+ranges at which your coffee grinder can
+
+174
+00:06:33,440 --> 00:06:36,639
+perform
+
+175
+00:06:34,400 --> 00:06:38,240
+under various profiles is very helpful
+
+176
+00:06:36,639 --> 00:06:40,000
+when you're dialing in coffee because
+
+177
+00:06:38,240 --> 00:06:42,000
+maybe you actually don't have to spend
+
+178
+00:06:40,000 --> 00:06:43,840
+more money on equipment all you might
+
+179
+00:06:42,000 --> 00:06:46,080
+actually have to do is adjust the
+
+180
+00:06:43,840 --> 00:06:47,360
+profile you're using and doing that
+
+181
+00:06:46,080 --> 00:06:48,800
+might actually help you understand your
+
+182
+00:06:47,360 --> 00:06:50,560
+coffee grinder a little bit better might
+
+183
+00:06:48,800 --> 00:06:52,800
+also help you set your expectations a
+
+184
+00:06:50,560 --> 00:06:54,960
+bit better when you are using a certain
+
+185
+00:06:52,800 --> 00:06:57,840
+coffee bean i think this will all help
+
+186
+00:06:54,960 --> 00:06:59,280
+you dial in your espresso better and you
+
+187
+00:06:57,840 --> 00:07:00,560
+will have a much better experience but
+
+188
+00:06:59,280 --> 00:07:01,520
+that's all i wanted to talk about today
+
+189
+00:07:00,560 --> 00:07:05,120
+thank you for spending this time to
+
+190
+00:07:01,520 --> 00:07:05,120
+watch video i'll see you around
+

@@ -1,0 +1,836 @@
+1
+00:00:00,000 --> 00:00:03,360
+all right quick video today i just
+
+2
+00:00:01,520 --> 00:00:05,359
+wanted to give you all some tips and
+
+3
+00:00:03,360 --> 00:00:07,839
+some observations that i've found after
+
+4
+00:00:05,359 --> 00:00:10,400
+using the picopresso for a few months
+
+5
+00:00:07,839 --> 00:00:12,480
+now and basically for me the biggest
+
+6
+00:00:10,400 --> 00:00:14,320
+limitation of the picopresso is pulling
+
+7
+00:00:12,480 --> 00:00:16,400
+anything lighter than i would say a
+
+8
+00:00:14,320 --> 00:00:18,080
+medium even sometimes medium is really
+
+9
+00:00:16,400 --> 00:00:20,240
+pushing it that kind of limitation
+
+10
+00:00:18,080 --> 00:00:22,240
+exists in my opinion mainly for the
+
+11
+00:00:20,240 --> 00:00:24,400
+machine in its stock form so i want to
+
+12
+00:00:22,240 --> 00:00:26,240
+make some suggestions today on how to
+
+13
+00:00:24,400 --> 00:00:29,039
+actually pull some of those lighter
+
+14
+00:00:26,240 --> 00:00:30,320
+roast coffees using a picopresso and
+
+15
+00:00:29,039 --> 00:00:31,920
+it's kind of just three things two of
+
+16
+00:00:30,320 --> 00:00:33,200
+them are going to be some equipment
+
+17
+00:00:31,920 --> 00:00:35,760
+upgrades you can get and then the third
+
+18
+00:00:33,200 --> 00:00:38,160
+one is just a profile now let me get
+
+19
+00:00:35,760 --> 00:00:39,920
+right into it basically the stock form
+
+20
+00:00:38,160 --> 00:00:41,840
+of the picopreso is great i actually
+
+21
+00:00:39,920 --> 00:00:44,079
+love this machine but you run into some
+
+22
+00:00:41,840 --> 00:00:46,079
+problems no matter how hardcore you
+
+23
+00:00:44,079 --> 00:00:48,079
+preheat and this might only apply to
+
+24
+00:00:46,079 --> 00:00:50,239
+some of you folks with more sensitive
+
+25
+00:00:48,079 --> 00:00:51,760
+palettes but it's really this basket
+
+26
+00:00:50,239 --> 00:00:53,760
+here this is kind of the biggest
+
+27
+00:00:51,760 --> 00:00:55,280
+limitation of the picopresso and that's
+
+28
+00:00:53,760 --> 00:00:57,600
+because it's a chamfered basket like
+
+29
+00:00:55,280 --> 00:00:59,920
+this it kind of goes in this allows you
+
+30
+00:00:57,600 --> 00:01:02,320
+to use coarser grinds with this but the
+
+31
+00:00:59,920 --> 00:01:04,879
+biggest issue is that your puck doesn't
+
+32
+00:01:02,320 --> 00:01:06,880
+actually extract evenly throughout and
+
+33
+00:01:04,879 --> 00:01:08,400
+that's just because the walls are not
+
+34
+00:01:06,880 --> 00:01:10,159
+straight but this is a bit more
+
+35
+00:01:08,400 --> 00:01:11,920
+forgiving for folks who aren't using
+
+36
+00:01:10,159 --> 00:01:13,680
+super high in grinders or using grinders
+
+37
+00:01:11,920 --> 00:01:17,280
+that won't allow them to grind ultra
+
+38
+00:01:13,680 --> 00:01:21,280
+fine the biggest upgrade to me in cup is
+
+39
+00:01:17,280 --> 00:01:23,759
+this right here this is a 51 millimeter
+
+40
+00:01:21,280 --> 00:01:26,960
+ims 14 gram basket it actually comes
+
+41
+00:01:23,759 --> 00:01:29,840
+from my lapavoni this is probably the
+
+42
+00:01:26,960 --> 00:01:31,280
+best 51 millimeter basket for 14 grams
+
+43
+00:01:29,840 --> 00:01:33,920
+and this allows me to grind actually
+
+44
+00:01:31,280 --> 00:01:36,240
+fairly fine but it allows me to actually
+
+45
+00:01:33,920 --> 00:01:38,159
+get a puck that extracts fairly evenly
+
+46
+00:01:36,240 --> 00:01:40,240
+and if you compare both of these baskets
+
+47
+00:01:38,159 --> 00:01:41,520
+and you're using lighter roast coffees
+
+48
+00:01:40,240 --> 00:01:44,000
+you're actually going to be able to
+
+49
+00:01:41,520 --> 00:01:46,000
+taste a significant difference here aka
+
+50
+00:01:44,000 --> 00:01:48,320
+your shots are going to taste much more
+
+51
+00:01:46,000 --> 00:01:50,159
+extracted and for me i just get a much
+
+52
+00:01:48,320 --> 00:01:52,159
+clearer result because the puck actually
+
+53
+00:01:50,159 --> 00:01:55,520
+extracts more evenly and while the stock
+
+54
+00:01:52,159 --> 00:01:57,360
+basket is 18 grams i much prefer this 14
+
+55
+00:01:55,520 --> 00:02:00,640
+gram basket i've found at times it does
+
+56
+00:01:57,360 --> 00:02:03,280
+let me push ratio slightly further uh
+
+57
+00:02:00,640 --> 00:02:05,040
+because the picopresso i found it to max
+
+58
+00:02:03,280 --> 00:02:06,719
+out you can actually pull about 70 grams
+
+59
+00:02:05,040 --> 00:02:08,640
+out switch to a straight wall basket
+
+60
+00:02:06,719 --> 00:02:10,720
+it's going to extract your puck much
+
+61
+00:02:08,640 --> 00:02:12,720
+more evenly and also for those of you
+
+62
+00:02:10,720 --> 00:02:13,920
+who are using dark roast coffees you
+
+63
+00:02:12,720 --> 00:02:16,319
+should also be able to taste the
+
+64
+00:02:13,920 --> 00:02:18,400
+difference here but it's more so in some
+
+65
+00:02:16,319 --> 00:02:20,560
+of these lighter rose coffees especially
+
+66
+00:02:18,400 --> 00:02:22,640
+things from say for example
+
+67
+00:02:20,560 --> 00:02:24,800
+that do require you to have the most
+
+68
+00:02:22,640 --> 00:02:27,280
+even extraction now the other thing that
+
+69
+00:02:24,800 --> 00:02:29,040
+i found to help out the most is actually
+
+70
+00:02:27,280 --> 00:02:30,480
+a puck screen really this is kind of
+
+71
+00:02:29,040 --> 00:02:32,239
+going to be applicable for the next
+
+72
+00:02:30,480 --> 00:02:34,800
+thing i'm going to say but essentially
+
+73
+00:02:32,239 --> 00:02:36,239
+the picopresso is fairly sensitive i
+
+74
+00:02:34,800 --> 00:02:38,720
+found that you can kind of do these like
+
+75
+00:02:36,239 --> 00:02:40,800
+micro pumps a little and you can really
+
+76
+00:02:38,720 --> 00:02:43,040
+really get in there and modulate your
+
+77
+00:02:40,800 --> 00:02:45,519
+profile the puck screen will actually
+
+78
+00:02:43,040 --> 00:02:47,280
+help even out that water just a little
+
+79
+00:02:45,519 --> 00:02:49,200
+bit more so for example if you wanted to
+
+80
+00:02:47,280 --> 00:02:51,120
+go for something very aggressive like an
+
+81
+00:02:49,200 --> 00:02:54,160
+aggressive ramp for something like a
+
+82
+00:02:51,120 --> 00:02:56,160
+turbo or a lever style profile this puck
+
+83
+00:02:54,160 --> 00:02:58,159
+screen will really allow you to get a
+
+84
+00:02:56,160 --> 00:02:59,920
+more even introduction of water
+
+85
+00:02:58,159 --> 00:03:01,519
+throughout the puck i like this because
+
+86
+00:02:59,920 --> 00:03:03,519
+it seems like i can get a little bit
+
+87
+00:03:01,519 --> 00:03:06,400
+more flexibility in terms of what
+
+88
+00:03:03,519 --> 00:03:08,879
+profiles i can pull using a straight
+
+89
+00:03:06,400 --> 00:03:11,280
+wall basket and a really light roast and
+
+90
+00:03:08,879 --> 00:03:14,640
+traditionally speaking roasts that won't
+
+91
+00:03:11,280 --> 00:03:16,560
+visually extract as nicely so finally
+
+92
+00:03:14,640 --> 00:03:18,560
+it's going to be a profile that's going
+
+93
+00:03:16,560 --> 00:03:21,040
+to tie all of this together and really
+
+94
+00:03:18,560 --> 00:03:23,200
+that's just constantly pumping at a very
+
+95
+00:03:21,040 --> 00:03:26,080
+aggressive speed basically we're going
+
+96
+00:03:23,200 --> 00:03:28,159
+to be doing a turbo with a picopresso
+
+97
+00:03:26,080 --> 00:03:30,560
+and because we have a puck screen it
+
+98
+00:03:28,159 --> 00:03:32,879
+allows us to avoid a bit of channeling
+
+99
+00:03:30,560 --> 00:03:36,319
+or harsh introduction of water because
+
+100
+00:03:32,879 --> 00:03:39,680
+of aggressive pumping and that goes into
+
+101
+00:03:36,319 --> 00:03:42,239
+our nice straight walled ims basket and
+
+102
+00:03:39,680 --> 00:03:44,879
+gives us a really nice even flow so
+
+103
+00:03:42,239 --> 00:03:47,840
+basically we're able to pump really
+
+104
+00:03:44,879 --> 00:03:49,599
+aggressively to do a turbo style of shot
+
+105
+00:03:47,840 --> 00:03:51,280
+and it's going to actually extract
+
+106
+00:03:49,599 --> 00:03:53,439
+fairly evenly and i think you'll be able
+
+107
+00:03:51,280 --> 00:03:55,280
+to taste all this in cup you just really
+
+108
+00:03:53,439 --> 00:03:58,080
+want to do everything that you can to
+
+109
+00:03:55,280 --> 00:03:59,920
+squeeze the most out of this little
+
+110
+00:03:58,080 --> 00:04:01,519
+machine i'm also finding people are just
+
+111
+00:03:59,920 --> 00:04:03,840
+using this as a home machine so i think
+
+112
+00:04:01,519 --> 00:04:06,480
+you should have a wdt this will really
+
+113
+00:04:03,840 --> 00:04:08,560
+help you extract the most but i am just
+
+114
+00:04:06,480 --> 00:04:10,319
+doing 14 grams in here and i'm actually
+
+115
+00:04:08,560 --> 00:04:12,080
+going to pull to about 54 grams out and
+
+116
+00:04:10,319 --> 00:04:13,280
+i'm just going to use the exact same
+
+117
+00:04:12,080 --> 00:04:15,120
+profile
+
+118
+00:04:13,280 --> 00:04:17,359
+that i mentioned which is just just go
+
+119
+00:04:15,120 --> 00:04:18,959
+for it so the entire point of why you
+
+120
+00:04:17,359 --> 00:04:21,600
+have this is so you can kind of really
+
+121
+00:04:18,959 --> 00:04:23,840
+aggressively pump and you can fill up
+
+122
+00:04:21,600 --> 00:04:26,240
+the headspace you can begin building
+
+123
+00:04:23,840 --> 00:04:28,240
+pressure for an espresso this will help
+
+124
+00:04:26,240 --> 00:04:30,800
+slow that water down just a little bit
+
+125
+00:04:28,240 --> 00:04:32,320
+so your puck will extract more evenly
+
+126
+00:04:30,800 --> 00:04:34,400
+and because you're using a straight wall
+
+127
+00:04:32,320 --> 00:04:36,479
+basket it's going to actually extract
+
+128
+00:04:34,400 --> 00:04:38,639
+much even more evenly than this
+
+129
+00:04:36,479 --> 00:04:40,320
+chamfered normal basket here remember
+
+130
+00:04:38,639 --> 00:04:42,479
+put the puck screen in there and i
+
+131
+00:04:40,320 --> 00:04:43,840
+sometimes forget this is the actual
+
+132
+00:04:42,479 --> 00:04:45,919
+shower screen now you can actually
+
+133
+00:04:43,840 --> 00:04:47,680
+insert everything in just empty and run
+
+134
+00:04:45,919 --> 00:04:50,240
+some hot water through it but i've found
+
+135
+00:04:47,680 --> 00:04:53,199
+that it's kind of diminishing returns to
+
+136
+00:04:50,240 --> 00:04:54,560
+have this bottom part actually heated i
+
+137
+00:04:53,199 --> 00:04:55,800
+couldn't really tell that big of a
+
+138
+00:04:54,560 --> 00:04:58,320
+difference between
+
+139
+00:04:55,800 --> 00:04:59,759
+non-preheated basket versus preheated
+
+140
+00:04:58,320 --> 00:05:01,440
+basket there is a point of diminishing
+
+141
+00:04:59,759 --> 00:05:04,479
+returns with preheating this thing is
+
+142
+00:05:01,440 --> 00:05:06,720
+like it's small and it already does
+
+143
+00:05:04,479 --> 00:05:09,520
+retain heat fairly well
+
+144
+00:05:06,720 --> 00:05:11,360
+and as long as you do one or two flushes
+
+145
+00:05:09,520 --> 00:05:13,600
+you're good to go but i poured in that
+
+146
+00:05:11,360 --> 00:05:15,919
+boiling water there and all i'm going to
+
+147
+00:05:13,600 --> 00:05:18,880
+do is i'm going to target that uh longer
+
+148
+00:05:15,919 --> 00:05:21,440
+ratio style of shot and i'm really
+
+149
+00:05:18,880 --> 00:05:23,199
+really honestly just going to go for it
+
+150
+00:05:21,440 --> 00:05:26,639
+and uh that's what i found to work out
+
+151
+00:05:23,199 --> 00:05:30,320
+the best so anyway here we are
+
+152
+00:05:26,639 --> 00:05:32,400
+and i'm just pumping fast like this
+
+153
+00:05:30,320 --> 00:05:33,759
+just getting the water in there
+
+154
+00:05:32,400 --> 00:05:37,280
+because i'm trying to do
+
+155
+00:05:33,759 --> 00:05:37,280
+that turbo stylus shot
+
+156
+00:05:37,520 --> 00:05:41,960
+you gotta really aim this thing
+
+157
+00:06:00,479 --> 00:06:03,039
+all right
+
+158
+00:06:05,120 --> 00:06:09,360
+so this specific shot was
+
+159
+00:06:07,840 --> 00:06:12,319
+around
+
+160
+00:06:09,360 --> 00:06:13,840
+this shot was around 48 grams and it was
+
+161
+00:06:12,319 --> 00:06:16,479
+a little messy there so that's what
+
+162
+00:06:13,840 --> 00:06:18,800
+happens is if you're really trying to uh
+
+163
+00:06:16,479 --> 00:06:21,600
+do turbos with this you gotta actually
+
+164
+00:06:18,800 --> 00:06:23,440
+aim it and that's something that could
+
+165
+00:06:21,600 --> 00:06:25,600
+take a little bit of practice there and
+
+166
+00:06:23,440 --> 00:06:27,280
+this is a turbo style of shot so
+
+167
+00:06:25,600 --> 00:06:29,280
+visually it might not have a lot of
+
+168
+00:06:27,280 --> 00:06:31,039
+crema but again this is for light roast
+
+169
+00:06:29,280 --> 00:06:33,840
+folks light roast may not have a lot of
+
+170
+00:06:31,039 --> 00:06:35,440
+crema in the first place and this is the
+
+171
+00:06:33,840 --> 00:06:38,240
+type of profile diamond which is
+
+172
+00:06:35,440 --> 00:06:40,560
+aggressive aggressive ramp up and i'm
+
+173
+00:06:38,240 --> 00:06:43,919
+finding that everything actually
+
+174
+00:06:40,560 --> 00:06:46,560
+extracts fairly evenly it's much better
+
+175
+00:06:43,919 --> 00:06:48,319
+than using the stock basket and you that
+
+176
+00:06:46,560 --> 00:06:50,160
+puck screen is assisting a little bit
+
+177
+00:06:48,319 --> 00:06:51,440
+but really change that basket you're
+
+178
+00:06:50,160 --> 00:06:53,280
+going to be able to extract light roast
+
+179
+00:06:51,440 --> 00:06:56,240
+coffees a lot better but yeah that is
+
+180
+00:06:53,280 --> 00:06:58,080
+how you optimize the picopresso pretty
+
+181
+00:06:56,240 --> 00:07:00,479
+straightforward just kind of a basket
+
+182
+00:06:58,080 --> 00:07:02,639
+swap and changing the way you pull
+
+183
+00:07:00,479 --> 00:07:05,120
+espresso pull turbos on this thing
+
+184
+00:07:02,639 --> 00:07:07,280
+turbos on the picopresso are legit and
+
+185
+00:07:05,120 --> 00:07:09,280
+using a straight wall basket is really
+
+186
+00:07:07,280 --> 00:07:12,000
+going to be the biggest benefit puck
+
+187
+00:07:09,280 --> 00:07:14,639
+screen is helpful but not necessary
+
+188
+00:07:12,000 --> 00:07:16,639
+changing that basket and doing turbos
+
+189
+00:07:14,639 --> 00:07:20,080
+has really allowed me to push the
+
+190
+00:07:16,639 --> 00:07:22,720
+picopresso and allow me to actually
+
+191
+00:07:20,080 --> 00:07:24,240
+pull shots across roast levels and of
+
+192
+00:07:22,720 --> 00:07:26,000
+course you're gonna need to get a little
+
+193
+00:07:24,240 --> 00:07:28,240
+bit better it's a bit hard to do it at
+
+194
+00:07:26,000 --> 00:07:31,039
+this angle look at my weights and also
+
+195
+00:07:28,240 --> 00:07:33,520
+picopresso really really fast but aim
+
+196
+00:07:31,039 --> 00:07:36,400
+that turbo into your cup and you will
+
+197
+00:07:33,520 --> 00:07:38,319
+get a really nice extraction especially
+
+198
+00:07:36,400 --> 00:07:39,599
+if you are using a straight walled
+
+199
+00:07:38,319 --> 00:07:41,599
+basket but yeah that's all i wanted to
+
+200
+00:07:39,599 --> 00:07:44,160
+show off today is uh pulling turbos on a
+
+201
+00:07:41,599 --> 00:07:46,319
+picopresso using a straight wall basket
+
+202
+00:07:44,160 --> 00:07:48,160
+and using a puck screen will make your
+
+203
+00:07:46,319 --> 00:07:49,840
+life a lot better especially if you're
+
+204
+00:07:48,160 --> 00:07:51,919
+trying to use the picopresso as your
+
+205
+00:07:49,840 --> 00:07:54,240
+only machine and you're trying to pull
+
+206
+00:07:51,919 --> 00:07:55,520
+roast levels across the board but that's
+
+207
+00:07:54,240 --> 00:07:56,800
+all i want to show off today thank you
+
+208
+00:07:55,520 --> 00:07:59,759
+for staying up time to watch the video
+
+209
+00:07:56,800 --> 00:07:59,759
+i'll see you around
+

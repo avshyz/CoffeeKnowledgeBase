@@ -1,0 +1,784 @@
+1
+00:00:00,120 --> 00:00:04,799
+all right all right what's this guy
+
+2
+00:00:01,520 --> 00:00:09,480
+doing I'm eating my evening my afternoon
+
+3
+00:00:04,799 --> 00:00:09,480
+meal oh he's he's cooking here look at
+
+4
+00:00:12,880 --> 00:00:20,199
+this so I just got my drippers
+
+5
+00:00:17,439 --> 00:00:21,880
+in I have the timer glass and the
+
+6
+00:00:20,199 --> 00:00:24,240
+plastic and I just wanted to
+
+7
+00:00:21,880 --> 00:00:25,880
+see just to take some temperature
+
+8
+00:00:24,240 --> 00:00:28,240
+measurements cuz that's what I
+
+9
+00:00:25,880 --> 00:00:31,559
+do uh will this make my coffee taste
+
+10
+00:00:28,240 --> 00:00:35,040
+better the micro I'm sticking in the
+
+11
+00:00:31,559 --> 00:00:37,200
+prob but this is a glass glass one oh
+
+12
+00:00:35,040 --> 00:00:40,480
+but you have the
+
+13
+00:00:37,200 --> 00:00:42,760
+couple the micr Plastics cup tastes
+
+14
+00:00:40,480 --> 00:00:47,000
+tastes pretty so you he's cooking up
+
+15
+00:00:42,760 --> 00:00:49,600
+some measurements here look at that so
+
+16
+00:00:47,000 --> 00:00:52,600
+look at this dude imagine actually data
+
+17
+00:00:49,600 --> 00:00:54,359
+logging in the coffee world what is this
+
+18
+00:00:52,600 --> 00:00:55,960
+this is not allowed you're not allowed
+
+19
+00:00:54,359 --> 00:00:57,920
+to do these things dude you're not
+
+20
+00:00:55,960 --> 00:01:01,000
+allowed to use your engineering degree
+
+21
+00:00:57,920 --> 00:01:03,559
+it's not allowed to make coffee with
+
+22
+00:01:01,000 --> 00:01:06,600
+what you're doing is Impractical and not
+
+23
+00:01:03,559 --> 00:01:09,080
+applicable to a barista's life you need
+
+24
+00:01:06,600 --> 00:01:11,040
+to do what everybody else does and just
+
+25
+00:01:09,080 --> 00:01:12,680
+trust the process bro why you why you
+
+26
+00:01:11,040 --> 00:01:14,000
+putting numbers trust my tongue or
+
+27
+00:01:12,680 --> 00:01:17,320
+something like that yeah trust the
+
+28
+00:01:14,000 --> 00:01:19,920
+process so yeah the idea
+
+29
+00:01:17,320 --> 00:01:21,079
+here is to actually get some data and
+
+30
+00:01:19,920 --> 00:01:22,280
+understand what's going on so what's the
+
+31
+00:01:21,079 --> 00:01:24,159
+temperature of water you're pouring in
+
+32
+00:01:22,280 --> 00:01:27,920
+90 9
+
+33
+00:01:24,159 --> 00:01:30,640
+99 and you're Brewing the same on all
+
+34
+00:01:27,920 --> 00:01:33,399
+these drippers you know pouring water on
+
+35
+00:01:30,640 --> 00:01:34,439
+it and just seeing uh how the
+
+36
+00:01:33,399 --> 00:01:36,520
+temperature you know what is the
+
+37
+00:01:34,439 --> 00:01:39,360
+stability of temperature across it does
+
+38
+00:01:36,520 --> 00:01:42,320
+temperature stability depending on the
+
+39
+00:01:39,360 --> 00:01:44,960
+material of dripper I'm more so checking
+
+40
+00:01:42,320 --> 00:01:46,360
+if I this one was like a non preet non-
+
+41
+00:01:44,960 --> 00:01:50,479
+preheated that's why I can kind of see
+
+42
+00:01:46,360 --> 00:01:52,560
+like the coffee turn dripper a different
+
+43
+00:01:50,479 --> 00:01:54,439
+color so what have you learned so far
+
+44
+00:01:52,560 --> 00:01:56,079
+there's a there's an Instagram post
+
+45
+00:01:54,439 --> 00:01:59,960
+somewhere here we can we can slap the
+
+46
+00:01:56,079 --> 00:02:02,000
+graphic on here follow at key. coffee if
+
+47
+00:01:59,960 --> 00:02:05,600
+you look at this
+
+48
+00:02:02,000 --> 00:02:08,119
+craft if I don't preheat the dripper you
+
+49
+00:02:05,600 --> 00:02:09,840
+can tell that it's basically the same as
+
+50
+00:02:08,119 --> 00:02:13,120
+doing aamo
+
+51
+00:02:09,840 --> 00:02:15,720
+balloon in terms of uh bed temperature
+
+52
+00:02:13,120 --> 00:02:17,360
+yeah so there's that dip right there and
+
+53
+00:02:15,720 --> 00:02:19,160
+then the temperature goes up as you pour
+
+54
+00:02:17,360 --> 00:02:21,760
+more and more water the dripper so it
+
+55
+00:02:19,160 --> 00:02:21,760
+started really
+
+56
+00:02:22,280 --> 00:02:27,760
+low sick
+
+57
+00:02:24,800 --> 00:02:30,760
+background sick wallpaper I
+
+58
+00:02:27,760 --> 00:02:33,239
+look so your testing all these different
+
+59
+00:02:30,760 --> 00:02:35,879
+drippers is there any uh correlation
+
+60
+00:02:33,239 --> 00:02:37,879
+between any of this yet no cuz I just
+
+61
+00:02:35,879 --> 00:02:40,840
+started doing this but another thing I
+
+62
+00:02:37,879 --> 00:02:43,000
+needed to check for was what happens if
+
+63
+00:02:40,840 --> 00:02:45,040
+I just didn't pre-wet again but did a
+
+64
+00:02:43,000 --> 00:02:48,080
+back to back right if I wanted to back
+
+65
+00:02:45,040 --> 00:02:50,400
+to uh pre-wet no pre-wet no preheat
+
+66
+00:02:48,080 --> 00:02:54,440
+procedures yeah so you have to test all
+
+67
+00:02:50,400 --> 00:02:57,280
+the different variations of
+
+68
+00:02:54,440 --> 00:02:58,840
+this and uh yeah this is uh this is
+
+69
+00:02:57,280 --> 00:03:00,920
+what's happening here so we see all the
+
+70
+00:02:58,840 --> 00:03:04,840
+different thermal couple we see the
+
+71
+00:03:00,920 --> 00:03:06,640
+values here to dump this coffee CU this
+
+72
+00:03:04,840 --> 00:03:07,959
+is just a test roast that we did the
+
+73
+00:03:06,640 --> 00:03:10,760
+other
+
+74
+00:03:07,959 --> 00:03:14,640
+day it's got the got the measurements in
+
+75
+00:03:10,760 --> 00:03:17,239
+there so you have four different probes
+
+76
+00:03:14,640 --> 00:03:20,200
+three I just have I just tripled up just
+
+77
+00:03:17,239 --> 00:03:21,440
+so I can I have type J and type K therm
+
+78
+00:03:20,200 --> 00:03:24,239
+couples here
+
+79
+00:03:21,440 --> 00:03:26,879
+but um this reader I have is too cheap
+
+80
+00:03:24,239 --> 00:03:28,560
+for me to see actually changed
+
+81
+00:03:26,879 --> 00:03:31,159
+individually so I'm just using the type
+
+82
+00:03:28,560 --> 00:03:34,080
+K or yeah the okay on it so you what was
+
+83
+00:03:31,159 --> 00:03:36,439
+the thing you just tested so I did no
+
+84
+00:03:34,080 --> 00:03:38,080
+pre no
+
+85
+00:03:36,439 --> 00:03:40,799
+preheat
+
+86
+00:03:38,080 --> 00:03:44,720
+um dripper so now I'm doing no preheat
+
+87
+00:03:40,799 --> 00:03:47,239
+back to back so right now I you know
+
+88
+00:03:44,720 --> 00:03:49,599
+right after I did my last Brew I'm going
+
+89
+00:03:47,239 --> 00:03:52,360
+to do another Brew again and you're
+
+90
+00:03:49,599 --> 00:03:54,400
+going to see and this is with the Timar
+
+91
+00:03:52,360 --> 00:03:56,000
+glass and you can repeat these tests
+
+92
+00:03:54,400 --> 00:03:57,760
+among a million different drippers and
+
+93
+00:03:56,000 --> 00:04:00,439
+see how they perform what is performance
+
+94
+00:03:57,760 --> 00:04:02,879
+like on the first Brew versus constantly
+
+95
+00:04:00,439 --> 00:04:04,400
+throughout a day yeah and this will give
+
+96
+00:04:02,879 --> 00:04:05,920
+us a good idea like this should give you
+
+97
+00:04:04,400 --> 00:04:07,920
+a good idea of what the bed def
+
+98
+00:04:05,920 --> 00:04:10,799
+temperature you know the temperatures of
+
+99
+00:04:07,920 --> 00:04:14,159
+the pourover and all of that happen um
+
+100
+00:04:10,799 --> 00:04:17,919
+how things perform across a service day
+
+101
+00:04:14,159 --> 00:04:20,519
+wow so much effort crazy oh yeah but I
+
+102
+00:04:17,919 --> 00:04:21,919
+just want to this just my background
+
+103
+00:04:20,519 --> 00:04:24,600
+it's just like I need to make the
+
+104
+00:04:21,919 --> 00:04:27,040
+decision off of some data this has
+
+105
+00:04:24,600 --> 00:04:29,479
+actually informed some of the purchases
+
+106
+00:04:27,040 --> 00:04:32,199
+you've made for the POR program here
+
+107
+00:04:29,479 --> 00:04:34,080
+right but this is the main one yeah
+
+108
+00:04:32,199 --> 00:04:36,039
+which is like which dripper how's it
+
+109
+00:04:34,080 --> 00:04:38,720
+going to perform and the data should
+
+110
+00:04:36,039 --> 00:04:41,280
+give you a good idea of what is
+
+111
+00:04:38,720 --> 00:04:42,639
+happening cons you want consistency but
+
+112
+00:04:41,280 --> 00:04:45,240
+you know I'm thinking about like if I
+
+113
+00:04:42,639 --> 00:04:47,720
+want to do pre-wedding or no pre-wet
+
+114
+00:04:45,240 --> 00:04:49,560
+procedure I have to make sure that my
+
+115
+00:04:47,720 --> 00:04:52,840
+Bloom temp is going to be the same
+
+116
+00:04:49,560 --> 00:04:55,080
+throughout both both cycles and then you
+
+117
+00:04:52,840 --> 00:04:57,880
+are writing some of these Sops and the
+
+118
+00:04:55,080 --> 00:05:00,560
+recipes and all of that uh based on the
+
+119
+00:04:57,880 --> 00:05:03,199
+data that you're collecting here yeah
+
+120
+00:05:00,560 --> 00:05:04,960
+basically so do you think um anybody
+
+121
+00:05:03,199 --> 00:05:09,759
+else is putting this much effort into
+
+122
+00:05:04,960 --> 00:05:11,560
+this no yeah there you go no no I mean
+
+123
+00:05:09,759 --> 00:05:14,080
+like it's
+
+124
+00:05:11,560 --> 00:05:16,759
+not a lot of Engineers would not be
+
+125
+00:05:14,080 --> 00:05:18,240
+working out right that's true so I come
+
+126
+00:05:16,759 --> 00:05:20,360
+with a engineering background and this
+
+127
+00:05:18,240 --> 00:05:21,720
+is the type of stuff we did like oh you
+
+128
+00:05:20,360 --> 00:05:24,280
+have to make your decisions based off
+
+129
+00:05:21,720 --> 00:05:26,240
+data not off of like feeling so yeah
+
+130
+00:05:24,280 --> 00:05:28,880
+although right although you are still
+
+131
+00:05:26,240 --> 00:05:33,319
+checking at the end which is taste right
+
+132
+00:05:28,880 --> 00:05:35,440
+but you can use data to help make these
+
+133
+00:05:33,319 --> 00:05:38,720
+informed decisions wow who knew that's
+
+134
+00:05:35,440 --> 00:05:41,080
+so crazy TR to use data imagine using
+
+135
+00:05:38,720 --> 00:05:43,600
+data in coffee that's
+
+136
+00:05:41,080 --> 00:05:44,960
+insane all right I mean I got to run
+
+137
+00:05:43,600 --> 00:05:46,360
+these data you can check out my
+
+138
+00:05:44,960 --> 00:05:49,759
+Instagram check out check out the
+
+139
+00:05:46,360 --> 00:05:52,759
+Instagram post ky. coffee we got to get
+
+140
+00:05:49,759 --> 00:05:55,759
+this guy to 2,000 Instagram followers
+
+141
+00:05:52,759 --> 00:05:57,400
+he's he's uh part of the way there we're
+
+142
+00:05:55,759 --> 00:06:00,360
+going to get there soon he just hit a
+
+143
+00:05:57,400 --> 00:06:02,520
+thousand the other day so follow for
+
+144
+00:06:00,360 --> 00:06:04,639
+more experiments for more charts for
+
+145
+00:06:02,520 --> 00:06:06,560
+more charts if this is uh if you know if
+
+146
+00:06:04,639 --> 00:06:08,720
+you're if measure baiting gets gets you
+
+147
+00:06:06,560 --> 00:06:10,199
+anywhere measure baiting yeah cuz that's
+
+148
+00:06:08,720 --> 00:06:13,000
+what we're doing right so you get the
+
+149
+00:06:10,199 --> 00:06:14,440
+data here how does it show up on the
+
+150
+00:06:13,000 --> 00:06:16,199
+graphs do the graph what do the graphs
+
+151
+00:06:14,440 --> 00:06:18,039
+look like I mean I think this is
+
+152
+00:06:16,199 --> 00:06:19,720
+interesting and it's it's really cool
+
+153
+00:06:18,039 --> 00:06:21,759
+that you're spending this amount of time
+
+154
+00:06:19,720 --> 00:06:25,840
+and effort doing
+
+155
+00:06:21,759 --> 00:06:29,160
+this but if if this is interesting to
+
+156
+00:06:25,840 --> 00:06:31,599
+any of you guys we can look at the data
+
+157
+00:06:29,160 --> 00:06:34,280
+more accurately if it's interesting
+
+158
+00:06:31,599 --> 00:06:36,599
+enough I can will actually repeat the
+
+159
+00:06:34,280 --> 00:06:41,880
+experience instead of only doing one
+
+160
+00:06:36,599 --> 00:06:43,759
+sample size n equal 1 feels bad but I
+
+161
+00:06:41,880 --> 00:06:45,560
+don't have that much time yeah well I'll
+
+162
+00:06:43,759 --> 00:06:48,520
+say this is a short video but you know
+
+163
+00:06:45,560 --> 00:06:51,080
+we just wanted to show what goes on here
+
+164
+00:06:48,520 --> 00:06:53,120
+what goes on what effort I've put in in
+
+165
+00:06:51,080 --> 00:06:56,120
+the coffee bar yeah don't let this man
+
+166
+00:06:53,120 --> 00:06:57,080
+cook or maybe let this man cook let this
+
+167
+00:06:56,120 --> 00:07:00,199
+man
+
+168
+00:06:57,080 --> 00:07:01,479
+cook yeah so pretty this is what Harry
+
+169
+00:07:00,199 --> 00:07:04,160
+spends his time
+
+170
+00:07:01,479 --> 00:07:06,080
+on Ian aside from like dialing all the
+
+171
+00:07:04,160 --> 00:07:07,639
+drippers today cuz we just got it and
+
+172
+00:07:06,080 --> 00:07:10,039
+yeah so you can test all the different
+
+173
+00:07:07,639 --> 00:07:12,680
+drippers you know maybe if if we if this
+
+174
+00:07:10,039 --> 00:07:15,280
+is truly interesting we can waste a lot
+
+175
+00:07:12,680 --> 00:07:18,440
+of time and measure every driers every
+
+176
+00:07:15,280 --> 00:07:20,000
+every dripper multiple tests a million
+
+177
+00:07:18,440 --> 00:07:22,319
+you know we have like six drippers over
+
+178
+00:07:20,000 --> 00:07:23,560
+there I wonder what the soy Run's like
+
+179
+00:07:22,319 --> 00:07:24,960
+yeah yeah yeah yeah yeah how do you
+
+180
+00:07:23,560 --> 00:07:26,479
+measure that one there that one's a
+
+181
+00:07:24,960 --> 00:07:28,759
+little complicated I don't know how to
+
+182
+00:07:26,479 --> 00:07:30,960
+measure temperature there um so if this
+
+183
+00:07:28,759 --> 00:07:33,120
+is interesting we can explore that but
+
+184
+00:07:30,960 --> 00:07:35,680
+otherwise this is the uh the amount of
+
+185
+00:07:33,120 --> 00:07:39,960
+work that this man has put in to make
+
+186
+00:07:35,680 --> 00:07:42,960
+the pourover at this shop tastes good
+
+187
+00:07:39,960 --> 00:07:44,240
+hopefully good it's good it's good it
+
+188
+00:07:42,960 --> 00:07:45,680
+does taste good it just depends on what
+
+189
+00:07:44,240 --> 00:07:47,479
+coffee you're using but this is the
+
+190
+00:07:45,680 --> 00:07:49,440
+level of optimization you can go into
+
+191
+00:07:47,479 --> 00:07:51,879
+which is you know go and measure things
+
+192
+00:07:49,440 --> 00:07:53,599
+plot the charts out and get the data
+
+193
+00:07:51,879 --> 00:07:57,639
+collection and these inform your
+
+194
+00:07:53,599 --> 00:07:59,840
+decisions crazy crazy okay all right
+
+195
+00:07:57,639 --> 00:08:03,440
+goodbye you have hours more to test sh
+
+196
+00:07:59,840 --> 00:08:03,440
+more bye
+

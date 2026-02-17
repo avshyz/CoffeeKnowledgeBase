@@ -1,0 +1,4028 @@
+1
+00:00:00,000 --> 00:00:06,240
+So, I've shown off a bunch of uh mellow
+
+2
+00:00:01,920 --> 00:00:09,120
+drip recipes on V60 column Z1. Uh but I
+
+3
+00:00:06,240 --> 00:00:11,200
+thought it would be fun to show off race
+
+4
+00:00:09,120 --> 00:00:13,679
+recipe, right? Like you made the mellow
+
+5
+00:00:11,200 --> 00:00:15,519
+drip. This is your recipe. And I think
+
+6
+00:00:13,679 --> 00:00:17,279
+this is a a very different recipe to if
+
+7
+00:00:15,519 --> 00:00:19,119
+you've tried any of my recipes before,
+
+8
+00:00:17,279 --> 00:00:22,000
+this is a a drastically different
+
+9
+00:00:19,119 --> 00:00:24,080
+presentation. Um and I just wanted Ry to
+
+10
+00:00:22,000 --> 00:00:25,760
+walk you guys through the logic. You
+
+11
+00:00:24,080 --> 00:00:27,359
+know, why is he doing this? And then
+
+12
+00:00:25,760 --> 00:00:29,039
+what we can do is we just taste the
+
+13
+00:00:27,359 --> 00:00:32,000
+coffee after and then we'll try to
+
+14
+00:00:29,039 --> 00:00:34,000
+articulate uh what the uh recipes taste
+
+15
+00:00:32,000 --> 00:00:35,600
+like. But um you know the really cool
+
+16
+00:00:34,000 --> 00:00:37,600
+thing about coffee brewing is that you
+
+17
+00:00:35,600 --> 00:00:40,160
+can express yourself and what you like
+
+18
+00:00:37,600 --> 00:00:41,520
+and all of that through how you brew. Um
+
+19
+00:00:40,160 --> 00:00:42,960
+so I think this is a great
+
+20
+00:00:41,520 --> 00:00:44,960
+representation of that or at least what
+
+21
+00:00:42,960 --> 00:00:47,039
+you're going for um and what you like in
+
+22
+00:00:44,960 --> 00:00:49,600
+coffee. So uh I'll have you talk about
+
+23
+00:00:47,039 --> 00:00:51,680
+your recipe and let's taste. So, so
+
+24
+00:00:49,600 --> 00:00:53,600
+first and foremost, this is not like a
+
+25
+00:00:51,680 --> 00:00:55,440
+recipe that I'm trying to recommend
+
+26
+00:00:53,600 --> 00:00:58,399
+people to kind of use as their daily
+
+27
+00:00:55,440 --> 00:01:00,640
+driver because it's like um there's a
+
+28
+00:00:58,399 --> 00:01:03,199
+lot of steps before I even start brewing
+
+29
+00:01:00,640 --> 00:01:05,680
+that I kind of want to show, but they
+
+30
+00:01:03,199 --> 00:01:08,320
+all have a lot of kind of feed into the
+
+31
+00:01:05,680 --> 00:01:10,080
+R&D side of what I do because just
+
+32
+00:01:08,320 --> 00:01:12,320
+believe it or not, you know, this is
+
+33
+00:01:10,080 --> 00:01:16,000
+this is what I need to do to kind of
+
+34
+00:01:12,320 --> 00:01:18,400
+maintain my uh uh knowledge and
+
+35
+00:01:16,000 --> 00:01:20,080
+understanding of what's happening with
+
+36
+00:01:18,400 --> 00:01:22,000
+other people's rows, you know, what's
+
+37
+00:01:20,080 --> 00:01:24,320
+happening in the chatter world and
+
+38
+00:01:22,000 --> 00:01:27,200
+what's also happening just on my pallet.
+
+39
+00:01:24,320 --> 00:01:30,240
+Like this allows me to kind of see
+
+40
+00:01:27,200 --> 00:01:31,920
+forward and into the future and gives me
+
+41
+00:01:30,240 --> 00:01:34,479
+an opportunity to like break down a
+
+42
+00:01:31,920 --> 00:01:37,920
+bunch of processes that allow me to
+
+43
+00:01:34,479 --> 00:01:39,920
+isolate my own, you know, behavior. So
+
+44
+00:01:37,920 --> 00:01:41,920
+like when I dose or when I, you know,
+
+45
+00:01:39,920 --> 00:01:44,000
+rinse or when I do any of this stuff,
+
+46
+00:01:41,920 --> 00:01:46,799
+like I want to have it just very
+
+47
+00:01:44,000 --> 00:01:49,360
+compartmentalized so I can have a very
+
+48
+00:01:46,799 --> 00:01:50,880
+like organized view of my own behavior
+
+49
+00:01:49,360 --> 00:01:52,000
+rather than just kind of throwing stuff
+
+50
+00:01:50,880 --> 00:01:54,159
+here and there.
+
+51
+00:01:52,000 --> 00:01:56,159
+>> Um, I've broken everything down into
+
+52
+00:01:54,159 --> 00:01:59,360
+kind of like substeps. So, this is gonna
+
+53
+00:01:56,159 --> 00:02:00,719
+take a long time, but you know, yeah,
+
+54
+00:01:59,360 --> 00:02:02,079
+there there's a reason, you know. So,
+
+55
+00:02:00,719 --> 00:02:03,119
+like any new products that come out in
+
+56
+00:02:02,079 --> 00:02:06,079
+the next like three, five years, it's
+
+57
+00:02:03,119 --> 00:02:08,479
+like it's based off of stuff I learn on
+
+58
+00:02:06,079 --> 00:02:10,800
+the day-to-day and stuff that, you know,
+
+59
+00:02:08,479 --> 00:02:12,959
+I feel like I might be able to improve
+
+60
+00:02:10,800 --> 00:02:15,360
+or interject, you know, my kind of, you
+
+61
+00:02:12,959 --> 00:02:17,599
+know, way of doing things, you know. Um,
+
+62
+00:02:15,360 --> 00:02:19,840
+so let's let's get started.
+
+63
+00:02:17,599 --> 00:02:21,200
+>> Okay, let's get started. Yeah. Very
+
+64
+00:02:19,840 --> 00:02:22,400
+different perspective where I'm just
+
+65
+00:02:21,200 --> 00:02:24,239
+like, yeah, just put it together and
+
+66
+00:02:22,400 --> 00:02:26,319
+pour water on. Easy, right?
+
+67
+00:02:24,239 --> 00:02:28,800
+>> Yeah. Yeah. Yeah. So like first of
+
+68
+00:02:26,319 --> 00:02:30,800
+course um you know I have a certain way
+
+69
+00:02:28,800 --> 00:02:32,879
+of storing my coffee but we we don't
+
+70
+00:02:30,800 --> 00:02:36,720
+need to really get it get into all that.
+
+71
+00:02:32,879 --> 00:02:38,560
+Um what I want to do is is understand uh
+
+72
+00:02:36,720 --> 00:02:40,080
+like kind of what the coffee looks like
+
+73
+00:02:38,560 --> 00:02:42,879
+and what
+
+74
+00:02:40,080 --> 00:02:45,120
+>> kinds of like characteristics that they
+
+75
+00:02:42,879 --> 00:02:47,760
+it has as a whole bean. So like when I
+
+76
+00:02:45,120 --> 00:02:49,760
+dose I typically want to dose into like
+
+77
+00:02:47,760 --> 00:02:52,400
+a large container like this just so I
+
+78
+00:02:49,760 --> 00:02:53,120
+can get like kind of a view of like what
+
+79
+00:02:52,400 --> 00:02:55,840
+I'm looking at.
+
+80
+00:02:53,120 --> 00:02:58,239
+>> Yeah. And because, you know, semi I'm
+
+81
+00:02:55,840 --> 00:03:01,440
+cheap, but at the same time, like I
+
+82
+00:02:58,239 --> 00:03:03,519
+don't I I I I think that brewing with
+
+83
+00:03:01,440 --> 00:03:04,319
+smaller doses is is kind of more
+
+84
+00:03:03,519 --> 00:03:08,319
+difficult
+
+85
+00:03:04,319 --> 00:03:10,480
+>> and it's less forgiving. Um, so my kind
+
+86
+00:03:08,319 --> 00:03:13,599
+of theory or mentality has always been,
+
+87
+00:03:10,480 --> 00:03:16,400
+well, if I can make things taste good at
+
+88
+00:03:13,599 --> 00:03:17,760
+a small dose, then it probably translate
+
+89
+00:03:16,400 --> 00:03:21,680
+into something that's bigger,
+
+90
+00:03:17,760 --> 00:03:24,480
+>> right? So the coffee we're using is a
+
+91
+00:03:21,680 --> 00:03:26,879
+natural fina Sophia Gisha. So hopefully
+
+92
+00:03:24,480 --> 00:03:29,040
+it makes your your brew a little easier.
+
+93
+00:03:26,879 --> 00:03:31,440
+This is a quality coffee, right? Roasted
+
+94
+00:03:29,040 --> 00:03:33,360
+by Chanat. Um and this is the Hana
+
+95
+00:03:31,440 --> 00:03:35,680
+Coffee Club collab. Thank you Hafi for
+
+96
+00:03:33,360 --> 00:03:37,200
+sending this over. Uh wow. I mean
+
+97
+00:03:35,680 --> 00:03:39,120
+>> so for me I you know very different
+
+98
+00:03:37,200 --> 00:03:40,640
+where I just dose it but I'm I open it
+
+99
+00:03:39,120 --> 00:03:42,319
+back. It smells incredible. But
+
+100
+00:03:40,640 --> 00:03:43,599
+>> yeah, it does smell crazy. This is first
+
+101
+00:03:42,319 --> 00:03:44,239
+>> this is the first time we opened it.
+
+102
+00:03:43,599 --> 00:03:45,200
+Yeah.
+
+103
+00:03:44,239 --> 00:03:46,799
+>> Yeah. This is wonderful.
+
+104
+00:03:45,200 --> 00:03:49,360
+>> Yeah. So we get you le coffee. So then I
+
+105
+00:03:46,799 --> 00:03:51,440
+laid it out and then I get out like uh
+
+106
+00:03:49,360 --> 00:03:53,680
+an RGB light. And this looks this might
+
+107
+00:03:51,440 --> 00:03:56,720
+seem stupid, but at the same time this
+
+108
+00:03:53,680 --> 00:03:59,519
+is all about making the identification
+
+109
+00:03:56,720 --> 00:04:02,239
+of like any kind of defects
+
+110
+00:03:59,519 --> 00:04:03,920
+>> easier to find just based on the
+
+111
+00:04:02,239 --> 00:04:05,200
+lighting that's typically here. I
+
+112
+00:04:03,920 --> 00:04:07,760
+usually don't have the window open. It's
+
+113
+00:04:05,200 --> 00:04:11,040
+usually darker. But like if you shine
+
+114
+00:04:07,760 --> 00:04:12,720
+like like like a green to brown, if you
+
+115
+00:04:11,040 --> 00:04:15,360
+modulate between like green and brown,
+
+116
+00:04:12,720 --> 00:04:16,959
+like a yellow light, it makes like
+
+117
+00:04:15,360 --> 00:04:19,040
+Quakers stand out more.
+
+118
+00:04:16,959 --> 00:04:22,639
+>> So it it's kind of hard to see and it
+
+119
+00:04:19,040 --> 00:04:25,199
+might be really hard to translate this
+
+120
+00:04:22,639 --> 00:04:26,800
+um in real time. But when you're dealing
+
+121
+00:04:25,199 --> 00:04:28,320
+with like light roasted coffees or
+
+122
+00:04:26,800 --> 00:04:30,720
+you're dealing with like super ultral
+
+123
+00:04:28,320 --> 00:04:33,840
+light or whatever it is, you're gonna
+
+124
+00:04:30,720 --> 00:04:35,280
+have like a spectrum of light brown, you
+
+125
+00:04:33,840 --> 00:04:37,520
+know, and then sometimes your ultral
+
+126
+00:04:35,280 --> 00:04:40,160
+lights looking like all Quakers,
+
+127
+00:04:37,520 --> 00:04:42,000
+sometimes they looking like, you know,
+
+128
+00:04:40,160 --> 00:04:43,440
+medium. You can't really tell. So it's
+
+129
+00:04:42,000 --> 00:04:45,759
+like just looking at this, it's like,
+
+130
+00:04:43,440 --> 00:04:47,680
+okay, they all look pretty evenly brown.
+
+131
+00:04:45,759 --> 00:04:50,479
+When you shine this green light on it,
+
+132
+00:04:47,680 --> 00:04:52,400
+the the darker browns get darker. So if
+
+133
+00:04:50,479 --> 00:04:54,639
+you wanted to pick, you know, tipped
+
+134
+00:04:52,400 --> 00:04:56,960
+roast or like darker roast, you can do
+
+135
+00:04:54,639 --> 00:04:59,120
+that. But it also because that con it
+
+136
+00:04:56,960 --> 00:05:01,360
+creates this contrast of the brown, it
+
+137
+00:04:59,120 --> 00:05:03,360
+also allows you to identify things that
+
+138
+00:05:01,360 --> 00:05:04,880
+are slightly lighter on the spectrum.
+
+139
+00:05:03,360 --> 00:05:07,759
+And you could change the lighting to
+
+140
+00:05:04,880 --> 00:05:09,360
+kind of fit, you know, the rose style or
+
+141
+00:05:07,759 --> 00:05:11,840
+whatever it is. So I usually go between
+
+142
+00:05:09,360 --> 00:05:14,160
+like green and amber and you could just
+
+143
+00:05:11,840 --> 00:05:16,479
+pick out like Quakers easier. And it's
+
+144
+00:05:14,160 --> 00:05:18,720
+it's it's like I said, I'm not trying to
+
+145
+00:05:16,479 --> 00:05:20,880
+sell this. I don't even like I don't
+
+146
+00:05:18,720 --> 00:05:22,880
+like I I think I'm ridiculous. But the
+
+147
+00:05:20,880 --> 00:05:25,680
+thing is that when you're brewing and
+
+148
+00:05:22,880 --> 00:05:27,600
+and then after you brew, you make this
+
+149
+00:05:25,680 --> 00:05:29,440
+insane assessments and like you're
+
+150
+00:05:27,600 --> 00:05:30,880
+specific about things that you did in
+
+151
+00:05:29,440 --> 00:05:32,960
+the process. You have to be able to
+
+152
+00:05:30,880 --> 00:05:34,639
+narrow down any kind of defects. Am I
+
+153
+00:05:32,960 --> 00:05:36,479
+tasting peanut because of the roast? Was
+
+154
+00:05:34,639 --> 00:05:39,039
+it because of the cray I missed? I don't
+
+155
+00:05:36,479 --> 00:05:40,320
+know. Was it too much chaff? Like we
+
+156
+00:05:39,039 --> 00:05:42,000
+don't know this kind of thing. You know
+
+157
+00:05:40,320 --> 00:05:44,560
+what I mean? So like stuff that we
+
+158
+00:05:42,000 --> 00:05:46,080
+typically think is oh you know it tastes
+
+159
+00:05:44,560 --> 00:05:49,120
+a little peanuty. You know what I mean?
+
+160
+00:05:46,080 --> 00:05:52,800
+or like it tastes under at least like I
+
+161
+00:05:49,120 --> 00:05:54,800
+have a first hand at like saying at
+
+162
+00:05:52,800 --> 00:05:56,320
+least to my eyes I didn't see a bunch of
+
+163
+00:05:54,800 --> 00:05:58,400
+Quaker up in there. You know what I
+
+164
+00:05:56,320 --> 00:06:00,320
+mean? And this is something that I
+
+165
+00:05:58,400 --> 00:06:03,280
+started doing because I wanted to know
+
+166
+00:06:00,320 --> 00:06:05,360
+more about the coffee that I grind. I
+
+167
+00:06:03,280 --> 00:06:08,000
+don't want to throw just by you know
+
+168
+00:06:05,360 --> 00:06:09,680
+because I I I I want to have a sense of
+
+169
+00:06:08,000 --> 00:06:11,680
+like okay if something tastes a certain
+
+170
+00:06:09,680 --> 00:06:13,840
+way did I miss something? So, even these
+
+171
+00:06:11,680 --> 00:06:16,880
+lighter roasted coffees, I mean, the the
+
+172
+00:06:13,840 --> 00:06:18,960
+lighter colored uh coffees that could be
+
+173
+00:06:16,880 --> 00:06:20,880
+Quakers, I still want to
+
+174
+00:06:18,960 --> 00:06:22,960
+>> like crack them open and then I take a
+
+175
+00:06:20,880 --> 00:06:24,240
+sniff and this doesn't smell like
+
+176
+00:06:22,960 --> 00:06:26,000
+>> peanuty, you know what I mean? It's it's
+
+177
+00:06:24,240 --> 00:06:28,240
+it's fine. So, I'll throw it back in.
+
+178
+00:06:26,000 --> 00:06:32,639
+And I'll do that for like every light
+
+179
+00:06:28,240 --> 00:06:33,280
+colored um Quaker suspect until, you
+
+180
+00:06:32,639 --> 00:06:35,199
+know,
+
+181
+00:06:33,280 --> 00:06:36,479
+>> you smell uh like Quaker.
+
+182
+00:06:35,199 --> 00:06:37,680
+>> Yeah. If it's crazy, then I'll throw it
+
+183
+00:06:36,479 --> 00:06:39,919
+out. If it's not, it's like I'll leave
+
+184
+00:06:37,680 --> 00:06:41,600
+it in. So like a lot of ultra light
+
+185
+00:06:39,919 --> 00:06:43,840
+coffees that have like super light
+
+186
+00:06:41,600 --> 00:06:45,840
+actron or whatever it is sometimes it's
+
+187
+00:06:43,840 --> 00:06:47,039
+not a Quaker and it's like because we
+
+188
+00:06:45,840 --> 00:06:47,680
+don't want to be throwing away stuff
+
+189
+00:06:47,039 --> 00:06:48,800
+that
+
+190
+00:06:47,680 --> 00:06:50,479
+>> it's like good stuff
+
+191
+00:06:48,800 --> 00:06:52,639
+>> everything is being picked by hand. It's
+
+192
+00:06:50,479 --> 00:06:55,840
+like, you know, I should carry on that
+
+193
+00:06:52,639 --> 00:06:58,240
+responsibility to sort and pick by hand
+
+194
+00:06:55,840 --> 00:07:01,120
+because I don't know what's inside the
+
+195
+00:06:58,240 --> 00:07:03,680
+bean, you know, and this is one way to
+
+196
+00:07:01,120 --> 00:07:06,160
+ensure that whatever I taste at the end
+
+197
+00:07:03,680 --> 00:07:07,840
+is something that, you know, wasn't in
+
+198
+00:07:06,160 --> 00:07:09,120
+here, you know, it was it could have
+
+199
+00:07:07,840 --> 00:07:10,319
+been my brew. It could have been
+
+200
+00:07:09,120 --> 00:07:11,680
+something that's in here that I can't
+
+201
+00:07:10,319 --> 00:07:14,160
+see. And that's something else I can
+
+202
+00:07:11,680 --> 00:07:16,000
+look forward to finding the next route.
+
+203
+00:07:14,160 --> 00:07:19,759
+And it's like, okay, well, what else can
+
+204
+00:07:16,000 --> 00:07:21,199
+we use to like analyze this deeper? And
+
+205
+00:07:19,759 --> 00:07:23,759
+that's kind of the rabbit hole, but
+
+206
+00:07:21,199 --> 00:07:25,280
+that's why there's so much stuff that
+
+207
+00:07:23,759 --> 00:07:28,560
+happens, you know, and you're getting
+
+208
+00:07:25,280 --> 00:07:30,160
+the short version. So, so that's kind of
+
+209
+00:07:28,560 --> 00:07:32,479
+what it is. So, you know, we could see
+
+210
+00:07:30,160 --> 00:07:34,000
+it. We could check it out. Obviously,
+
+211
+00:07:32,479 --> 00:07:35,280
+it's like I've never seen a stone.
+
+212
+00:07:34,000 --> 00:07:37,120
+Luckily, because we're nerds and we
+
+213
+00:07:35,280 --> 00:07:39,039
+don't buy weird with stones, but
+
+214
+00:07:37,120 --> 00:07:41,199
+like, you know, that's another thing,
+
+215
+00:07:39,039 --> 00:07:44,639
+too, right? It's very easy to just go
+
+216
+00:07:41,199 --> 00:07:47,120
+from bag to grinder and miss something
+
+217
+00:07:44,639 --> 00:07:48,960
+and then, you know, you could completely
+
+218
+00:07:47,120 --> 00:07:52,160
+f yourself over. You know what I Yeah, I
+
+219
+00:07:48,960 --> 00:07:54,400
+mean like the level of care and respect
+
+220
+00:07:52,160 --> 00:07:55,919
+to the rostered product I think is what
+
+221
+00:07:54,400 --> 00:07:57,840
+we're really seeing here, right? Is
+
+222
+00:07:55,919 --> 00:07:59,759
+because like the these are things that
+
+223
+00:07:57,840 --> 00:08:01,919
+kind of flow through the entire supply
+
+224
+00:07:59,759 --> 00:08:03,680
+chain, right? Is like you the way the
+
+225
+00:08:01,919 --> 00:08:04,960
+coffee is picked and handled at origin
+
+226
+00:08:03,680 --> 00:08:07,039
+by these producers, right? It's very
+
+227
+00:08:04,960 --> 00:08:08,479
+hands-on and there's a lot of work and
+
+228
+00:08:07,039 --> 00:08:10,319
+effort that goes into that and then
+
+229
+00:08:08,479 --> 00:08:12,240
+we're seeing uh or at least like
+
+230
+00:08:10,319 --> 00:08:14,560
+literally I'm seeing you respect that
+
+231
+00:08:12,240 --> 00:08:16,160
+effort right here with sorting through
+
+232
+00:08:14,560 --> 00:08:17,280
+all of the coffees. All right.
+
+233
+00:08:16,160 --> 00:08:18,560
+Obviously, somebody could be like,
+
+234
+00:08:17,280 --> 00:08:19,840
+"Well, the roster should have did it,
+
+235
+00:08:18,560 --> 00:08:20,319
+right?" But I think
+
+236
+00:08:19,840 --> 00:08:23,120
+>> Yeah.
+
+237
+00:08:20,319 --> 00:08:24,160
+>> Well, and then they do, right? Like
+
+238
+00:08:23,120 --> 00:08:25,680
+people put in a lot of effort to do
+
+239
+00:08:24,160 --> 00:08:27,680
+that. But like this is just another
+
+240
+00:08:25,680 --> 00:08:29,840
+another level of respect that you can
+
+241
+00:08:27,680 --> 00:08:30,800
+have for the the coffee, the producer,
+
+242
+00:08:29,840 --> 00:08:32,800
+and the roster, right?
+
+243
+00:08:30,800 --> 00:08:35,120
+>> Yeah. Yeah. So then next, you know, I
+
+244
+00:08:32,800 --> 00:08:38,159
+think most people who are watching this,
+
+245
+00:08:35,120 --> 00:08:42,000
+they they probably, you know, RD RDT
+
+246
+00:08:38,159 --> 00:08:44,480
+anyway, but basically like from here,
+
+247
+00:08:42,000 --> 00:08:46,560
+like I want like a wet and a a dry
+
+248
+00:08:44,480 --> 00:08:48,560
+container. And this wet container is
+
+249
+00:08:46,560 --> 00:08:50,959
+basically like anything that I spray is
+
+250
+00:08:48,560 --> 00:08:54,800
+going to be here. And then like at this
+
+251
+00:08:50,959 --> 00:08:56,560
+point I separate it. So it's it's pretty
+
+252
+00:08:54,800 --> 00:08:57,920
+>> it's pretty general. Like I try to do
+
+253
+00:08:56,560 --> 00:08:58,399
+like a 3070 split.
+
+254
+00:08:57,920 --> 00:09:01,200
+>> Okay.
+
+255
+00:08:58,399 --> 00:09:03,760
+>> And then each split has a different RPM
+
+256
+00:09:01,200 --> 00:09:06,720
+>> of grind. So like right now I'll
+
+257
+00:09:03,760 --> 00:09:09,760
+typically do like a 500 RPM with the
+
+258
+00:09:06,720 --> 00:09:10,560
+30%. And then I'll do a 800 RPM with the
+
+259
+00:09:09,760 --> 00:09:13,600
+70%.
+
+260
+00:09:10,560 --> 00:09:15,839
+>> Okay. So on Okay. So you're mixing the
+
+261
+00:09:13,600 --> 00:09:17,360
+potentially two distributions from the
+
+262
+00:09:15,839 --> 00:09:17,839
+okay from the RPMs.
+
+263
+00:09:17,360 --> 00:09:19,519
+>> Yeah.
+
+264
+00:09:17,839 --> 00:09:21,040
+>> So it's it's kind of like it's it's
+
+265
+00:09:19,519 --> 00:09:22,399
+really into the weeds and it might be
+
+266
+00:09:21,040 --> 00:09:24,000
+like what the hell is the difference?
+
+267
+00:09:22,399 --> 00:09:26,800
+It's like when you're at our level of
+
+268
+00:09:24,000 --> 00:09:29,120
+like whether it be some kind of weird
+
+269
+00:09:26,800 --> 00:09:30,800
+bias thingy, you know, it's like you
+
+270
+00:09:29,120 --> 00:09:32,959
+brew all the time, it's like you get to
+
+271
+00:09:30,800 --> 00:09:34,240
+know the behavior of your gear and
+
+272
+00:09:32,959 --> 00:09:35,920
+that's kind of the point.
+
+273
+00:09:34,240 --> 00:09:38,160
+>> Okay. So yeah. So you you experimented
+
+274
+00:09:35,920 --> 00:09:41,360
+and then so the grinder he's using the
+
+275
+00:09:38,160 --> 00:09:43,519
+VSS6 Varian VS6. So you you've played
+
+276
+00:09:41,360 --> 00:09:45,519
+with the different RPMs cuz every every
+
+277
+00:09:43,519 --> 00:09:48,000
+grinder in bur set has different
+
+278
+00:09:45,519 --> 00:09:50,080
+behavior with RPMs. Now there are
+
+279
+00:09:48,000 --> 00:09:51,680
+grinders with pre-breakers and then you
+
+280
+00:09:50,080 --> 00:09:54,560
+know we get really deep in the weeds but
+
+281
+00:09:51,680 --> 00:09:58,160
+this is his workflow. Yeah. Yeah. So
+
+282
+00:09:54,560 --> 00:10:02,240
+this initial 500 at least for this like
+
+283
+00:09:58,160 --> 00:10:05,040
+light roasted you know medium grind um
+
+284
+00:10:02,240 --> 00:10:08,320
+profile it's super clear. It's almost
+
+285
+00:10:05,040 --> 00:10:10,240
+like the mouth feel is similar to like
+
+286
+00:10:08,320 --> 00:10:12,560
+uh it's closer to like hot water. It's
+
+287
+00:10:10,240 --> 00:10:15,600
+very very clear. And the thing is the
+
+288
+00:10:12,560 --> 00:10:17,279
+reason why I would prefer Brian's recipe
+
+289
+00:10:15,600 --> 00:10:20,160
+if anyone's brewing with me drip over
+
+290
+00:10:17,279 --> 00:10:23,760
+mine is because this is super neutral,
+
+291
+00:10:20,160 --> 00:10:26,399
+super analytical. It's really for just
+
+292
+00:10:23,760 --> 00:10:26,959
+my own calibration because it's ultra
+
+293
+00:10:26,399 --> 00:10:27,440
+clear.
+
+294
+00:10:26,959 --> 00:10:29,600
+>> Yeah.
+
+295
+00:10:27,440 --> 00:10:32,720
+>> It's just kind of like this is maximum
+
+296
+00:10:29,600 --> 00:10:34,480
+clear with some touch of substance.
+
+297
+00:10:32,720 --> 00:10:37,839
+>> Yeah. some some touch of the coffee,
+
+298
+00:10:34,480 --> 00:10:40,079
+right? Yeah. So, it's it's just detail,
+
+299
+00:10:37,839 --> 00:10:42,399
+right? Very analytical, detail neutral.
+
+300
+00:10:40,079 --> 00:10:45,360
+Uh mine is, I guess,
+
+301
+00:10:42,399 --> 00:10:46,880
+>> dynamic. Oh, yeah. Warm. I don't know.
+
+302
+00:10:45,360 --> 00:10:50,000
+We we can use audio file terms here,
+
+303
+00:10:46,880 --> 00:10:51,440
+too, right? But, um yeah, like that's uh
+
+304
+00:10:50,000 --> 00:10:53,920
+that's how we're going to taste it. But
+
+305
+00:10:51,440 --> 00:10:56,000
+this is the level of insanity you can go
+
+306
+00:10:53,920 --> 00:10:57,600
+to if you really want to, right?
+
+307
+00:10:56,000 --> 00:10:59,040
+>> Yeah. Yeah. That's fun. That's what's
+
+308
+00:10:57,600 --> 00:11:00,240
+fun about the hobby, right? Like you can
+
+309
+00:10:59,040 --> 00:11:00,720
+play around.
+
+310
+00:11:00,240 --> 00:11:04,399
+>> Exactly.
+
+311
+00:11:00,720 --> 00:11:05,600
+>> Okay. So, we have a mixed RPM of the
+
+312
+00:11:04,399 --> 00:11:08,160
+dose into here.
+
+313
+00:11:05,600 --> 00:11:10,160
+>> Yeah. So then we have a 500 and 800. And
+
+314
+00:11:08,160 --> 00:11:12,640
+then the 800 will bring a little more of
+
+315
+00:11:10,160 --> 00:11:13,680
+that, you know, bear kettle style like
+
+316
+00:11:12,640 --> 00:11:15,920
+intensity
+
+317
+00:11:13,680 --> 00:11:16,720
+>> just to make up for the ultra clarity
+
+318
+00:11:15,920 --> 00:11:18,720
+side.
+
+319
+00:11:16,720 --> 00:11:20,560
+>> And then right now it's like I'm going
+
+320
+00:11:18,720 --> 00:11:22,399
+to go into like some chaff removal. And
+
+321
+00:11:20,560 --> 00:11:24,480
+the thing about this is that like when
+
+322
+00:11:22,399 --> 00:11:25,920
+you do any kind of chaff removal, you'll
+
+323
+00:11:24,480 --> 00:11:28,560
+notice that like depending on like the
+
+324
+00:11:25,920 --> 00:11:30,720
+roast degree or the style, you'll have
+
+325
+00:11:28,560 --> 00:11:32,800
+different amounts of chaff. And then the
+
+326
+00:11:30,720 --> 00:11:35,440
+chaff that you get will have different
+
+327
+00:11:32,800 --> 00:11:37,600
+kinds of shades of blonde or color. And
+
+328
+00:11:35,440 --> 00:11:39,519
+then some coffees have very little
+
+329
+00:11:37,600 --> 00:11:41,360
+chaff. And it gives you some type of
+
+330
+00:11:39,519 --> 00:11:43,279
+correlation of like processing and roast
+
+331
+00:11:41,360 --> 00:11:47,519
+style. And you're saying, okay, if I
+
+332
+00:11:43,279 --> 00:11:49,440
+have whatever less than 1% um mass of
+
+333
+00:11:47,519 --> 00:11:51,360
+chaff, you know, this was either, you
+
+334
+00:11:49,440 --> 00:11:53,440
+know, heavily processed or processed,
+
+335
+00:11:51,360 --> 00:11:54,320
+you know, in a in a special way or it
+
+336
+00:11:53,440 --> 00:11:56,560
+was
+
+337
+00:11:54,320 --> 00:11:58,160
+>> kind of went into that second crack
+
+338
+00:11:56,560 --> 00:11:59,360
+territory, whatever you want, you know,
+
+339
+00:11:58,160 --> 00:12:01,839
+whatever it is. There's actually a
+
+340
+00:11:59,360 --> 00:12:04,079
+really good video that Rey made on this
+
+341
+00:12:01,839 --> 00:12:05,839
+on tasting chaff. I think like what
+
+342
+00:12:04,079 --> 00:12:08,160
+we're seeing here is decoupling a lot of
+
+343
+00:12:05,839 --> 00:12:09,760
+the different variables, right? And and
+
+344
+00:12:08,160 --> 00:12:11,760
+exploring each of these individual
+
+345
+00:12:09,760 --> 00:12:13,279
+variables is just super helpful for your
+
+346
+00:12:11,760 --> 00:12:15,040
+own learning, right? And being like,
+
+347
+00:12:13,279 --> 00:12:16,160
+this is what this does, right? It helps
+
+348
+00:12:15,040 --> 00:12:17,440
+you correlate things.
+
+349
+00:12:16,160 --> 00:12:19,519
+>> Yeah. Because there's there's so much
+
+350
+00:12:17,440 --> 00:12:21,120
+autopilot in what we do because we do
+
+351
+00:12:19,519 --> 00:12:22,560
+need caffeine, but at the same time,
+
+352
+00:12:21,120 --> 00:12:24,880
+it's like, well, we do want to know as
+
+353
+00:12:22,560 --> 00:12:26,720
+much as possible of what we're doing. So
+
+354
+00:12:24,880 --> 00:12:28,720
+it gives me a way of just kind of like
+
+355
+00:12:26,720 --> 00:12:31,440
+you say decoupling and just slowing down
+
+356
+00:12:28,720 --> 00:12:34,160
+in terms of the process. So this it's
+
+357
+00:12:31,440 --> 00:12:36,000
+it's strange but like
+
+358
+00:12:34,160 --> 00:12:37,440
+basically like I would go outside cuz
+
+359
+00:12:36,000 --> 00:12:40,000
+there's a door there and just kind of
+
+360
+00:12:37,440 --> 00:12:42,160
+blow the chaff out. But this also gives
+
+361
+00:12:40,000 --> 00:12:44,000
+me like an indication of like what the
+
+362
+00:12:42,160 --> 00:12:46,399
+roast degree is, what the processing has
+
+363
+00:12:44,000 --> 00:12:48,240
+done to I guess like the roasting
+
+364
+00:12:46,399 --> 00:12:49,440
+process because this has very little
+
+365
+00:12:48,240 --> 00:12:51,680
+chaff
+
+366
+00:12:49,440 --> 00:12:54,240
+>> um for a light roasted coffee. And then
+
+367
+00:12:51,680 --> 00:12:56,560
+you can see that there's some darker
+
+368
+00:12:54,240 --> 00:12:59,200
+chaff. So it's like okay it's it's a
+
+369
+00:12:56,560 --> 00:13:00,639
+little you know you have this a little
+
+370
+00:12:59,200 --> 00:13:02,240
+more development than like a traditional
+
+371
+00:13:00,639 --> 00:13:03,680
+light roast and then maybe there's some
+
+372
+00:13:02,240 --> 00:13:06,000
+type of processing that makes it like
+
+373
+00:13:03,680 --> 00:13:07,920
+more pores or whatever and and it's more
+
+374
+00:13:06,000 --> 00:13:09,760
+susceptible to like you know heat
+
+375
+00:13:07,920 --> 00:13:10,800
+transmission. So it's like you have a
+
+376
+00:13:09,760 --> 00:13:13,120
+little of these darker
+
+377
+00:13:10,800 --> 00:13:14,880
+>> Right. So you sorted it out. So in here,
+
+378
+00:13:13,120 --> 00:13:16,560
+which is hard to see cuz with cameras
+
+379
+00:13:14,880 --> 00:13:17,279
+over there, it's it's split.
+
+380
+00:13:16,560 --> 00:13:18,639
+>> Yeah. Yeah. Yeah.
+
+381
+00:13:17,279 --> 00:13:20,320
+>> And he's blown out the chaff.
+
+382
+00:13:18,639 --> 00:13:23,279
+>> So then so then you could take this out
+
+383
+00:13:20,320 --> 00:13:25,519
+and then typically it's like um I used
+
+384
+00:13:23,279 --> 00:13:26,800
+to have like a pre-breaking step where I
+
+385
+00:13:25,519 --> 00:13:28,399
+just pre-broke everything just to
+
+386
+00:13:26,800 --> 00:13:30,560
+examine chaff. And that's probably the
+
+387
+00:13:28,399 --> 00:13:33,040
+most efficient way of removing chaff.
+
+388
+00:13:30,560 --> 00:13:35,279
+But this way it's it's still good enough
+
+389
+00:13:33,040 --> 00:13:37,360
+where you're kind of like you're seeing
+
+390
+00:13:35,279 --> 00:13:40,240
+the coffee, you're seeing like the color
+
+391
+00:13:37,360 --> 00:13:41,600
+of the grind profile, um the rose
+
+392
+00:13:40,240 --> 00:13:43,600
+profile, and then you're also getting an
+
+393
+00:13:41,600 --> 00:13:45,440
+indication like before you even brew
+
+394
+00:13:43,600 --> 00:13:46,800
+this thing. You kind of know, okay,
+
+395
+00:13:45,440 --> 00:13:48,480
+there's a little chaff, there's not that
+
+396
+00:13:46,800 --> 00:13:50,240
+much chaff, and it's a little on the
+
+397
+00:13:48,480 --> 00:13:51,200
+darker side. I'm not going to go hard on
+
+398
+00:13:50,240 --> 00:13:52,959
+this one.
+
+399
+00:13:51,200 --> 00:13:54,480
+>> Or like in my case, I'll do the same
+
+400
+00:13:52,959 --> 00:13:56,639
+damn thing, but if something happens,
+
+401
+00:13:54,480 --> 00:13:59,040
+like I know it's because of these kinds
+
+402
+00:13:56,639 --> 00:14:01,519
+of things that Right. Okay.
+
+403
+00:13:59,040 --> 00:14:03,120
+>> Exactly. And then this kind of uh I
+
+404
+00:14:01,519 --> 00:14:06,240
+guess this is a 400
+
+405
+00:14:03,120 --> 00:14:07,760
+>> 400 micro. So the top one is the,00
+
+406
+00:14:06,240 --> 00:14:09,760
+400 and then Okay.
+
+407
+00:14:07,760 --> 00:14:10,639
+>> Yeah. So then you know even it's it's
+
+408
+00:14:09,760 --> 00:14:12,480
+small.
+
+409
+00:14:10,639 --> 00:14:14,880
+>> Um I typically don't clean that out just
+
+410
+00:14:12,480 --> 00:14:15,600
+just cuz how super small fines that you
+
+411
+00:14:14,880 --> 00:14:17,199
+don't want.
+
+412
+00:14:15,600 --> 00:14:19,120
+>> Yeah. And I'm not I'm not even doing
+
+413
+00:14:17,199 --> 00:14:22,320
+this for the fines thing. Like it does
+
+414
+00:14:19,120 --> 00:14:24,160
+help but it's mainly just to create like
+
+415
+00:14:22,320 --> 00:14:26,000
+separate boulders because it's easier to
+
+416
+00:14:24,160 --> 00:14:28,160
+remove chaff with boulders.
+
+417
+00:14:26,000 --> 00:14:31,839
+>> Right. Yes. Okay. Got it. And then the
+
+418
+00:14:28,160 --> 00:14:32,560
+400 is fine enough to hold back uh
+
+419
+00:14:31,839 --> 00:14:33,680
+chaff,
+
+420
+00:14:32,560 --> 00:14:34,560
+>> you know, because chaff typically
+
+421
+00:14:33,680 --> 00:14:34,959
+doesn't grind.
+
+422
+00:14:34,560 --> 00:14:35,440
+>> Yeah.
+
+423
+00:14:34,959 --> 00:14:37,839
+>> Doesn't.
+
+424
+00:14:35,440 --> 00:14:38,480
+>> But that should help with clarity. It
+
+425
+00:14:37,839 --> 00:14:40,320
+should. Yeah,
+
+426
+00:14:38,480 --> 00:14:42,399
+>> it should. And then basically this is
+
+427
+00:14:40,320 --> 00:14:43,440
+just like incorporating everything. Just
+
+428
+00:14:42,399 --> 00:14:44,560
+a few shakes
+
+429
+00:14:43,440 --> 00:14:47,560
+>> and then we could finally get to
+
+430
+00:14:44,560 --> 00:14:47,560
+brewing.
+
+431
+00:14:47,680 --> 00:14:51,279
+>> It's like that's what I'm saying. It's
+
+432
+00:14:49,040 --> 00:14:53,199
+like ultra hate comments. This is like
+
+433
+00:14:51,279 --> 00:14:55,360
+the the word. You do not want to tell
+
+434
+00:14:53,199 --> 00:14:57,680
+people you do this. But this is like I
+
+435
+00:14:55,360 --> 00:14:59,199
+said like I brew maybe like three to
+
+436
+00:14:57,680 --> 00:14:59,600
+four coffees a day.
+
+437
+00:14:59,199 --> 00:15:02,079
+>> Okay.
+
+438
+00:14:59,600 --> 00:15:03,600
+>> And and the ones that I shoot like if
+
+439
+00:15:02,079 --> 00:15:04,959
+I'm shooting my shot it's just like it's
+
+440
+00:15:03,600 --> 00:15:06,959
+got to count. Like there has to be
+
+441
+00:15:04,959 --> 00:15:09,680
+enough data I could collect. There has
+
+442
+00:15:06,959 --> 00:15:12,480
+to be enough uh level of certainty in
+
+443
+00:15:09,680 --> 00:15:14,800
+terms of like what I've done to give me
+
+444
+00:15:12,480 --> 00:15:17,360
+the feedback that's going to inform me
+
+445
+00:15:14,800 --> 00:15:20,079
+of why I got the flavors that I got. So,
+
+446
+00:15:17,360 --> 00:15:23,199
+this might taste ultra clarity, like
+
+447
+00:15:20,079 --> 00:15:24,399
+ultra analytical, but it that's the data
+
+448
+00:15:23,199 --> 00:15:26,079
+that I'm collecting.
+
+449
+00:15:24,399 --> 00:15:27,920
+>> So, I'm not going to, you know, we're
+
+450
+00:15:26,079 --> 00:15:30,079
+not going to VST this or anything, but
+
+451
+00:15:27,920 --> 00:15:31,839
+basically this is ridiculous. I admit no
+
+452
+00:15:30,079 --> 00:15:33,760
+one should do this. you don't buy all
+
+453
+00:15:31,839 --> 00:15:37,040
+this to to to spend, you know, 10
+
+454
+00:15:33,760 --> 00:15:39,839
+minutes on, you know, sorting. But like
+
+455
+00:15:37,040 --> 00:15:42,880
+if if if you make products and you're
+
+456
+00:15:39,839 --> 00:15:45,360
+really interested in this thing, you
+
+457
+00:15:42,880 --> 00:15:47,199
+just naturally do dumb like
+
+458
+00:15:45,360 --> 00:15:48,959
+>> or you won't get crazy things. You know
+
+459
+00:15:47,199 --> 00:15:51,360
+what I mean? Like if I'm trying to like
+
+460
+00:15:48,959 --> 00:15:53,440
+develop something and it gets released 3
+
+461
+00:15:51,360 --> 00:15:55,279
+years from now, it has to be still
+
+462
+00:15:53,440 --> 00:15:57,600
+relevant. So I have to like technically
+
+463
+00:15:55,279 --> 00:16:00,800
+like brew and like think three years
+
+464
+00:15:57,600 --> 00:16:02,880
+ahead of what the market's doing, you
+
+465
+00:16:00,800 --> 00:16:06,000
+know? So it's like I'm basically like
+
+466
+00:16:02,880 --> 00:16:07,920
+creating more problems for myself, but
+
+467
+00:16:06,000 --> 00:16:09,519
+it allows me to create problems that I
+
+468
+00:16:07,920 --> 00:16:12,399
+might be able to solve in an efficient
+
+469
+00:16:09,519 --> 00:16:14,720
+way that could produce a product or a
+
+470
+00:16:12,399 --> 00:16:17,199
+certain kind of workflow that feeds into
+
+471
+00:16:14,720 --> 00:16:17,920
+how to use the products I already uh
+
+472
+00:16:17,199 --> 00:16:20,079
+release.
+
+473
+00:16:17,920 --> 00:16:20,720
+>> This is not brewing coffee for pleasure.
+
+474
+00:16:20,079 --> 00:16:21,519
+Exactly. Right.
+
+475
+00:16:20,720 --> 00:16:23,519
+>> I don't have fun, man.
+
+476
+00:16:21,519 --> 00:16:24,800
+>> Yeah.
+
+477
+00:16:23,519 --> 00:16:26,399
+That's where your recipe comes in.
+
+478
+00:16:24,800 --> 00:16:28,959
+>> Yeah. Yeah. Yeah. Yeah. So, right. So,
+
+479
+00:16:26,399 --> 00:16:32,320
+the way I'm brewing coffee is is like I
+
+480
+00:16:28,959 --> 00:16:33,839
+do all this effort if I'm trying to brew
+
+481
+00:16:32,320 --> 00:16:35,279
+coffee that isn't related to my work or
+
+482
+00:16:33,839 --> 00:16:36,880
+it's like I just want to have fun and
+
+483
+00:16:35,279 --> 00:16:39,839
+brew coffee out of pure enjoyment,
+
+484
+00:16:36,880 --> 00:16:42,880
+right? This is like related to work in
+
+485
+00:16:39,839 --> 00:16:43,920
+my the doing this effort, right?
+
+486
+00:16:42,880 --> 00:16:45,199
+>> Different different perspective.
+
+487
+00:16:43,920 --> 00:16:46,880
+>> Yeah. It's just different knowledges and
+
+488
+00:16:45,199 --> 00:16:48,000
+like as you know, it's like customer
+
+489
+00:16:46,880 --> 00:16:49,759
+service is like you're dealing with
+
+490
+00:16:48,000 --> 00:16:52,160
+people who are crazier than you. you're
+
+491
+00:16:49,759 --> 00:16:54,480
+dealing with people who like expect more
+
+492
+00:16:52,160 --> 00:16:55,839
+from coffee than you do. Even if you
+
+493
+00:16:54,480 --> 00:16:57,519
+don't think that's imaginable, it's like
+
+494
+00:16:55,839 --> 00:17:00,320
+it's it's just real. It's like people
+
+495
+00:16:57,519 --> 00:17:02,639
+are very very into this stuff. So, you
+
+496
+00:17:00,320 --> 00:17:04,799
+have you want to be able to at least
+
+497
+00:17:02,639 --> 00:17:07,919
+answer some of those questions of like
+
+498
+00:17:04,799 --> 00:17:10,000
+how to use your product in a way that,
+
+499
+00:17:07,919 --> 00:17:11,679
+you know, delivers a certain kind of uh,
+
+500
+00:17:10,000 --> 00:17:13,839
+you know, output, you know, that you
+
+501
+00:17:11,679 --> 00:17:16,000
+think is optimal. And then, shout out to
+
+502
+00:17:13,839 --> 00:17:19,120
+Varia. This is a a scale that I landed
+
+503
+00:17:16,000 --> 00:17:20,160
+on because it has live ratio really and
+
+504
+00:17:19,120 --> 00:17:23,039
+it's small.
+
+505
+00:17:20,160 --> 00:17:26,559
+>> Um, and you know, I like the silver or
+
+506
+00:17:23,039 --> 00:17:28,079
+whatever. So, my recipe is kind of
+
+507
+00:17:26,559 --> 00:17:30,400
+different from yours. Well, I do a very
+
+508
+00:17:28,079 --> 00:17:32,240
+standard like 4x pour, 4x bloom.
+
+509
+00:17:30,400 --> 00:17:36,080
+>> Uh, 13 grams in here, by the way.
+
+510
+00:17:32,240 --> 00:17:38,559
+>> Yeah, 13 grams. And then I am weird in a
+
+511
+00:17:36,080 --> 00:17:42,000
+way that I love the numbers behind
+
+512
+00:17:38,559 --> 00:17:44,000
+coffee, but I do not like the uh like
+
+513
+00:17:42,000 --> 00:17:46,240
+having to calculate a bunch of stuff.
+
+514
+00:17:44,000 --> 00:17:47,919
+So, it's easier for me to see a a live
+
+515
+00:17:46,240 --> 00:17:48,720
+ratio. So, then, you know, I'm doing
+
+516
+00:17:47,919 --> 00:17:50,559
+like a 3x.
+
+517
+00:17:48,720 --> 00:17:50,880
+>> Okay. That's telling us the ratio,
+
+518
+00:17:50,559 --> 00:17:53,679
+right?
+
+519
+00:17:50,880 --> 00:17:55,200
+>> So, it's telling us it's a 1:3 um ratio.
+
+520
+00:17:53,679 --> 00:17:56,960
+And then all of
+
+521
+00:17:55,200 --> 00:17:58,559
+>> this helps me with all of the recipe
+
+522
+00:17:56,960 --> 00:18:01,520
+buildings or recipe experimentations
+
+523
+00:17:58,559 --> 00:18:04,240
+where I'm typically doing like a 16 to1.
+
+524
+00:18:01,520 --> 00:18:06,400
+And then if you divide 16 into pores,
+
+525
+00:18:04,240 --> 00:18:08,080
+it's very easy to organize. So, it's
+
+526
+00:18:06,400 --> 00:18:10,480
+like if I do a 3x bloom, what do I have
+
+527
+00:18:08,080 --> 00:18:12,160
+left? I have 13 more of these ratios
+
+528
+00:18:10,480 --> 00:18:13,679
+left to deal with. I can either split
+
+529
+00:18:12,160 --> 00:18:15,280
+that in half, split that in three, split
+
+530
+00:18:13,679 --> 00:18:17,520
+that in whatever it is.
+
+531
+00:18:15,280 --> 00:18:19,840
+>> And then it's easier to say, you know,
+
+532
+00:18:17,520 --> 00:18:22,960
+reiterate, go back and see on my
+
+533
+00:18:19,840 --> 00:18:24,559
+spreadsheet, you know, I did like a BK3S
+
+534
+00:18:22,960 --> 00:18:28,160
+MD445.
+
+535
+00:18:24,559 --> 00:18:29,360
+I could do a BK 4S 444. You know what I
+
+536
+00:18:28,160 --> 00:18:30,960
+mean? Like it's just
+
+537
+00:18:29,360 --> 00:18:32,960
+>> Yeah. for for data tracking and
+
+538
+00:18:30,960 --> 00:18:36,000
+articulating the data and keeping track
+
+539
+00:18:32,960 --> 00:18:36,799
+of things. Uh kettle temp 95 Celsius for
+
+540
+00:18:36,000 --> 00:18:39,360
+example, right?
+
+541
+00:18:36,799 --> 00:18:41,919
+>> Yeah. Nothing nothing special. And and I
+
+542
+00:18:39,360 --> 00:18:44,000
+do sometimes preheat the melodrip, but
+
+543
+00:18:41,919 --> 00:18:46,400
+because I'm talking to Brian, I I forgot
+
+544
+00:18:44,000 --> 00:18:48,080
+what I'm doing. But yeah, and then this
+
+545
+00:18:46,400 --> 00:18:52,880
+will just go up to like a 1 to, you
+
+546
+00:18:48,080 --> 00:18:55,440
+know, 1 to 7. So a 4x melodrip uh pour.
+
+547
+00:18:52,880 --> 00:18:57,760
+And then this is kind of like a blank
+
+548
+00:18:55,440 --> 00:19:01,039
+column. But usually like I'll just
+
+549
+00:18:57,760 --> 00:19:02,559
+track, you know, uh there's like, you
+
+550
+00:19:01,039 --> 00:19:04,960
+know, one or two lines or whatever that
+
+551
+00:19:02,559 --> 00:19:07,280
+I tried to stay between. And then, you
+
+552
+00:19:04,960 --> 00:19:10,960
+know, because this is a super small dose
+
+553
+00:19:07,280 --> 00:19:13,840
+and a super small recipe, um, it's not
+
+554
+00:19:10,960 --> 00:19:16,720
+something that I'm pouring very high on,
+
+555
+00:19:13,840 --> 00:19:17,600
+it's just keeping just 4x pores until
+
+556
+00:19:16,720 --> 00:19:19,280
+the end.
+
+557
+00:19:17,600 --> 00:19:21,840
+>> And then this, you know, I'm This is at
+
+558
+00:19:19,280 --> 00:19:24,480
+111 now. So, that was like a 44. And
+
+559
+00:19:21,840 --> 00:19:26,480
+then the next one will be up to 16.
+
+560
+00:19:24,480 --> 00:19:28,720
+>> So, that'll be like a whatever a five or
+
+561
+00:19:26,480 --> 00:19:30,799
+something like this. My map is terrible.
+
+562
+00:19:28,720 --> 00:19:33,919
+So, you know, just wait. And and for me,
+
+563
+00:19:30,799 --> 00:19:37,520
+the time part because it's dripping so
+
+564
+00:19:33,919 --> 00:19:40,080
+slow, I'm not super crazy about keeping
+
+565
+00:19:37,520 --> 00:19:41,919
+track with the time. I'm not like, okay,
+
+566
+00:19:40,080 --> 00:19:43,919
+pour every 30 seconds or pour every 15
+
+567
+00:19:41,919 --> 00:19:44,720
+seconds. It's like there is a place for
+
+568
+00:19:43,919 --> 00:19:48,240
+that.
+
+569
+00:19:44,720 --> 00:19:51,120
+>> Um, but for me, for this low water level
+
+570
+00:19:48,240 --> 00:19:55,600
+recipe, which it is, you get kind of
+
+571
+00:19:51,120 --> 00:19:58,799
+this consistent like one and a half to,
+
+572
+00:19:55,600 --> 00:20:01,039
+you know, uh, no, what is it? I forgot.
+
+573
+00:19:58,799 --> 00:20:02,559
+I I even forgot the the drip rate, but
+
+574
+00:20:01,039 --> 00:20:04,640
+it's the drip rate is slow and it's
+
+575
+00:20:02,559 --> 00:20:06,640
+super consistent and it's like usually
+
+576
+00:20:04,640 --> 00:20:07,679
+end up around like, you know, four
+
+577
+00:20:06,640 --> 00:20:09,360
+minutes or something like this.
+
+578
+00:20:07,679 --> 00:20:12,080
+>> And the column is very clear here, too.
+
+579
+00:20:09,360 --> 00:20:13,440
+So, it's like you have extracted all of
+
+580
+00:20:12,080 --> 00:20:13,919
+what is in the coffee
+
+581
+00:20:13,440 --> 00:20:16,400
+>> kind of
+
+582
+00:20:13,919 --> 00:20:17,360
+>> kind. Yeah. Yeah. So, we we'll taste it
+
+583
+00:20:16,400 --> 00:20:19,039
+and we'll see. Right.
+
+584
+00:20:17,360 --> 00:20:20,559
+>> Yeah. Yeah. Yeah. So, like at this
+
+585
+00:20:19,039 --> 00:20:22,559
+point, it's just kind of like just
+
+586
+00:20:20,559 --> 00:20:23,840
+waiting, you know? It's just chilling.
+
+587
+00:20:22,559 --> 00:20:25,760
+I'm not going to swirl. I'm not going to
+
+588
+00:20:23,840 --> 00:20:27,600
+do anything. And, you know, I'll just
+
+589
+00:20:25,760 --> 00:20:28,720
+wait. But there's like absolutely one
+
+590
+00:20:27,600 --> 00:20:30,400
+there's actually like one more step
+
+591
+00:20:28,720 --> 00:20:32,559
+after this. Okay. Which makes this even
+
+592
+00:20:30,400 --> 00:20:34,159
+more hateable. Like this is super hate
+
+593
+00:20:32,559 --> 00:20:36,640
+hate
+
+594
+00:20:34,159 --> 00:20:39,039
+rage baity like but you know I know I
+
+595
+00:20:36,640 --> 00:20:40,799
+know you know your your your audience
+
+596
+00:20:39,039 --> 00:20:42,400
+likes rage bait. So I'm I'm going just
+
+597
+00:20:40,799 --> 00:20:44,159
+do this out for you man. You know I'm
+
+598
+00:20:42,400 --> 00:20:46,960
+going just give you one more comment of
+
+599
+00:20:44,159 --> 00:20:48,799
+hate in your video. But um
+
+600
+00:20:46,960 --> 00:20:50,720
+>> you know typically like the the brew
+
+601
+00:20:48,799 --> 00:20:52,400
+time thing because we're dealing with
+
+602
+00:20:50,720 --> 00:20:55,840
+like super low agitation like contact
+
+603
+00:20:52,400 --> 00:20:57,760
+time. It is a variable, but it's not to
+
+604
+00:20:55,840 --> 00:20:59,679
+the extent where you just crushed it in
+
+605
+00:20:57,760 --> 00:21:01,840
+the beginning and then you're doing
+
+606
+00:20:59,679 --> 00:21:04,240
+three more minutes. It's kind of like
+
+607
+00:21:01,840 --> 00:21:05,440
+you kind of hit it in the beginning, you
+
+608
+00:21:04,240 --> 00:21:07,039
+know? So, it's a little little
+
+609
+00:21:05,440 --> 00:21:08,720
+aggressive with the bear kettle, but
+
+610
+00:21:07,039 --> 00:21:11,520
+everything else is just kind of like
+
+611
+00:21:08,720 --> 00:21:13,840
+you're, you know, no agitation and long
+
+612
+00:21:11,520 --> 00:21:15,440
+contact time just to bring all the
+
+613
+00:21:13,840 --> 00:21:17,520
+subtleties out
+
+614
+00:21:15,440 --> 00:21:19,919
+>> and and just kind of avoiding any kind
+
+615
+00:21:17,520 --> 00:21:22,400
+of like bitters or
+
+616
+00:21:19,919 --> 00:21:24,159
+>> any other brew artifacts that kind of
+
+617
+00:21:22,400 --> 00:21:26,080
+are rough. M
+
+618
+00:21:24,159 --> 00:21:27,840
+>> it might end up tasting too clean, but
+
+619
+00:21:26,080 --> 00:21:30,400
+you know that's just kind of how I do.
+
+620
+00:21:27,840 --> 00:21:31,919
+So it's about 355 or whatever it is.
+
+621
+00:21:30,400 --> 00:21:34,559
+Then I'll put over here.
+
+622
+00:21:31,919 --> 00:21:38,720
+>> And then basically like what I'll do is
+
+623
+00:21:34,559 --> 00:21:40,559
+I'll pour in about two ratios worth of
+
+624
+00:21:38,720 --> 00:21:42,720
+uh water through this again. So we
+
+625
+00:21:40,559 --> 00:21:45,360
+started at like a 13. So then like do
+
+626
+00:21:42,720 --> 00:21:49,440
+like a 25 or something like this. And
+
+627
+00:21:45,360 --> 00:21:52,960
+this is basically just to ensure that if
+
+628
+00:21:49,440 --> 00:21:54,240
+this is too strong, we can add bypass
+
+629
+00:21:52,960 --> 00:21:56,000
+that's actually post
+
+630
+00:21:54,240 --> 00:21:58,480
+>> post with through the coffee.
+
+631
+00:21:56,000 --> 00:22:01,679
+>> Yeah. So then it'll simulate if I did a
+
+632
+00:21:58,480 --> 00:22:03,360
+1 to 18, you know, 1 to 17, 1 to 18,
+
+633
+00:22:01,679 --> 00:22:04,320
+>> but you've separated it out. So you have
+
+634
+00:22:03,360 --> 00:22:06,240
+options there.
+
+635
+00:22:04,320 --> 00:22:08,480
+>> Yeah. So then I'm tasting and it's like,
+
+636
+00:22:06,240 --> 00:22:10,640
+oh, because this is, you know, was it
+
+637
+00:22:08,480 --> 00:22:12,799
+roasted a little more developed and then
+
+638
+00:22:10,640 --> 00:22:16,640
+it might come out too strong. Then I can
+
+639
+00:22:12,799 --> 00:22:18,880
+go back and scoop this into my cup and
+
+640
+00:22:16,640 --> 00:22:20,960
+say, "Okay, well, is it better as a 1 to
+
+641
+00:22:18,880 --> 00:22:22,080
+1 to 17?" Or if I stretch it out, like
+
+642
+00:22:20,960 --> 00:22:22,720
+how what does it do to the flavor
+
+643
+00:22:22,080 --> 00:22:24,640
+profile,
+
+644
+00:22:22,720 --> 00:22:26,400
+>> you know? So, you do have those options.
+
+645
+00:22:24,640 --> 00:22:28,240
+And this is like
+
+646
+00:22:26,400 --> 00:22:29,840
+>> something that's not necessary for most
+
+647
+00:22:28,240 --> 00:22:31,919
+people, but I think even for
+
+648
+00:22:29,840 --> 00:22:34,400
+enthusiasts, like it could help because
+
+649
+00:22:31,919 --> 00:22:36,720
+if we're dialing in, if I went 1 to 17
+
+650
+00:22:34,400 --> 00:22:37,679
+and 1 to 18 on the upfront, you can't
+
+651
+00:22:36,720 --> 00:22:38,960
+turn back time.
+
+652
+00:22:37,679 --> 00:22:41,200
+>> Right. Right. You're locked in.
+
+653
+00:22:38,960 --> 00:22:44,720
+>> Yeah. So this gives you a a slight
+
+654
+00:22:41,200 --> 00:22:47,760
+simulation of what it would be like if
+
+655
+00:22:44,720 --> 00:22:50,559
+you did kind of like a longer,
+
+656
+00:22:47,760 --> 00:22:52,960
+>> you know, profile. So I
+
+657
+00:22:50,559 --> 00:22:54,320
+Let's do this. All right. And then, you
+
+658
+00:22:52,960 --> 00:22:57,039
+know, that's why this ladle thing
+
+659
+00:22:54,320 --> 00:23:00,320
+exists. As dumb as this is, and as crazy
+
+660
+00:22:57,039 --> 00:23:02,080
+it is, we're in a single serve era.
+
+661
+00:23:00,320 --> 00:23:04,799
+We're in a single, you know, single
+
+662
+00:23:02,080 --> 00:23:06,000
+dose, single serve era. And and that's
+
+663
+00:23:04,799 --> 00:23:08,720
+not the reason why I have this dumb
+
+664
+00:23:06,000 --> 00:23:12,159
+ladle. It's mainly because I would have
+
+665
+00:23:08,720 --> 00:23:14,880
+like multiple coffees lined up and then
+
+666
+00:23:12,159 --> 00:23:16,880
+we all like to sip out of knee glass. We
+
+667
+00:23:14,880 --> 00:23:19,600
+all like to slip sip out of like smaller
+
+668
+00:23:16,880 --> 00:23:21,679
+containers just because of their a lot
+
+669
+00:23:19,600 --> 00:23:23,840
+of the specialty cups on the market are
+
+670
+00:23:21,679 --> 00:23:26,320
+designed for, you know, single, you
+
+671
+00:23:23,840 --> 00:23:29,840
+know, doses and smaller doses. And then
+
+672
+00:23:26,320 --> 00:23:32,320
+it kind of gives you like an ability to
+
+673
+00:23:29,840 --> 00:23:34,559
+scoop from multiple batches, you know,
+
+674
+00:23:32,320 --> 00:23:38,799
+clean the ladle of course, and then kind
+
+675
+00:23:34,559 --> 00:23:41,120
+of if you are bold and like crazy
+
+676
+00:23:38,799 --> 00:23:43,679
+enough, you can also blend like if you
+
+677
+00:23:41,120 --> 00:23:45,600
+have three coffees on deck that you just
+
+678
+00:23:43,679 --> 00:23:47,039
+brewed, you're like, this is good, this
+
+679
+00:23:45,600 --> 00:23:48,799
+is bad, whatever. It's like what if I
+
+680
+00:23:47,039 --> 00:23:49,919
+mix, you know, half a spoon of this with
+
+681
+00:23:48,799 --> 00:23:51,679
+a half of a spoon of that. You could
+
+682
+00:23:49,919 --> 00:23:53,440
+like play around with cuz I only do like
+
+683
+00:23:51,679 --> 00:23:55,520
+three, four brews. I want to, you know,
+
+684
+00:23:53,440 --> 00:23:57,200
+I want that mileage, you know, and that
+
+685
+00:23:55,520 --> 00:23:58,799
+kind of gives me that versatility to
+
+686
+00:23:57,200 --> 00:23:59,360
+play like afterwards,
+
+687
+00:23:58,799 --> 00:24:02,000
+>> right?
+
+688
+00:23:59,360 --> 00:24:03,280
+>> So,
+
+689
+00:24:02,000 --> 00:24:03,760
+>> smells I mean, this coffee smells
+
+690
+00:24:03,280 --> 00:24:04,799
+amazing.
+
+691
+00:24:03,760 --> 00:24:06,000
+>> I mean, you can't really
+
+692
+00:24:04,799 --> 00:24:07,200
+>> This is amazing coffee. This is
+
+693
+00:24:06,000 --> 00:24:08,720
+>> I could have just I could have just
+
+694
+00:24:07,200 --> 00:24:09,760
+doused that sucker, man, and it would
+
+695
+00:24:08,720 --> 00:24:10,480
+have been like, "All right," or
+
+696
+00:24:09,760 --> 00:24:12,000
+something.
+
+697
+00:24:10,480 --> 00:24:13,200
+>> Yeah, this is amazing coffee. Okay.
+
+698
+00:24:12,000 --> 00:24:13,679
+>> Or it could have been better. I I don't
+
+699
+00:24:13,200 --> 00:24:17,080
+even know.
+
+700
+00:24:13,679 --> 00:24:17,080
+>> Let's taste it.
+
+701
+00:24:17,679 --> 00:24:21,640
+>> Oh, wow. Okay.
+
+702
+00:24:22,559 --> 00:24:27,679
+This is uh very fascinating or this is
+
+703
+00:24:25,120 --> 00:24:34,360
+like the antithesis or very polar
+
+704
+00:24:27,679 --> 00:24:34,360
+opposite to how I brew. Um wow.
+
+705
+00:24:34,880 --> 00:24:41,120
+You got to think about this one. A lot
+
+706
+00:24:37,600 --> 00:24:43,279
+like it's it's incredibly transparent.
+
+707
+00:24:41,120 --> 00:24:44,720
+It's it's you know quoteunquote sterile
+
+708
+00:24:43,279 --> 00:24:46,799
+taste. I I always say this when I talk
+
+709
+00:24:44,720 --> 00:24:48,159
+about melodram I say I say sterile. You
+
+710
+00:24:46,799 --> 00:24:51,279
+know if you do the very low agitation
+
+711
+00:24:48,159 --> 00:24:54,320
+very very sterile. But like the detail
+
+712
+00:24:51,279 --> 00:24:56,480
+is there. Like the the level of clarity
+
+713
+00:24:54,320 --> 00:24:58,400
+of of like you know what I think this
+
+714
+00:24:56,480 --> 00:25:01,039
+coffee is supposed to taste like. It's
+
+715
+00:24:58,400 --> 00:25:03,679
+in here. Like I I'm hitting everything's
+
+716
+00:25:01,039 --> 00:25:05,760
+in there, but it's like nothing is
+
+717
+00:25:03,679 --> 00:25:08,960
+exactly jumping out. It's very neutral.
+
+718
+00:25:05,760 --> 00:25:11,200
+Like super neutral. Wow. I don't Yeah. I
+
+719
+00:25:08,960 --> 00:25:12,640
+don't think it needs any adjustment.
+
+720
+00:25:11,200 --> 00:25:14,240
+>> No, it doesn't. It doesn't.
+
+721
+00:25:12,640 --> 00:25:14,960
+>> I'm like, "Wow, this is this is
+
+722
+00:25:14,240 --> 00:25:16,960
+fascinating.
+
+723
+00:25:14,960 --> 00:25:19,120
+>> It's just I've never clear."
+
+724
+00:25:16,960 --> 00:25:21,679
+>> Yeah. I I've never tasted coffee like
+
+725
+00:25:19,120 --> 00:25:24,720
+this ever before. That's crazy.
+
+726
+00:25:21,679 --> 00:25:27,840
+>> It's like um It's almost like a low EY
+
+727
+00:25:24,720 --> 00:25:29,919
+type of profile, but it has more.
+
+728
+00:25:27,840 --> 00:25:31,919
+>> Yeah. But it's not low ey. Like this is
+
+729
+00:25:29,919 --> 00:25:34,880
+not low. Yeah. This is not low extra.
+
+730
+00:25:31,919 --> 00:25:37,200
+Like it's high extraction, but it's
+
+731
+00:25:34,880 --> 00:25:38,640
+super detailed, but then not intense.
+
+732
+00:25:37,200 --> 00:25:40,320
+And that's like the weird thing to me is
+
+733
+00:25:38,640 --> 00:25:44,159
+like is like because when in my mind I'm
+
+734
+00:25:40,320 --> 00:25:47,600
+like everything you did should be like
+
+735
+00:25:44,159 --> 00:25:50,080
+on paper high extraction intensity loud
+
+736
+00:25:47,600 --> 00:25:51,520
+but it's it's not but then and then but
+
+737
+00:25:50,080 --> 00:25:52,480
+then your expectation is okay this is
+
+738
+00:25:51,520 --> 00:25:53,679
+not going to taste like anything but
+
+739
+00:25:52,480 --> 00:25:55,279
+then you taste it you're like oh wait
+
+740
+00:25:53,679 --> 00:25:57,919
+there's actually a lot of detail like
+
+741
+00:25:55,279 --> 00:26:00,240
+like you you get a searingly like this
+
+742
+00:25:57,919 --> 00:26:02,000
+is a searingly clear presentation of the
+
+743
+00:26:00,240 --> 00:26:02,640
+coffee like that's what I'm experiencing
+
+744
+00:26:02,000 --> 00:26:04,880
+right now.
+
+745
+00:26:02,640 --> 00:26:06,080
+>> Yeah. So it's it's it is the opposite of
+
+746
+00:26:04,880 --> 00:26:08,000
+what you do. That's why I like your
+
+747
+00:26:06,080 --> 00:26:09,600
+recipe cuz I'm like I need that in my
+
+748
+00:26:08,000 --> 00:26:12,320
+back pocket because I do this boring
+
+749
+00:26:09,600 --> 00:26:15,679
+stuff all day. But the thing is at least
+
+750
+00:26:12,320 --> 00:26:16,880
+for me like for what I need to get out
+
+751
+00:26:15,679 --> 00:26:18,799
+of my coffee in terms of like
+
+752
+00:26:16,880 --> 00:26:22,080
+information and data. It's just like
+
+753
+00:26:18,799 --> 00:26:23,600
+this gives me like a a highle overview
+
+754
+00:26:22,080 --> 00:26:24,080
+and perspective of like what's
+
+755
+00:26:23,600 --> 00:26:24,480
+happening.
+
+756
+00:26:24,080 --> 00:26:25,840
+>> Yeah.
+
+757
+00:26:24,480 --> 00:26:27,840
+>> And like can I brew this better? It's
+
+758
+00:26:25,840 --> 00:26:29,360
+like yeah I could brew this more fun and
+
+759
+00:26:27,840 --> 00:26:32,559
+like more volume, more loud, more
+
+760
+00:26:29,360 --> 00:26:34,720
+intensity, all that stuff. But like it
+
+761
+00:26:32,559 --> 00:26:37,760
+gives me a way of like it it's just a
+
+762
+00:26:34,720 --> 00:26:39,840
+different view of what um this coffee
+
+763
+00:26:37,760 --> 00:26:41,440
+has. And then the thing is like I
+
+764
+00:26:39,840 --> 00:26:43,279
+learned your recipe now. Now like every
+
+765
+00:26:41,440 --> 00:26:45,840
+morning I'm going to do like two I'm
+
+766
+00:26:43,279 --> 00:26:47,679
+going to do this like sterile analytical
+
+767
+00:26:45,840 --> 00:26:50,159
+thing and then I am going to do the
+
+768
+00:26:47,679 --> 00:26:51,760
+Brian Quan like highintensity thing so I
+
+769
+00:26:50,159 --> 00:26:53,440
+could have like bet best of both worlds
+
+770
+00:26:51,760 --> 00:26:54,159
+because they are going to be insanely
+
+771
+00:26:53,440 --> 00:26:56,320
+different man.
+
+772
+00:26:54,159 --> 00:26:58,000
+>> Yeah. No, like so I think this is really
+
+773
+00:26:56,320 --> 00:26:59,200
+apparent when like now this is cooling
+
+774
+00:26:58,000 --> 00:27:02,240
+down like the coffee is really cooling
+
+775
+00:26:59,200 --> 00:27:04,960
+down is is like you the the definition
+
+776
+00:27:02,240 --> 00:27:07,120
+and clarity of this is like crazy is
+
+777
+00:27:04,960 --> 00:27:09,760
+like we're getting so much information
+
+778
+00:27:07,120 --> 00:27:12,799
+of the coffee.
+
+779
+00:27:09,760 --> 00:27:13,440
+>> But I guess like it's not interesting.
+
+780
+00:27:12,799 --> 00:27:15,200
+No.
+
+781
+00:27:13,440 --> 00:27:16,240
+>> Right. Like but I I get the information
+
+782
+00:27:15,200 --> 00:27:18,159
+but it's like
+
+783
+00:27:16,240 --> 00:27:20,640
+>> it's just there. It's it's just but it's
+
+784
+00:27:18,159 --> 00:27:22,960
+not like presented in in any in any sort
+
+785
+00:27:20,640 --> 00:27:25,520
+of weird like forward or back. It's just
+
+786
+00:27:22,960 --> 00:27:27,520
+it's just there. It's like kind of like
+
+787
+00:27:25,520 --> 00:27:29,679
+I would say like compared to yours, it's
+
+788
+00:27:27,520 --> 00:27:31,200
+straight flat. It's just a flat line.
+
+789
+00:27:29,679 --> 00:27:33,120
+This is like the frequency response of
+
+790
+00:27:31,200 --> 00:27:34,240
+this coffee is straight neutral.
+
+791
+00:27:33,120 --> 00:27:36,559
+>> And the thing is
+
+792
+00:27:34,240 --> 00:27:38,960
+>> I guess it's like um
+
+793
+00:27:36,559 --> 00:27:41,600
+>> it's not the funnest way to brew,
+
+794
+00:27:38,960 --> 00:27:45,760
+>> but at the same time, this allows me to
+
+795
+00:27:41,600 --> 00:27:48,320
+know like the like max clarity of
+
+796
+00:27:45,760 --> 00:27:49,520
+things. So if I do something to this
+
+797
+00:27:48,320 --> 00:27:52,880
+recipe,
+
+798
+00:27:49,520 --> 00:27:55,200
+>> I can increase something. I can modulate
+
+799
+00:27:52,880 --> 00:27:57,919
+in a way that's more uh that's going to
+
+800
+00:27:55,200 --> 00:27:59,360
+be a little more expected and and show
+
+801
+00:27:57,919 --> 00:28:01,279
+itself more
+
+802
+00:27:59,360 --> 00:28:02,480
+>> and you know there's no surprises. This
+
+803
+00:28:01,279 --> 00:28:04,640
+is like
+
+804
+00:28:02,480 --> 00:28:05,600
+>> okay I did what I needed to do. This it
+
+805
+00:28:04,640 --> 00:28:08,399
+came out
+
+806
+00:28:05,600 --> 00:28:09,600
+>> and it's probably like a 19% or a 20 and
+
+807
+00:28:08,399 --> 00:28:11,200
+it's like
+
+808
+00:28:09,600 --> 00:28:13,679
+>> this is like
+
+809
+00:28:11,200 --> 00:28:15,520
+>> what this is what this is for me.
+
+810
+00:28:13,679 --> 00:28:17,679
+>> Yeah. But I mean, I'm tasting this and
+
+811
+00:28:15,520 --> 00:28:19,200
+I'm like, you can taste all of the the
+
+812
+00:28:17,679 --> 00:28:20,399
+especially when it's cooled down, you
+
+813
+00:28:19,200 --> 00:28:22,960
+can taste all the different components
+
+814
+00:28:20,399 --> 00:28:25,039
+of the coffee. Like you you 100% can
+
+815
+00:28:22,960 --> 00:28:27,039
+taste the like the roasting style, you
+
+816
+00:28:25,039 --> 00:28:28,720
+can taste the process, and you can
+
+817
+00:28:27,039 --> 00:28:30,559
+taste, you know, the varietal in here.
+
+818
+00:28:28,720 --> 00:28:32,320
+Like it's it's all there. And I think
+
+819
+00:28:30,559 --> 00:28:34,159
+that's what's like this is really
+
+820
+00:28:32,320 --> 00:28:35,520
+interesting to me. Like it's weird.
+
+821
+00:28:34,159 --> 00:28:36,799
+Yeah, it's weird. Like is this stuff
+
+822
+00:28:35,520 --> 00:28:39,360
+that I would enjoy drinking every single
+
+823
+00:28:36,799 --> 00:28:42,720
+day? No. I think if I if I if I wanted
+
+824
+00:28:39,360 --> 00:28:44,559
+to understand the potential of a coffee
+
+825
+00:28:42,720 --> 00:28:47,679
+and you know I was like this is I want
+
+826
+00:28:44,559 --> 00:28:49,120
+to learn the coffee I I wow this is like
+
+827
+00:28:47,679 --> 00:28:51,279
+really really good for that like this is
+
+828
+00:28:49,120 --> 00:28:53,600
+very it it just unlocks everything.
+
+829
+00:28:51,279 --> 00:28:55,520
+>> It's like is there defect is there you
+
+830
+00:28:53,600 --> 00:28:58,080
+know something about the roast or the
+
+831
+00:28:55,520 --> 00:28:59,840
+processing or the green that you know
+
+832
+00:28:58,080 --> 00:29:02,559
+you like or dislike. I mean, it's just
+
+833
+00:28:59,840 --> 00:29:05,360
+it's just easy to see a lot of the stuff
+
+834
+00:29:02,559 --> 00:29:07,279
+>> and it doesn't kind of shout
+
+835
+00:29:05,360 --> 00:29:08,640
+>> uh bias more towards one thing or
+
+836
+00:29:07,279 --> 00:29:10,000
+another. It's just kind of like
+
+837
+00:29:08,640 --> 00:29:12,320
+>> it's there. Yeah. Everything's just
+
+838
+00:29:10,000 --> 00:29:14,000
+there and easy for you to to pick apart.
+
+839
+00:29:12,320 --> 00:29:16,080
+Like I don't think you even need to have
+
+840
+00:29:14,000 --> 00:29:17,760
+like the best palette to to taste this
+
+841
+00:29:16,080 --> 00:29:19,840
+recipe. Like you can pick apart where
+
+842
+00:29:17,760 --> 00:29:21,440
+the acidity is, whereas like the mid
+
+843
+00:29:19,840 --> 00:29:22,559
+palette, the body, the sweetness, and
+
+844
+00:29:21,440 --> 00:29:25,039
+all of that, the processing, the
+
+845
+00:29:22,559 --> 00:29:26,399
+varietal, like it's all just in here. Um
+
+846
+00:29:25,039 --> 00:29:27,679
+you know, whereas my recipe is like I'm
+
+847
+00:29:26,399 --> 00:29:29,760
+just going to push the acidity up and
+
+848
+00:29:27,679 --> 00:29:32,159
+then it Yeah. And then it masks a lot of
+
+849
+00:29:29,760 --> 00:29:33,360
+the potential defects and that. But
+
+850
+00:29:32,159 --> 00:29:35,360
+>> I like it better than mine.
+
+851
+00:29:33,360 --> 00:29:35,760
+>> Yeah. But it's different. It's different
+
+852
+00:29:35,360 --> 00:29:37,520
+style.
+
+853
+00:29:35,760 --> 00:29:39,679
+>> But this is like when I clock in, this
+
+854
+00:29:37,520 --> 00:29:42,159
+is like I have to do this.
+
+855
+00:29:39,679 --> 00:29:44,000
+>> This is like what it is. But, you know,
+
+856
+00:29:42,159 --> 00:29:46,320
+it will take it will tell me a lot
+
+857
+00:29:44,000 --> 00:29:48,559
+about, you know, what I got out of the
+
+858
+00:29:46,320 --> 00:29:50,640
+bag. And if there's something missing,
+
+859
+00:29:48,559 --> 00:29:52,559
+it's it's just kind of like I kind of
+
+860
+00:29:50,640 --> 00:29:54,559
+it's easier for me to tell like, oh, was
+
+861
+00:29:52,559 --> 00:29:56,240
+it was it my brewing or was it the roast
+
+862
+00:29:54,559 --> 00:29:57,679
+or was it, you know, the green? It's
+
+863
+00:29:56,240 --> 00:29:59,039
+like you you have a little more
+
+864
+00:29:57,679 --> 00:30:00,559
+information because
+
+865
+00:29:59,039 --> 00:30:02,240
+>> it's just because it's flatter,
+
+866
+00:30:00,559 --> 00:30:03,840
+>> right? And you can correlate what is,
+
+867
+00:30:02,240 --> 00:30:06,159
+you know, what is the reason for
+
+868
+00:30:03,840 --> 00:30:07,760
+something, right? Um but yeah, that I
+
+869
+00:30:06,159 --> 00:30:10,080
+just wanted to show that off because I
+
+870
+00:30:07,760 --> 00:30:12,240
+think this is like so fun, right?
+
+871
+00:30:10,080 --> 00:30:14,720
+Recipes are just a a great way you can
+
+872
+00:30:12,240 --> 00:30:17,520
+express yourself and express the coffee
+
+873
+00:30:14,720 --> 00:30:20,559
+and um this is the Thank you. This is
+
+874
+00:30:17,520 --> 00:30:23,279
+the complete opposite to what I do and I
+
+875
+00:30:20,559 --> 00:30:25,360
+think it's just super fascinating. Like
+
+876
+00:30:23,279 --> 00:30:27,520
+this is such a fascinating recipe. So,
+
+877
+00:30:25,360 --> 00:30:28,880
+um I was going to say, yeah, I think
+
+878
+00:30:27,520 --> 00:30:31,279
+people should try, you should try, you
+
+879
+00:30:28,880 --> 00:30:32,320
+should try this once and see, right? You
+
+880
+00:30:31,279 --> 00:30:33,520
+should explore.
+
+881
+00:30:32,320 --> 00:30:36,480
+>> K go to him, man.
+
+882
+00:30:33,520 --> 00:30:38,640
+>> Yeah. Uh but just one more thing. Okay.
+
+883
+00:30:36,480 --> 00:30:41,120
+>> One more thing about the chaff thing.
+
+884
+00:30:38,640 --> 00:30:43,440
+And of course, it's like um when you
+
+885
+00:30:41,120 --> 00:30:45,919
+have coffees, you know, roasted certain
+
+886
+00:30:43,440 --> 00:30:47,200
+ways, they might not have as much chaff
+
+887
+00:30:45,919 --> 00:30:48,960
+as others, just depending on
+
+888
+00:30:47,200 --> 00:30:51,120
+development, processing, whatever it is.
+
+889
+00:30:48,960 --> 00:30:53,120
+So like some coffees, lighter roasted
+
+890
+00:30:51,120 --> 00:30:55,039
+coffees, you know, just hit first crack
+
+891
+00:30:53,120 --> 00:30:57,279
+or whatever and then you have a ton of
+
+892
+00:30:55,039 --> 00:30:59,360
+chaff that's left in center cut and
+
+893
+00:30:57,279 --> 00:31:01,679
+inside the bean and you grind it and you
+
+894
+00:30:59,360 --> 00:31:03,679
+brew with it, you might not taste it,
+
+895
+00:31:01,679 --> 00:31:06,880
+right? It might blend into some type of
+
+896
+00:31:03,679 --> 00:31:09,440
+florality or it might kind of uh become
+
+897
+00:31:06,880 --> 00:31:11,679
+a good component or part of the flavor
+
+898
+00:31:09,440 --> 00:31:13,600
+entire flavor. But at the same time like
+
+899
+00:31:11,679 --> 00:31:15,200
+for me I'm always searching for I'm
+
+900
+00:31:13,600 --> 00:31:16,799
+always looking for is there you know
+
+901
+00:31:15,200 --> 00:31:19,440
+does it affect does it not? Sometimes I
+
+902
+00:31:16,799 --> 00:31:21,120
+brew with chaff, sometimes I don't. But
+
+903
+00:31:19,440 --> 00:31:24,159
+you know like for one thing people who
+
+904
+00:31:21,120 --> 00:31:26,320
+say that they don't want it or they do
+
+905
+00:31:24,159 --> 00:31:28,720
+want it or they don't care you know like
+
+906
+00:31:26,320 --> 00:31:30,640
+one main thing is you know I always take
+
+907
+00:31:28,720 --> 00:31:34,080
+out chap and I look at what's left over
+
+908
+00:31:30,640 --> 00:31:36,240
+here and this is like it's not a lot but
+
+909
+00:31:34,080 --> 00:31:38,880
+it's enough right and it's like if I
+
+910
+00:31:36,240 --> 00:31:42,080
+said hey Brian like let's do a switch
+
+911
+00:31:38,880 --> 00:31:44,240
+v60 right and then
+
+912
+00:31:42,080 --> 00:31:46,159
+>> right before you're about to extract
+
+913
+00:31:44,240 --> 00:31:47,600
+like if I asked you yo can I add this in
+
+914
+00:31:46,159 --> 00:31:49,360
+there
+
+915
+00:31:47,600 --> 00:31:51,360
+>> that's the question. Some people might
+
+916
+00:31:49,360 --> 00:31:53,919
+say, "Well, I won't taste it."
+
+917
+00:31:51,360 --> 00:31:56,159
+>> But like for you to look at that pile
+
+918
+00:31:53,919 --> 00:31:57,279
+and say that you won't taste that is
+
+919
+00:31:56,159 --> 00:31:57,840
+kind of crazy.
+
+920
+00:31:57,279 --> 00:32:00,320
+>> Yeah,
+
+921
+00:31:57,840 --> 00:32:02,240
+>> you might taste it, right? So like
+
+922
+00:32:00,320 --> 00:32:04,399
+that's another question that I always
+
+923
+00:32:02,240 --> 00:32:06,320
+have to ask myself. If I have a process
+
+924
+00:32:04,399 --> 00:32:08,640
+or if I do something chaff removal,
+
+925
+00:32:06,320 --> 00:32:10,960
+whatever it is, it sounds really minutia
+
+926
+00:32:08,640 --> 00:32:13,039
+or like kind of insignificant. You lay
+
+927
+00:32:10,960 --> 00:32:15,120
+all this stuff on the table and you kind
+
+928
+00:32:13,039 --> 00:32:16,880
+of like individually organize everything
+
+929
+00:32:15,120 --> 00:32:18,720
+out and you're like, "Do I need this? Do
+
+930
+00:32:16,880 --> 00:32:21,600
+I need that? Is it better than this? Is
+
+931
+00:32:18,720 --> 00:32:23,840
+it worse than this? And and you'll get
+
+932
+00:32:21,600 --> 00:32:26,240
+answers. And that gives you a little
+
+933
+00:32:23,840 --> 00:32:28,640
+feedback on your own behavior and and
+
+934
+00:32:26,240 --> 00:32:31,519
+and why you do things and why you won't
+
+935
+00:32:28,640 --> 00:32:33,600
+and why other people might not care if I
+
+936
+00:32:31,519 --> 00:32:34,399
+put that in. But if I put that into your
+
+937
+00:32:33,600 --> 00:32:36,559
+cup right now, you're going to be like,
+
+938
+00:32:34,399 --> 00:32:37,919
+"Get the hell out. Yo, this cost $50.
+
+939
+00:32:36,559 --> 00:32:39,760
+What are you doing?" Right? But it's
+
+940
+00:32:37,919 --> 00:32:42,159
+like a lot of times, you know, we don't
+
+941
+00:32:39,760 --> 00:32:44,640
+think about it. And that's in most of
+
+942
+00:32:42,159 --> 00:32:46,960
+these cups. This is an expensive bag.
+
+943
+00:32:44,640 --> 00:32:49,360
+this is part of coffee of course it's
+
+944
+00:32:46,960 --> 00:32:50,880
+fine you know but when we separate these
+
+945
+00:32:49,360 --> 00:32:52,240
+things like
+
+946
+00:32:50,880 --> 00:32:54,240
+>> do you want it
+
+947
+00:32:52,240 --> 00:32:55,760
+>> you know and that's up to the user to
+
+948
+00:32:54,240 --> 00:32:57,519
+say that I don't want it
+
+949
+00:32:55,760 --> 00:32:59,600
+>> you know so if they had some insane like
+
+950
+00:32:57,519 --> 00:33:01,039
+airblowing chat removal thing
+
+951
+00:32:59,600 --> 00:33:02,880
+>> you might use it
+
+952
+00:33:01,039 --> 00:33:04,159
+>> yeah but this is the thing that will
+
+953
+00:33:02,880 --> 00:33:06,000
+tell you if this is something that you
+
+954
+00:33:04,159 --> 00:33:08,320
+you should care about right is like do
+
+955
+00:33:06,000 --> 00:33:10,640
+doing that step and and just seeing cuz
+
+956
+00:33:08,320 --> 00:33:12,559
+like yeah this is a great question like
+
+957
+00:33:10,640 --> 00:33:14,559
+for me I was like I probably like I'm
+
+958
+00:33:12,559 --> 00:33:17,519
+trained to say no I don't
+
+959
+00:33:14,559 --> 00:33:20,080
+But then if you don't know what it does,
+
+960
+00:33:17,519 --> 00:33:23,120
+it could be good or bad. You don't know
+
+961
+00:33:20,080 --> 00:33:24,880
+that that exact answer. So I think this
+
+962
+00:33:23,120 --> 00:33:26,399
+is like what's really, you know, this is
+
+963
+00:33:24,880 --> 00:33:29,840
+insane, right? Obviously, it's insane,
+
+964
+00:33:26,399 --> 00:33:32,000
+but it it it gives you the knowledge and
+
+965
+00:33:29,840 --> 00:33:33,519
+at least can let you kind of decouple
+
+966
+00:33:32,000 --> 00:33:35,279
+things be like, "Oh, this does this and
+
+967
+00:33:33,519 --> 00:33:36,640
+this does this." And at least in the
+
+968
+00:33:35,279 --> 00:33:39,519
+recipe that we're tasting like, yeah, we
+
+969
+00:33:36,640 --> 00:33:41,279
+can definitely see where are all these
+
+970
+00:33:39,519 --> 00:33:43,279
+like how all the processes and how all
+
+971
+00:33:41,279 --> 00:33:45,360
+that combined together into a final
+
+972
+00:33:43,279 --> 00:33:46,320
+brew. Yeah. Wow. This is very
+
+973
+00:33:45,360 --> 00:33:49,360
+fascinating.
+
+974
+00:33:46,320 --> 00:33:51,039
+>> Crazy. What? Maybe this is something I
+
+975
+00:33:49,360 --> 00:33:52,720
+do before and then I can be like, okay,
+
+976
+00:33:51,039 --> 00:33:54,640
+now it gives me a good idea of what like
+
+977
+00:33:52,720 --> 00:33:56,640
+the better agitation, you know, higher
+
+978
+00:33:54,640 --> 00:33:58,159
+agitation stuff does, right? Uh because
+
+979
+00:33:56,640 --> 00:34:00,159
+this gives you gives me like such a
+
+980
+00:33:58,159 --> 00:34:03,360
+clear picture and understanding of the
+
+981
+00:34:00,159 --> 00:34:04,640
+coffee and how it behaves. Um, but yeah,
+
+982
+00:34:03,360 --> 00:34:06,240
+I wanted to show this off because I
+
+983
+00:34:04,640 --> 00:34:07,279
+thought it was fun. It's just like there
+
+984
+00:34:06,240 --> 00:34:08,480
+are levels to this.
+
+985
+00:34:07,279 --> 00:34:10,639
+>> Yeah. Yeah. Yeah. Definitely.
+
+986
+00:34:08,480 --> 00:34:13,599
+Definitely. And I think I think the more
+
+987
+00:34:10,639 --> 00:34:16,560
+people continue to like do weird stuff
+
+988
+00:34:13,599 --> 00:34:18,079
+and actually able to share knowledge or,
+
+989
+00:34:16,560 --> 00:34:20,399
+you know, products or whatever it is
+
+990
+00:34:18,079 --> 00:34:21,919
+out, it's like the more of like newer
+
+991
+00:34:20,399 --> 00:34:22,560
+conversations, you know, we could have.
+
+992
+00:34:21,919 --> 00:34:24,800
+So,
+
+993
+00:34:22,560 --> 00:34:27,679
+>> it's definitely a great thing.
+
+994
+00:34:24,800 --> 00:34:29,760
+>> Yeah. But yeah, that that's what Yeah.
+
+995
+00:34:27,679 --> 00:34:31,520
+like the the time to set up is already I
+
+996
+00:34:29,760 --> 00:34:33,599
+know some guys you guys already finished
+
+997
+00:34:31,520 --> 00:34:37,040
+your entire brew and just the setting up
+
+998
+00:34:33,599 --> 00:34:38,879
+the the before you brew. But yeah, I
+
+999
+00:34:37,040 --> 00:34:40,240
+wanted to show that off. Thank you guys
+
+1000
+00:34:38,879 --> 00:34:42,399
+so much for sending the time to watch
+
+1001
+00:34:40,240 --> 00:34:44,480
+this video and watch the craziness.
+
+1002
+00:34:42,399 --> 00:34:45,760
+Thank you Ray for showing that off. Uh
+
+1003
+00:34:44,480 --> 00:34:47,200
+if you have any questions, you know,
+
+1004
+00:34:45,760 --> 00:34:49,280
+leave them in the comments. But
+
+1005
+00:34:47,200 --> 00:34:50,720
+otherwise, we might come back, make some
+
+1006
+00:34:49,280 --> 00:34:54,639
+more videos, but we'll we'll see you
+
+1007
+00:34:50,720 --> 00:34:54,639
+guys later. Thank you. Sorry.
+

@@ -1,0 +1,1748 @@
+1
+00:00:00,000 --> 00:00:05,200
+Okay. All right. We're hanging out with
+
+2
+00:00:01,520 --> 00:00:08,320
+Ming and he's got a secret coffee.
+
+3
+00:00:05,200 --> 00:00:10,080
+Yeah. So, we have our I guess it's a
+
+4
+00:00:08,320 --> 00:00:11,599
+secret, but it's not maybe that much of
+
+5
+00:00:10,080 --> 00:00:15,440
+a secret anymore by the time this goes
+
+6
+00:00:11,599 --> 00:00:18,800
+out. Um, a really really good geisha
+
+7
+00:00:15,440 --> 00:00:21,680
+from Raquel Lasso. Um, one of the most
+
+8
+00:00:18,800 --> 00:00:24,480
+like red flavor forward gishes that I've
+
+9
+00:00:21,680 --> 00:00:26,160
+had in a while. Pure washed. Um, and so
+
+10
+00:00:24,480 --> 00:00:28,640
+we're doing some tests right now of
+
+11
+00:00:26,160 --> 00:00:30,240
+different roast profiling that I've been
+
+12
+00:00:28,640 --> 00:00:33,200
+working on. We're really trying to get
+
+13
+00:00:30,240 --> 00:00:34,840
+this one like nailed in for production.
+
+14
+00:00:33,200 --> 00:00:37,280
+Um so just doing
+
+15
+00:00:34,840 --> 00:00:40,079
+some brewing right now of one of the
+
+16
+00:00:37,280 --> 00:00:41,559
+profiles. These are really small batches
+
+17
+00:00:40,079 --> 00:00:43,760
+on
+
+18
+00:00:41,559 --> 00:00:46,399
+Alloring. Yeah. But this is going to be
+
+19
+00:00:43,760 --> 00:00:49,600
+a sick collab coffee. Actually wash
+
+20
+00:00:46,399 --> 00:00:51,039
+Gisha. Insane. Um but we're going to
+
+21
+00:00:49,600 --> 00:00:54,160
+brew this. But we're going to show you
+
+22
+00:00:51,039 --> 00:00:57,680
+guys some some insane stuff today which
+
+23
+00:00:54,160 --> 00:00:59,440
+is uh crazy water setup. That's what
+
+24
+00:00:57,680 --> 00:01:02,559
+this video is for. Yeah, we can talk all
+
+25
+00:00:59,440 --> 00:01:04,239
+about water and how deep we've gone.
+
+26
+00:01:02,559 --> 00:01:06,000
+Yeah, but uh this coffee is coming out,
+
+27
+00:01:04,239 --> 00:01:08,159
+so be on be on the lookout for it. But
+
+28
+00:01:06,000 --> 00:01:10,000
+uh otherwise, we'll we'll finish brewing
+
+29
+00:01:08,159 --> 00:01:12,560
+this coffee and then we'll go into there
+
+30
+00:01:10,000 --> 00:01:14,000
+and show you some uh crazy stuff. Yeah.
+
+31
+00:01:12,560 --> 00:01:16,479
+Finally, after all this time, we have a
+
+32
+00:01:14,000 --> 00:01:17,600
+pure wash coffee for Brian Collab. All
+
+33
+00:01:16,479 --> 00:01:20,320
+right, we're going to look at this
+
+34
+00:01:17,600 --> 00:01:23,040
+insane water setup. So, we're at the
+
+35
+00:01:20,320 --> 00:01:24,240
+shop. We're outside. Uh we'll go inside.
+
+36
+00:01:23,040 --> 00:01:26,240
+We'll show you what's what's back there.
+
+37
+00:01:24,240 --> 00:01:30,560
+But uh why don't we start out here and
+
+38
+00:01:26,240 --> 00:01:34,960
+you can tell us about your insane plans.
+
+39
+00:01:30,560 --> 00:01:36,920
+Yeah. Um so water is obviously
+
+40
+00:01:34,960 --> 00:01:39,200
+incredibly important for coffee. I think
+
+41
+00:01:36,920 --> 00:01:41,200
+everybody in your audience already knows
+
+42
+00:01:39,200 --> 00:01:44,000
+this. Um this is especially true in the
+
+43
+00:01:41,200 --> 00:01:45,680
+coffee shop. Uh and it's something we've
+
+44
+00:01:44,000 --> 00:01:47,759
+personally been struggling with and
+
+45
+00:01:45,680 --> 00:01:49,200
+trying to improve. And so we've been
+
+46
+00:01:47,759 --> 00:01:52,399
+doing a lot of like tinkering on the
+
+47
+00:01:49,200 --> 00:01:54,159
+side and have landed on a pretty unique
+
+48
+00:01:52,399 --> 00:01:56,320
+solution that might be a little bit fun
+
+49
+00:01:54,159 --> 00:01:57,920
+for some others to hear about and you
+
+50
+00:01:56,320 --> 00:01:59,759
+know some pieces maybe that will be
+
+51
+00:01:57,920 --> 00:02:02,560
+worth taking and some pieces that are
+
+52
+00:01:59,759 --> 00:02:04,640
+just kind of silly. Um but yeah just to
+
+53
+00:02:02,560 --> 00:02:06,240
+walk you through the how the water is
+
+54
+00:02:04,640 --> 00:02:08,080
+plumbed in the shop. We basically have
+
+55
+00:02:06,240 --> 00:02:10,560
+two lines that feeds the shop. We have
+
+56
+00:02:08,080 --> 00:02:13,200
+our city water which in the city of San
+
+57
+00:02:10,560 --> 00:02:15,760
+Jose is I would just say not that good.
+
+58
+00:02:13,200 --> 00:02:18,319
+Um, and then we have a a separate line
+
+59
+00:02:15,760 --> 00:02:20,319
+that gets either filtered or RORO, and
+
+60
+00:02:18,319 --> 00:02:23,280
+then that feeds all the equipment that
+
+61
+00:02:20,319 --> 00:02:25,520
+touches coffee. So, the pourover tap
+
+62
+00:02:23,280 --> 00:02:28,400
+here, um, the espresso machine,
+
+63
+00:02:25,520 --> 00:02:30,160
+obviously, our batch brewer in the back,
+
+64
+00:02:28,400 --> 00:02:32,319
+uh, and our ice machines as well since
+
+65
+00:02:30,160 --> 00:02:34,319
+the ice cubes also touch coffee. Um,
+
+66
+00:02:32,319 --> 00:02:37,120
+those are all running off of this like
+
+67
+00:02:34,319 --> 00:02:38,959
+separate RO line. But, uh, we've had
+
+68
+00:02:37,120 --> 00:02:40,560
+consistency issues. So, we've been
+
+69
+00:02:38,959 --> 00:02:42,879
+trying to think of ways to improve
+
+70
+00:02:40,560 --> 00:02:45,680
+consistency and taste cuz obviously the
+
+71
+00:02:42,879 --> 00:02:47,599
+same water for pourovers is not going to
+
+72
+00:02:45,680 --> 00:02:51,920
+be the best water to use for espresso
+
+73
+00:02:47,599 --> 00:02:53,519
+and vice versa. Um, so we finally gotten
+
+74
+00:02:51,920 --> 00:02:55,040
+to a place where I think things are a
+
+75
+00:02:53,519 --> 00:02:57,519
+lot more optimized now, especially
+
+76
+00:02:55,040 --> 00:02:59,760
+pourover water and uh things are a lot
+
+77
+00:02:57,519 --> 00:03:01,519
+more stable, consistent day-to-day. So,
+
+78
+00:02:59,760 --> 00:03:03,680
+yeah, I can show you how we achieve
+
+79
+00:03:01,519 --> 00:03:06,560
+that. Um,
+
+80
+00:03:03,680 --> 00:03:11,400
+yeah. Yeah, let's go. Let's go and see
+
+81
+00:03:06,560 --> 00:03:11,400
+the insanity. All right.
+
+82
+00:03:12,720 --> 00:03:18,000
+All right. So, we're in the back now.
+
+83
+00:03:14,959 --> 00:03:21,440
+So, San Jose water is incredibly hard
+
+84
+00:03:18,000 --> 00:03:23,920
+and so uh we wanted to invest in an RO
+
+85
+00:03:21,440 --> 00:03:26,000
+system early on, but if you see here,
+
+86
+00:03:23,920 --> 00:03:28,800
+this doesn't look like your typical RO
+
+87
+00:03:26,000 --> 00:03:31,920
+system anymore. Uh we've done quite a
+
+88
+00:03:28,800 --> 00:03:34,959
+lot of tinkering and have uh modified it
+
+89
+00:03:31,920 --> 00:03:38,480
+quite a bit. So what we've noticed that
+
+90
+00:03:34,959 --> 00:03:40,959
+the TDS of the incoming city water here
+
+91
+00:03:38,480 --> 00:03:42,640
+actually fluctuates dramatically and not
+
+92
+00:03:40,959 --> 00:03:45,319
+even just when it rains which is like
+
+93
+00:03:42,640 --> 00:03:48,560
+typical in other cities um but even on a
+
+94
+00:03:45,319 --> 00:03:51,360
+like intraday basis like the morning to
+
+95
+00:03:48,560 --> 00:03:53,280
+the afternoon the TDS can swing pretty
+
+96
+00:03:51,360 --> 00:03:55,680
+significantly. So, the way that this RO
+
+97
+00:03:53,280 --> 00:03:59,599
+system works out of the box, u which is
+
+98
+00:03:55,680 --> 00:04:02,239
+a great RO system by um Peter, uh is
+
+99
+00:03:59,599 --> 00:04:04,239
+there's a mixing valve so that you can
+
+100
+00:04:02,239 --> 00:04:06,159
+RO it and then you can use a mixing
+
+101
+00:04:04,239 --> 00:04:08,120
+valve for a little bit of tap mix in to
+
+102
+00:04:06,159 --> 00:04:11,519
+try to get like a little bit of bass
+
+103
+00:04:08,120 --> 00:04:13,680
+TDS. Um we were finding that we had to
+
+104
+00:04:11,519 --> 00:04:16,799
+turn it all the way down basically when
+
+105
+00:04:13,680 --> 00:04:18,079
+it was uh like mid-afternoon and then in
+
+106
+00:04:16,799 --> 00:04:20,560
+the morning we'd have to turn it all the
+
+107
+00:04:18,079 --> 00:04:22,240
+way back up because the TDS was just all
+
+108
+00:04:20,560 --> 00:04:25,040
+over the place. Yeah. to accomplish the
+
+109
+00:04:22,240 --> 00:04:26,639
+correct TDS you want for brew. Yeah. And
+
+110
+00:04:25,040 --> 00:04:29,120
+so we did a lot of things. One, we
+
+111
+00:04:26,639 --> 00:04:31,759
+looked into, okay, can we just get it to
+
+112
+00:04:29,120 --> 00:04:34,720
+zero TDS and feed everything zero TDS
+
+113
+00:04:31,759 --> 00:04:37,600
+and add, you know, remmineralization
+
+114
+00:04:34,720 --> 00:04:40,400
+cartridges into every equipment. Um,
+
+115
+00:04:37,600 --> 00:04:42,639
+based on the volume of like our shop,
+
+116
+00:04:40,400 --> 00:04:44,720
+it, you know, we'd be spending mid
+
+117
+00:04:42,639 --> 00:04:47,919
+hundreds of dollars every month just to
+
+118
+00:04:44,720 --> 00:04:50,160
+like refresh the resin material. So, you
+
+119
+00:04:47,919 --> 00:04:52,960
+know, using deionizers was kind of cost
+
+120
+00:04:50,160 --> 00:04:55,479
+prohibit prohibitive. Also, those inline
+
+121
+00:04:52,960 --> 00:04:58,639
+cartridges are very
+
+122
+00:04:55,479 --> 00:05:00,240
+um not consistent. Like, if you've ever
+
+123
+00:04:58,639 --> 00:05:02,560
+had one at home, you probably realize
+
+124
+00:05:00,240 --> 00:05:04,720
+this with your like homero system, but
+
+125
+00:05:02,560 --> 00:05:06,320
+if the water isn't moving, it just soaks
+
+126
+00:05:04,720 --> 00:05:09,360
+up more and more of those minerals. So,
+
+127
+00:05:06,320 --> 00:05:11,199
+when it first comes out, it's incredibly
+
+128
+00:05:09,360 --> 00:05:13,280
+high mineral content and then if it
+
+129
+00:05:11,199 --> 00:05:15,759
+flows for a while, it drops. So, it's
+
+130
+00:05:13,280 --> 00:05:18,479
+really hard to achieve like consistency.
+
+131
+00:05:15,759 --> 00:05:21,360
+Um but our first step was like okay one
+
+132
+00:05:18,479 --> 00:05:23,280
+we need to know what our TDS is on a
+
+133
+00:05:21,360 --> 00:05:27,520
+daily basis and two we need to try to
+
+134
+00:05:23,280 --> 00:05:28,960
+like get the source stabilized. So uh we
+
+135
+00:05:27,520 --> 00:05:32,240
+basically added a whole bunch of
+
+136
+00:05:28,960 --> 00:05:35,840
+sensors. So I have a flow meter and TDS
+
+137
+00:05:32,240 --> 00:05:37,560
+meters here and those are hooked up to
+
+138
+00:05:35,840 --> 00:05:43,120
+this ridiculous
+
+139
+00:05:37,560 --> 00:05:45,199
+contraption. So this is a Raspberry Pi.
+
+140
+00:05:43,120 --> 00:05:47,759
+Um, so I'm actually planning to just
+
+141
+00:05:45,199 --> 00:05:49,680
+share the code for this, but nowadays
+
+142
+00:05:47,759 --> 00:05:52,440
+it's really easy to just get a like a
+
+143
+00:05:49,680 --> 00:05:54,479
+$40 Raspberry Pi and get free online
+
+144
+00:05:52,440 --> 00:05:56,960
+monitoring with just a little bit of
+
+145
+00:05:54,479 --> 00:05:59,360
+code. Um, so what this is doing is it's
+
+146
+00:05:56,960 --> 00:06:02,080
+reading TDS from the city as well as
+
+147
+00:05:59,360 --> 00:06:04,160
+like post RORO as well as like the flow
+
+148
+00:06:02,080 --> 00:06:05,680
+meter and it's reporting all of that
+
+149
+00:06:04,160 --> 00:06:07,280
+online so that we have like a little
+
+150
+00:06:05,680 --> 00:06:10,400
+dashboard that I'll show you that you
+
+151
+00:06:07,280 --> 00:06:13,039
+can like see how the TDS is changing.
+
+152
+00:06:10,400 --> 00:06:14,800
+But then the second part is uh there's
+
+153
+00:06:13,039 --> 00:06:16,479
+more.
+
+154
+00:06:14,800 --> 00:06:19,199
+This ridiculous thing is just like a
+
+155
+00:06:16,479 --> 00:06:22,560
+spare servo motor that I had and it's
+
+156
+00:06:19,199 --> 00:06:25,360
+turning this little belt. So instead of
+
+157
+00:06:22,560 --> 00:06:27,759
+us uh having to move uh valves, instead
+
+158
+00:06:25,360 --> 00:06:29,600
+of me turning the valve, now we have a
+
+159
+00:06:27,759 --> 00:06:32,080
+motor that's basically just trying to
+
+160
+00:06:29,600 --> 00:06:33,759
+error correct. So whenever the TDS is
+
+161
+00:06:32,080 --> 00:06:35,280
+shooting really high, when the city
+
+162
+00:06:33,759 --> 00:06:37,520
+water is like getting really hard for
+
+163
+00:06:35,280 --> 00:06:40,000
+some reason, it's trying to turn that
+
+164
+00:06:37,520 --> 00:06:43,039
+back down to balance to balance. And and
+
+165
+00:06:40,000 --> 00:06:45,360
+we did get the water tested. So San Jose
+
+166
+00:06:43,039 --> 00:06:47,759
+water San Jose water is really hard. But
+
+167
+00:06:45,360 --> 00:06:49,120
+the the mineral balance is not bad. So
+
+168
+00:06:47,759 --> 00:06:50,639
+we don't want to throw all of it away.
+
+169
+00:06:49,120 --> 00:06:54,479
+It's actually a good base to build off
+
+170
+00:06:50,639 --> 00:06:56,639
+of. It's like one one KH to GH. So it
+
+171
+00:06:54,479 --> 00:06:58,560
+has a good amount of like, you know,
+
+172
+00:06:56,639 --> 00:07:00,639
+good buffer in there. And then the the G
+
+173
+00:06:58,560 --> 00:07:02,880
+the general hardness is mostly calcium,
+
+174
+00:07:00,639 --> 00:07:05,360
+but there's some magnesium and potassium
+
+175
+00:07:02,880 --> 00:07:07,680
+sodium in there. So it's like a fairly
+
+176
+00:07:05,360 --> 00:07:09,360
+decent start. So we wanted to try to use
+
+177
+00:07:07,680 --> 00:07:12,479
+as much of that as possible. So, we're
+
+178
+00:07:09,360 --> 00:07:15,120
+just targeting a specific TDS that we've
+
+179
+00:07:12,479 --> 00:07:17,360
+programmed to the Raspberry Pi. And then
+
+180
+00:07:15,120 --> 00:07:19,599
+it's if you look at it, it just like
+
+181
+00:07:17,360 --> 00:07:22,080
+turns the knob all day to try. Yeah. To
+
+182
+00:07:19,599 --> 00:07:23,440
+try to compensate. So, we probably won't
+
+183
+00:07:22,080 --> 00:07:25,520
+see it. Well, maybe I'll see if I can
+
+184
+00:07:23,440 --> 00:07:26,960
+catch it later, but probably not. I
+
+185
+00:07:25,520 --> 00:07:28,479
+think it's at a very high point right
+
+186
+00:07:26,960 --> 00:07:30,520
+now, so it's probably just turned mostly
+
+187
+00:07:28,479 --> 00:07:33,919
+off. Yeah.
+
+188
+00:07:30,520 --> 00:07:37,440
+Um, but that has allowed us to kind of
+
+189
+00:07:33,919 --> 00:07:39,680
+set the base TDS to some level of
+
+190
+00:07:37,440 --> 00:07:41,720
+stability now for the shop without
+
+191
+00:07:39,680 --> 00:07:44,960
+having to, you know, have filters that
+
+192
+00:07:41,720 --> 00:07:47,360
+expire or deionizers to try to get it to
+
+193
+00:07:44,960 --> 00:07:48,880
+zero, which is a lot more expensive. And
+
+194
+00:07:47,360 --> 00:07:50,560
+so we're basically trying to like target
+
+195
+00:07:48,880 --> 00:07:52,800
+the minimum amount that will still make
+
+196
+00:07:50,560 --> 00:07:54,960
+pretty decent batch brew and also be
+
+197
+00:07:52,800 --> 00:07:56,879
+healthy to use for like ice machines and
+
+198
+00:07:54,960 --> 00:07:59,680
+won't add too much buffer when you know
+
+199
+00:07:56,879 --> 00:08:01,879
+you're using it for ice pover.
+
+200
+00:07:59,680 --> 00:08:04,479
+Um, so that's ridiculous part number
+
+201
+00:08:01,879 --> 00:08:07,280
+one. And then, uh, I I'll leave the
+
+202
+00:08:04,479 --> 00:08:09,759
+cover off, but this is feeding some big
+
+203
+00:08:07,280 --> 00:08:12,160
+tanks that we have that are accumulating
+
+204
+00:08:09,759 --> 00:08:14,960
+water for the rest of the equipment. Um,
+
+205
+00:08:12,160 --> 00:08:17,840
+so we have about like 20 gallons or so
+
+206
+00:08:14,960 --> 00:08:20,160
+built up here that feeds back into the
+
+207
+00:08:17,840 --> 00:08:23,759
+piping to feed all the equipment. And
+
+208
+00:08:20,160 --> 00:08:27,440
+then I'll show you the poroverver setup.
+
+209
+00:08:23,759 --> 00:08:29,280
+So, we start with um just a very low
+
+210
+00:08:27,440 --> 00:08:31,440
+amount of buffer that we like the cage
+
+211
+00:08:29,280 --> 00:08:34,880
+where it's at for our fruit forward
+
+212
+00:08:31,440 --> 00:08:37,680
+coffees. Um but obviously we want a lot
+
+213
+00:08:34,880 --> 00:08:41,800
+more like mineral general hardness um
+
+214
+00:08:37,680 --> 00:08:43,919
+for flavor perception for pourovers.
+
+215
+00:08:41,800 --> 00:08:47,800
+So what we have here I'm just going to
+
+216
+00:08:43,919 --> 00:08:47,800
+be on your left by the way.
+
+217
+00:08:48,160 --> 00:08:56,200
+So ridiculous part number two. Uh we
+
+218
+00:08:52,240 --> 00:09:00,080
+have our incoming RO water now feeding
+
+219
+00:08:56,200 --> 00:09:03,000
+into a mechanical injection pump. Okay.
+
+220
+00:09:00,080 --> 00:09:06,560
+And so this is actually used for
+
+221
+00:09:03,000 --> 00:09:08,399
+um things like uh chlorine injection
+
+222
+00:09:06,560 --> 00:09:11,279
+into like commercial like pools and
+
+223
+00:09:08,399 --> 00:09:14,000
+stuff or fertilizer injection or like
+
+224
+00:09:11,279 --> 00:09:16,560
+car wash soap injection. It's a very
+
+225
+00:09:14,000 --> 00:09:18,720
+general purpose mechanical injector and
+
+226
+00:09:16,560 --> 00:09:21,920
+what it does is it takes a certain
+
+227
+00:09:18,720 --> 00:09:25,040
+amount of input liquid and it mixes in a
+
+228
+00:09:21,920 --> 00:09:27,279
+fixed volume of concentrate. Okay. So
+
+229
+00:09:25,040 --> 00:09:30,080
+what we have here oh it's concentrate
+
+230
+00:09:27,279 --> 00:09:34,240
+pourover concentrate which right now is
+
+231
+00:09:30,080 --> 00:09:37,040
+a mix of we really like um boosting the
+
+232
+00:09:34,240 --> 00:09:40,240
+magnesium and the sodium. So we're using
+
+233
+00:09:37,040 --> 00:09:42,720
+like a magnesium sodium mix right now
+
+234
+00:09:40,240 --> 00:09:44,560
+but it kind of allows us to experiment.
+
+235
+00:09:42,720 --> 00:09:46,640
+So like if we want to change and add
+
+236
+00:09:44,560 --> 00:09:48,560
+more potassium in the future. Yeah. You
+
+237
+00:09:46,640 --> 00:09:50,080
+can just instantly add it into here and
+
+238
+00:09:48,560 --> 00:09:54,320
+change your concentrate and then that'll
+
+239
+00:09:50,080 --> 00:09:57,600
+get fed into up here and then all your
+
+240
+00:09:54,320 --> 00:09:59,120
+water that's like Yeah, exactly. That's
+
+241
+00:09:57,600 --> 00:10:00,800
+like from the tap right there. Yeah. So
+
+242
+00:09:59,120 --> 00:10:02,880
+it gets mixed in here and you can adjust
+
+243
+00:10:00,800 --> 00:10:05,360
+the ratio of injection so you can kind
+
+244
+00:10:02,880 --> 00:10:07,600
+of dial it in and then that goes into
+
+245
+00:10:05,360 --> 00:10:10,160
+this hot water reservoir. So there's
+
+246
+00:10:07,600 --> 00:10:12,080
+some mixing that occurs here. It's like
+
+247
+00:10:10,160 --> 00:10:14,000
+a little over a gallon I think. But then
+
+248
+00:10:12,080 --> 00:10:16,240
+this is where it's heated up and then
+
+249
+00:10:14,000 --> 00:10:18,720
+sent into the water. Hot water tap. And
+
+250
+00:10:16,240 --> 00:10:22,240
+then this all runs off of the base water
+
+251
+00:10:18,720 --> 00:10:25,279
+from behind us. Exactly. And uh we have
+
+252
+00:10:22,240 --> 00:10:28,240
+another Raspberry Pi here.
+
+253
+00:10:25,279 --> 00:10:32,079
+Okay. Uh and more meters here. So this
+
+254
+00:10:28,240 --> 00:10:34,800
+is actually monitoring the pre and post
+
+255
+00:10:32,079 --> 00:10:36,480
+injected TDS as well. so that we we're
+
+256
+00:10:34,800 --> 00:10:38,959
+you know making sure we don't run out of
+
+257
+00:10:36,480 --> 00:10:42,519
+the concentrate or that we are targeting
+
+258
+00:10:38,959 --> 00:10:46,519
+a stable level and all of
+
+259
+00:10:42,519 --> 00:10:48,959
+that we have visible on our tablet up
+
+260
+00:10:46,519 --> 00:10:52,720
+here. So this is sort of like the pre
+
+261
+00:10:48,959 --> 00:10:54,399
+and post uh TDS targets that we have. Um
+
+262
+00:10:52,720 --> 00:10:58,560
+so you can see like the injection pump
+
+263
+00:10:54,399 --> 00:11:01,279
+is adding uh 30 to 40 ppm roughly um of
+
+264
+00:10:58,560 --> 00:11:03,519
+our like concentrate mixture. Um, but
+
+265
+00:11:01,279 --> 00:11:06,640
+yeah, it's obviously like a specific
+
+266
+00:11:03,519 --> 00:11:08,160
+injection mechanism here for pourover,
+
+267
+00:11:06,640 --> 00:11:10,959
+but then we're in the process of
+
+268
+00:11:08,160 --> 00:11:13,279
+building out something very similar for
+
+269
+00:11:10,959 --> 00:11:14,880
+the espresso side where we'll also be
+
+270
+00:11:13,279 --> 00:11:17,200
+like injecting a very different
+
+271
+00:11:14,880 --> 00:11:19,120
+concentrate to try to like create the
+
+272
+00:11:17,200 --> 00:11:20,560
+best balance possible. Porover stuff is
+
+273
+00:11:19,120 --> 00:11:22,480
+optimized out there. Obviously, you saw
+
+274
+00:11:20,560 --> 00:11:23,839
+the little tablet with the dashboard. Do
+
+275
+00:11:22,480 --> 00:11:26,720
+you think the breezes actually look at
+
+276
+00:11:23,839 --> 00:11:28,000
+that? I think they do just cuz it's like
+
+277
+00:11:26,720 --> 00:11:29,600
+I don't know. Some of them do cuz
+
+278
+00:11:28,000 --> 00:11:32,240
+there's like like me, we're kind of
+
+279
+00:11:29,600 --> 00:11:35,360
+nerds and seeing like graphs and dials
+
+280
+00:11:32,240 --> 00:11:37,279
+are are fun. In the past, you know, we
+
+281
+00:11:35,360 --> 00:11:38,880
+would actually have baristas like turn
+
+282
+00:11:37,279 --> 00:11:40,320
+that if it was like going running too
+
+283
+00:11:38,880 --> 00:11:43,760
+high or too low, but now it's actually
+
+284
+00:11:40,320 --> 00:11:45,839
+like dialed in and with this like servo,
+
+285
+00:11:43,760 --> 00:11:48,240
+everything is pretty much stable. Yeah.
+
+286
+00:11:45,839 --> 00:11:50,480
+Um, but it's nice, you know, I can be at
+
+287
+00:11:48,240 --> 00:11:52,320
+home or anywhere and I have like you can
+
+288
+00:11:50,480 --> 00:11:55,680
+see check your your shop water data. I
+
+289
+00:11:52,320 --> 00:11:58,000
+can I can check my shop water data. Um,
+
+290
+00:11:55,680 --> 00:11:59,600
+and if you look at like this blue line
+
+291
+00:11:58,000 --> 00:12:04,399
+for example, this is like the city
+
+292
+00:11:59,600 --> 00:12:07,320
+water. It's uh Graphana, which is a free
+
+293
+00:12:04,399 --> 00:12:10,800
+open- source monitoring system that you
+
+294
+00:12:07,320 --> 00:12:12,639
+can use. Um, and I'll probably publish
+
+295
+00:12:10,800 --> 00:12:14,160
+all the code and like the instructions
+
+296
+00:12:12,639 --> 00:12:16,240
+on how to do it, but it's not it's not
+
+297
+00:12:14,160 --> 00:12:18,320
+hard at all. Like a lot of big tech
+
+298
+00:12:16,240 --> 00:12:23,440
+companies to small tech companies all
+
+299
+00:12:18,320 --> 00:12:24,959
+use uh this sort of um software. Um but
+
+300
+00:12:23,440 --> 00:12:26,880
+yeah, we can use it and we can like
+
+301
+00:12:24,959 --> 00:12:28,320
+chart all these data over time. Yeah. So
+
+302
+00:12:26,880 --> 00:12:30,000
+what are you what are you what can you
+
+303
+00:12:28,320 --> 00:12:32,800
+see? So you can obviously like the
+
+304
+00:12:30,000 --> 00:12:35,600
+inconsistencies of San Jose tap water.
+
+305
+00:12:32,800 --> 00:12:39,120
+Yeah. So like let's look at So this is 7
+
+306
+00:12:35,600 --> 00:12:41,440
+days of the incoming city inlet tap
+
+307
+00:12:39,120 --> 00:12:43,920
+water TDS. You see huge fluctuations.
+
+308
+00:12:41,440 --> 00:12:46,680
+Yeah. So we're going as far down as like
+
+309
+00:12:43,920 --> 00:12:50,160
+140 almost up
+
+310
+00:12:46,680 --> 00:12:51,760
+to like 205, maybe even 210. Yeah. And
+
+311
+00:12:50,160 --> 00:12:54,160
+you can even see I guess you can zoom in
+
+312
+00:12:51,760 --> 00:12:56,880
+and you can see like even per hour and
+
+313
+00:12:54,160 --> 00:12:59,040
+daytoday changes as well. Yeah. And this
+
+314
+00:12:56,880 --> 00:13:02,800
+can be uh auto refreshing so you can
+
+315
+00:12:59,040 --> 00:13:05,680
+have it like a live chart. Um but yeah
+
+316
+00:13:02,800 --> 00:13:07,600
+we have our flow meter here. The the TDS
+
+317
+00:13:05,680 --> 00:13:10,160
+readings are more accurate when the flow
+
+318
+00:13:07,600 --> 00:13:14,079
+is happening. Um but we also have our
+
+319
+00:13:10,160 --> 00:13:17,440
+kind of like RO output now. So it's down
+
+320
+00:13:14,079 --> 00:13:19,519
+in the you know 30 to 40 range. And a
+
+321
+00:13:17,440 --> 00:13:20,639
+lot of the spikes are not real data. You
+
+322
+00:13:19,519 --> 00:13:25,200
+kind of have to look at when the flow
+
+323
+00:13:20,639 --> 00:13:28,880
+meter is running. Um, but the servo,
+
+324
+00:13:25,200 --> 00:13:31,360
+which is this guy, this is the position
+
+325
+00:13:28,880 --> 00:13:33,600
+of the servo. Okay. So, that's that
+
+326
+00:13:31,360 --> 00:13:36,560
+opening and or moving left and right.
+
+327
+00:13:33,600 --> 00:13:38,639
+Yeah. So, if we look at the last like 24
+
+328
+00:13:36,560 --> 00:13:41,360
+hours, you kind of can get a better
+
+329
+00:13:38,639 --> 00:13:44,880
+sense of what's happening. So, you can
+
+330
+00:13:41,360 --> 00:13:47,120
+see when the city water is low, the
+
+331
+00:13:44,880 --> 00:13:49,680
+servo position is actually like halfway
+
+332
+00:13:47,120 --> 00:13:52,800
+open roughly. And then once the San Jose
+
+333
+00:13:49,680 --> 00:13:54,720
+water starts shooting up, um the servo
+
+334
+00:13:52,800 --> 00:13:56,399
+basically turns all the way closed.
+
+335
+00:13:54,720 --> 00:13:58,959
+Okay. And that's like in the morning. It
+
+336
+00:13:56,399 --> 00:14:00,480
+just for whatever reason does that. It's
+
+337
+00:13:58,959 --> 00:14:02,480
+sometimes in the morning, it's sometimes
+
+338
+00:14:00,480 --> 00:14:04,720
+in the afternoon.
+
+339
+00:14:02,480 --> 00:14:07,199
+You know, everybody kind of expects it
+
+340
+00:14:04,720 --> 00:14:09,680
+would happen like during big rains, but
+
+341
+00:14:07,199 --> 00:14:12,240
+for some reason in our location in San
+
+342
+00:14:09,680 --> 00:14:14,079
+Jose, which I I guess is pretty unique.
+
+343
+00:14:12,240 --> 00:14:15,160
+Um they just like messing with the water
+
+344
+00:14:14,079 --> 00:14:18,320
+a
+
+345
+00:14:15,160 --> 00:14:20,959
+lot. Um but it's cool. It's like, you
+
+346
+00:14:18,320 --> 00:14:23,360
+know, there's a lot of inconsistency in
+
+347
+00:14:20,959 --> 00:14:26,079
+cafes. And I feel like there's a big gap
+
+348
+00:14:23,360 --> 00:14:29,120
+between home brewing and cafe brewing,
+
+349
+00:14:26,079 --> 00:14:31,839
+especially like in the bleeding edge of
+
+350
+00:14:29,120 --> 00:14:33,040
+porovers. You know, a lot of like the,
+
+351
+00:14:31,839 --> 00:14:36,320
+you know, I give credit to a lot of the
+
+352
+00:14:33,040 --> 00:14:39,600
+Bay Area um community like Janesh and
+
+353
+00:14:36,320 --> 00:14:41,680
+Harry for kind of enlightening us on the
+
+354
+00:14:39,600 --> 00:14:43,760
+usage of all these like minerals to
+
+355
+00:14:41,680 --> 00:14:45,839
+really change your flavor perception.
+
+356
+00:14:43,760 --> 00:14:48,560
+And obviously like thirdwave water has
+
+357
+00:14:45,839 --> 00:14:51,199
+been out but Apex has come out and
+
+358
+00:14:48,560 --> 00:14:54,000
+really has redefined like how granular
+
+359
+00:14:51,199 --> 00:14:56,240
+you can get with controlling that flavor
+
+360
+00:14:54,000 --> 00:14:58,480
+experience. And cafes are just not
+
+361
+00:14:56,240 --> 00:15:00,240
+there. Yeah. Like most cafes will do the
+
+362
+00:14:58,480 --> 00:15:02,160
+filtering but they're not compensating
+
+363
+00:15:00,240 --> 00:15:03,360
+for even stuff like you know city water
+
+364
+00:15:02,160 --> 00:15:05,360
+like that water has to come from
+
+365
+00:15:03,360 --> 00:15:06,959
+somewhere. And like you know
+
+366
+00:15:05,360 --> 00:15:10,760
+traditionally this would be coming with
+
+367
+00:15:06,959 --> 00:15:13,600
+like a inline uh remmineralization
+
+368
+00:15:10,760 --> 00:15:15,360
+cartridge which is like a a fixed
+
+369
+00:15:13,600 --> 00:15:17,920
+mineral blend that usually is
+
+370
+00:15:15,360 --> 00:15:19,760
+proprietary and isn't really optimal.
+
+371
+00:15:17,920 --> 00:15:22,800
+Like it isn't going to be like a a
+
+372
+00:15:19,760 --> 00:15:24,880
+magnesium and sodiumheavy mix, right? So
+
+373
+00:15:22,800 --> 00:15:27,560
+you can really get
+
+374
+00:15:24,880 --> 00:15:31,040
+uh much better results if you have that
+
+375
+00:15:27,560 --> 00:15:33,040
+flexibility. And um and of course like
+
+376
+00:15:31,040 --> 00:15:35,839
+doing it cheaply is important for a
+
+377
+00:15:33,040 --> 00:15:38,959
+cafe. So, this is all like open- source
+
+378
+00:15:35,839 --> 00:15:41,320
+and like off-the-shelf hardware. Um, and
+
+379
+00:15:38,959 --> 00:15:43,920
+there's no like monthly subscription.
+
+380
+00:15:41,320 --> 00:15:46,079
+So, there this is probably most most
+
+381
+00:15:43,920 --> 00:15:47,760
+likely too ridiculous for most coffee
+
+382
+00:15:46,079 --> 00:15:50,079
+shops, but there probably are pieces of
+
+383
+00:15:47,760 --> 00:15:52,639
+it that might be useful for people
+
+384
+00:15:50,079 --> 00:15:54,959
+either in their shop or at home. So, um,
+
+385
+00:15:52,639 --> 00:15:56,320
+we'll try to share what we can and yeah,
+
+386
+00:15:54,959 --> 00:15:57,759
+see if, uh, anybody I think we'll
+
+387
+00:15:56,320 --> 00:15:59,199
+probably do a follow-up video and we'll
+
+388
+00:15:57,759 --> 00:16:01,600
+we can show you guys some of the more
+
+389
+00:15:59,199 --> 00:16:03,440
+like closer details and all of that, but
+
+390
+00:16:01,600 --> 00:16:07,920
+pretty much like, you know, you that
+
+391
+00:16:03,440 --> 00:16:09,920
+stuff you can buy today and you pit
+
+392
+00:16:07,920 --> 00:16:11,600
+today and build it. Yeah. Yeah. The code
+
+393
+00:16:09,920 --> 00:16:15,199
+is I mean once I publish it, it's not
+
+394
+00:16:11,600 --> 00:16:17,680
+that much. And Graphfana is has all the
+
+395
+00:16:15,199 --> 00:16:19,519
+cloud computing and database stuff for
+
+396
+00:16:17,680 --> 00:16:22,959
+free for, you know, small projects like
+
+397
+00:16:19,519 --> 00:16:25,120
+this. Um, so I think you can really get
+
+398
+00:16:22,959 --> 00:16:27,279
+uh leveled up a bit as a coffee shop if
+
+399
+00:16:25,120 --> 00:16:29,440
+you pay attention to like your water
+
+400
+00:16:27,279 --> 00:16:32,160
+consistency and what minerals you're
+
+401
+00:16:29,440 --> 00:16:34,480
+putting in. Um, so yeah, I mean this is
+
+402
+00:16:32,160 --> 00:16:37,360
+obviously like a side project, another
+
+403
+00:16:34,480 --> 00:16:39,040
+side project that got really got us
+
+404
+00:16:37,360 --> 00:16:40,320
+really deep in the rabbit hole, but we
+
+405
+00:16:39,040 --> 00:16:43,279
+really wanted to try to, you know, at
+
+406
+00:16:40,320 --> 00:16:47,199
+least start bridging the gap to how good
+
+407
+00:16:43,279 --> 00:16:49,360
+home porvers can be to how how um how
+
+408
+00:16:47,199 --> 00:16:51,680
+good a cafe por can be. And a lot of
+
+409
+00:16:49,360 --> 00:16:54,240
+that is all water cuz coffee is mostly
+
+410
+00:16:51,680 --> 00:16:55,440
+water as we have all observed. Um but
+
+411
+00:16:54,240 --> 00:16:56,880
+yeah, you know, just wanted to show this
+
+412
+00:16:55,440 --> 00:16:58,880
+off and definitely, you know, let us
+
+413
+00:16:56,880 --> 00:17:00,560
+know what you guys think about this. Um
+
+414
+00:16:58,880 --> 00:17:01,920
+I think it's, you know, I think it's
+
+415
+00:17:00,560 --> 00:17:03,680
+super fun. Some of you guys might think
+
+416
+00:17:01,920 --> 00:17:05,439
+it's ridiculous, but you know, that's
+
+417
+00:17:03,680 --> 00:17:07,199
+what we do. It's fun stuff. Yeah. I
+
+418
+00:17:05,439 --> 00:17:10,160
+mean, it's definitely ridiculous. This
+
+419
+00:17:07,199 --> 00:17:12,559
+isn't me trying to pitch this as a uh a
+
+420
+00:17:10,160 --> 00:17:13,839
+general solution for everybody. Um, but
+
+421
+00:17:12,559 --> 00:17:16,160
+you know, given our unique
+
+422
+00:17:13,839 --> 00:17:18,720
+circumstances, like you know, if we were
+
+423
+00:17:16,160 --> 00:17:22,160
+a small shop, I would just make a
+
+424
+00:17:18,720 --> 00:17:24,079
+5gallon jug of my own mineral, you know,
+
+425
+00:17:22,160 --> 00:17:26,559
+water and then use that for brewing,
+
+426
+00:17:24,079 --> 00:17:27,839
+right? And I think most shops, like if
+
+427
+00:17:26,559 --> 00:17:30,000
+you're not doing huge volumes of
+
+428
+00:17:27,839 --> 00:17:31,679
+pourovers, I highly recommend that you
+
+429
+00:17:30,000 --> 00:17:33,280
+do that and experiment with all the
+
+430
+00:17:31,679 --> 00:17:35,280
+different minerals that are out there.
+
+431
+00:17:33,280 --> 00:17:37,679
+Um, but for bigger cafes and bigger
+
+432
+00:17:35,280 --> 00:17:40,880
+volume where we can't make, you know, 50
+
+433
+00:17:37,679 --> 00:17:43,160
+gallons of water a day, uh, yeah, stuff
+
+434
+00:17:40,880 --> 00:17:46,960
+like this might be useful in the future.
+
+435
+00:17:43,160 --> 00:17:49,039
+So, yep. All right, cool. Yeah, let me
+
+436
+00:17:46,960 --> 00:17:52,039
+know what you think. All right, goodbye.
+
+437
+00:17:49,039 --> 00:17:52,039
+Bye.
+

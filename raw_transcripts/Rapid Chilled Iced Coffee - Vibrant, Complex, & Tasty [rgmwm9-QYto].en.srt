@@ -1,0 +1,2132 @@
+1
+00:00:00,060 --> 00:00:04,020
+so today I want to chat about iced
+
+2
+00:00:02,100 --> 00:00:06,779
+coffee kind of what I've been recently
+
+3
+00:00:04,020 --> 00:00:09,900
+doing and the reason why is because a
+
+4
+00:00:06,779 --> 00:00:12,660
+viewer sent in an invention he created
+
+5
+00:00:09,900 --> 00:00:14,460
+to make iced coffee so we'll open this
+
+6
+00:00:12,660 --> 00:00:16,980
+guy in a bit but let's quickly chat
+
+7
+00:00:14,460 --> 00:00:18,900
+about iced coffee iced coffee is awesome
+
+8
+00:00:16,980 --> 00:00:21,240
+it's very very refreshing very tasty I
+
+9
+00:00:18,900 --> 00:00:22,740
+like it a lot but there are a variety of
+
+10
+00:00:21,240 --> 00:00:25,380
+ways to make iced coffee like you can
+
+11
+00:00:22,740 --> 00:00:28,199
+accomplish the same sort of goal of
+
+12
+00:00:25,380 --> 00:00:30,060
+creating a very refreshing beverage in a
+
+13
+00:00:28,199 --> 00:00:32,279
+variety of different Brewing methods you
+
+14
+00:00:30,060 --> 00:00:34,980
+have cold brew you have Brewing hot over
+
+15
+00:00:32,279 --> 00:00:38,460
+iced and now you have what I think is
+
+16
+00:00:34,980 --> 00:00:40,680
+interesting is brewing hot and rapidly
+
+17
+00:00:38,460 --> 00:00:43,620
+cooling it down so these three different
+
+18
+00:00:40,680 --> 00:00:46,079
+methods can all create very tasty
+
+19
+00:00:43,620 --> 00:00:48,420
+Beverages and for you coffee elitists
+
+20
+00:00:46,079 --> 00:00:49,920
+yes cold brew is still valid yes you can
+
+21
+00:00:48,420 --> 00:00:51,719
+use fancy coffee and cold brew should
+
+22
+00:00:49,920 --> 00:00:53,399
+you do it that is up to you I want to
+
+23
+00:00:51,719 --> 00:00:55,680
+talk a bit about this third method which
+
+24
+00:00:53,399 --> 00:00:59,640
+is brewing hot and cooling it down the
+
+25
+00:00:55,680 --> 00:01:01,800
+idea is if you brew stuff hot like you
+
+26
+00:00:59,640 --> 00:01:04,559
+would with a normal pour over or
+
+27
+00:01:01,800 --> 00:01:06,780
+immersion Brewer or whatever that's all
+
+28
+00:01:04,559 --> 00:01:09,540
+the good stuff that exists already in
+
+29
+00:01:06,780 --> 00:01:12,060
+the coffee and that should still be
+
+30
+00:01:09,540 --> 00:01:14,820
+there if you just turn it from hot to
+
+31
+00:01:12,060 --> 00:01:16,979
+cold whereas with something like cold
+
+32
+00:01:14,820 --> 00:01:18,659
+brew you know you're nerfing the coffee
+
+33
+00:01:16,979 --> 00:01:20,880
+you're shooting yourself in the foot on
+
+34
+00:01:18,659 --> 00:01:23,040
+like what can be potentially unlocked in
+
+35
+00:01:20,880 --> 00:01:24,720
+the cup because of just you're doing
+
+36
+00:01:23,040 --> 00:01:26,939
+with cold water and then with something
+
+37
+00:01:24,720 --> 00:01:28,080
+like ice parlors you can also achieve
+
+38
+00:01:26,939 --> 00:01:29,460
+something very very similar which is
+
+39
+00:01:28,080 --> 00:01:31,680
+bring in all those interesting aspects
+
+40
+00:01:29,460 --> 00:01:33,360
+of the coffee you kind of then need to
+
+41
+00:01:31,680 --> 00:01:36,119
+think about like what ice cubes you use
+
+42
+00:01:33,360 --> 00:01:38,640
+uh the the amount of dilution that you
+
+43
+00:01:36,119 --> 00:01:40,799
+do and so on and so forth and I think
+
+44
+00:01:38,640 --> 00:01:42,420
+that can get a little confusing
+
+45
+00:01:40,799 --> 00:01:43,860
+um and that's also a rabbit hole in
+
+46
+00:01:42,420 --> 00:01:46,439
+itself and there are a lot of great
+
+47
+00:01:43,860 --> 00:01:48,720
+videos on iced coffee uh ice pour over
+
+48
+00:01:46,439 --> 00:01:51,180
+or ice immersion Brews and so on and so
+
+49
+00:01:48,720 --> 00:01:53,220
+forth I feel like many of us have Dove
+
+50
+00:01:51,180 --> 00:01:55,079
+down this rabbit love how do we take all
+
+51
+00:01:53,220 --> 00:01:57,540
+this good stuff and retain it throughout
+
+52
+00:01:55,079 --> 00:01:59,579
+the cup uh if it's there in the hot Brew
+
+53
+00:01:57,540 --> 00:02:01,500
+it should theoretically be there in the
+
+54
+00:01:59,579 --> 00:02:03,600
+cold version when you cool it down one
+
+55
+00:02:01,500 --> 00:02:05,759
+method was actually what I explored uh
+
+56
+00:02:03,600 --> 00:02:08,640
+like a year or so ago which is you just
+
+57
+00:02:05,759 --> 00:02:10,800
+Brew it hot and you cover it with Saran
+
+58
+00:02:08,640 --> 00:02:12,599
+Wrap and then you cool it down and that
+
+59
+00:02:10,800 --> 00:02:15,900
+actually results in a pretty decent cup
+
+60
+00:02:12,599 --> 00:02:18,000
+because you are minimizing the potential
+
+61
+00:02:15,900 --> 00:02:21,300
+oxidation basically oxidation is like
+
+62
+00:02:18,000 --> 00:02:23,819
+the killer of most iced coffees and the
+
+63
+00:02:21,300 --> 00:02:26,459
+fridge or freezer that you are using
+
+64
+00:02:23,819 --> 00:02:28,379
+like if you're doing iced pour overs and
+
+65
+00:02:26,459 --> 00:02:31,440
+you have bad ice because your freezer
+
+66
+00:02:28,379 --> 00:02:33,060
+sucks then that impacts the cup so like
+
+67
+00:02:31,440 --> 00:02:35,640
+where you cool things kind of matters
+
+68
+00:02:33,060 --> 00:02:37,680
+but nowadays uh what I've kind of
+
+69
+00:02:35,640 --> 00:02:40,080
+shifted over to and it's really because
+
+70
+00:02:37,680 --> 00:02:43,140
+of we see things like the chillaxer and
+
+71
+00:02:40,080 --> 00:02:45,540
+these types of things is cooling things
+
+72
+00:02:43,140 --> 00:02:47,879
+down relatively fast there are kind of
+
+73
+00:02:45,540 --> 00:02:50,040
+two approaches to this so one is you
+
+74
+00:02:47,879 --> 00:02:53,160
+brew it hot and then you take that final
+
+75
+00:02:50,040 --> 00:02:57,060
+liquid and you rapidly chill it versus
+
+76
+00:02:53,160 --> 00:02:59,640
+have a ton of cold stuff in here and
+
+77
+00:02:57,060 --> 00:03:02,940
+have it cool down as you brew so two
+
+78
+00:02:59,640 --> 00:03:05,879
+very very similar ways to accomplish the
+
+79
+00:03:02,940 --> 00:03:07,440
+same end result of still Brewing hot but
+
+80
+00:03:05,879 --> 00:03:08,879
+the way you cool them down in the right
+
+81
+00:03:07,440 --> 00:03:10,560
+side which you cool down are quite
+
+82
+00:03:08,879 --> 00:03:12,840
+different you have devices currently
+
+83
+00:03:10,560 --> 00:03:14,400
+like the the hyper Chiller and cold wave
+
+84
+00:03:12,840 --> 00:03:16,140
+which allow you to accomplish the first
+
+85
+00:03:14,400 --> 00:03:18,120
+thing we just take that entire thing you
+
+86
+00:03:16,140 --> 00:03:20,459
+just brewed dump it in here it'll cool
+
+87
+00:03:18,120 --> 00:03:22,140
+it down and then there is a second
+
+88
+00:03:20,459 --> 00:03:24,300
+method which is what I've been doing
+
+89
+00:03:22,140 --> 00:03:26,159
+because I'm lazy and I just want to do
+
+90
+00:03:24,300 --> 00:03:28,140
+less cleaning is I just take a ton of
+
+91
+00:03:26,159 --> 00:03:31,739
+these Whiskey Stones stick them in here
+
+92
+00:03:28,140 --> 00:03:33,659
+and then have it gradually cool down uh
+
+93
+00:03:31,739 --> 00:03:35,640
+while it's being brewed I actually
+
+94
+00:03:33,659 --> 00:03:37,980
+haven't had a chance to compare the two
+
+95
+00:03:35,640 --> 00:03:40,140
+like is one better than another I'll say
+
+96
+00:03:37,980 --> 00:03:42,180
+that the second method is a bit easier
+
+97
+00:03:40,140 --> 00:03:43,799
+to clean up because everything's in your
+
+98
+00:03:42,180 --> 00:03:45,480
+craft so we'll actually Brew the second
+
+99
+00:03:43,799 --> 00:03:46,980
+method maybe that will be an interesting
+
+100
+00:03:45,480 --> 00:03:49,980
+video to explore at a later date is like
+
+101
+00:03:46,980 --> 00:03:52,019
+does the rate at which you cool down is
+
+102
+00:03:49,980 --> 00:03:53,459
+that even noticeable like to an extent
+
+103
+00:03:52,019 --> 00:03:55,379
+that it actually matters so this is
+
+104
+00:03:53,459 --> 00:03:57,420
+basically what I do is I just take a
+
+105
+00:03:55,379 --> 00:04:01,140
+carafe and these are uh by the way
+
+106
+00:03:57,420 --> 00:04:04,980
+plastic Triton crafts and I just stick a
+
+107
+00:04:01,140 --> 00:04:07,080
+ton of these whiskey cubes whiskey balls
+
+108
+00:04:04,980 --> 00:04:09,420
+into here I got like a big one and a ton
+
+109
+00:04:07,080 --> 00:04:13,019
+of these little small cubes and this to
+
+110
+00:04:09,420 --> 00:04:16,440
+me gives me enough cooling capacity to
+
+111
+00:04:13,019 --> 00:04:20,340
+effectively cool down a 15 gram dose to
+
+112
+00:04:16,440 --> 00:04:24,360
+about 250 260 milliliters of hot water
+
+113
+00:04:20,340 --> 00:04:26,880
+probably cooling around 220 230 mils of
+
+114
+00:04:24,360 --> 00:04:28,440
+hot liquid so this is the one big
+
+115
+00:04:26,880 --> 00:04:31,680
+consideration that you need to think
+
+116
+00:04:28,440 --> 00:04:33,840
+about is when you are Brewing hot and
+
+117
+00:04:31,680 --> 00:04:35,940
+rapidly cooling down with a method like
+
+118
+00:04:33,840 --> 00:04:40,259
+this is do you have enough cooling
+
+119
+00:04:35,940 --> 00:04:43,139
+capacity to actually ensure that all of
+
+120
+00:04:40,259 --> 00:04:44,639
+your hot liquid is cooled down uh you
+
+121
+00:04:43,139 --> 00:04:45,960
+know I just like doing these 15 gram
+
+122
+00:04:44,639 --> 00:04:47,340
+doses because I'm brewing for myself but
+
+123
+00:04:45,960 --> 00:04:48,780
+if you're bringing for a variety or
+
+124
+00:04:47,340 --> 00:04:50,100
+multiple people if you bring for
+
+125
+00:04:48,780 --> 00:04:52,320
+multiple people it could get a little
+
+126
+00:04:50,100 --> 00:04:56,040
+challenging with this bring method you
+
+127
+00:04:52,320 --> 00:04:58,620
+are cooling down as uh you're pouring
+
+128
+00:04:56,040 --> 00:05:01,500
+and you know you can also do something
+
+129
+00:04:58,620 --> 00:05:03,780
+like an immersion Brew when you are
+
+130
+00:05:01,500 --> 00:05:07,620
+using like a switch or a Next Level
+
+131
+00:05:03,780 --> 00:05:11,340
+pulsar and you can accomplish the kind
+
+132
+00:05:07,620 --> 00:05:13,620
+of same stuff which is you know take
+
+133
+00:05:11,340 --> 00:05:17,160
+this hot brew that exists here and then
+
+134
+00:05:13,620 --> 00:05:20,160
+rapidly cool it down versus this
+
+135
+00:05:17,160 --> 00:05:22,919
+um each layer of my Brew in in the
+
+136
+00:05:20,160 --> 00:05:26,699
+context of a pour over is getting cooled
+
+137
+00:05:22,919 --> 00:05:28,320
+down uh as I'm going and I don't know if
+
+138
+00:05:26,699 --> 00:05:31,380
+one method is better than another like
+
+139
+00:05:28,320 --> 00:05:33,660
+is it you know for example here I could
+
+140
+00:05:31,380 --> 00:05:35,039
+have just brewed this guy hot and then
+
+141
+00:05:33,660 --> 00:05:37,340
+cooled it down
+
+142
+00:05:35,039 --> 00:05:41,460
+so this is 15 to
+
+143
+00:05:37,340 --> 00:05:44,220
+240 milliliters of hot water I'm brewing
+
+144
+00:05:41,460 --> 00:05:45,900
+about 95 Celsius that took about what
+
+145
+00:05:44,220 --> 00:05:48,180
+two and a half minutes there uh it's
+
+146
+00:05:45,900 --> 00:05:52,020
+it's literally your normal uh pour over
+
+147
+00:05:48,180 --> 00:05:53,460
+thing but yeah as you see here this is
+
+148
+00:05:52,020 --> 00:05:54,660
+actually quite cold and the longer you
+
+149
+00:05:53,460 --> 00:05:57,180
+let this sit here it's just going to
+
+150
+00:05:54,660 --> 00:05:59,160
+become colder because each of these uh
+
+151
+00:05:57,180 --> 00:06:01,979
+whiskey cubes in here actually has some
+
+152
+00:05:59,160 --> 00:06:03,720
+sort of capacity to cool down I actually
+
+153
+00:06:01,979 --> 00:06:06,360
+like to let this guy kind of sit here
+
+154
+00:06:03,720 --> 00:06:08,280
+for a bit because I think the internals
+
+155
+00:06:06,360 --> 00:06:11,160
+of the whiskey balls are still cold and
+
+156
+00:06:08,280 --> 00:06:13,259
+it takes some time for this to fully
+
+157
+00:06:11,160 --> 00:06:16,380
+cool down but the nice thing about this
+
+158
+00:06:13,259 --> 00:06:19,320
+is this is you know no dilution right
+
+159
+00:06:16,380 --> 00:06:22,080
+it's it's not Brewing over ice you then
+
+160
+00:06:19,320 --> 00:06:23,639
+can just let this cool down and the
+
+161
+00:06:22,080 --> 00:06:26,940
+other thing too is I haven't really
+
+162
+00:06:23,639 --> 00:06:28,979
+found too many problems with oxidation
+
+163
+00:06:26,940 --> 00:06:30,780
+bottom of this is definitely colder is
+
+164
+00:06:28,979 --> 00:06:32,880
+is a little colder than the top at least
+
+165
+00:06:30,780 --> 00:06:35,100
+on the craft but let's kind of look at
+
+166
+00:06:32,880 --> 00:06:37,680
+our internal temperatures or our liquid
+
+167
+00:06:35,100 --> 00:06:39,840
+liquid temperature and also with this is
+
+168
+00:06:37,680 --> 00:06:41,639
+you could just Brew this and then dilute
+
+169
+00:06:39,840 --> 00:06:43,620
+less like you could just add ice into
+
+170
+00:06:41,639 --> 00:06:46,860
+this and Brew add a different ratio and
+
+171
+00:06:43,620 --> 00:06:48,479
+it is still more of the good stuff is
+
+172
+00:06:46,860 --> 00:06:50,639
+retained in this because you're Brewing
+
+173
+00:06:48,479 --> 00:06:54,660
+hot but let's see how accurate this guy
+
+174
+00:06:50,639 --> 00:06:58,139
+is here so at 22 celsius I don't know
+
+175
+00:06:54,660 --> 00:07:00,900
+what that is in in the Fahrenheits 73
+
+176
+00:06:58,139 --> 00:07:02,460
+the other kind of fun stuff with this is
+
+177
+00:07:00,900 --> 00:07:03,600
+you're gonna instantly get some of that
+
+178
+00:07:02,460 --> 00:07:06,539
+acidity
+
+179
+00:07:03,600 --> 00:07:08,460
+that you come out it's our coffee you
+
+180
+00:07:06,539 --> 00:07:09,900
+retain a lot more florals or a lot more
+
+181
+00:07:08,460 --> 00:07:13,639
+of like the aromatics because you're
+
+182
+00:07:09,900 --> 00:07:13,639
+Brewing hot that's pretty cool
+
+183
+00:07:13,800 --> 00:07:17,819
+so to me this is cold to my tongue I
+
+184
+00:07:16,860 --> 00:07:19,740
+mean it's been about a minute and you
+
+185
+00:07:17,819 --> 00:07:22,259
+know I instantly get the acidity it's
+
+186
+00:07:19,740 --> 00:07:25,020
+basically like what this coffee tastes
+
+187
+00:07:22,259 --> 00:07:26,880
+like hot but it's cold and then if you
+
+188
+00:07:25,020 --> 00:07:29,520
+want to measure this and this is no ice
+
+189
+00:07:26,880 --> 00:07:32,340
+this is just straight from this carafe
+
+190
+00:07:29,520 --> 00:07:35,460
+here 70 Fahrenheit we're getting in here
+
+191
+00:07:32,340 --> 00:07:38,400
+at the bottom of this it's what 57
+
+192
+00:07:35,460 --> 00:07:39,780
+Fahrenheit towards the top it's around
+
+193
+00:07:38,400 --> 00:07:42,060
+60 something and that makes sense
+
+194
+00:07:39,780 --> 00:07:44,099
+because I have all these tiny tiny
+
+195
+00:07:42,060 --> 00:07:45,599
+little whiskey cubes down here so you
+
+196
+00:07:44,099 --> 00:07:48,660
+know this is one method of doing this
+
+197
+00:07:45,599 --> 00:07:50,160
+it's relatively convenient but it has
+
+198
+00:07:48,660 --> 00:07:52,259
+the same problem that the hyper trailer
+
+199
+00:07:50,160 --> 00:07:54,960
+has that this has which is you can only
+
+200
+00:07:52,259 --> 00:07:57,479
+Brew once and you're done but I think
+
+201
+00:07:54,960 --> 00:07:59,280
+the end result in cup is quite enjoyable
+
+202
+00:07:57,479 --> 00:08:02,340
+before we look into this I also want to
+
+203
+00:07:59,280 --> 00:08:04,380
+just uh briefly note some kind of
+
+204
+00:08:02,340 --> 00:08:05,759
+observations I've had about doing this
+
+205
+00:08:04,380 --> 00:08:08,520
+like you know doing the hyper trailer
+
+206
+00:08:05,759 --> 00:08:12,539
+method doing the whiskey Stone method is
+
+207
+00:08:08,520 --> 00:08:16,440
+I find that I pick up a lot more on uh
+
+208
+00:08:12,539 --> 00:08:18,360
+Bitters and astringency in the iced Farm
+
+209
+00:08:16,440 --> 00:08:19,979
+I guess like you know I can Brew the
+
+210
+00:08:18,360 --> 00:08:21,960
+same exact cup and use the same recipe
+
+211
+00:08:19,979 --> 00:08:24,900
+and all of that and if I taste the cup
+
+212
+00:08:21,960 --> 00:08:27,240
+hot versus cold I think my tolerance for
+
+213
+00:08:24,900 --> 00:08:29,759
+astringency and Bitters I just don't
+
+214
+00:08:27,240 --> 00:08:32,880
+care as much on the hot Brew when we
+
+215
+00:08:29,759 --> 00:08:35,099
+cool it down I find that I pick up a lot
+
+216
+00:08:32,880 --> 00:08:36,839
+more on uh the Bitters and the
+
+217
+00:08:35,099 --> 00:08:38,399
+astringency you know the defects in the
+
+218
+00:08:36,839 --> 00:08:40,320
+cup I think that's just might be because
+
+219
+00:08:38,399 --> 00:08:41,940
+it's in an ice form but I just wanted to
+
+220
+00:08:40,320 --> 00:08:45,060
+note that is like I just find I pick up
+
+221
+00:08:41,940 --> 00:08:47,399
+a little bit more on uh the the issues
+
+222
+00:08:45,060 --> 00:08:48,660
+with the Brew when it cools down whereas
+
+223
+00:08:47,399 --> 00:08:50,880
+if it was hot I probably would just be
+
+224
+00:08:48,660 --> 00:08:53,700
+like oh this tastes fine and ignore them
+
+225
+00:08:50,880 --> 00:08:55,800
+or maybe my tolerances shift between hot
+
+226
+00:08:53,700 --> 00:08:58,320
+and cold of whatever my tongue did but
+
+227
+00:08:55,800 --> 00:09:00,600
+aside from that this is you know the
+
+228
+00:08:58,320 --> 00:09:03,180
+potential the coffee is realized in this
+
+229
+00:09:00,600 --> 00:09:05,279
+method so
+
+230
+00:09:03,180 --> 00:09:08,160
+it's great and
+
+231
+00:09:05,279 --> 00:09:10,740
+uh it is you know that very vibrant
+
+232
+00:09:08,160 --> 00:09:12,480
+refreshing coffee that showcases
+
+233
+00:09:10,740 --> 00:09:14,820
+whatever
+
+234
+00:09:12,480 --> 00:09:16,620
+the coffee you're Brewing is but it's
+
+235
+00:09:14,820 --> 00:09:17,940
+now cold as you pour this out and things
+
+236
+00:09:16,620 --> 00:09:19,320
+are going to get colder and colder I
+
+237
+00:09:17,940 --> 00:09:21,180
+think if you consume you're a single cup
+
+238
+00:09:19,320 --> 00:09:23,339
+of coffee within a reasonable amount of
+
+239
+00:09:21,180 --> 00:09:25,680
+time you will not detect a lot of the
+
+240
+00:09:23,339 --> 00:09:28,980
+oxidation but you know all the good
+
+241
+00:09:25,680 --> 00:09:31,019
+stuff is in this cup and it's ready for
+
+242
+00:09:28,980 --> 00:09:33,180
+you to enjoy I'm using this plastic
+
+243
+00:09:31,019 --> 00:09:35,040
+carafe here is I just put the lid on
+
+244
+00:09:33,180 --> 00:09:36,360
+like this and I got all my whiskey balls
+
+245
+00:09:35,040 --> 00:09:37,920
+in here I just you know dedicate one of
+
+246
+00:09:36,360 --> 00:09:41,720
+these guys with all these whiskey balls
+
+247
+00:09:37,920 --> 00:09:41,720
+dump everything out here
+
+248
+00:09:41,880 --> 00:09:50,519
+you know really fill this guy up
+
+249
+00:09:45,720 --> 00:09:53,279
+and I then can just go and rinse this
+
+250
+00:09:50,519 --> 00:09:55,260
+entire thing and then go and stick it
+
+251
+00:09:53,279 --> 00:09:58,500
+into the fridge the problem with this is
+
+252
+00:09:55,260 --> 00:10:00,060
+this is one Brew yes it's still cold but
+
+253
+00:09:58,500 --> 00:10:01,680
+it takes basically an entire day
+
+254
+00:10:00,060 --> 00:10:04,320
+depending on how cold your freezer is
+
+255
+00:10:01,680 --> 00:10:06,360
+for this to recharge this is the same
+
+256
+00:10:04,320 --> 00:10:08,640
+issue that something like the cold wave
+
+257
+00:10:06,360 --> 00:10:10,680
+the hyper Chiller runs into is that
+
+258
+00:10:08,640 --> 00:10:13,860
+they're very very convenient for just
+
+259
+00:10:10,680 --> 00:10:16,920
+getting one cup done but it's continuous
+
+260
+00:10:13,860 --> 00:10:18,180
+usage that requires a bit more planning
+
+261
+00:10:16,920 --> 00:10:19,380
+like if you wanted to make a lot of iced
+
+262
+00:10:18,180 --> 00:10:20,820
+coffee what I could actually just do is
+
+263
+00:10:19,380 --> 00:10:23,040
+just get a ton of these whiskey cubes
+
+264
+00:10:20,820 --> 00:10:24,839
+and I would have that problem solved I
+
+265
+00:10:23,040 --> 00:10:26,160
+can't just keep making more of this like
+
+266
+00:10:24,839 --> 00:10:27,540
+I can with something like an ice pour
+
+267
+00:10:26,160 --> 00:10:29,880
+where I can just keep getting ice cubes
+
+268
+00:10:27,540 --> 00:10:32,580
+and keep doing it this is why things
+
+269
+00:10:29,880 --> 00:10:34,620
+like this exist which is uh what Roland
+
+270
+00:10:32,580 --> 00:10:37,620
+emailed me about is he said hey I have
+
+271
+00:10:34,620 --> 00:10:40,740
+this invention that I made to make a
+
+272
+00:10:37,620 --> 00:10:42,000
+rapid coffee Chiller so if you want iced
+
+273
+00:10:40,740 --> 00:10:45,120
+coffee
+
+274
+00:10:42,000 --> 00:10:46,440
+but don't want it diluted and don't want
+
+275
+00:10:45,120 --> 00:10:49,800
+to mess around with trying to make up
+
+276
+00:10:46,440 --> 00:10:52,800
+different recipes and ice melts and wall
+
+277
+00:10:49,800 --> 00:10:55,680
+that stuff check this out
+
+278
+00:10:52,800 --> 00:10:59,000
+you're going to use ice anyway so why
+
+279
+00:10:55,680 --> 00:10:59,000
+not a couple drinks of ice
+
+280
+00:11:00,240 --> 00:11:04,940
+just a little bit of water to get us
+
+281
+00:11:02,399 --> 00:11:04,940
+kicked off
+
+282
+00:11:05,160 --> 00:11:09,440
+grab your cup of hot coffee
+
+283
+00:11:09,540 --> 00:11:16,220
+and chop in the coffee filler
+
+284
+00:11:13,079 --> 00:11:16,220
+suck up the cold water
+
+285
+00:11:17,880 --> 00:11:21,620
+and cool the hot
+
+286
+00:11:21,779 --> 00:11:27,540
+some of our initial testing we have seen
+
+287
+00:11:24,360 --> 00:11:30,240
+close to 100 degrees drop in a little
+
+288
+00:11:27,540 --> 00:11:32,760
+over a minute
+
+289
+00:11:30,240 --> 00:11:35,220
+what I've watched is watching the ice
+
+290
+00:11:32,760 --> 00:11:37,320
+meltdown and that gives you kind of a
+
+291
+00:11:35,220 --> 00:11:39,899
+good feel your coffee could get
+
+292
+00:11:37,320 --> 00:11:42,120
+somewhere down on the 50 55 degrees and
+
+293
+00:11:39,899 --> 00:11:44,399
+then if you add a couple pieces of ice
+
+294
+00:11:42,120 --> 00:11:46,740
+to continue to cool there's very little
+
+295
+00:11:44,399 --> 00:11:48,120
+melding and dilution and somewhere
+
+296
+00:11:46,740 --> 00:11:51,420
+around now
+
+297
+00:11:48,120 --> 00:11:54,060
+our coffee should be finished and you
+
+298
+00:11:51,420 --> 00:11:57,720
+can simply pull this out
+
+299
+00:11:54,060 --> 00:12:01,079
+which will allow the rest of the water
+
+300
+00:11:57,720 --> 00:12:03,060
+shake this out and on the bottom I made
+
+301
+00:12:01,079 --> 00:12:04,620
+a mess you can see the little I'm going
+
+302
+00:12:03,060 --> 00:12:07,560
+to kick it on but you can see the little
+
+303
+00:12:04,620 --> 00:12:10,440
+stir that keeps the coffee stirred
+
+304
+00:12:07,560 --> 00:12:12,959
+while it is Cooling
+
+305
+00:12:10,440 --> 00:12:15,120
+so now we have a cup of chilled coffee
+
+306
+00:12:12,959 --> 00:12:18,120
+it's kind of three different parts here
+
+307
+00:12:15,120 --> 00:12:20,160
+so if we look up here it is the water
+
+308
+00:12:18,120 --> 00:12:24,480
+dispenser itself
+
+309
+00:12:20,160 --> 00:12:28,440
+in here there is a whisk and then there
+
+310
+00:12:24,480 --> 00:12:30,959
+is a coil here that then feeds into a
+
+311
+00:12:28,440 --> 00:12:32,399
+tube which is where you will you know
+
+312
+00:12:30,959 --> 00:12:34,140
+stick this into like a normal five
+
+313
+00:12:32,399 --> 00:12:36,660
+gallon jug if you were to use this as a
+
+314
+00:12:34,140 --> 00:12:39,779
+normal water dispenser so the kind of
+
+315
+00:12:36,660 --> 00:12:43,920
+idea with this is to basically feed this
+
+316
+00:12:39,779 --> 00:12:47,100
+guy into a jug of ice cubes with some
+
+317
+00:12:43,920 --> 00:12:49,920
+water in it that cold water will get fed
+
+318
+00:12:47,100 --> 00:12:54,899
+into this coil here and you stick this
+
+319
+00:12:49,920 --> 00:12:57,420
+into your carafe of hot coffee and it
+
+320
+00:12:54,899 --> 00:12:59,160
+will then just cool everything down
+
+321
+00:12:57,420 --> 00:13:01,320
+because you're circulating that cold
+
+322
+00:12:59,160 --> 00:13:03,540
+water through here and there's a little
+
+323
+00:13:01,320 --> 00:13:06,720
+whisk here that will just stir and
+
+324
+00:13:03,540 --> 00:13:08,940
+basically that's how it works so if we
+
+325
+00:13:06,720 --> 00:13:10,440
+turn this guy on
+
+326
+00:13:08,940 --> 00:13:13,200
+so we see
+
+327
+00:13:10,440 --> 00:13:15,720
+that whisk will just continuously try to
+
+328
+00:13:13,200 --> 00:13:18,360
+circulate all the warm coffee hot coffee
+
+329
+00:13:15,720 --> 00:13:21,000
+around this cold coil so let's go ahead
+
+330
+00:13:18,360 --> 00:13:22,860
+and try this out but this is pretty cool
+
+331
+00:13:21,000 --> 00:13:24,480
+and you know as you see here it's
+
+332
+00:13:22,860 --> 00:13:27,000
+probably not that difficult to build
+
+333
+00:13:24,480 --> 00:13:28,440
+yourself all right so we'll just do the
+
+334
+00:13:27,000 --> 00:13:31,740
+exact same
+
+335
+00:13:28,440 --> 00:13:34,800
+Brew the exact same cup of coffee except
+
+336
+00:13:31,740 --> 00:13:36,060
+for we're going to take the hot brew and
+
+337
+00:13:34,800 --> 00:13:38,399
+then we're going to cool it down I got
+
+338
+00:13:36,060 --> 00:13:41,180
+about 300 mL of water in the sky get
+
+339
+00:13:38,399 --> 00:13:45,839
+your ice basically making our ice water
+
+340
+00:13:41,180 --> 00:13:48,180
+this ice in here is going to melt and
+
+341
+00:13:45,839 --> 00:13:50,880
+you can kind of Judge that your iced
+
+342
+00:13:48,180 --> 00:13:52,920
+coffee is ready to go when uh this is
+
+343
+00:13:50,880 --> 00:13:56,639
+melted you're curious I'm actually
+
+344
+00:13:52,920 --> 00:13:58,700
+curious myself it is very cold it is
+
+345
+00:13:56,639 --> 00:14:03,360
+a lovely
+
+346
+00:13:58,700 --> 00:14:07,740
+50 degrees Fahrenheit or hot Brew here
+
+347
+00:14:03,360 --> 00:14:09,720
+is a 160 ish Fahrenheit so generally you
+
+348
+00:14:07,740 --> 00:14:12,180
+know you see these guys around 100 60
+
+349
+00:14:09,720 --> 00:14:15,540
+170 degrees Fahrenheit is pretty warm
+
+350
+00:14:12,180 --> 00:14:16,860
+stick this into here
+
+351
+00:14:15,540 --> 00:14:19,380
+so it's supposed to be something like
+
+352
+00:14:16,860 --> 00:14:21,720
+this here
+
+353
+00:14:19,380 --> 00:14:24,720
+where we stick the tube into the carafe
+
+354
+00:14:21,720 --> 00:14:26,579
+and then you stick this part into here
+
+355
+00:14:24,720 --> 00:14:28,019
+and then you stick this part up here so
+
+356
+00:14:26,579 --> 00:14:30,420
+it kind of recirculates so we want to
+
+357
+00:14:28,019 --> 00:14:31,800
+kind of create this recirculation path
+
+358
+00:14:30,420 --> 00:14:34,079
+of
+
+359
+00:14:31,800 --> 00:14:36,380
+cold water and I'm just going to turn
+
+360
+00:14:34,079 --> 00:14:36,380
+this on
+
+361
+00:14:37,210 --> 00:14:40,590
+[Laughter]
+
+362
+00:14:40,980 --> 00:14:46,500
+it's stirring the coffee
+
+363
+00:14:45,000 --> 00:14:48,779
+foreign
+
+364
+00:14:46,500 --> 00:14:52,339
+so this is really interesting it's
+
+365
+00:14:48,779 --> 00:14:52,339
+stirring the coffee here
+
+366
+00:14:53,270 --> 00:14:58,620
+[Applause]
+
+367
+00:14:55,320 --> 00:15:00,839
+these coils are becoming colder
+
+368
+00:14:58,620 --> 00:15:05,000
+I'm holding at an angle so the coils are
+
+369
+00:15:00,839 --> 00:15:05,000
+touching the uh liquid more
+
+370
+00:15:05,639 --> 00:15:10,820
+oh this is becoming cold wow
+
+371
+00:15:08,279 --> 00:15:10,820
+cool
+
+372
+00:15:11,600 --> 00:15:15,600
+it I definitely got some air into it and
+
+373
+00:15:14,100 --> 00:15:18,600
+we're seeing these bubbles because I
+
+374
+00:15:15,600 --> 00:15:20,760
+whisked it um up further
+
+375
+00:15:18,600 --> 00:15:24,240
+and I didn't brew as much liquid but if
+
+376
+00:15:20,760 --> 00:15:27,380
+I tilt it there that is getting cold and
+
+377
+00:15:24,240 --> 00:15:27,380
+our ice is melting
+
+378
+00:15:29,120 --> 00:15:33,240
+unintentional effect I guess of doing
+
+379
+00:15:31,320 --> 00:15:35,519
+this
+
+380
+00:15:33,240 --> 00:15:38,779
+okay this is just now cold to the touch
+
+381
+00:15:35,519 --> 00:15:38,779
+it's really getting there
+
+382
+00:15:40,139 --> 00:15:43,560
+I guess I'll hold into this direction so
+
+383
+00:15:41,699 --> 00:15:45,860
+maybe the camera over there can see it a
+
+384
+00:15:43,560 --> 00:15:45,860
+bit better
+
+385
+00:15:46,500 --> 00:15:50,339
+but yeah I can get this as cold as these
+
+386
+00:15:48,779 --> 00:15:51,720
+ice cubes here these these ice cubes are
+
+387
+00:15:50,339 --> 00:15:53,519
+melting
+
+388
+00:15:51,720 --> 00:15:55,860
+turn that guy off
+
+389
+00:15:53,519 --> 00:15:59,899
+that was a bit of a mistake running it a
+
+390
+00:15:55,860 --> 00:15:59,899
+little little much like that but
+
+391
+00:16:02,579 --> 00:16:09,120
+that is that is cold okay
+
+392
+00:16:06,120 --> 00:16:10,980
+unintentionally got some air into our uh
+
+393
+00:16:09,120 --> 00:16:13,500
+into our iced coffee but as you see
+
+394
+00:16:10,980 --> 00:16:15,899
+there it is cool
+
+395
+00:16:13,500 --> 00:16:18,899
+uh well I'll try this again I'll use a a
+
+396
+00:16:15,899 --> 00:16:21,600
+taller mug for the next but I'm curious
+
+397
+00:16:18,899 --> 00:16:24,720
+here
+
+398
+00:16:21,600 --> 00:16:27,600
+63 Fahrenheit that's pretty good it is
+
+399
+00:16:24,720 --> 00:16:28,860
+it is cold so now we have our
+
+400
+00:16:27,600 --> 00:16:30,540
+Brew
+
+401
+00:16:28,860 --> 00:16:32,519
+still smells basically the same as our
+
+402
+00:16:30,540 --> 00:16:34,500
+other Brew because we it's the same
+
+403
+00:16:32,519 --> 00:16:36,000
+coffee it's brewed hot
+
+404
+00:16:34,500 --> 00:16:39,060
+oh
+
+405
+00:16:36,000 --> 00:16:41,699
+and it still tastes fantastic I can keep
+
+406
+00:16:39,060 --> 00:16:44,820
+going with this this is this is still
+
+407
+00:16:41,699 --> 00:16:47,160
+ice cold I could keep Brewing
+
+408
+00:16:44,820 --> 00:16:48,779
+um and and cooling it down so let's go
+
+409
+00:16:47,160 --> 00:16:51,779
+ahead and do that except for this time
+
+410
+00:16:48,779 --> 00:16:53,579
+let's not use such a Shiloh carafe we
+
+411
+00:16:51,779 --> 00:16:56,160
+got to make sure maybe maybe we got more
+
+412
+00:16:53,579 --> 00:16:58,079
+more liquid or we'll we'll uh use a
+
+413
+00:16:56,160 --> 00:17:00,680
+taller mug as we found out you can
+
+414
+00:16:58,079 --> 00:17:03,180
+unintentionally aerate your iced coffee
+
+415
+00:17:00,680 --> 00:17:05,459
+which is pretty fun I guess you know it
+
+416
+00:17:03,180 --> 00:17:07,559
+adds to that extra mouth feel not bad
+
+417
+00:17:05,459 --> 00:17:09,900
+for a first attempt the coil is very
+
+418
+00:17:07,559 --> 00:17:12,900
+cold to the touch 60 degrees 50 50
+
+419
+00:17:09,900 --> 00:17:16,020
+something degrees right it's called 62.
+
+420
+00:17:12,900 --> 00:17:17,819
+our ice water around 40. as you see I
+
+421
+00:17:16,020 --> 00:17:20,459
+did mess up a little and I did end up
+
+422
+00:17:17,819 --> 00:17:21,419
+with a little bit of that foam so I'm
+
+423
+00:17:20,459 --> 00:17:22,799
+just going to go ahead and rinse this
+
+424
+00:17:21,419 --> 00:17:25,980
+off I'll just keep Brewing the same
+
+425
+00:17:22,799 --> 00:17:28,199
+amount which is I'm brewing 15 to 240 uh
+
+426
+00:17:25,980 --> 00:17:29,520
+just you know same amount of of liquid
+
+427
+00:17:28,199 --> 00:17:32,160
+that I've been doing for all of these
+
+428
+00:17:29,520 --> 00:17:34,080
+because I have a tiny little zero one
+
+429
+00:17:32,160 --> 00:17:36,600
+V60 here
+
+430
+00:17:34,080 --> 00:17:39,299
+but that's pretty cool and you can take
+
+431
+00:17:36,600 --> 00:17:42,299
+your time too with this like I've I feel
+
+432
+00:17:39,299 --> 00:17:44,460
+like whenever I am brewing with these
+
+433
+00:17:42,299 --> 00:17:46,140
+Whiskey Stones every single second that
+
+434
+00:17:44,460 --> 00:17:47,400
+they're exposed to the air the ambient
+
+435
+00:17:46,140 --> 00:17:50,039
+temperature I'm always a little scared
+
+436
+00:17:47,400 --> 00:17:51,480
+I'm like oh man I'm losing my cooling uh
+
+437
+00:17:50,039 --> 00:17:54,299
+capacity the cooling potential but
+
+438
+00:17:51,480 --> 00:17:56,700
+because this is in this ice water bath
+
+439
+00:17:54,299 --> 00:17:57,900
+here it's very very cold much much
+
+440
+00:17:56,700 --> 00:18:00,600
+colder than how you would want to
+
+441
+00:17:57,900 --> 00:18:02,520
+actually enjoy your iced coffee I want
+
+442
+00:18:00,600 --> 00:18:05,520
+to see if I can get all of these coils
+
+443
+00:18:02,520 --> 00:18:07,980
+here to touch the liquid because all of
+
+444
+00:18:05,520 --> 00:18:10,799
+this is getting cold and that would
+
+445
+00:18:07,980 --> 00:18:11,940
+maximize the cooling efficiency I do
+
+446
+00:18:10,799 --> 00:18:13,380
+think the stir is actually really
+
+447
+00:18:11,940 --> 00:18:15,840
+helpful but as we found we you know
+
+448
+00:18:13,380 --> 00:18:18,539
+we're creating a foamy iced coffee which
+
+449
+00:18:15,840 --> 00:18:20,600
+is pretty tasty in its own right so this
+
+450
+00:18:18,539 --> 00:18:23,039
+is just finished Brewing
+
+451
+00:18:20,600 --> 00:18:25,679
+two and a half minutes as well this is
+
+452
+00:18:23,039 --> 00:18:28,080
+very very hot so I'm going to take this
+
+453
+00:18:25,679 --> 00:18:32,340
+part here
+
+454
+00:18:28,080 --> 00:18:35,760
+and I am going to stick it in
+
+455
+00:18:32,340 --> 00:18:36,900
+okay so this is now fully submerged here
+
+456
+00:18:35,760 --> 00:18:40,620
+then I'm going to stick this guy into
+
+457
+00:18:36,900 --> 00:18:42,419
+here here we go I'm going to turn it on
+
+458
+00:18:40,620 --> 00:18:45,740
+there we go I think that was also the
+
+459
+00:18:42,419 --> 00:18:45,740
+first one it was all flushed out
+
+460
+00:18:46,020 --> 00:18:49,980
+the uh
+
+461
+00:18:47,400 --> 00:18:52,320
+the liquid was all kind of um
+
+462
+00:18:49,980 --> 00:18:55,140
+you know it takes time for this to have
+
+463
+00:18:52,320 --> 00:18:57,240
+some sort of
+
+464
+00:18:55,140 --> 00:18:59,400
+circulation I don't know what words are
+
+465
+00:18:57,240 --> 00:19:02,700
+I'm getting caffeinated so here we go
+
+466
+00:18:59,400 --> 00:19:07,340
+this is getting colder and colder it was
+
+467
+00:19:02,700 --> 00:19:07,340
+way too hot to touch because but now
+
+468
+00:19:07,380 --> 00:19:11,880
+oh wow yeah you know only a few seconds
+
+469
+00:19:09,179 --> 00:19:14,080
+have passed this is now much more
+
+470
+00:19:11,880 --> 00:19:17,349
+bearable to touch
+
+471
+00:19:14,080 --> 00:19:17,349
+[Music]
+
+472
+00:19:17,480 --> 00:19:23,039
+it's pretty good and this is not even
+
+473
+00:19:20,160 --> 00:19:24,600
+the coldest water we could be using our
+
+474
+00:19:23,039 --> 00:19:27,000
+ice cubes are already melting like you
+
+475
+00:19:24,600 --> 00:19:29,280
+know they're becoming tiny here
+
+476
+00:19:27,000 --> 00:19:32,100
+but what I could do is I could just just
+
+477
+00:19:29,280 --> 00:19:33,660
+get more ice cubes
+
+478
+00:19:32,100 --> 00:19:34,919
+and we've obviously taken a bit of time
+
+479
+00:19:33,660 --> 00:19:36,419
+too because we're filming all of this
+
+480
+00:19:34,919 --> 00:19:39,740
+you could be much more efficient if
+
+481
+00:19:36,419 --> 00:19:39,740
+you're doing this at home yourself
+
+482
+00:19:44,660 --> 00:19:49,679
+but yeah that is
+
+483
+00:19:47,340 --> 00:19:51,299
+that is pretty cool already I'm gonna
+
+484
+00:19:49,679 --> 00:19:52,740
+turn this guy off
+
+485
+00:19:51,299 --> 00:19:54,419
+I actually did what didn't even need to
+
+486
+00:19:52,740 --> 00:19:57,840
+hold the dispenser button because this
+
+487
+00:19:54,419 --> 00:20:00,020
+is a water dispenser but that kind of
+
+488
+00:19:57,840 --> 00:20:01,799
+reminded me of like a uh
+
+489
+00:20:00,020 --> 00:20:03,960
+nanofomer so I decided to hold the
+
+490
+00:20:01,799 --> 00:20:05,520
+button down but our ice is almost all
+
+491
+00:20:03,960 --> 00:20:06,780
+melted in here because we've taken a
+
+492
+00:20:05,520 --> 00:20:08,820
+long time when we're filming but of
+
+493
+00:20:06,780 --> 00:20:10,260
+course when you are doing this at home
+
+494
+00:20:08,820 --> 00:20:13,140
+it's probably going to be much faster
+
+495
+00:20:10,260 --> 00:20:15,840
+now this is pretty cold let's look at
+
+496
+00:20:13,140 --> 00:20:18,120
+our temperature real quick yeah 60 64
+
+497
+00:20:15,840 --> 00:20:19,860
+Fahrenheit that's not bad you know that
+
+498
+00:20:18,120 --> 00:20:22,520
+is cold coffee there slightly different
+
+499
+00:20:19,860 --> 00:20:22,520
+coffee but
+
+500
+00:20:22,559 --> 00:20:27,960
+still cold to your tongue when you taste
+
+501
+00:20:25,440 --> 00:20:29,160
+it at 60 something Fahrenheit and you
+
+502
+00:20:27,960 --> 00:20:31,080
+could even add ice in this you could
+
+503
+00:20:29,160 --> 00:20:34,140
+Brew it add a stronger ratio than dilute
+
+504
+00:20:31,080 --> 00:20:38,039
+with ice but the cool thing with this
+
+505
+00:20:34,140 --> 00:20:40,679
+with Roland's invention is that you can
+
+506
+00:20:38,039 --> 00:20:43,500
+just continue to brew and brew and Brew
+
+507
+00:20:40,679 --> 00:20:46,080
+all I would have to do is just keep
+
+508
+00:20:43,500 --> 00:20:48,059
+adding more ice I could throw salt in
+
+509
+00:20:46,080 --> 00:20:50,940
+here I could do a ton of different
+
+510
+00:20:48,059 --> 00:20:53,580
+things to ensure that whatever is
+
+511
+00:20:50,940 --> 00:20:55,200
+running through these coils is very very
+
+512
+00:20:53,580 --> 00:20:58,020
+cold this is something that somebody
+
+513
+00:20:55,200 --> 00:20:59,340
+whoever is watching this video you might
+
+514
+00:20:58,020 --> 00:21:01,200
+want to invent something like this and
+
+515
+00:20:59,340 --> 00:21:02,880
+maybe you will create a cool product for
+
+516
+00:21:01,200 --> 00:21:04,320
+all of us to buy I just really wanted to
+
+517
+00:21:02,880 --> 00:21:06,480
+show this off because I just love it
+
+518
+00:21:04,320 --> 00:21:07,919
+whenever viewers send stuff over they
+
+519
+00:21:06,480 --> 00:21:11,160
+spend the time and effort to build
+
+520
+00:21:07,919 --> 00:21:12,179
+something right in send it over and I
+
+521
+00:21:11,160 --> 00:21:14,100
+want to show this off to the world
+
+522
+00:21:12,179 --> 00:21:16,559
+otherwise like you know this was kind of
+
+523
+00:21:14,100 --> 00:21:19,380
+just an overview of iced coffee nowadays
+
+524
+00:21:16,559 --> 00:21:22,140
+what I've been doing and then also this
+
+525
+00:21:19,380 --> 00:21:25,500
+type of invention which is rapid coffee
+
+526
+00:21:22,140 --> 00:21:26,940
+chili it is happening and I love that
+
+527
+00:21:25,500 --> 00:21:28,980
+people are are coming out with things
+
+528
+00:21:26,940 --> 00:21:30,900
+like this but otherwise thank you so
+
+529
+00:21:28,980 --> 00:21:33,000
+much for spending the time to watch this
+
+530
+00:21:30,900 --> 00:21:34,320
+video thank you Roland for sending this
+
+531
+00:21:33,000 --> 00:21:36,419
+over and if you have any questions
+
+532
+00:21:34,320 --> 00:21:38,840
+please let me know but otherwise I will
+
+533
+00:21:36,419 --> 00:21:38,840
+see you guys around
+

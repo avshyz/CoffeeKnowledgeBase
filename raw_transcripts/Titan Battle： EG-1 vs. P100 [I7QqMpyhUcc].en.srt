@@ -1,0 +1,2512 @@
+1
+00:00:00,000 --> 00:00:04,799
+all right today we're talking about the
+
+2
+00:00:01,979 --> 00:00:06,960
+p100 and the eg1 a lot of people have
+
+3
+00:00:04,799 --> 00:00:08,880
+requested me to discuss these two
+
+4
+00:00:06,960 --> 00:00:10,860
+grinders I'm just going to go over a few
+
+5
+00:00:08,880 --> 00:00:13,019
+different things which I think are very
+
+6
+00:00:10,860 --> 00:00:14,639
+important to considering these types of
+
+7
+00:00:13,019 --> 00:00:16,440
+Grinders let's kind of go over some Core
+
+8
+00:00:14,639 --> 00:00:19,980
+specs of these Grinders if you didn't
+
+9
+00:00:16,440 --> 00:00:23,100
+know the p100 has 98 millimeter Flats
+
+10
+00:00:19,980 --> 00:00:26,519
+whereas the eg1 has 80 millimeter flats
+
+11
+00:00:23,100 --> 00:00:28,800
+and these use a special blind Bird
+
+12
+00:00:26,519 --> 00:00:31,920
+design and it's all kind of cool how the
+
+13
+00:00:28,800 --> 00:00:34,260
+Burrs lock in whereas with the p100 you
+
+14
+00:00:31,920 --> 00:00:37,680
+can stick pretty much every single SSP
+
+15
+00:00:34,260 --> 00:00:39,960
+98 millimeter flat bur in here and you
+
+16
+00:00:37,680 --> 00:00:42,540
+have a lot more options to play with
+
+17
+00:00:39,960 --> 00:00:44,399
+because you have the access to the 98
+
+18
+00:00:42,540 --> 00:00:46,500
+millimeter burst set whereas in here you
+
+19
+00:00:44,399 --> 00:00:48,420
+kind of have three Burrs that you can
+
+20
+00:00:46,500 --> 00:00:50,160
+give a standard you have the core the
+
+21
+00:00:48,420 --> 00:00:52,680
+core are the ones that are in here and
+
+22
+00:00:50,160 --> 00:00:55,500
+then you have the ultra which are the
+
+23
+00:00:52,680 --> 00:00:59,280
+ultra low fines or the 80 millimeter SSP
+
+24
+00:00:55,500 --> 00:01:04,199
+ultra low finds Ulf which are the blind
+
+25
+00:00:59,280 --> 00:01:06,420
+ones not not to be confused with the 98
+
+26
+00:01:04,199 --> 00:01:08,520
+Ulf these two grinders are very similar
+
+27
+00:01:06,420 --> 00:01:11,280
+in the aspect of they're actually just
+
+28
+00:01:08,520 --> 00:01:13,020
+incredibly easy to use and I'll show a
+
+29
+00:01:11,280 --> 00:01:14,400
+demonstration of me just grinding coffee
+
+30
+00:01:13,020 --> 00:01:16,740
+on both of these and you'll get a good
+
+31
+00:01:14,400 --> 00:01:19,380
+idea of how this works but they kind of
+
+32
+00:01:16,740 --> 00:01:22,140
+differ in a few different ways which are
+
+33
+00:01:19,380 --> 00:01:23,939
+mainly the way you adjust grind size as
+
+34
+00:01:22,140 --> 00:01:26,880
+well as some additional features like
+
+35
+00:01:23,939 --> 00:01:29,400
+RPM adjustments and how a lot of the
+
+36
+00:01:26,880 --> 00:01:31,740
+visual indications of what grind size
+
+37
+00:01:29,400 --> 00:01:33,299
+you're set at or RPM you're set at there
+
+38
+00:01:31,740 --> 00:01:35,220
+are a lot of slight differences there so
+
+39
+00:01:33,299 --> 00:01:37,380
+we'll start with the p100 and then we'll
+
+40
+00:01:35,220 --> 00:01:38,880
+go into the eg1 it's very
+
+41
+00:01:37,380 --> 00:01:40,740
+straightforward because these Grinders
+
+42
+00:01:38,880 --> 00:01:42,659
+are incredibly straightforward to to
+
+43
+00:01:40,740 --> 00:01:44,460
+just look at to deal with to touch and
+
+44
+00:01:42,659 --> 00:01:45,659
+all of that at this type of price point
+
+45
+00:01:44,460 --> 00:01:48,180
+and you would really expect that there
+
+46
+00:01:45,659 --> 00:01:51,840
+so let's go with the p100 first so p100
+
+47
+00:01:48,180 --> 00:01:54,780
+is a stepless adjustment so that means
+
+48
+00:01:51,840 --> 00:01:57,240
+you can basically adjust the grind size
+
+49
+00:01:54,780 --> 00:01:58,920
+by going left and right what's cool
+
+50
+00:01:57,240 --> 00:02:01,740
+about this grinder as I mentioned in my
+
+51
+00:01:58,920 --> 00:02:03,180
+original p100 video out is that there
+
+52
+00:02:01,740 --> 00:02:05,820
+are two ways to actually start the
+
+53
+00:02:03,180 --> 00:02:10,140
+grinder so you have a normal on off
+
+54
+00:02:05,820 --> 00:02:13,260
+switch and then you have a kind of start
+
+55
+00:02:10,140 --> 00:02:16,680
+and then Auto Purge and the RPMs will
+
+56
+00:02:13,260 --> 00:02:18,959
+ramp up like so and that helps you just
+
+57
+00:02:16,680 --> 00:02:21,840
+get all the grounds out there and then
+
+58
+00:02:18,959 --> 00:02:24,420
+you even have a knocker here which does
+
+59
+00:02:21,840 --> 00:02:27,180
+a pretty good job and on the side here
+
+60
+00:02:24,420 --> 00:02:30,420
+you have a RPM adjustment it's just a
+
+61
+00:02:27,180 --> 00:02:33,239
+dial that you can go and move around and
+
+62
+00:02:30,420 --> 00:02:35,040
+it goes from one to nine but I believe
+
+63
+00:02:33,239 --> 00:02:39,060
+the RPMs of this grinder actually go
+
+64
+00:02:35,040 --> 00:02:41,519
+from 200 to 1400 there's no display here
+
+65
+00:02:39,060 --> 00:02:44,280
+to actually tell you what RPMs you're at
+
+66
+00:02:41,519 --> 00:02:46,680
+so you kind of have to guesstimate what
+
+67
+00:02:44,280 --> 00:02:48,840
+RPMs you're at and I don't know if
+
+68
+00:02:46,680 --> 00:02:50,580
+that's entirely super useful but of
+
+69
+00:02:48,840 --> 00:02:52,500
+course RPMs are something that we're
+
+70
+00:02:50,580 --> 00:02:55,800
+still constantly exploring right now
+
+71
+00:02:52,500 --> 00:02:58,140
+what is worth noting with this specific
+
+72
+00:02:55,800 --> 00:02:59,819
+grinder design is and you can see this
+
+73
+00:02:58,140 --> 00:03:01,800
+was all of these optional Grinders is in
+
+74
+00:02:59,819 --> 00:03:04,379
+order to actually access the burst you
+
+75
+00:03:01,800 --> 00:03:06,959
+just continuously unscrew the grinder
+
+76
+00:03:04,379 --> 00:03:09,060
+and you get easy access to the Burrs you
+
+77
+00:03:06,959 --> 00:03:12,780
+know zero point is actually set with
+
+78
+00:03:09,060 --> 00:03:14,400
+this uh kind of moving dial here which
+
+79
+00:03:12,780 --> 00:03:16,519
+is a little bit annoying in my opinion
+
+80
+00:03:14,400 --> 00:03:19,080
+for example set the grinder to pour over
+
+81
+00:03:16,519 --> 00:03:21,959
+you really need another sticker or
+
+82
+00:03:19,080 --> 00:03:23,700
+another marking and this is what we find
+
+83
+00:03:21,959 --> 00:03:25,140
+with some of like the capitec Grinders
+
+84
+00:03:23,700 --> 00:03:27,599
+and all of that let's actually just
+
+85
+00:03:25,140 --> 00:03:28,800
+grind some coffee in here and show you
+
+86
+00:03:27,599 --> 00:03:30,720
+how it works I'm just going to take 18
+
+87
+00:03:28,800 --> 00:03:34,319
+grams in we're at an espresso grind size
+
+88
+00:03:30,720 --> 00:03:36,120
+and we'll just run it through here and
+
+89
+00:03:34,319 --> 00:03:39,900
+uh generally speaking I like to do two
+
+90
+00:03:36,120 --> 00:03:42,720
+sprays with the 98 High uniformity here
+
+91
+00:03:39,900 --> 00:03:44,280
+we'll do the uh the the auto stuff
+
+92
+00:03:42,720 --> 00:03:45,840
+because the auto stuff is what makes the
+
+93
+00:03:44,280 --> 00:03:49,080
+workflow of this grinder super awesome
+
+94
+00:03:45,840 --> 00:03:52,140
+I'm sending RPMs here to about four just
+
+95
+00:03:49,080 --> 00:03:54,299
+pour the beans in like so
+
+96
+00:03:52,140 --> 00:03:57,360
+have some haven't been a fly out like
+
+97
+00:03:54,299 --> 00:03:58,799
+that and there's an anti-pop corn lid
+
+98
+00:03:57,360 --> 00:04:01,879
+here
+
+99
+00:03:58,799 --> 00:04:01,879
+and just grind
+
+100
+00:04:01,920 --> 00:04:07,920
+the ground's coming out of this are so
+
+101
+00:04:04,440 --> 00:04:10,319
+fluffy it's like actually just amazing
+
+102
+00:04:07,920 --> 00:04:12,599
+to look at and uh you'll hear the auto
+
+103
+00:04:10,319 --> 00:04:16,799
+RPM go
+
+104
+00:04:12,599 --> 00:04:19,500
+and then we can then go and actually run
+
+105
+00:04:16,799 --> 00:04:21,840
+the knocker here that's kind of the
+
+106
+00:04:19,500 --> 00:04:23,520
+workflow of the p100 right there uh it's
+
+107
+00:04:21,840 --> 00:04:25,139
+it's incredibly incredibly
+
+108
+00:04:23,520 --> 00:04:28,199
+straightforward now let's go into the
+
+109
+00:04:25,139 --> 00:04:29,759
+eg1 and then we'll talk about some
+
+110
+00:04:28,199 --> 00:04:31,380
+differences between the two grinders if
+
+111
+00:04:29,759 --> 00:04:33,720
+you were to just pick one specific
+
+112
+00:04:31,380 --> 00:04:35,460
+grinder to use if you had no other
+
+113
+00:04:33,720 --> 00:04:37,680
+choices for any other grinder and you
+
+114
+00:04:35,460 --> 00:04:40,320
+just needed one I think the easy one is
+
+115
+00:04:37,680 --> 00:04:42,660
+my top pick for that and the reason why
+
+116
+00:04:40,320 --> 00:04:45,960
+is that there are just so many very
+
+117
+00:04:42,660 --> 00:04:48,900
+small design details and choices of the
+
+118
+00:04:45,960 --> 00:04:51,660
+eg1 that just makes life very very easy
+
+119
+00:04:48,900 --> 00:04:53,580
+when you are brewing a variety of
+
+120
+00:04:51,660 --> 00:04:54,900
+methods and let's start at the top and
+
+121
+00:04:53,580 --> 00:04:56,759
+go down let's look at the physical
+
+122
+00:04:54,900 --> 00:04:58,800
+design of this first of all and I'll
+
+123
+00:04:56,759 --> 00:05:00,900
+mention this right here but I personally
+
+124
+00:04:58,800 --> 00:05:03,120
+think the eg1 is is just it's so cool
+
+125
+00:05:00,900 --> 00:05:05,220
+it's it really like you put it on your
+
+126
+00:05:03,120 --> 00:05:07,320
+bar and you're just like damn that looks
+
+127
+00:05:05,220 --> 00:05:10,080
+nice and it also comes in a black color
+
+128
+00:05:07,320 --> 00:05:12,419
+as well the Onyx color which is
+
+129
+00:05:10,080 --> 00:05:14,160
+awesome but you do need to keep in mind
+
+130
+00:05:12,419 --> 00:05:16,380
+that this is actually a fairly fairly
+
+131
+00:05:14,160 --> 00:05:19,320
+large grinder the footprint of it is
+
+132
+00:05:16,380 --> 00:05:22,500
+much larger it's basically two p100s in
+
+133
+00:05:19,320 --> 00:05:25,680
+terms of actual horizontal space and uh
+
+134
+00:05:22,500 --> 00:05:28,080
+the that depth of it is also bigger than
+
+135
+00:05:25,680 --> 00:05:31,259
+this guy also the height of this grinder
+
+136
+00:05:28,080 --> 00:05:32,400
+is pretty tall I mean we are taller and
+
+137
+00:05:31,259 --> 00:05:33,600
+uh you know we're taller than the
+
+138
+00:05:32,400 --> 00:05:36,660
+Breville dual boiler it's you know it's
+
+139
+00:05:33,600 --> 00:05:40,020
+a big machine it's a big grinder but
+
+140
+00:05:36,660 --> 00:05:42,900
+it's really well designed in terms of
+
+141
+00:05:40,020 --> 00:05:44,820
+just ease of use to an extent we'll talk
+
+142
+00:05:42,900 --> 00:05:46,320
+about that as well first of all this is
+
+143
+00:05:44,820 --> 00:05:48,300
+where you load your beans in you kind of
+
+144
+00:05:46,320 --> 00:05:50,699
+just pour the beans in and they get
+
+145
+00:05:48,300 --> 00:05:53,039
+directed right into the Burrs and your
+
+146
+00:05:50,699 --> 00:05:54,840
+beans come out and this is magnetically
+
+147
+00:05:53,039 --> 00:05:55,979
+attached and detached but in my
+
+148
+00:05:54,840 --> 00:05:58,199
+experience I don't really actually
+
+149
+00:05:55,979 --> 00:06:00,240
+adjust this much um it's just kind of
+
+150
+00:05:58,199 --> 00:06:01,620
+nice to have and it's cool but there
+
+151
+00:06:00,240 --> 00:06:03,960
+really isn't anything to clean up here
+
+152
+00:06:01,620 --> 00:06:06,479
+which is super good and then it goes
+
+153
+00:06:03,960 --> 00:06:08,100
+right into here and this is what is in
+
+154
+00:06:06,479 --> 00:06:10,199
+my opinion a really interesting thing to
+
+155
+00:06:08,100 --> 00:06:13,199
+think about with a grinder like this is
+
+156
+00:06:10,199 --> 00:06:15,300
+this is a stepped grinder so we have
+
+157
+00:06:13,199 --> 00:06:18,120
+this ring that you lift up
+
+158
+00:06:15,300 --> 00:06:19,979
+and you can adjust it left and right you
+
+159
+00:06:18,120 --> 00:06:22,080
+adjust it right to make it finer and
+
+160
+00:06:19,979 --> 00:06:24,360
+left to make it coarser for me when I've
+
+161
+00:06:22,080 --> 00:06:27,360
+been using this is uh I have it set on
+
+162
+00:06:24,360 --> 00:06:29,460
+six which is in this espresso size if I
+
+163
+00:06:27,360 --> 00:06:31,919
+just want to make it into pour over I
+
+164
+00:06:29,460 --> 00:06:34,919
+lift this guy up and I just go one whole
+
+165
+00:06:31,919 --> 00:06:36,960
+entire rotation back to six and you have
+
+166
+00:06:34,919 --> 00:06:39,180
+your pour over side it's actually feels
+
+167
+00:06:36,960 --> 00:06:40,800
+a little bit easier to use than having
+
+168
+00:06:39,180 --> 00:06:42,840
+to deal with like a double sticker
+
+169
+00:06:40,800 --> 00:06:44,100
+situation here this is going to be a
+
+170
+00:06:42,840 --> 00:06:45,840
+little bit annoying for some folks who
+
+171
+00:06:44,100 --> 00:06:47,880
+are out there which is like I can't just
+
+172
+00:06:45,840 --> 00:06:49,800
+change this like this to adjust the
+
+173
+00:06:47,880 --> 00:06:51,720
+grind size I have to like lift up a ring
+
+174
+00:06:49,800 --> 00:06:53,400
+and make sure that it's actually hooked
+
+175
+00:06:51,720 --> 00:06:55,199
+in there I honestly think that's
+
+176
+00:06:53,400 --> 00:06:57,300
+completely fine and I actually really
+
+177
+00:06:55,199 --> 00:06:59,400
+enjoy that it's stepped some people do
+
+178
+00:06:57,300 --> 00:07:01,139
+complain about this being a stepped
+
+179
+00:06:59,400 --> 00:07:03,600
+grinder at this price point but I
+
+180
+00:07:01,139 --> 00:07:05,699
+actually find having it stepped to be
+
+181
+00:07:03,600 --> 00:07:09,240
+completely fine each of these specific
+
+182
+00:07:05,699 --> 00:07:11,520
+steps too are five microns so it's very
+
+183
+00:07:09,240 --> 00:07:13,979
+easy to keep track of what each grind
+
+184
+00:07:11,520 --> 00:07:15,840
+size you're doing and you'll also find
+
+185
+00:07:13,979 --> 00:07:17,460
+as we talk about flavors that later on
+
+186
+00:07:15,840 --> 00:07:19,199
+that if you're off by a few microns
+
+187
+00:07:17,460 --> 00:07:21,180
+finer or coarser you're usually okay
+
+188
+00:07:19,199 --> 00:07:22,740
+with this grinder at least with the core
+
+189
+00:07:21,180 --> 00:07:24,240
+Burrs you know we're spending a bit more
+
+190
+00:07:22,740 --> 00:07:26,340
+time on the eg1 because we've talked
+
+191
+00:07:24,240 --> 00:07:27,660
+about the p100 before but as we get to
+
+192
+00:07:26,340 --> 00:07:30,240
+the bottom of this and I got this other
+
+193
+00:07:27,660 --> 00:07:33,660
+hook out here this is kind of it's it's
+
+194
+00:07:30,240 --> 00:07:35,940
+interesting I personally am a way bigger
+
+195
+00:07:33,660 --> 00:07:39,020
+fan of just using the normal portafilter
+
+196
+00:07:35,940 --> 00:07:39,020
+hooks this one is
+
+197
+00:07:43,319 --> 00:07:45,500
+up
+
+198
+00:07:45,780 --> 00:07:51,020
+then this thing goes in here
+
+199
+00:07:52,020 --> 00:07:54,259
+foreign
+
+200
+00:08:07,700 --> 00:08:10,950
+[Music]
+
+201
+00:08:16,139 --> 00:08:22,800
+yeah I guess that's what it's gonna do
+
+202
+00:08:19,020 --> 00:08:25,139
+so you are incentivized to just use this
+
+203
+00:08:22,800 --> 00:08:27,300
+one if anything essentially what you can
+
+204
+00:08:25,139 --> 00:08:30,300
+do is you can grind directly into the
+
+205
+00:08:27,300 --> 00:08:31,680
+spline tumbler and you can then put this
+
+206
+00:08:30,300 --> 00:08:33,779
+on your Port filter distribute the
+
+207
+00:08:31,680 --> 00:08:36,719
+grounds and then I always kind of just
+
+208
+00:08:33,779 --> 00:08:39,120
+read wdt so I just use this to grind
+
+209
+00:08:36,719 --> 00:08:41,159
+coffee into it and I've also just kind
+
+210
+00:08:39,120 --> 00:08:42,719
+of held my portafilter here before you
+
+211
+00:08:41,159 --> 00:08:44,339
+can kind of make like a portafilter
+
+212
+00:08:42,719 --> 00:08:47,220
+sandwich so you can stick your
+
+213
+00:08:44,339 --> 00:08:48,959
+portafilter in using the hooks here they
+
+214
+00:08:47,220 --> 00:08:50,160
+have made some adjustments where they
+
+215
+00:08:48,959 --> 00:08:52,740
+change first of all they actually
+
+216
+00:08:50,160 --> 00:08:54,839
+changed the tumbler itself to be similar
+
+217
+00:08:52,740 --> 00:08:57,480
+to the key which is much better coated
+
+218
+00:08:54,839 --> 00:08:59,279
+and then they also added magnets to a
+
+219
+00:08:57,480 --> 00:09:02,220
+bunch of places so for example they
+
+220
+00:08:59,279 --> 00:09:04,320
+added a magnetic area here so if you
+
+221
+00:09:02,220 --> 00:09:06,480
+have the new tumbler you can stick it to
+
+222
+00:09:04,320 --> 00:09:08,940
+the side and it will hook into there as
+
+223
+00:09:06,480 --> 00:09:10,560
+well as the bottom plate here now has I
+
+224
+00:09:08,940 --> 00:09:12,360
+think the wood design same thing like
+
+225
+00:09:10,560 --> 00:09:14,399
+the key and you can just kind of have
+
+226
+00:09:12,360 --> 00:09:17,160
+the cool magnet set up but I personally
+
+227
+00:09:14,399 --> 00:09:18,779
+dislike having to use this I much prefer
+
+228
+00:09:17,160 --> 00:09:21,120
+just grinding into the portafilter and
+
+229
+00:09:18,779 --> 00:09:23,399
+then wdt the left side here is actually
+
+230
+00:09:21,120 --> 00:09:25,380
+really interesting so I really like this
+
+231
+00:09:23,399 --> 00:09:27,000
+display here that shows the RPM values
+
+232
+00:09:25,380 --> 00:09:29,940
+you actually see a readout of the RPMs
+
+233
+00:09:27,000 --> 00:09:33,660
+and this goes all the way from basically
+
+234
+00:09:29,940 --> 00:09:35,820
+500 RPM up to I believe 2000 RPM and we
+
+235
+00:09:33,660 --> 00:09:37,560
+hit 2000 RPM it says Max and you can
+
+236
+00:09:35,820 --> 00:09:39,480
+play around with RPM adjustment on this
+
+237
+00:09:37,560 --> 00:09:42,540
+grinder very easily at least it makes
+
+238
+00:09:39,480 --> 00:09:43,980
+tracking RPM adjustments very very easy
+
+239
+00:09:42,540 --> 00:09:46,080
+and you'll find out that when you play
+
+240
+00:09:43,980 --> 00:09:48,600
+with RPMs you can drastically influence
+
+241
+00:09:46,080 --> 00:09:50,519
+the amount of fines and the resulting
+
+242
+00:09:48,600 --> 00:09:53,040
+fineness you have to go the adjustment
+
+243
+00:09:50,519 --> 00:09:55,740
+of this RPM dial is a little Annoying I
+
+244
+00:09:53,040 --> 00:09:58,200
+don't really like that it's not really a
+
+245
+00:09:55,740 --> 00:10:00,120
+traditional dial like on many of these
+
+246
+00:09:58,200 --> 00:10:03,240
+Grinders it's it's kind of like this
+
+247
+00:10:00,120 --> 00:10:05,160
+ring on the inside of this post I don't
+
+248
+00:10:03,240 --> 00:10:07,500
+know if this has been adjusted on later
+
+249
+00:10:05,160 --> 00:10:10,019
+models of the eg1 but I've been finding
+
+250
+00:10:07,500 --> 00:10:12,180
+that uh I just have to kind of dig my
+
+251
+00:10:10,019 --> 00:10:14,399
+fingernails into it or like really push
+
+252
+00:10:12,180 --> 00:10:16,080
+down and then make this tiny ring go
+
+253
+00:10:14,399 --> 00:10:18,899
+back and forth one thing that I really
+
+254
+00:10:16,080 --> 00:10:22,080
+enjoy about this is the power button
+
+255
+00:10:18,899 --> 00:10:24,600
+this power button is very satisfying to
+
+256
+00:10:22,080 --> 00:10:26,519
+turn on uh it is it is just actually
+
+257
+00:10:24,600 --> 00:10:28,980
+really nice to push down I also like
+
+258
+00:10:26,519 --> 00:10:30,420
+that it lights up white uh when you push
+
+259
+00:10:28,980 --> 00:10:32,100
+down the knocker is actually really
+
+260
+00:10:30,420 --> 00:10:34,800
+satisfying to
+
+261
+00:10:32,100 --> 00:10:37,080
+flick if you wanted to know that also
+
+262
+00:10:34,800 --> 00:10:39,540
+put in 18 grams and I'm adding espresso
+
+263
+00:10:37,080 --> 00:10:41,279
+grind size uh and then after this you
+
+264
+00:10:39,540 --> 00:10:43,380
+will hear me talk about how these
+
+265
+00:10:41,279 --> 00:10:46,500
+Grinders taste and you know flavors
+
+266
+00:10:43,380 --> 00:10:49,500
+here's the thing with the eg1 is that
+
+267
+00:10:46,500 --> 00:10:51,180
+feed rate of beans actually matters if
+
+268
+00:10:49,500 --> 00:10:52,920
+you're using lighter roast coffees and
+
+269
+00:10:51,180 --> 00:10:55,200
+this is also dependent on what RPMs
+
+270
+00:10:52,920 --> 00:10:57,600
+you're running at so this is a
+
+271
+00:10:55,200 --> 00:10:59,640
+double-edged sword here where uh the
+
+272
+00:10:57,600 --> 00:11:01,920
+motor of this grinder in my opinion is
+
+273
+00:10:59,640 --> 00:11:03,480
+definitely underpowered I wish it was a
+
+274
+00:11:01,920 --> 00:11:05,339
+little bit beefier I wish I didn't have
+
+275
+00:11:03,480 --> 00:11:07,440
+to worry about stalling especially
+
+276
+00:11:05,339 --> 00:11:09,180
+because this grinder makes it very easy
+
+277
+00:11:07,440 --> 00:11:10,560
+to play around with RPMs although of
+
+278
+00:11:09,180 --> 00:11:12,360
+course adjusting RPMs is slightly
+
+279
+00:11:10,560 --> 00:11:13,800
+annoying and I find that I've been
+
+280
+00:11:12,360 --> 00:11:17,040
+really enjoying the fact that I can run
+
+281
+00:11:13,800 --> 00:11:20,160
+this at 500 RPMs the lowest RPMs but I
+
+282
+00:11:17,040 --> 00:11:22,260
+have to be very careful with how fast I
+
+283
+00:11:20,160 --> 00:11:24,180
+feed the beans in for example I don't
+
+284
+00:11:22,260 --> 00:11:26,579
+feel comfortable especially at espresso
+
+285
+00:11:24,180 --> 00:11:28,800
+grind size to run a very light roast
+
+286
+00:11:26,579 --> 00:11:30,120
+coffee for example say with it cold
+
+287
+00:11:28,800 --> 00:11:32,760
+started you always want to run this
+
+288
+00:11:30,120 --> 00:11:34,860
+grinder hot started like I want to have
+
+289
+00:11:32,760 --> 00:11:36,660
+it running and then I pour the beans in
+
+290
+00:11:34,860 --> 00:11:39,720
+and then everything's good but you do
+
+291
+00:11:36,660 --> 00:11:42,240
+want to be careful of how fast you pour
+
+292
+00:11:39,720 --> 00:11:45,660
+the beans into the grinder you'll push
+
+293
+00:11:42,240 --> 00:11:48,120
+this guy down and then you put the
+
+294
+00:11:45,660 --> 00:11:51,120
+tumbler into there without any beans in
+
+295
+00:11:48,120 --> 00:11:53,160
+at 600 RPM it's actually pretty quiet
+
+296
+00:11:51,120 --> 00:11:55,320
+it's when you start to put the beans in
+
+297
+00:11:53,160 --> 00:11:57,540
+that it definitely becomes a bit louder
+
+298
+00:11:55,320 --> 00:11:59,220
+so generally speaking I'm pouring about
+
+299
+00:11:57,540 --> 00:12:01,740
+this fast here where I'm pouring like
+
+300
+00:11:59,220 --> 00:12:04,440
+three to four beans in at a time and
+
+301
+00:12:01,740 --> 00:12:06,839
+then you can pour more this here isn't
+
+302
+00:12:04,440 --> 00:12:09,060
+the lightest roast in the world but you
+
+303
+00:12:06,839 --> 00:12:12,560
+can definitely see sometimes your RPMs
+
+304
+00:12:09,060 --> 00:12:12,560
+will will drastically vary there
+
+305
+00:12:13,079 --> 00:12:18,180
+it does take a while to to grind the
+
+306
+00:12:15,540 --> 00:12:21,300
+coffee this is rpm dependent of course
+
+307
+00:12:18,180 --> 00:12:23,160
+and grind size dependent uh but that's
+
+308
+00:12:21,300 --> 00:12:25,079
+how about how loud it is generally
+
+309
+00:12:23,160 --> 00:12:27,660
+speaking and then what you do is you
+
+310
+00:12:25,079 --> 00:12:29,519
+flick this and it's it's yeah that's
+
+311
+00:12:27,660 --> 00:12:32,519
+kind of it right there so it's actually
+
+312
+00:12:29,519 --> 00:12:35,100
+very easy to use in that sense but where
+
+313
+00:12:32,519 --> 00:12:37,320
+you do want to be careful of is if you
+
+314
+00:12:35,100 --> 00:12:39,240
+are using lighter roast coffees and
+
+315
+00:12:37,320 --> 00:12:41,399
+you're grinding at espresso fine and
+
+316
+00:12:39,240 --> 00:12:43,320
+you're using a slightly lower RPM I
+
+317
+00:12:41,399 --> 00:12:45,240
+actually think that results in a really
+
+318
+00:12:43,320 --> 00:12:48,480
+amazing shot and one thing to also note
+
+319
+00:12:45,240 --> 00:12:49,920
+is that RPM purging on this grinder you
+
+320
+00:12:48,480 --> 00:12:51,000
+can't really do that it does you know it
+
+321
+00:12:49,920 --> 00:12:52,680
+won't automatically do it for you
+
+322
+00:12:51,000 --> 00:12:54,899
+there's no like turbo button or anything
+
+323
+00:12:52,680 --> 00:12:56,519
+like that but I don't really think you
+
+324
+00:12:54,899 --> 00:12:58,079
+need to do that because the actual
+
+325
+00:12:56,519 --> 00:13:00,180
+retention of this grinder is fairly low
+
+326
+00:12:58,079 --> 00:13:02,519
+there are wipers in here as well
+
+327
+00:13:00,180 --> 00:13:04,740
+sometimes the ground seem to be stuck in
+
+328
+00:13:02,519 --> 00:13:06,600
+the wipers like if you are daring enough
+
+329
+00:13:04,740 --> 00:13:09,360
+you can stick your fingers up into the
+
+330
+00:13:06,600 --> 00:13:12,000
+Chute and you can feel that there's some
+
+331
+00:13:09,360 --> 00:13:14,100
+coffee in there but generally speaking I
+
+332
+00:13:12,000 --> 00:13:16,440
+don't really think that tension of this
+
+333
+00:13:14,100 --> 00:13:18,899
+is going to be of any concern here's a
+
+334
+00:13:16,440 --> 00:13:22,560
+p100 if I turn it on here here's the
+
+335
+00:13:18,899 --> 00:13:25,100
+lowest RPM and as I ramp the RPM this is
+
+336
+00:13:22,560 --> 00:13:25,100
+how loud it sounds
+
+337
+00:13:26,310 --> 00:13:38,579
+[Music]
+
+338
+00:13:36,000 --> 00:13:40,320
+you can run this super slow
+
+339
+00:13:38,579 --> 00:13:44,120
+and then we'll put some coffee in after
+
+340
+00:13:40,320 --> 00:13:44,120
+that and then this is the easy one
+
+341
+00:13:44,519 --> 00:13:49,200
+what you're probably hearing is these
+
+342
+00:13:46,260 --> 00:13:52,820
+wipers and then as I up the RPM it does
+
+343
+00:13:49,200 --> 00:13:52,820
+take a bit of a longer time to do
+
+344
+00:14:04,260 --> 00:14:09,300
+and uh now let me put in coffee I'll
+
+345
+00:14:06,779 --> 00:14:11,040
+just run out the Max RPM just to see how
+
+346
+00:14:09,300 --> 00:14:13,639
+uh you know what's the loudest you could
+
+347
+00:14:11,040 --> 00:14:13,639
+get these to be
+
+348
+00:14:14,339 --> 00:14:16,880
+G1
+
+349
+00:14:29,760 --> 00:14:32,480
+foreign
+
+350
+00:14:36,839 --> 00:14:41,519
+so that creates a lot of fines because
+
+351
+00:14:38,940 --> 00:14:45,079
+uh you're running at such a high RPM and
+
+352
+00:14:41,519 --> 00:14:45,079
+then same thing here
+
+353
+00:14:45,970 --> 00:14:49,090
+[Music]
+
+354
+00:14:52,320 --> 00:14:55,589
+[Music]
+
+355
+00:14:55,800 --> 00:15:02,040
+so as you see there this is much faster
+
+356
+00:14:58,380 --> 00:15:06,779
+to grind espresso grind p100 set about
+
+357
+00:15:02,040 --> 00:15:10,459
+four and uh I'm just gonna have this run
+
+358
+00:15:06,779 --> 00:15:10,459
+hot starting both of these of course
+
+359
+00:15:12,660 --> 00:15:21,480
+[Applause]
+
+360
+00:15:15,600 --> 00:15:25,100
+[Music]
+
+361
+00:15:21,480 --> 00:15:25,100
+and then uh tg1 here
+
+362
+00:15:49,740 --> 00:15:54,480
+so definitely some sound differences
+
+363
+00:15:51,720 --> 00:15:56,160
+there let's talk about taste uh very
+
+364
+00:15:54,480 --> 00:15:57,660
+controversial topic and then I'll kind
+
+365
+00:15:56,160 --> 00:16:00,899
+of conclude and I'll make some
+
+366
+00:15:57,660 --> 00:16:04,380
+recommendations uh but basically the
+
+367
+00:16:00,899 --> 00:16:06,899
+p100 is a 98 millimeter flapper grinder
+
+368
+00:16:04,380 --> 00:16:09,959
+uh that's just really tells you a lot
+
+369
+00:16:06,899 --> 00:16:11,820
+there and it uses sspp birds so this
+
+370
+00:16:09,959 --> 00:16:14,639
+specific grinder here has 98 High
+
+371
+00:16:11,820 --> 00:16:17,160
+uniform knee Burrs generally speaking my
+
+372
+00:16:14,639 --> 00:16:19,139
+opinion of SSP at least with the 98
+
+373
+00:16:17,160 --> 00:16:21,480
+millimeter Burrs is that they are very
+
+374
+00:16:19,139 --> 00:16:24,240
+very Clarity driven regardless of which
+
+375
+00:16:21,480 --> 00:16:26,040
+SSP Burr you pick I would say that the
+
+376
+00:16:24,240 --> 00:16:27,899
+apparently I've tasted them but the SSP
+
+377
+00:16:26,040 --> 00:16:31,260
+low uniform they're supposed to be the
+
+378
+00:16:27,899 --> 00:16:34,399
+best all round but personally speaking I
+
+379
+00:16:31,260 --> 00:16:37,199
+think the p100 is a very Clarity driven
+
+380
+00:16:34,399 --> 00:16:38,880
+grinder for example here we have the 98
+
+381
+00:16:37,199 --> 00:16:40,259
+High uniformity another brush that I
+
+382
+00:16:38,880 --> 00:16:42,720
+would recommend is the 98 Brew but
+
+383
+00:16:40,259 --> 00:16:45,420
+specifically with the 98 High uniformity
+
+384
+00:16:42,720 --> 00:16:46,860
+this is so clear this is these are like
+
+385
+00:16:45,420 --> 00:16:48,660
+some of the clearest shots you'll ever
+
+386
+00:16:46,860 --> 00:16:50,160
+get we get very sharp acidity
+
+387
+00:16:48,660 --> 00:16:52,259
+presentation I mean think about SSP
+
+388
+00:16:50,160 --> 00:16:53,880
+multi-purpose 64 millimeter SSP
+
+389
+00:16:52,259 --> 00:16:55,680
+multi-purpose spares but turned up
+
+390
+00:16:53,880 --> 00:16:57,600
+that's what these 98 high uniformities
+
+391
+00:16:55,680 --> 00:17:00,000
+do they offer you very clear
+
+392
+00:16:57,600 --> 00:17:02,459
+presentation of whatever coffees are
+
+393
+00:17:00,000 --> 00:17:05,280
+drinking especially amazing details so
+
+394
+00:17:02,459 --> 00:17:07,260
+for example you're able to go super
+
+395
+00:17:05,280 --> 00:17:10,199
+in-depth into what a flavor note
+
+396
+00:17:07,260 --> 00:17:12,600
+actually is and there's a nice linger to
+
+397
+00:17:10,199 --> 00:17:14,280
+these but I will say that these burst
+
+398
+00:17:12,600 --> 00:17:15,780
+sets in my opinion perform the best when
+
+399
+00:17:14,280 --> 00:17:17,339
+you're pulling the ugliest shots if
+
+400
+00:17:15,780 --> 00:17:18,959
+you're trying to post videos of your
+
+401
+00:17:17,339 --> 00:17:21,299
+coffee shots maybe they weren't won't be
+
+402
+00:17:18,959 --> 00:17:24,480
+the best but these 98 high uniformities
+
+403
+00:17:21,299 --> 00:17:27,120
+and also the 98 Brews you pull these sub
+
+404
+00:17:24,480 --> 00:17:29,820
+15 second shots you pull you know super
+
+405
+00:17:27,120 --> 00:17:31,440
+ultra high flow rate shots they are
+
+406
+00:17:29,820 --> 00:17:34,020
+going to be the clearest shots of
+
+407
+00:17:31,440 --> 00:17:36,120
+espresso you've ever had and this also
+
+408
+00:17:34,020 --> 00:17:38,160
+happens in something like pour over
+
+409
+00:17:36,120 --> 00:17:40,559
+where you get just such great
+
+410
+00:17:38,160 --> 00:17:42,419
+understanding of the coffee so I think
+
+411
+00:17:40,559 --> 00:17:44,280
+overall the p100 is just much more
+
+412
+00:17:42,419 --> 00:17:45,780
+geared towards Ultra lighter sarcophic
+
+413
+00:17:44,280 --> 00:17:47,160
+you know light versus coffees but I
+
+414
+00:17:45,780 --> 00:17:49,140
+think most of you folks won't be
+
+415
+00:17:47,160 --> 00:17:50,760
+drinking darker roast coffee although of
+
+416
+00:17:49,140 --> 00:17:52,620
+course there are ways to profile and
+
+417
+00:17:50,760 --> 00:17:54,299
+pull shots where you can use some of
+
+418
+00:17:52,620 --> 00:17:56,100
+these high Clarity burst sets for dark
+
+419
+00:17:54,299 --> 00:17:57,419
+roast coffees personally speaking I
+
+420
+00:17:56,100 --> 00:17:58,980
+think most of you guys are buying this
+
+421
+00:17:57,419 --> 00:18:00,240
+because you want to pull really really
+
+422
+00:17:58,980 --> 00:18:02,580
+light roasted coffee you want to be
+
+423
+00:18:00,240 --> 00:18:04,559
+really light rusted pour overs all of
+
+424
+00:18:02,580 --> 00:18:06,720
+that type of stuff this is so well
+
+425
+00:18:04,559 --> 00:18:09,419
+suited especially because that's what 98
+
+426
+00:18:06,720 --> 00:18:11,820
+mil SSP does any of these 90 mlsspers
+
+427
+00:18:09,419 --> 00:18:15,419
+very Clarity driven now let's talk about
+
+428
+00:18:11,820 --> 00:18:18,179
+the eg1 so this specific eg1 has the
+
+429
+00:18:15,419 --> 00:18:20,100
+core Burrs in it and the core Burrs are
+
+430
+00:18:18,179 --> 00:18:23,460
+absolutely fantastic across the board
+
+431
+00:18:20,100 --> 00:18:25,740
+regardless of roast level regardless of
+
+432
+00:18:23,460 --> 00:18:28,260
+what grind size you're using it's
+
+433
+00:18:25,740 --> 00:18:31,080
+awesome because they're super flexible
+
+434
+00:18:28,260 --> 00:18:32,520
+all rounder so we're talking you know
+
+435
+00:18:31,080 --> 00:18:34,559
+eight out of tens across the board
+
+436
+00:18:32,520 --> 00:18:36,120
+really good Clarity really good body
+
+437
+00:18:34,559 --> 00:18:38,220
+really good finish really good
+
+438
+00:18:36,120 --> 00:18:41,400
+everything what's awesome about the core
+
+439
+00:18:38,220 --> 00:18:44,220
+Burrs is that to me they're that really
+
+440
+00:18:41,400 --> 00:18:46,080
+lovely 80 millimeter big body the shots
+
+441
+00:18:44,220 --> 00:18:47,580
+coach my tongue they give me a really
+
+442
+00:18:46,080 --> 00:18:48,900
+good understanding of the coffee uh
+
+443
+00:18:47,580 --> 00:18:51,539
+they're definitely a little bit more
+
+444
+00:18:48,900 --> 00:18:54,780
+Blended than anything in the 90 ml side
+
+445
+00:18:51,539 --> 00:18:57,179
+but they make everything very very
+
+446
+00:18:54,780 --> 00:18:58,919
+enjoyable to drink so for me it's
+
+447
+00:18:57,179 --> 00:19:01,140
+actually the presentation and that's
+
+448
+00:18:58,919 --> 00:19:03,360
+kind of why I do these light roast
+
+449
+00:19:01,140 --> 00:19:05,820
+coffees through here is that while I do
+
+450
+00:19:03,360 --> 00:19:07,860
+sometimes really like sharp acidity and
+
+451
+00:19:05,820 --> 00:19:10,200
+just super clear presentation of things
+
+452
+00:19:07,860 --> 00:19:12,660
+I sometimes actually do enjoy a more
+
+453
+00:19:10,200 --> 00:19:15,000
+Blended presentation especially when the
+
+454
+00:19:12,660 --> 00:19:17,280
+mouth feel is so good out of something
+
+455
+00:19:15,000 --> 00:19:19,140
+like the corbers I also think that the
+
+456
+00:19:17,280 --> 00:19:22,679
+corbers are one of the more forgiving
+
+457
+00:19:19,140 --> 00:19:25,679
+birth sets but I will say that you can't
+
+458
+00:19:22,679 --> 00:19:28,860
+really pull these sub 15 second Ultra
+
+459
+00:19:25,679 --> 00:19:30,780
+fast flowing turbos like you can on 98
+
+460
+00:19:28,860 --> 00:19:33,539
+ml SSP cheese I think this actually
+
+461
+00:19:30,780 --> 00:19:35,400
+works really well if you're pulling
+
+462
+00:19:33,539 --> 00:19:36,419
+traditional size of shots so what's
+
+463
+00:19:35,400 --> 00:19:38,059
+really cool is something like the core
+
+464
+00:19:36,419 --> 00:19:40,980
+Birds is you can actually pull
+
+465
+00:19:38,059 --> 00:19:42,840
+traditional styles of shots with these
+
+466
+00:19:40,980 --> 00:19:45,539
+light Rose coffees and what's also cool
+
+467
+00:19:42,840 --> 00:19:47,640
+is I can actually use a variety of roast
+
+468
+00:19:45,539 --> 00:19:49,320
+levels with this I can put dark roast
+
+469
+00:19:47,640 --> 00:19:51,780
+coffee through here I could put mediums
+
+470
+00:19:49,320 --> 00:19:54,059
+in here and they'll taste really good I
+
+471
+00:19:51,780 --> 00:19:56,700
+love that I can actually get that syrupy
+
+472
+00:19:54,059 --> 00:19:58,559
+thick traditional mouthfeel and I can
+
+473
+00:19:56,700 --> 00:20:00,419
+actually use some of these longer shots
+
+474
+00:19:58,559 --> 00:20:03,299
+and and it's super forgiving you know
+
+475
+00:20:00,419 --> 00:20:05,039
+you can grind way too fine and it's
+
+476
+00:20:03,299 --> 00:20:07,980
+actually hard to make these Burrs taste
+
+477
+00:20:05,039 --> 00:20:09,240
+bad most of these ssps are are going to
+
+478
+00:20:07,980 --> 00:20:11,640
+punish you like they're going to hurt
+
+479
+00:20:09,240 --> 00:20:15,000
+you if you you you pull something wrong
+
+480
+00:20:11,640 --> 00:20:16,679
+on these everything all that pain is
+
+481
+00:20:15,000 --> 00:20:18,299
+Amplified your mistakes are Amplified
+
+482
+00:20:16,679 --> 00:20:20,580
+this
+
+483
+00:20:18,299 --> 00:20:23,220
+is very forgiving those are kind of the
+
+484
+00:20:20,580 --> 00:20:26,100
+differences in cup at least and again
+
+485
+00:20:23,220 --> 00:20:28,860
+this will really depend on what bursts
+
+486
+00:20:26,100 --> 00:20:31,679
+you use I unfortunately have not tasted
+
+487
+00:20:28,860 --> 00:20:35,100
+the uh ultra low fines version at least
+
+488
+00:20:31,679 --> 00:20:38,880
+the blind version of this in the eg1 I
+
+489
+00:20:35,100 --> 00:20:40,679
+have tasted that bird but non-blind Ulf
+
+490
+00:20:38,880 --> 00:20:42,960
+and uh basically to me they were very
+
+491
+00:20:40,679 --> 00:20:45,360
+similar to the ditting lab Suite the
+
+492
+00:20:42,960 --> 00:20:48,480
+caspers but they weren't as clear as a
+
+493
+00:20:45,360 --> 00:20:50,460
+lab Suite Casper's but I haven't tasted
+
+494
+00:20:48,480 --> 00:20:52,700
+them recently I honestly think the
+
+495
+00:20:50,460 --> 00:20:56,520
+corbers are so good across the board
+
+496
+00:20:52,700 --> 00:20:58,320
+whereas with p100 you probably want to
+
+497
+00:20:56,520 --> 00:21:01,080
+be getting it just because you can get
+
+498
+00:20:58,320 --> 00:21:01,919
+that battery acid so it's a bit of a
+
+499
+00:21:01,080 --> 00:21:05,100
+different
+
+500
+00:21:01,919 --> 00:21:07,500
+type of coffee preference here now let's
+
+501
+00:21:05,100 --> 00:21:08,880
+kind of finish this all up right what do
+
+502
+00:21:07,500 --> 00:21:11,100
+we like about each of these Grinders
+
+503
+00:21:08,880 --> 00:21:12,720
+that makes it very attractive so most
+
+504
+00:21:11,100 --> 00:21:14,039
+attractive thing about the p100 is the
+
+505
+00:21:12,720 --> 00:21:15,840
+fact that you can stick 98 millimeter
+
+506
+00:21:14,039 --> 00:21:18,419
+Burrs in it and it makes using 98
+
+507
+00:21:15,840 --> 00:21:20,880
+millimeter Burrs very very easy it's
+
+508
+00:21:18,419 --> 00:21:22,980
+easy to swap the Burrs it has RPM
+
+509
+00:21:20,880 --> 00:21:25,140
+adjustments it has Auto perch it doesn't
+
+510
+00:21:22,980 --> 00:21:28,140
+stall you get all these different things
+
+511
+00:21:25,140 --> 00:21:30,179
+that make using 98 mil Flats very very
+
+512
+00:21:28,140 --> 00:21:31,980
+forgiving what is not necessarily
+
+513
+00:21:30,179 --> 00:21:33,320
+forgiving is the actual verses that you
+
+514
+00:21:31,980 --> 00:21:35,820
+can stick in it but aside from that
+
+515
+00:21:33,320 --> 00:21:37,620
+really flexible really forgiving
+
+516
+00:21:35,820 --> 00:21:41,159
+experience just you know works all the
+
+517
+00:21:37,620 --> 00:21:43,200
+time eg1 is a bit of a better
+
+518
+00:21:41,159 --> 00:21:44,640
+all-rounder so eg1 what's really awesome
+
+519
+00:21:43,200 --> 00:21:46,440
+about this easy to switch between
+
+520
+00:21:44,640 --> 00:21:47,940
+different grind sizes easy to keep track
+
+521
+00:21:46,440 --> 00:21:50,220
+of what grind size you're actually using
+
+522
+00:21:47,940 --> 00:21:52,440
+you know different type of workflow but
+
+523
+00:21:50,220 --> 00:21:54,840
+the little things make it very very
+
+524
+00:21:52,440 --> 00:21:56,520
+enjoyable to use also it's just a
+
+525
+00:21:54,840 --> 00:21:59,100
+beautiful grinder what you do need a
+
+526
+00:21:56,520 --> 00:22:00,299
+note of is potential stalling and you
+
+527
+00:21:59,100 --> 00:22:01,860
+know you be careful make sure the
+
+528
+00:22:00,299 --> 00:22:03,780
+grinder is always running
+
+529
+00:22:01,860 --> 00:22:05,100
+make sure you're feeding the beans at a
+
+530
+00:22:03,780 --> 00:22:07,320
+certain rate you know it's a really
+
+531
+00:22:05,100 --> 00:22:09,059
+lovely more I would say standard type of
+
+532
+00:22:07,320 --> 00:22:11,880
+flavor profile coming out of the eg1
+
+533
+00:22:09,059 --> 00:22:13,980
+this is your crazy Ultra clear that you
+
+534
+00:22:11,880 --> 00:22:15,659
+can get out of these two so let's kind
+
+535
+00:22:13,980 --> 00:22:18,299
+of like go over a recommendation now
+
+536
+00:22:15,659 --> 00:22:19,740
+which is uh this one's gonna be fun I am
+
+537
+00:22:18,299 --> 00:22:21,960
+actually going to say buy both no just
+
+538
+00:22:19,740 --> 00:22:23,940
+kidding uh I actually do think that they
+
+539
+00:22:21,960 --> 00:22:26,820
+both pair very well you know we have our
+
+540
+00:22:23,940 --> 00:22:28,919
+very specialist setup any of these SSP
+
+541
+00:22:26,820 --> 00:22:30,120
+is going to be super super clear and
+
+542
+00:22:28,919 --> 00:22:31,980
+then you get something with the core
+
+543
+00:22:30,120 --> 00:22:33,840
+Burrs and then you get something that is
+
+544
+00:22:31,980 --> 00:22:35,640
+just much more presentable to a lot of
+
+545
+00:22:33,840 --> 00:22:37,919
+people I mean like you can run the same
+
+546
+00:22:35,640 --> 00:22:40,140
+coffee through both of these and I think
+
+547
+00:22:37,919 --> 00:22:42,059
+a lot more people would say that uh this
+
+548
+00:22:40,140 --> 00:22:43,860
+is like super super acidic depending on
+
+549
+00:22:42,059 --> 00:22:45,299
+Versa of course the core bars do
+
+550
+00:22:43,860 --> 00:22:47,159
+definitely round out some of the acidity
+
+551
+00:22:45,299 --> 00:22:49,320
+so it makes it some of these crazy
+
+552
+00:22:47,159 --> 00:22:52,500
+acidic coffees much more palatable I
+
+553
+00:22:49,320 --> 00:22:55,440
+think the p100 is for folks who are
+
+554
+00:22:52,500 --> 00:22:58,679
+really looking for uh 98 mil you know
+
+555
+00:22:55,440 --> 00:23:01,320
+you know you like 98 mil flats or you
+
+556
+00:22:58,679 --> 00:23:02,700
+want to play with 98 mil flats this is
+
+557
+00:23:01,320 --> 00:23:05,039
+something that's just going to give you
+
+558
+00:23:02,700 --> 00:23:07,620
+that most that really forgiving
+
+559
+00:23:05,039 --> 00:23:10,320
+experience of using 90 ml flat get into
+
+560
+00:23:07,620 --> 00:23:12,240
+the world of high Clarity at a
+
+561
+00:23:10,320 --> 00:23:15,720
+relatively decent price point in my
+
+562
+00:23:12,240 --> 00:23:18,539
+opinion and you also get a experience
+
+563
+00:23:15,720 --> 00:23:20,640
+that is very very easy so if you're
+
+564
+00:23:18,539 --> 00:23:22,919
+drinking light roast coffees and you're
+
+565
+00:23:20,640 --> 00:23:26,220
+into these really cool more modern
+
+566
+00:23:22,919 --> 00:23:28,440
+styles of espresso I think the p100 is
+
+567
+00:23:26,220 --> 00:23:29,880
+just like that's this is going to be the
+
+568
+00:23:28,440 --> 00:23:31,980
+grinder for you you're going to be
+
+569
+00:23:29,880 --> 00:23:34,380
+pulling some of the clearest coffee
+
+570
+00:23:31,980 --> 00:23:35,520
+you'll ever taste of course depends on
+
+571
+00:23:34,380 --> 00:23:37,200
+what burst out you're using if you
+
+572
+00:23:35,520 --> 00:23:39,659
+wanted to hear a recommendation of burst
+
+573
+00:23:37,200 --> 00:23:41,640
+sets I think the 98 High uniformity are
+
+574
+00:23:39,659 --> 00:23:44,220
+really fantastic but if you really want
+
+575
+00:23:41,640 --> 00:23:46,679
+to be wowed I would suggest you get 98
+
+576
+00:23:44,220 --> 00:23:48,059
+Brew but I will say with a bursa like 98
+
+577
+00:23:46,679 --> 00:23:49,679
+Brew you definitely aren't going to be
+
+578
+00:23:48,059 --> 00:23:52,620
+pulling you can't pull traditional
+
+579
+00:23:49,679 --> 00:23:53,820
+styles of espresso with 98 Brew 98 hu
+
+580
+00:23:52,620 --> 00:23:55,380
+you can actually pull traditional styles
+
+581
+00:23:53,820 --> 00:23:57,360
+of shots you can pull your nine bar shot
+
+582
+00:23:55,380 --> 00:23:58,620
+the really interesting thing is that you
+
+583
+00:23:57,360 --> 00:24:00,659
+can start collecting all these different
+
+584
+00:23:58,620 --> 00:24:02,460
+burst sets and you can actually swap
+
+585
+00:24:00,659 --> 00:24:05,100
+them in Fairly easily and it's pretty
+
+586
+00:24:02,460 --> 00:24:06,780
+awesome eg1 on the other hand eg1 is
+
+587
+00:24:05,100 --> 00:24:10,020
+that grinder to pick if you only could
+
+588
+00:24:06,780 --> 00:24:12,240
+have one but I think with the core Burrs
+
+589
+00:24:10,020 --> 00:24:14,880
+it is just such a great all-rounder
+
+590
+00:24:12,240 --> 00:24:16,140
+regardless of what you do you can run so
+
+591
+00:24:14,880 --> 00:24:17,220
+many different types of coffees here in
+
+592
+00:24:16,140 --> 00:24:18,780
+so many different Brewing methods and
+
+593
+00:24:17,220 --> 00:24:20,760
+it's all it's all good it's all good
+
+594
+00:24:18,780 --> 00:24:23,039
+stuff I would say that the eg1 flavor
+
+595
+00:24:20,760 --> 00:24:25,140
+profile is much more approachable for a
+
+596
+00:24:23,039 --> 00:24:27,000
+lot of folks it's not going to be that
+
+597
+00:24:25,140 --> 00:24:28,380
+punch you in the face with acidity at
+
+598
+00:24:27,000 --> 00:24:30,900
+least with the core burst it's really
+
+599
+00:24:28,380 --> 00:24:32,760
+your generalist grinder and I actually
+
+600
+00:24:30,900 --> 00:24:35,280
+think that's what makes this grinder so
+
+601
+00:24:32,760 --> 00:24:36,539
+so attractive some small things are just
+
+602
+00:24:35,280 --> 00:24:38,159
+in this that just like makes that
+
+603
+00:24:36,539 --> 00:24:40,380
+grinding experience so so nice I mean
+
+604
+00:24:38,159 --> 00:24:42,960
+again I love I like that power button so
+
+605
+00:24:40,380 --> 00:24:45,059
+fun to press down but it is a beautiful
+
+606
+00:24:42,960 --> 00:24:46,440
+grinder to just have on your counter you
+
+607
+00:24:45,059 --> 00:24:49,440
+know you just need to be kind of
+
+608
+00:24:46,440 --> 00:24:50,820
+cognizant of what types of beans you're
+
+609
+00:24:49,440 --> 00:24:53,220
+using if you're using something too too
+
+610
+00:24:50,820 --> 00:24:54,960
+light just be careful of how fast you
+
+611
+00:24:53,220 --> 00:24:57,059
+feed the beans in and of course figure
+
+612
+00:24:54,960 --> 00:25:00,780
+out what RPM adjustments you're running
+
+613
+00:24:57,059 --> 00:25:03,419
+but overall this is that really amazing
+
+614
+00:25:00,780 --> 00:25:06,299
+all-purpose grinder this is your
+
+615
+00:25:03,419 --> 00:25:08,760
+specialist grinder so those are kind of
+
+616
+00:25:06,299 --> 00:25:11,100
+the biggest differences in my opinion
+
+617
+00:25:08,760 --> 00:25:12,720
+between these two grinders if you did
+
+618
+00:25:11,100 --> 00:25:14,520
+have the option of having both of them
+
+619
+00:25:12,720 --> 00:25:16,440
+absolutely do that because they would
+
+620
+00:25:14,520 --> 00:25:17,820
+pair so well together and that's the
+
+621
+00:25:16,440 --> 00:25:19,980
+thing that I keep pushing is I love
+
+622
+00:25:17,820 --> 00:25:21,720
+having contrasting experiences in coffee
+
+623
+00:25:19,980 --> 00:25:24,419
+and this is that contrasting experience
+
+624
+00:25:21,720 --> 00:25:26,460
+at least in cup so anyway that's uh the
+
+625
+00:25:24,419 --> 00:25:28,020
+p100 and the eg1
+
+626
+00:25:26,460 --> 00:25:29,520
+if you have any questions let me know
+
+627
+00:25:28,020 --> 00:25:33,020
+but thanks for spending the time to
+
+628
+00:25:29,520 --> 00:25:33,020
+watch the video I'll see you guys around
+

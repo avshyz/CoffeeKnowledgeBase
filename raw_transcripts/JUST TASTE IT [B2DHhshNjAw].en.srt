@@ -1,0 +1,768 @@
+1
+00:00:00,000 --> 00:00:06,120
+okay today I want to chat a little bit
+
+2
+00:00:03,000 --> 00:00:09,599
+about the refractometer because bigger
+
+3
+00:00:06,120 --> 00:00:11,460
+number is better right yes always what I
+
+4
+00:00:09,599 --> 00:00:14,040
+want to start off by is just chatting a
+
+5
+00:00:11,460 --> 00:00:15,900
+bit about subjective hobbies and kind of
+
+6
+00:00:14,040 --> 00:00:17,820
+some of the measurements and objectivity
+
+7
+00:00:15,900 --> 00:00:20,400
+that we have in them especially in the
+
+8
+00:00:17,820 --> 00:00:22,859
+audio Hobby and then relate that to
+
+9
+00:00:20,400 --> 00:00:24,480
+coffee because that is kind of what this
+
+10
+00:00:22,859 --> 00:00:28,080
+YouTube channel is built upon so here is
+
+11
+00:00:24,480 --> 00:00:30,660
+a beautiful pair of Hi-Fi man Arya V2s
+
+12
+00:00:28,080 --> 00:00:32,220
+vegan audiophile is a very subjective
+
+13
+00:00:30,660 --> 00:00:36,440
+Hobby and this is one of the hobbies
+
+14
+00:00:32,220 --> 00:00:38,700
+that has a lot of drama between
+
+15
+00:00:36,440 --> 00:00:40,260
+objectivists of measuring stuff and
+
+16
+00:00:38,700 --> 00:00:42,360
+subjectivists of like you know base
+
+17
+00:00:40,260 --> 00:00:43,860
+takes them you should just listen to the
+
+18
+00:00:42,360 --> 00:00:46,079
+system yourself and see if you like it
+
+19
+00:00:43,860 --> 00:00:47,760
+or not but there is one thing that I
+
+20
+00:00:46,079 --> 00:00:50,640
+think that exists in the audio hobby
+
+21
+00:00:47,760 --> 00:00:54,120
+that I wish the coffee hobby had which
+
+22
+00:00:50,640 --> 00:00:57,000
+is the fact that you can take objective
+
+23
+00:00:54,120 --> 00:00:59,460
+measurements and actually have some sort
+
+24
+00:00:57,000 --> 00:01:02,460
+of subjective take on it like you can
+
+25
+00:00:59,460 --> 00:01:05,820
+measure headphones on a rig that
+
+26
+00:01:02,460 --> 00:01:08,100
+basically simulates your ears and you
+
+27
+00:01:05,820 --> 00:01:10,500
+can get an idea of how that headphone
+
+28
+00:01:08,100 --> 00:01:13,200
+performs you can look at a frequency
+
+29
+00:01:10,500 --> 00:01:15,840
+response graph and you can get a basic
+
+30
+00:01:13,200 --> 00:01:18,720
+idea of if you would like this or not
+
+31
+00:01:15,840 --> 00:01:20,340
+like this based on what the graphs say
+
+32
+00:01:18,720 --> 00:01:23,759
+and I think that's a really interesting
+
+33
+00:01:20,340 --> 00:01:25,979
+thing is to be able to take data and
+
+34
+00:01:23,759 --> 00:01:28,979
+extrapolate a little bit more out of it
+
+35
+00:01:25,979 --> 00:01:30,600
+basically like is this gonna sound a
+
+36
+00:01:28,979 --> 00:01:33,240
+certain way for example if their a
+
+37
+00:01:30,600 --> 00:01:37,200
+headphone has a very big trebles Peak or
+
+38
+00:01:33,240 --> 00:01:39,479
+has weird tuning you can literally see
+
+39
+00:01:37,200 --> 00:01:41,939
+that on a graph and that would give you
+
+40
+00:01:39,479 --> 00:01:43,680
+a very good idea of if you would enjoy
+
+41
+00:01:41,939 --> 00:01:46,500
+the headphone or if you should buy it
+
+42
+00:01:43,680 --> 00:01:49,380
+and so on and so forth and I don't want
+
+43
+00:01:46,500 --> 00:01:51,780
+to get into a debate of objectivity and
+
+44
+00:01:49,380 --> 00:01:53,820
+subjectivity in audio but I think most
+
+45
+00:01:51,780 --> 00:01:56,180
+people can appreciate the fact that
+
+46
+00:01:53,820 --> 00:01:58,939
+there are there's this existence of
+
+47
+00:01:56,180 --> 00:02:02,700
+measurements that this can help us
+
+48
+00:01:58,939 --> 00:02:05,640
+verify what we are experiencing somehow
+
+49
+00:02:02,700 --> 00:02:09,179
+like how we hear things and I think that
+
+50
+00:02:05,640 --> 00:02:11,280
+is what is currently missing in the
+
+51
+00:02:09,179 --> 00:02:13,520
+coffee game so the coffee hobby is very
+
+52
+00:02:11,280 --> 00:02:16,920
+similar in the sense that we have a very
+
+53
+00:02:13,520 --> 00:02:19,260
+subjective experience how we taste
+
+54
+00:02:16,920 --> 00:02:20,879
+things how we communicate said things we
+
+55
+00:02:19,260 --> 00:02:22,800
+taste is the exact same same thing with
+
+56
+00:02:20,879 --> 00:02:25,860
+Howie here currently this is the only
+
+57
+00:02:22,800 --> 00:02:30,000
+wild widely I guess accessible tool the
+
+58
+00:02:25,860 --> 00:02:33,060
+refractometer that will tell us what a
+
+59
+00:02:30,000 --> 00:02:34,620
+strength of a coffee is and right now I
+
+60
+00:02:33,060 --> 00:02:37,260
+feel like there's just not that much
+
+61
+00:02:34,620 --> 00:02:40,020
+information we can do with that if I
+
+62
+00:02:37,260 --> 00:02:42,180
+measure an espresso that I pulled and it
+
+63
+00:02:40,020 --> 00:02:45,120
+says a certain number
+
+64
+00:02:42,180 --> 00:02:48,360
+I don't know what is the applicability
+
+65
+00:02:45,120 --> 00:02:50,640
+of that in terms of saying is this going
+
+66
+00:02:48,360 --> 00:02:53,280
+to taste good or not taste good or is it
+
+67
+00:02:50,640 --> 00:02:55,019
+even gonna taste sweet or or if it's
+
+68
+00:02:53,280 --> 00:02:57,540
+even going to taste in a specific way
+
+69
+00:02:55,019 --> 00:02:59,640
+and that is something that I think the
+
+70
+00:02:57,540 --> 00:03:00,900
+audio hobby is just like one more layer
+
+71
+00:02:59,640 --> 00:03:02,160
+deeper where it's like you can look at
+
+72
+00:03:00,900 --> 00:03:04,560
+the measurement you could be like are
+
+73
+00:03:02,160 --> 00:03:07,260
+you going to enjoy that or not whereas
+
+74
+00:03:04,560 --> 00:03:10,080
+with this I can have the numbers and the
+
+75
+00:03:07,260 --> 00:03:12,659
+numbers don't really tell me that much
+
+76
+00:03:10,080 --> 00:03:15,480
+at least they won't tell me how I would
+
+77
+00:03:12,659 --> 00:03:18,300
+subjectively uh taste something they
+
+78
+00:03:15,480 --> 00:03:21,420
+would tell me a strength and yes I think
+
+79
+00:03:18,300 --> 00:03:23,659
+refractometers are very very helpful in
+
+80
+00:03:21,420 --> 00:03:25,680
+determining what strengths you
+
+81
+00:03:23,659 --> 00:03:27,540
+subjectively like but it doesn't really
+
+82
+00:03:25,680 --> 00:03:30,060
+tell me like what properties does this
+
+83
+00:03:27,540 --> 00:03:33,840
+Brew or espresso actually have I just
+
+84
+00:03:30,060 --> 00:03:36,060
+think that we need to have a device
+
+85
+00:03:33,840 --> 00:03:38,760
+maybe scientists have this like Labs
+
+86
+00:03:36,060 --> 00:03:41,220
+have this like a artificial tongue like
+
+87
+00:03:38,760 --> 00:03:42,659
+in artificial ears measuring rig that
+
+88
+00:03:41,220 --> 00:03:44,940
+you have for headphones but an
+
+89
+00:03:42,659 --> 00:03:47,220
+artificial tongue that could tell us
+
+90
+00:03:44,940 --> 00:03:48,659
+what does this actually perceive what
+
+91
+00:03:47,220 --> 00:03:49,879
+does this coffee actually taste like for
+
+92
+00:03:48,659 --> 00:03:53,400
+example if I talk about Grinders right
+
+93
+00:03:49,879 --> 00:03:56,040
+Grinders have different properties they
+
+94
+00:03:53,400 --> 00:03:58,319
+produce very different flavor profiles
+
+95
+00:03:56,040 --> 00:04:00,120
+and right now you just have to taste it
+
+96
+00:03:58,319 --> 00:04:01,379
+and you know talk about it but I wish
+
+97
+00:04:00,120 --> 00:04:03,540
+there was like a device that I could
+
+98
+00:04:01,379 --> 00:04:06,060
+just somehow say like you know this is
+
+99
+00:04:03,540 --> 00:04:08,640
+what this is tasting like or this is
+
+100
+00:04:06,060 --> 00:04:09,659
+what the general style of a coffee will
+
+101
+00:04:08,640 --> 00:04:11,280
+taste like it's very much like the
+
+102
+00:04:09,659 --> 00:04:13,680
+headphones like you could dislike
+
+103
+00:04:11,280 --> 00:04:16,139
+measurements all you want in headphones
+
+104
+00:04:13,680 --> 00:04:17,459
+right but you can look at a headphone
+
+105
+00:04:16,139 --> 00:04:18,959
+tuning you can like generally get an
+
+106
+00:04:17,459 --> 00:04:20,820
+idea of like how a headphone is tuned
+
+107
+00:04:18,959 --> 00:04:22,380
+just looking at the graph of course by
+
+108
+00:04:20,820 --> 00:04:24,600
+how you interpret that is literally you
+
+109
+00:04:22,380 --> 00:04:26,340
+have to listen to them that would be
+
+110
+00:04:24,600 --> 00:04:27,840
+really really cool if that existed in
+
+111
+00:04:26,340 --> 00:04:29,580
+coffee so I also want to talk about like
+
+112
+00:04:27,840 --> 00:04:31,440
+applicability of this what have I seen
+
+113
+00:04:29,580 --> 00:04:34,560
+people actually use these for nowadays
+
+114
+00:04:31,440 --> 00:04:37,020
+General like Community feel across the
+
+115
+00:04:34,560 --> 00:04:38,880
+different skill levels so if I have
+
+116
+00:04:37,020 --> 00:04:40,139
+three categories uh we'll do a bell
+
+117
+00:04:38,880 --> 00:04:42,660
+curve here maybe I'll see on the screen
+
+118
+00:04:40,139 --> 00:04:43,919
+is we got noobs here we got normal
+
+119
+00:04:42,660 --> 00:04:45,780
+enthusiasts who are like down their
+
+120
+00:04:43,919 --> 00:04:48,900
+journey and we have based enlightened
+
+121
+00:04:45,780 --> 00:04:51,540
+enthusiasts so the noob take is that you
+
+122
+00:04:48,900 --> 00:04:52,919
+don't need this trust your tongue taste
+
+123
+00:04:51,540 --> 00:04:55,320
+everything if it tastes good to you it
+
+124
+00:04:52,919 --> 00:04:58,320
+means it's a good brew and as I feel
+
+125
+00:04:55,320 --> 00:05:00,120
+people go down the rabbit hole of the
+
+126
+00:04:58,320 --> 00:05:02,699
+coffee hobby they pick one of these up
+
+127
+00:05:00,120 --> 00:05:05,280
+and they're like I gotta measure every
+
+128
+00:05:02,699 --> 00:05:06,960
+single thing that I do I have to verify
+
+129
+00:05:05,280 --> 00:05:09,180
+that I'm actually doing it right I have
+
+130
+00:05:06,960 --> 00:05:11,220
+to I need to you know see if I'm pulling
+
+131
+00:05:09,180 --> 00:05:14,100
+this copy at a high percentage and then
+
+132
+00:05:11,220 --> 00:05:16,020
+the based Enthusiast people who are like
+
+133
+00:05:14,100 --> 00:05:17,820
+deep in the hobby you go back to the
+
+134
+00:05:16,020 --> 00:05:19,440
+beginning side which is like hey if it
+
+135
+00:05:17,820 --> 00:05:21,780
+tastes good it's good for you you know
+
+136
+00:05:19,440 --> 00:05:23,160
+and I think a lot of people nowadays who
+
+137
+00:05:21,780 --> 00:05:25,919
+are like deep in the rabbit hole they
+
+138
+00:05:23,160 --> 00:05:28,080
+don't really use this as much as I would
+
+139
+00:05:25,919 --> 00:05:32,220
+think they would use them and it's just
+
+140
+00:05:28,080 --> 00:05:35,280
+like because this is useful in telling
+
+141
+00:05:32,220 --> 00:05:36,960
+us like what strength we are at and for
+
+142
+00:05:35,280 --> 00:05:40,199
+certain coffees it might be very
+
+143
+00:05:36,960 --> 00:05:41,460
+applicable to understand what this is or
+
+144
+00:05:40,199 --> 00:05:43,080
+maybe if you're trying to document your
+
+145
+00:05:41,460 --> 00:05:44,340
+Grinders perform you can be like oh at
+
+146
+00:05:43,080 --> 00:05:46,440
+this Micron size I'm hitting this
+
+147
+00:05:44,340 --> 00:05:48,240
+percentage and so on and so forth but it
+
+148
+00:05:46,440 --> 00:05:50,280
+doesn't tell us if it's tasting good and
+
+149
+00:05:48,240 --> 00:05:52,620
+you have the base Enthusiast take which
+
+150
+00:05:50,280 --> 00:05:54,660
+is like you know what just taste it and
+
+151
+00:05:52,620 --> 00:05:57,300
+most people as they get along their
+
+152
+00:05:54,660 --> 00:06:00,479
+coffee Journey you should hopefully be
+
+153
+00:05:57,300 --> 00:06:02,759
+able to learn what tastes good to you or
+
+154
+00:06:00,479 --> 00:06:05,639
+maybe what tastes weak what tastes okay
+
+155
+00:06:02,759 --> 00:06:07,620
+and what tastes strong uh to you and
+
+156
+00:06:05,639 --> 00:06:09,900
+that is verifiable with a refractometer
+
+157
+00:06:07,620 --> 00:06:11,580
+but I just think like nowadays people at
+
+158
+00:06:09,900 --> 00:06:13,740
+least most people I know online is like
+
+159
+00:06:11,580 --> 00:06:15,780
+you just Brew something you taste and be
+
+160
+00:06:13,740 --> 00:06:18,060
+like oh if it tastes weak I'm just going
+
+161
+00:06:15,780 --> 00:06:21,300
+to brew it again I'm not going to spend
+
+162
+00:06:18,060 --> 00:06:22,560
+the time and meticulously refract stuff
+
+163
+00:06:21,300 --> 00:06:24,600
+although I know there are some crazy
+
+164
+00:06:22,560 --> 00:06:25,919
+people that will do that uh you know I'm
+
+165
+00:06:24,600 --> 00:06:27,419
+not going to refract every single shot
+
+166
+00:06:25,919 --> 00:06:30,780
+or every single brood I'm doing to like
+
+167
+00:06:27,419 --> 00:06:31,979
+make sure that I am doing it correctly I
+
+168
+00:06:30,780 --> 00:06:34,440
+think most people just want to
+
+169
+00:06:31,979 --> 00:06:36,479
+subjectively enjoy coffee I have a
+
+170
+00:06:34,440 --> 00:06:38,639
+feeling if we if we do more or if we
+
+171
+00:06:36,479 --> 00:06:40,440
+dive deeper down the measurements Rabbit
+
+172
+00:06:38,639 --> 00:06:44,039
+Hole we're gonna end up like audio where
+
+173
+00:06:40,440 --> 00:06:45,919
+we have two very very different camps of
+
+174
+00:06:44,039 --> 00:06:47,520
+like people who are die hard
+
+175
+00:06:45,919 --> 00:06:49,800
+objectivists and measuring everything
+
+176
+00:06:47,520 --> 00:06:51,120
+and die hard subjectivists it would be
+
+177
+00:06:49,800 --> 00:06:53,639
+really interesting though to one day
+
+178
+00:06:51,120 --> 00:06:56,280
+have people romanticize about the taste
+
+179
+00:06:53,639 --> 00:06:57,840
+of coffee and and you know circle jerk
+
+180
+00:06:56,280 --> 00:06:58,979
+about measurements and whatever but yeah
+
+181
+00:06:57,840 --> 00:07:03,300
+you know that's all I wanted to chat
+
+182
+00:06:58,979 --> 00:07:05,180
+about today is refractometers and bigger
+
+183
+00:07:03,300 --> 00:07:07,500
+numbers better right you know
+
+184
+00:07:05,180 --> 00:07:09,240
+okay all right if you have any questions
+
+185
+00:07:07,500 --> 00:07:11,880
+let me know but I'd be very curious to
+
+186
+00:07:09,240 --> 00:07:13,919
+hear if you guys use this at all if you
+
+187
+00:07:11,880 --> 00:07:15,780
+want if you even spend the time to pick
+
+188
+00:07:13,919 --> 00:07:17,460
+up a refractometer and use it like what
+
+189
+00:07:15,780 --> 00:07:19,380
+has your experience been like uh but
+
+190
+00:07:17,460 --> 00:07:21,120
+yeah that's all thank you for spending
+
+191
+00:07:19,380 --> 00:07:23,419
+time to watch this video I'll see you
+
+192
+00:07:21,120 --> 00:07:23,419
+guys around
+

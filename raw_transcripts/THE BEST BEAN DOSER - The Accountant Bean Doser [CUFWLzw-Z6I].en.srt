@@ -1,0 +1,3736 @@
+1
+00:00:00,060 --> 00:00:04,500
+that looks right
+
+2
+00:00:02,520 --> 00:00:07,319
+there we go perfect
+
+3
+00:00:04,500 --> 00:00:10,340
+calibrated
+
+4
+00:00:07,319 --> 00:00:10,340
+and then we will
+
+5
+00:00:12,719 --> 00:00:18,000
+oh that was I got lucky that was lucky
+
+6
+00:00:15,960 --> 00:00:19,680
+that was fast I didn't have a whole lot
+
+7
+00:00:18,000 --> 00:00:22,500
+available to work with for this first
+
+8
+00:00:19,680 --> 00:00:24,600
+one so I use a lot of very old
+
+9
+00:00:22,500 --> 00:00:26,519
+electronics I had lying around and you
+
+10
+00:00:24,600 --> 00:00:28,320
+can see it's an absolutely Rat's Nest in
+
+11
+00:00:26,519 --> 00:00:29,939
+there some of the stuff is on a
+
+12
+00:00:28,320 --> 00:00:32,160
+breadboard some is soldered to an
+
+13
+00:00:29,939 --> 00:00:34,200
+Arduino Nano
+
+14
+00:00:32,160 --> 00:00:36,020
+that looks like the load cell amplifier
+
+15
+00:00:34,200 --> 00:00:39,719
+it's all hot glued together
+
+16
+00:00:36,020 --> 00:00:41,160
+I had to uh sacrifice a kitchen scale to
+
+17
+00:00:39,719 --> 00:00:42,239
+get the first load cell because I
+
+18
+00:00:41,160 --> 00:00:45,000
+couldn't figure out where to buy them
+
+19
+00:00:42,239 --> 00:00:48,320
+initially I think this is from an old
+
+20
+00:00:45,000 --> 00:00:51,420
+fpv drone like remote control system
+
+21
+00:00:48,320 --> 00:00:54,420
+some really high-tech hot glued LEDs on
+
+22
+00:00:51,420 --> 00:00:56,100
+here and then a hot glue
+
+23
+00:00:54,420 --> 00:00:57,780
+and you can see the dosing mechanisms
+
+24
+00:00:56,100 --> 00:01:00,300
+are just exposed here you can see the
+
+25
+00:00:57,780 --> 00:01:02,039
+motors on them actually
+
+26
+00:01:00,300 --> 00:01:04,199
+um but it did it worked it proved the
+
+27
+00:01:02,039 --> 00:01:06,659
+concept and then I think honestly my
+
+28
+00:01:04,199 --> 00:01:08,400
+personal favorite of the the prior
+
+29
+00:01:06,659 --> 00:01:09,900
+versions is this one because it really
+
+30
+00:01:08,400 --> 00:01:11,580
+reminds me of that thing from
+
+31
+00:01:09,900 --> 00:01:13,140
+Hitchhiker's Guide to the Galaxy that
+
+32
+00:01:11,580 --> 00:01:14,100
+robot with the answer to the meaning of
+
+33
+00:01:13,140 --> 00:01:16,979
+life
+
+34
+00:01:14,100 --> 00:01:18,720
+um yeah yeah that but this quickly
+
+35
+00:01:16,979 --> 00:01:20,460
+demonstrated why having buttons up here
+
+36
+00:01:18,720 --> 00:01:22,020
+is a terrible idea because you're you're
+
+37
+00:01:20,460 --> 00:01:24,180
+trying to push it and it just runs away
+
+38
+00:01:22,020 --> 00:01:25,560
+from you
+
+39
+00:01:24,180 --> 00:01:27,000
+um it looks cool it doesn't work at all
+
+40
+00:01:25,560 --> 00:01:28,259
+and then also when you're standing over
+
+41
+00:01:27,000 --> 00:01:29,580
+it you can't even see the screen you
+
+42
+00:01:28,259 --> 00:01:31,320
+have to kind of Crouch down in front of
+
+43
+00:01:29,580 --> 00:01:32,460
+it so you can see it got a little bit
+
+44
+00:01:31,320 --> 00:01:34,920
+cleaner I think this was on a better
+
+45
+00:01:32,460 --> 00:01:36,960
+printer and the circuit board here was
+
+46
+00:01:34,920 --> 00:01:38,460
+uh on a perf board still took hours and
+
+47
+00:01:36,960 --> 00:01:40,140
+hours and hours to assemble and then
+
+48
+00:01:38,460 --> 00:01:43,259
+finally I moved up to printed circuit
+
+49
+00:01:40,140 --> 00:01:45,420
+boards uh an early version was in the V1
+
+50
+00:01:43,259 --> 00:01:47,040
+and that version was just the circuit
+
+51
+00:01:45,420 --> 00:01:50,100
+board itself but I still had to hand
+
+52
+00:01:47,040 --> 00:01:54,860
+solder on at least 100 joints for each
+
+53
+00:01:50,100 --> 00:01:57,720
+one and that was uh a a production
+
+54
+00:01:54,860 --> 00:01:59,939
+inefficiency for sure but it worked and
+
+55
+00:01:57,720 --> 00:02:02,759
+then finally this with the most recent
+
+56
+00:01:59,939 --> 00:02:04,259
+version upgraded to a fully assembled
+
+57
+00:02:02,759 --> 00:02:06,780
+printed circuit board with all the
+
+58
+00:02:04,259 --> 00:02:08,580
+components on it in one piece they
+
+59
+00:02:06,780 --> 00:02:10,259
+arrive put them in I solder a few things
+
+60
+00:02:08,580 --> 00:02:13,140
+on and I move on to the next one so this
+
+61
+00:02:10,259 --> 00:02:15,720
+is this has changed my life it's made
+
+62
+00:02:13,140 --> 00:02:18,900
+things a lot better hello we are taking
+
+63
+00:02:15,720 --> 00:02:21,180
+a look at some really really cool bean
+
+64
+00:02:18,900 --> 00:02:24,599
+dosers from my friend Barrett here with
+
+65
+00:02:21,180 --> 00:02:26,760
+uh big bean Vibes just your your IG
+
+66
+00:02:24,599 --> 00:02:28,379
+handle but uh yeah this is something
+
+67
+00:02:26,760 --> 00:02:29,700
+that uh I think is really really cool
+
+68
+00:02:28,379 --> 00:02:31,319
+you've seen this kind of in the
+
+69
+00:02:29,700 --> 00:02:33,360
+background some of my videos and I
+
+70
+00:02:31,319 --> 00:02:35,700
+wanted to have Barrett come over and
+
+71
+00:02:33,360 --> 00:02:38,220
+talk a bit about how did all of this
+
+72
+00:02:35,700 --> 00:02:40,560
+happen what are we even looking at and
+
+73
+00:02:38,220 --> 00:02:42,420
+uh just you know how did you even get
+
+74
+00:02:40,560 --> 00:02:45,660
+into all this so uh without further Ado
+
+75
+00:02:42,420 --> 00:02:48,540
+here is Baron yeah so I'm Barrett um
+
+76
+00:02:45,660 --> 00:02:50,580
+this is the accountant Bean doser that
+
+77
+00:02:48,540 --> 00:02:52,739
+I've been working on for maybe two two
+
+78
+00:02:50,580 --> 00:02:54,780
+and a half years at this point it
+
+79
+00:02:52,739 --> 00:02:56,220
+started as kind of a passion project I
+
+80
+00:02:54,780 --> 00:02:57,959
+was at the end of medical school I had a
+
+81
+00:02:56,220 --> 00:02:59,160
+lot of free time I needed a lot of
+
+82
+00:02:57,959 --> 00:03:01,319
+caffeine to get through medical school
+
+83
+00:02:59,160 --> 00:03:03,599
+and I had seen kind of bean dosers out
+
+84
+00:03:01,319 --> 00:03:05,220
+there and I wanted one but wasn't really
+
+85
+00:03:03,599 --> 00:03:06,840
+willing to Shell out for what was
+
+86
+00:03:05,220 --> 00:03:08,879
+available at the time and when you have
+
+87
+00:03:06,840 --> 00:03:10,620
+a 3D printer and some microcontrollers
+
+88
+00:03:08,879 --> 00:03:13,319
+kind of every problem becomes really
+
+89
+00:03:10,620 --> 00:03:15,420
+tempting to tackle so I took it from
+
+90
+00:03:13,319 --> 00:03:17,400
+there and here on the table we have some
+
+91
+00:03:15,420 --> 00:03:19,920
+of the very first prototypes all the way
+
+92
+00:03:17,400 --> 00:03:21,239
+to what I'm currently shipping and it'd
+
+93
+00:03:19,920 --> 00:03:22,860
+be really fun to kind of go over what
+
+94
+00:03:21,239 --> 00:03:24,480
+where it started and how it's gone from
+
+95
+00:03:22,860 --> 00:03:27,300
+here this is just another fantastic
+
+96
+00:03:24,480 --> 00:03:29,519
+story of someone who is getting into the
+
+97
+00:03:27,300 --> 00:03:31,980
+the coffee hobby the industry and
+
+98
+00:03:29,519 --> 00:03:35,519
+creating a product that solves a problem
+
+99
+00:03:31,980 --> 00:03:38,040
+and it's also done for passion reasons
+
+100
+00:03:35,519 --> 00:03:39,659
+like you did this because you're just
+
+101
+00:03:38,040 --> 00:03:42,900
+genuinely passionate about coffee and
+
+102
+00:03:39,659 --> 00:03:44,280
+this is just a really cool product and I
+
+103
+00:03:42,900 --> 00:03:47,159
+want to show that off and I never
+
+104
+00:03:44,280 --> 00:03:48,659
+expected it to work yeah it does work
+
+105
+00:03:47,159 --> 00:03:51,120
+yeah this is a really great product too
+
+106
+00:03:48,659 --> 00:03:53,879
+like it does exactly what it's supposed
+
+107
+00:03:51,120 --> 00:03:55,379
+to do which is way out and and no speeds
+
+108
+00:03:53,879 --> 00:03:58,799
+but what is your background like how did
+
+109
+00:03:55,379 --> 00:04:01,799
+how do you go from medical school to
+
+110
+00:03:58,799 --> 00:04:03,780
+making coffee products yeah yeah so in
+
+111
+00:04:01,799 --> 00:04:05,940
+undergrad I I was a math major and I
+
+112
+00:04:03,780 --> 00:04:07,379
+also engineering um so I have a little
+
+113
+00:04:05,940 --> 00:04:10,980
+bit of background not really in what it
+
+114
+00:04:07,379 --> 00:04:12,239
+took to make these but yeah from then on
+
+115
+00:04:10,980 --> 00:04:14,879
+it's been a lot of watching YouTube
+
+116
+00:04:12,239 --> 00:04:16,859
+videos and using the free uh educational
+
+117
+00:04:14,879 --> 00:04:18,060
+material out there and if you have I
+
+118
+00:04:16,859 --> 00:04:20,160
+think these days if you have a 3D
+
+119
+00:04:18,060 --> 00:04:22,979
+printer and an esp32
+
+120
+00:04:20,160 --> 00:04:26,580
+make anything you want so why a bean
+
+121
+00:04:22,979 --> 00:04:28,320
+doser out of all the things of all
+
+122
+00:04:26,580 --> 00:04:30,660
+things a rather Niche Niche interest
+
+123
+00:04:28,320 --> 00:04:33,000
+here well yeah so I had
+
+124
+00:04:30,660 --> 00:04:35,160
+um liked coffee for a while I had gotten
+
+125
+00:04:33,000 --> 00:04:37,139
+into espresso and once you get deep
+
+126
+00:04:35,160 --> 00:04:39,419
+enough down that rabbit hole you start
+
+127
+00:04:37,139 --> 00:04:41,699
+worrying about your beans being fresh so
+
+128
+00:04:39,419 --> 00:04:43,919
+like many people I I also resorted to
+
+129
+00:04:41,699 --> 00:04:45,600
+storing beans in little containers which
+
+130
+00:04:43,919 --> 00:04:47,520
+means that every time you get a fresh
+
+131
+00:04:45,600 --> 00:04:49,620
+bag of beans you have to weigh it out by
+
+132
+00:04:47,520 --> 00:04:51,540
+hand and store it and put it away and
+
+133
+00:04:49,620 --> 00:04:53,040
+you know I think like many people you
+
+134
+00:04:51,540 --> 00:04:55,139
+kind of realize wow I really don't enjoy
+
+135
+00:04:53,040 --> 00:04:57,000
+this monotonous task especially the more
+
+136
+00:04:55,139 --> 00:04:59,280
+and more you do it and like I said
+
+137
+00:04:57,000 --> 00:05:01,500
+earlier I saw that there were devices on
+
+138
+00:04:59,280 --> 00:05:02,280
+the market and I wanted one and I
+
+139
+00:05:01,500 --> 00:05:03,840
+thought you know what I have this
+
+140
+00:05:02,280 --> 00:05:06,419
+printer let's see what I can do here I
+
+141
+00:05:03,840 --> 00:05:09,180
+have some free time and ultimately I had
+
+142
+00:05:06,419 --> 00:05:10,680
+seen like the other the other dosers out
+
+143
+00:05:09,180 --> 00:05:12,240
+there do things a certain way and I
+
+144
+00:05:10,680 --> 00:05:14,460
+initially tried to replicate that just
+
+145
+00:05:12,240 --> 00:05:15,840
+using really really cheap components and
+
+146
+00:05:14,460 --> 00:05:17,340
+it didn't really work for me it didn't
+
+147
+00:05:15,840 --> 00:05:19,860
+work for me and at one point I had kind
+
+148
+00:05:17,340 --> 00:05:22,919
+of an epiphany about how I might dose
+
+149
+00:05:19,860 --> 00:05:25,380
+beans better and built the first
+
+150
+00:05:22,919 --> 00:05:27,419
+prototype with those dosing mechanisms
+
+151
+00:05:25,380 --> 00:05:29,820
+inside of it and that's actually it here
+
+152
+00:05:27,419 --> 00:05:31,680
+so this is I don't know zero zero zero
+
+153
+00:05:29,820 --> 00:05:33,000
+zero one maybe yeah it actually still
+
+154
+00:05:31,680 --> 00:05:34,500
+works which is really funny although I
+
+155
+00:05:33,000 --> 00:05:37,500
+don't think we'll put anyone through the
+
+156
+00:05:34,500 --> 00:05:38,940
+the suffering of watches it's very slow
+
+157
+00:05:37,500 --> 00:05:40,259
+um but actually yeah this one is version
+
+158
+00:05:38,940 --> 00:05:43,380
+two is plugged in here but I'll plug
+
+159
+00:05:40,259 --> 00:05:45,360
+this one in really quick here so this is
+
+160
+00:05:43,380 --> 00:05:46,979
+um barely held together with hot glue
+
+161
+00:05:45,360 --> 00:05:48,120
+everything is stuck in here I don't know
+
+162
+00:05:46,979 --> 00:05:49,800
+maybe I can show the back really quick
+
+163
+00:05:48,120 --> 00:05:51,539
+it's just kind of A Rat's Nest in there
+
+164
+00:05:49,800 --> 00:05:53,400
+see it yeah
+
+165
+00:05:51,539 --> 00:05:55,440
+um but this is the original kind of
+
+166
+00:05:53,400 --> 00:05:56,940
+proof of concept of the dosing mechanism
+
+167
+00:05:55,440 --> 00:05:58,860
+which has been in every version ever
+
+168
+00:05:56,940 --> 00:06:00,240
+since uh so it's very simple you have a
+
+169
+00:05:58,860 --> 00:06:01,560
+hopper to put your beans in the top you
+
+170
+00:06:00,240 --> 00:06:03,600
+have some kind of interface on the front
+
+171
+00:06:01,560 --> 00:06:05,960
+and you have a scale at the bottom and
+
+172
+00:06:03,600 --> 00:06:08,039
+in this case all this is kind of
+
+173
+00:06:05,960 --> 00:06:09,840
+retrofitted to fit in here this version
+
+174
+00:06:08,039 --> 00:06:11,880
+kind of demonstrated to me that this
+
+175
+00:06:09,840 --> 00:06:13,620
+idea could work but was going to need a
+
+176
+00:06:11,880 --> 00:06:15,720
+lot a lot more effort yeah to make it
+
+177
+00:06:13,620 --> 00:06:17,400
+viable so then came around I don't even
+
+178
+00:06:15,720 --> 00:06:19,620
+want to call it version two because this
+
+179
+00:06:17,400 --> 00:06:21,180
+never shipped and as you can see some of
+
+180
+00:06:19,620 --> 00:06:23,160
+the controls moved it looks a little bit
+
+181
+00:06:21,180 --> 00:06:25,080
+more thought through uh the circuit
+
+182
+00:06:23,160 --> 00:06:27,419
+board is much less of a mess but
+
+183
+00:06:25,080 --> 00:06:29,759
+otherwise the way it works is pretty
+
+184
+00:06:27,419 --> 00:06:31,080
+much the same and then finally through
+
+185
+00:06:29,759 --> 00:06:33,180
+you know a lot of community input
+
+186
+00:06:31,080 --> 00:06:35,520
+posting on forums seeing what people
+
+187
+00:06:33,180 --> 00:06:38,639
+wanted in the doser in terms of the
+
+188
+00:06:35,520 --> 00:06:43,039
+volume of beans the speeds the accuracy
+
+189
+00:06:38,639 --> 00:06:46,259
+ultimately got to version one okay
+
+190
+00:06:43,039 --> 00:06:48,300
+actually like 1.0 which actually shipped
+
+191
+00:06:46,259 --> 00:06:49,860
+and this is actually the very first unit
+
+192
+00:06:48,300 --> 00:06:52,319
+that was intended to be production I
+
+193
+00:06:49,860 --> 00:06:53,520
+just I guess I hung on to it yeah for
+
+194
+00:06:52,319 --> 00:06:55,620
+memory's sake
+
+195
+00:06:53,520 --> 00:06:57,780
+um and then this has been out there for
+
+196
+00:06:55,620 --> 00:07:00,479
+probably a year now and over that time
+
+197
+00:06:57,780 --> 00:07:02,580
+got a ton of feedback from users so I
+
+198
+00:07:00,479 --> 00:07:04,199
+appreciate everyone who took the risk of
+
+199
+00:07:02,580 --> 00:07:05,460
+buying something so unproven from
+
+200
+00:07:04,199 --> 00:07:08,039
+someone who just popped out of nowhere
+
+201
+00:07:05,460 --> 00:07:10,020
+but ultimately got all sorts of feedback
+
+202
+00:07:08,039 --> 00:07:12,180
+about ideas and ways that it could be
+
+203
+00:07:10,020 --> 00:07:14,280
+improved and because this is 3D printed
+
+204
+00:07:12,180 --> 00:07:16,440
+as I think it would be hopefully obvious
+
+205
+00:07:14,280 --> 00:07:18,539
+from the surface of some of these
+
+206
+00:07:16,440 --> 00:07:22,139
+devices I can iterate really really fast
+
+207
+00:07:18,539 --> 00:07:23,639
+on what people ask for so things that
+
+208
+00:07:22,139 --> 00:07:25,199
+people ask for in this device this one
+
+209
+00:07:23,639 --> 00:07:27,180
+was currently plugged in it had to be
+
+210
+00:07:25,199 --> 00:07:28,860
+plugged in all the time to run so people
+
+211
+00:07:27,180 --> 00:07:30,840
+wanted it to be Wireless and battery
+
+212
+00:07:28,860 --> 00:07:32,880
+powered rechargeable uh they wanted to
+
+213
+00:07:30,840 --> 00:07:34,740
+be USBC instead of this Barrel Jack that
+
+214
+00:07:32,880 --> 00:07:36,960
+I was using they wanted firmware updates
+
+215
+00:07:34,740 --> 00:07:38,400
+because of course I after I ship some I
+
+216
+00:07:36,960 --> 00:07:39,780
+thought of a new great idea and then
+
+217
+00:07:38,400 --> 00:07:40,800
+anyone who wanted it had to ship it back
+
+218
+00:07:39,780 --> 00:07:42,720
+to me
+
+219
+00:07:40,800 --> 00:07:45,479
+um which you know happy to do for anyone
+
+220
+00:07:42,720 --> 00:07:48,120
+who wants and then other things like one
+
+221
+00:07:45,479 --> 00:07:49,979
+customer wanted a like a beep to tell
+
+222
+00:07:48,120 --> 00:07:51,539
+him when it was done because sometimes I
+
+223
+00:07:49,979 --> 00:07:53,520
+guess you're in a busy cafe or something
+
+224
+00:07:51,539 --> 00:07:54,599
+like that you don't always notice when
+
+225
+00:07:53,520 --> 00:07:56,580
+it's finished because at the end it can
+
+226
+00:07:54,599 --> 00:07:58,560
+be very quiet and all those things are
+
+227
+00:07:56,580 --> 00:07:59,940
+kind of added on added on took notes and
+
+228
+00:07:58,560 --> 00:08:01,380
+then finally when I went to version two
+
+229
+00:07:59,940 --> 00:08:03,360
+tried to integrate as much of that as
+
+230
+00:08:01,380 --> 00:08:06,300
+possible write the code in such a way
+
+231
+00:08:03,360 --> 00:08:07,860
+that features could be added on so the
+
+232
+00:08:06,300 --> 00:08:09,479
+latest version looks very similar to the
+
+233
+00:08:07,860 --> 00:08:11,520
+original and mechanically it is very
+
+234
+00:08:09,479 --> 00:08:13,280
+similar but it's just using much more
+
+235
+00:08:11,520 --> 00:08:15,720
+sophisticated Hardware on the inside
+
+236
+00:08:13,280 --> 00:08:18,360
+it's you know everything people asked
+
+237
+00:08:15,720 --> 00:08:20,099
+for and there's a Discord for this and
+
+238
+00:08:18,360 --> 00:08:22,319
+people ask for features and if it's
+
+239
+00:08:20,099 --> 00:08:23,879
+feasible I write it and I push that
+
+240
+00:08:22,319 --> 00:08:26,039
+firmware the next day this can be
+
+241
+00:08:23,879 --> 00:08:27,780
+updated over Wi-Fi with your phone or
+
+242
+00:08:26,039 --> 00:08:30,000
+with your computer and it's just
+
+243
+00:08:27,780 --> 00:08:32,099
+continued to evolve and I love that you
+
+244
+00:08:30,000 --> 00:08:33,899
+know I can just whatever people want I
+
+245
+00:08:32,099 --> 00:08:35,219
+try to give them and how I originally
+
+246
+00:08:33,899 --> 00:08:38,099
+found out about this was actually
+
+247
+00:08:35,219 --> 00:08:41,339
+through the Kappa Tech Farm uh which one
+
+248
+00:08:38,099 --> 00:08:43,979
+of my friends he bought a version one of
+
+249
+00:08:41,339 --> 00:08:45,420
+this very early one very early and you
+
+250
+00:08:43,979 --> 00:08:47,040
+know he brought it over and we were we
+
+251
+00:08:45,420 --> 00:08:49,620
+were using it um a lot of my friends now
+
+252
+00:08:47,040 --> 00:08:51,420
+have gotten into home roasting so these
+
+253
+00:08:49,620 --> 00:08:53,279
+guys are trying to run splits on on
+
+254
+00:08:51,420 --> 00:08:55,019
+their home roasts and even when they're
+
+255
+00:08:53,279 --> 00:08:56,459
+buying you know these very fancy coffees
+
+256
+00:08:55,019 --> 00:08:59,279
+it's like you want to be able to dose
+
+257
+00:08:56,459 --> 00:09:01,380
+out like 10 15 grams easily and just you
+
+258
+00:08:59,279 --> 00:09:02,820
+just dump the entire bag in here and uh
+
+259
+00:09:01,380 --> 00:09:04,440
+what's really nice about this is you're
+
+260
+00:09:02,820 --> 00:09:06,600
+able to just like really expedite
+
+261
+00:09:04,440 --> 00:09:08,279
+sharing of beans to people it's like
+
+262
+00:09:06,600 --> 00:09:10,920
+those are the guys who are gonna ask for
+
+263
+00:09:08,279 --> 00:09:13,200
+some of the most obscure requests and
+
+264
+00:09:10,920 --> 00:09:14,880
+features uh out of all of this and it's
+
+265
+00:09:13,200 --> 00:09:17,160
+just super cool to see that
+
+266
+00:09:14,880 --> 00:09:19,620
+um you as a founder and a Creator and
+
+267
+00:09:17,160 --> 00:09:21,660
+inventor of a product are are willing to
+
+268
+00:09:19,620 --> 00:09:23,519
+iterate and you know say hey actually
+
+269
+00:09:21,660 --> 00:09:26,339
+that's a great idea and push that update
+
+270
+00:09:23,519 --> 00:09:29,040
+in both a physical change of something
+
+271
+00:09:26,339 --> 00:09:31,980
+and also uh the firmware I have also
+
+272
+00:09:29,040 --> 00:09:34,680
+used this in my regular job where I
+
+273
+00:09:31,980 --> 00:09:37,800
+needed to fill a bunch of uh coffee pods
+
+274
+00:09:34,680 --> 00:09:39,420
+at an extra Expo and we literally had
+
+275
+00:09:37,800 --> 00:09:41,580
+one of these and we just plugged it in
+
+276
+00:09:39,420 --> 00:09:43,080
+and it really expedited the entire
+
+277
+00:09:41,580 --> 00:09:44,760
+process and
+
+278
+00:09:43,080 --> 00:09:47,519
+um it's it's also I think one of the few
+
+279
+00:09:44,760 --> 00:09:50,100
+Bean dosers that can do very
+
+280
+00:09:47,519 --> 00:09:51,959
+um small volumes like on on some of
+
+281
+00:09:50,100 --> 00:09:54,000
+these other doses that I've used it's
+
+282
+00:09:51,959 --> 00:09:55,860
+like uh if you're trying to do less than
+
+283
+00:09:54,000 --> 00:09:57,959
+10 grams like you're trying to do like
+
+284
+00:09:55,860 --> 00:10:01,019
+five grams or seven grams say for
+
+285
+00:09:57,959 --> 00:10:02,640
+something like a bripe or cupping or
+
+286
+00:10:01,019 --> 00:10:03,959
+things like that right you want small
+
+287
+00:10:02,640 --> 00:10:06,660
+doses yeah like I have friends now
+
+288
+00:10:03,959 --> 00:10:08,880
+Brewing 10 gram v60s they're you know
+
+289
+00:10:06,660 --> 00:10:11,519
+very small dose coffees and they want a
+
+290
+00:10:08,880 --> 00:10:13,920
+very you know specific amount it is very
+
+291
+00:10:11,519 --> 00:10:17,040
+nice to just be able to like dose stuff
+
+292
+00:10:13,920 --> 00:10:19,380
+out specifically for those people this
+
+293
+00:10:17,040 --> 00:10:21,779
+can do like very very accurate amounts
+
+294
+00:10:19,380 --> 00:10:24,300
+of coffee the project goals for me were
+
+295
+00:10:21,779 --> 00:10:25,920
+to make something that was small compact
+
+296
+00:10:24,300 --> 00:10:27,420
+not too heavy I know some people
+
+297
+00:10:25,920 --> 00:10:28,500
+actually even put like lay this down and
+
+298
+00:10:27,420 --> 00:10:30,300
+put in a drawer because it's small
+
+299
+00:10:28,500 --> 00:10:32,279
+enough to do that but really for me
+
+300
+00:10:30,300 --> 00:10:33,839
+accuracy was was Paramount because if
+
+301
+00:10:32,279 --> 00:10:36,180
+you're doing the small doses that you
+
+302
+00:10:33,839 --> 00:10:37,920
+were talking about plus minus 1B mean
+
+303
+00:10:36,180 --> 00:10:40,320
+comes into play it sounds ridiculous but
+
+304
+00:10:37,920 --> 00:10:42,600
+yeah it can come into play and that was
+
+305
+00:10:40,320 --> 00:10:44,459
+kind of my target was less than plus
+
+306
+00:10:42,600 --> 00:10:46,320
+minus one being which is it makes
+
+307
+00:10:44,459 --> 00:10:48,420
+everything is it's nothing's perfect but
+
+308
+00:10:46,320 --> 00:10:50,519
+it's very very close to that and because
+
+309
+00:10:48,420 --> 00:10:52,680
+of the way that it's able to do that you
+
+310
+00:10:50,519 --> 00:10:56,339
+can pretty confident uh confidently get
+
+311
+00:10:52,680 --> 00:10:58,140
+you know those really small 7 18. I'm
+
+312
+00:10:56,339 --> 00:11:00,300
+I'm in this even more Niche category
+
+313
+00:10:58,140 --> 00:11:02,700
+where I'm like I want multiple of these
+
+314
+00:11:00,300 --> 00:11:05,519
+with even less capacity so I can pour my
+
+315
+00:11:02,700 --> 00:11:06,779
+100 grams and have like you know my four
+
+316
+00:11:05,519 --> 00:11:07,920
+different coffees because I'm going
+
+317
+00:11:06,779 --> 00:11:10,620
+through so many different coffees all
+
+318
+00:11:07,920 --> 00:11:12,600
+the time a user did request
+
+319
+00:11:10,620 --> 00:11:14,399
+um a shorter Hopper version which is
+
+320
+00:11:12,600 --> 00:11:16,079
+very easy for me to make so there is one
+
+321
+00:11:14,399 --> 00:11:18,839
+out there I don't remember what number
+
+322
+00:11:16,079 --> 00:11:20,220
+it is that has like a hopper that's
+
+323
+00:11:18,839 --> 00:11:22,079
+probably half as tall because the
+
+324
+00:11:20,220 --> 00:11:23,339
+customer said yeah I've only used this
+
+325
+00:11:22,079 --> 00:11:25,200
+much at a time like I don't want the
+
+326
+00:11:23,339 --> 00:11:27,180
+hopper right okay anything you want like
+
+327
+00:11:25,200 --> 00:11:29,339
+this is a very Niche product where
+
+328
+00:11:27,180 --> 00:11:31,680
+you're aware of that um is this for like
+
+329
+00:11:29,339 --> 00:11:34,200
+people who are running cafes is this for
+
+330
+00:11:31,680 --> 00:11:36,120
+the home Enthusiast crowd like I can
+
+331
+00:11:34,200 --> 00:11:38,160
+tell you that a lot of people I know are
+
+332
+00:11:36,120 --> 00:11:39,360
+actually kind of like verging Bridging
+
+333
+00:11:38,160 --> 00:11:40,980
+the Gap between two it's like they're
+
+334
+00:11:39,360 --> 00:11:42,899
+they're roasting now and trying to sell
+
+335
+00:11:40,980 --> 00:11:44,880
+stuff so they can like produce samples
+
+336
+00:11:42,899 --> 00:11:46,260
+and pack samples very easily but then
+
+337
+00:11:44,880 --> 00:11:47,940
+they're also splitting copies with
+
+338
+00:11:46,260 --> 00:11:50,040
+people uh and then you have people like
+
+339
+00:11:47,940 --> 00:11:52,079
+me who are using this to split like
+
+340
+00:11:50,040 --> 00:11:54,360
+coffee purchases that I buy out to
+
+341
+00:11:52,079 --> 00:11:56,579
+people like who who do you think this is
+
+342
+00:11:54,360 --> 00:11:58,860
+for yeah I think that there are a few
+
+343
+00:11:56,579 --> 00:12:01,320
+groups that could somehow find a use for
+
+344
+00:11:58,860 --> 00:12:04,260
+this so probably the most common would
+
+345
+00:12:01,320 --> 00:12:07,019
+be the home user who uh pre-doses their
+
+346
+00:12:04,260 --> 00:12:09,839
+coffee into uh containers whatever you
+
+347
+00:12:07,019 --> 00:12:11,040
+may use up to you know whatever maximum
+
+348
+00:12:09,839 --> 00:12:13,800
+or minimum amount that you want to do
+
+349
+00:12:11,040 --> 00:12:15,120
+and they are typically getting their it
+
+350
+00:12:13,800 --> 00:12:17,399
+depends how much coffee you go through
+
+351
+00:12:15,120 --> 00:12:19,560
+but you do your one or two bags a week
+
+352
+00:12:17,399 --> 00:12:21,060
+you use it to very quickly fill your
+
+353
+00:12:19,560 --> 00:12:23,100
+sellers and then you put it away right
+
+354
+00:12:21,060 --> 00:12:25,620
+right and that was that was the way I
+
+355
+00:12:23,100 --> 00:12:28,560
+intended it to be used because
+
+356
+00:12:25,620 --> 00:12:30,540
+um like any Hopper on any device this is
+
+357
+00:12:28,560 --> 00:12:33,360
+not sealed and it cannot be properly
+
+358
+00:12:30,540 --> 00:12:34,800
+sealed no no dosing mechanism of any
+
+359
+00:12:33,360 --> 00:12:36,720
+that I've seen on the bottom can
+
+360
+00:12:34,800 --> 00:12:38,940
+actually be sealed right so even if you
+
+361
+00:12:36,720 --> 00:12:40,440
+put a lid on it and that's airtight it's
+
+362
+00:12:38,940 --> 00:12:42,420
+it's not meant for long-term coffee
+
+363
+00:12:40,440 --> 00:12:43,980
+storage but if you're using it for a
+
+364
+00:12:42,420 --> 00:12:45,600
+small amount for a week or you know
+
+365
+00:12:43,980 --> 00:12:47,639
+whatever period that's totally up to you
+
+366
+00:12:45,600 --> 00:12:48,899
+and it kind of depends on your beans um
+
+367
+00:12:47,639 --> 00:12:51,240
+so that would be one group is the home
+
+368
+00:12:48,899 --> 00:12:52,980
+Enthusiast two pre-doses then another
+
+369
+00:12:51,240 --> 00:12:54,600
+use could be and I I do have one
+
+370
+00:12:52,980 --> 00:12:56,880
+customer who bought two of these for a
+
+371
+00:12:54,600 --> 00:12:58,980
+cafe where they take one of those kind
+
+372
+00:12:56,880 --> 00:13:01,320
+of mobile Cafe things out and they'll
+
+373
+00:12:58,980 --> 00:13:03,899
+fill up a bunch of their
+
+374
+00:13:01,320 --> 00:13:05,579
+um Bean containers before they go out so
+
+375
+00:13:03,899 --> 00:13:07,620
+same idea to fill up two of these and go
+
+376
+00:13:05,579 --> 00:13:09,180
+two-handed ideas I'm not sure how to do
+
+377
+00:13:07,620 --> 00:13:10,260
+that I haven't seen that
+
+378
+00:13:09,180 --> 00:13:11,639
+um and they fill up and go so that's
+
+379
+00:13:10,260 --> 00:13:14,100
+kind of a higher volume or commercial
+
+380
+00:13:11,639 --> 00:13:17,760
+type use someone wanted to buy nine of
+
+381
+00:13:14,100 --> 00:13:20,040
+them and network them and from a station
+
+382
+00:13:17,760 --> 00:13:22,880
+like request a certain percentage of
+
+383
+00:13:20,040 --> 00:13:25,800
+each Bean type to make like oh
+
+384
+00:13:22,880 --> 00:13:27,300
+that's interesting on demand that
+
+385
+00:13:25,800 --> 00:13:29,279
+feature is not available yet but it's
+
+386
+00:13:27,300 --> 00:13:31,680
+possible and then there's the roaster
+
+387
+00:13:29,279 --> 00:13:32,940
+who either um you know has a fresh roast
+
+388
+00:13:31,680 --> 00:13:35,040
+in their testing this is always on the
+
+389
+00:13:32,940 --> 00:13:36,959
+bench for the latest coffee and it just
+
+390
+00:13:35,040 --> 00:13:38,760
+saves you that having to have the scale
+
+391
+00:13:36,959 --> 00:13:40,380
+and the bags and the cups and everything
+
+392
+00:13:38,760 --> 00:13:43,680
+it's there you set the cup down and it
+
+393
+00:13:40,380 --> 00:13:46,380
+goes okay well let's show off how this
+
+394
+00:13:43,680 --> 00:13:49,860
+works we can show off like rapid dosing
+
+395
+00:13:46,380 --> 00:13:50,940
+and also talk a little bit about uh what
+
+396
+00:13:49,860 --> 00:13:53,279
+can you actually do with this because
+
+397
+00:13:50,940 --> 00:13:55,860
+you can actually do so a surprising
+
+398
+00:13:53,279 --> 00:13:58,320
+amount of things with this even though
+
+399
+00:13:55,860 --> 00:13:59,579
+it is sounds incredibly simple like it
+
+400
+00:13:58,320 --> 00:14:00,899
+is incredibly simple but you can
+
+401
+00:13:59,579 --> 00:14:02,940
+actually do a lot of cool stuff with it
+
+402
+00:14:00,899 --> 00:14:05,519
+so yeah let's uh show off the current
+
+403
+00:14:02,940 --> 00:14:07,860
+version so we got this guy set up let's
+
+404
+00:14:05,519 --> 00:14:09,360
+Joe how it works yeah so um it's already
+
+405
+00:14:07,860 --> 00:14:10,860
+on here but if it weren't any of the
+
+406
+00:14:09,360 --> 00:14:12,899
+buttons you press we'll just turn it on
+
+407
+00:14:10,860 --> 00:14:14,339
+it goes to sleep on its own and then
+
+408
+00:14:12,899 --> 00:14:17,459
+there are kind of two use cases the
+
+409
+00:14:14,339 --> 00:14:20,220
+first is it's on and you only want it to
+
+410
+00:14:17,459 --> 00:14:21,420
+dose when you push a button or the other
+
+411
+00:14:20,220 --> 00:14:22,860
+use case is kind of like you're trying
+
+412
+00:14:21,420 --> 00:14:24,540
+to get through a high volume quickly and
+
+413
+00:14:22,860 --> 00:14:25,980
+efficiently dosing or bagging or
+
+414
+00:14:24,540 --> 00:14:27,959
+whatever and that's an auto mode and
+
+415
+00:14:25,980 --> 00:14:30,180
+I'll show both here so it when it boots
+
+416
+00:14:27,959 --> 00:14:32,040
+up it's just it shows the weight you
+
+417
+00:14:30,180 --> 00:14:33,480
+request the weight that's currently on
+
+418
+00:14:32,040 --> 00:14:35,339
+the scale and a few other things like
+
+419
+00:14:33,480 --> 00:14:36,959
+battery percentage and mode and here as
+
+420
+00:14:35,339 --> 00:14:40,040
+long as this is good to go and we'll
+
+421
+00:14:36,959 --> 00:14:40,040
+just request a dose here
+
+422
+00:14:45,300 --> 00:14:52,920
+all right so the requested dose was 18.0
+
+423
+00:14:48,660 --> 00:14:55,639
+and it gave 18.01 wow so I guess we
+
+424
+00:14:52,920 --> 00:14:55,639
+messed up yeah
+
+425
+00:14:55,860 --> 00:15:00,120
+um and that took about 7.2 seconds which
+
+426
+00:14:57,899 --> 00:15:02,160
+is on the slow end well you know we can
+
+427
+00:15:00,120 --> 00:15:04,500
+run it another time here yeah but yeah
+
+428
+00:15:02,160 --> 00:15:07,019
+you can basically program how fast you
+
+429
+00:15:04,500 --> 00:15:09,480
+have this ramp up ramp down
+
+430
+00:15:07,019 --> 00:15:10,800
+um and it is yeah it just goes to the
+
+431
+00:15:09,480 --> 00:15:15,000
+100th gram so it's gonna be hard to see
+
+432
+00:15:10,800 --> 00:15:16,860
+on the camera here but 18.04 18.04 okay
+
+433
+00:15:15,000 --> 00:15:19,199
+yeah our table yeah our table is not the
+
+434
+00:15:16,860 --> 00:15:21,360
+flattest in the world here but yeah the
+
+435
+00:15:19,199 --> 00:15:23,279
+the thing is here is that you can go
+
+436
+00:15:21,360 --> 00:15:25,139
+really really accurate like we're
+
+437
+00:15:23,279 --> 00:15:28,860
+talking like literally half a bean or
+
+438
+00:15:25,139 --> 00:15:30,480
+one being uh off if if at all
+
+439
+00:15:28,860 --> 00:15:31,680
+um and the thing is too you can also
+
+440
+00:15:30,480 --> 00:15:33,180
+program this like for production
+
+441
+00:15:31,680 --> 00:15:34,980
+environments right or whatever you're
+
+442
+00:15:33,180 --> 00:15:37,680
+trying to do depending on how tolerant
+
+443
+00:15:34,980 --> 00:15:40,560
+you are to like hundredths of a gram off
+
+444
+00:15:37,680 --> 00:15:42,300
+of of a beat of your dose right like all
+
+445
+00:15:40,560 --> 00:15:44,820
+of that is programmable generally like
+
+446
+00:15:42,300 --> 00:15:47,040
+I've experienced at least on the on the
+
+447
+00:15:44,820 --> 00:15:49,680
+older version of of this around three
+
+448
+00:15:47,040 --> 00:15:51,480
+four seconds like you know yeah yeah I
+
+449
+00:15:49,680 --> 00:15:54,180
+mean you you show like the half seconds
+
+450
+00:15:51,480 --> 00:15:56,160
+for right you're like point or like 3.4
+
+451
+00:15:54,180 --> 00:15:57,899
+seconds you know it's like raised to the
+
+452
+00:15:56,160 --> 00:16:00,180
+tenth of a second how long it took that
+
+453
+00:15:57,899 --> 00:16:01,680
+I I put that on there more for me when I
+
+454
+00:16:00,180 --> 00:16:03,600
+was trying to figure out like what can I
+
+455
+00:16:01,680 --> 00:16:05,279
+tell people about speeds but I thought
+
+456
+00:16:03,600 --> 00:16:06,899
+it was cool to leave it um so it's
+
+457
+00:16:05,279 --> 00:16:09,120
+totally transparent how fast it would go
+
+458
+00:16:06,899 --> 00:16:11,040
+and every beam does run a tiny bit
+
+459
+00:16:09,120 --> 00:16:13,980
+differently like when I ship it I have
+
+460
+00:16:11,040 --> 00:16:16,019
+it set very conservatively where it will
+
+461
+00:16:13,980 --> 00:16:17,459
+always get the dose you want but it it
+
+462
+00:16:16,019 --> 00:16:19,199
+could be pushed faster if you wanted to
+
+463
+00:16:17,459 --> 00:16:21,240
+but since some beans just flow
+
+464
+00:16:19,199 --> 00:16:23,399
+differently the surface the of The Bean
+
+465
+00:16:21,240 --> 00:16:24,839
+the weight yeah um I don't want the
+
+466
+00:16:23,399 --> 00:16:26,100
+first time a customer to use it for to
+
+467
+00:16:24,839 --> 00:16:27,720
+overshoot because that's like the most
+
+468
+00:16:26,100 --> 00:16:29,639
+annoying thing yeah so if you're willing
+
+469
+00:16:27,720 --> 00:16:31,620
+to just tweak a few settings you can get
+
+470
+00:16:29,639 --> 00:16:33,060
+it reliably in like the four second
+
+471
+00:16:31,620 --> 00:16:36,240
+range this is how I've been using it is
+
+472
+00:16:33,060 --> 00:16:38,220
+you know I'll take my dose uh here and
+
+473
+00:16:36,240 --> 00:16:39,959
+all I do is I do this you know I pour my
+
+474
+00:16:38,220 --> 00:16:41,639
+my coffee in here and then we're gonna
+
+475
+00:16:39,959 --> 00:16:43,199
+do this backwards and then I just pour
+
+476
+00:16:41,639 --> 00:16:44,940
+it in here and then I know this is 18
+
+477
+00:16:43,199 --> 00:16:47,160
+grams and then if I want to keep going I
+
+478
+00:16:44,940 --> 00:16:48,420
+just put the guy back here yeah so it's
+
+479
+00:16:47,160 --> 00:16:50,519
+in manual mode oh yeah it's in manual
+
+480
+00:16:48,420 --> 00:16:52,680
+mode but if he if he were filling his
+
+481
+00:16:50,519 --> 00:16:55,019
+whole rack of beans we could do that so
+
+482
+00:16:52,680 --> 00:16:56,699
+yeah let's keep filling so you put it
+
+483
+00:16:55,019 --> 00:16:58,199
+into auto mode it tells you when it's
+
+484
+00:16:56,699 --> 00:17:00,180
+ready and now if I can do this without
+
+485
+00:16:58,199 --> 00:17:03,199
+knocking stuff over you just set the cup
+
+486
+00:17:00,180 --> 00:17:03,199
+there and it just goes
+
+487
+00:17:10,020 --> 00:17:16,020
+it's uh 17.98 yeah so very very accurate
+
+488
+00:17:13,860 --> 00:17:17,880
+and we can adjust that speed at the end
+
+489
+00:17:16,020 --> 00:17:19,319
+there too so right now you know we're
+
+490
+00:17:17,880 --> 00:17:21,480
+definitely more conservative we're
+
+491
+00:17:19,319 --> 00:17:23,160
+trying to get the most accurate uh dose
+
+492
+00:17:21,480 --> 00:17:25,799
+there but yeah like this is literally
+
+493
+00:17:23,160 --> 00:17:28,319
+how I use this
+
+494
+00:17:25,799 --> 00:17:31,320
+yeah and then you just rinse and repeat
+
+495
+00:17:28,319 --> 00:17:33,240
+and you keep going and
+
+496
+00:17:31,320 --> 00:17:35,400
+um that's how you fill these up and it
+
+497
+00:17:33,240 --> 00:17:37,200
+makes sharing coffee very very easy
+
+498
+00:17:35,400 --> 00:17:39,600
+um also single dosing for yourself so
+
+499
+00:17:37,200 --> 00:17:41,820
+whenever you are uh trying to actually
+
+500
+00:17:39,600 --> 00:17:43,559
+you know Brew espresso or whatever you
+
+501
+00:17:41,820 --> 00:17:47,820
+know that your doses are very very
+
+502
+00:17:43,559 --> 00:17:51,240
+accurate and it's just such a Time Saver
+
+503
+00:17:47,820 --> 00:17:53,160
+versus doing this every single time and
+
+504
+00:17:51,240 --> 00:17:54,419
+I have to like fiddle around and the
+
+505
+00:17:53,160 --> 00:17:57,000
+more you have to fill the more time it
+
+506
+00:17:54,419 --> 00:17:59,400
+saves oh yeah so it's it's just like
+
+507
+00:17:57,000 --> 00:18:02,460
+kind of a quality of life thing that's
+
+508
+00:17:59,400 --> 00:18:04,260
+the accounting it's like very complex
+
+509
+00:18:02,460 --> 00:18:05,700
+product here you know but but like it
+
+510
+00:18:04,260 --> 00:18:07,380
+just saves so much time it makes my life
+
+511
+00:18:05,700 --> 00:18:09,539
+easy and
+
+512
+00:18:07,380 --> 00:18:12,000
+um I I like it a lot and because people
+
+513
+00:18:09,539 --> 00:18:13,919
+use this in settings that I am not in
+
+514
+00:18:12,000 --> 00:18:15,360
+and I do not use it they just keep
+
+515
+00:18:13,919 --> 00:18:17,460
+bringing me great ideas for the next
+
+516
+00:18:15,360 --> 00:18:19,140
+feature and then I just have a Discord
+
+517
+00:18:17,460 --> 00:18:20,340
+and I just upload the firmware files
+
+518
+00:18:19,140 --> 00:18:23,039
+there and you can revert to whatever
+
+519
+00:18:20,340 --> 00:18:24,539
+version you want or use the latest
+
+520
+00:18:23,039 --> 00:18:25,679
+um just connect to it with any Wi-Fi
+
+521
+00:18:24,539 --> 00:18:27,419
+connected device it doesn't need any
+
+522
+00:18:25,679 --> 00:18:29,100
+network connectivity so it doesn't it's
+
+523
+00:18:27,419 --> 00:18:31,200
+not talking to a server it's just direct
+
+524
+00:18:29,100 --> 00:18:32,460
+and you can upload whatever firmware
+
+525
+00:18:31,200 --> 00:18:34,500
+version you want we can even start
+
+526
+00:18:32,460 --> 00:18:36,960
+branching into like different use cases
+
+527
+00:18:34,500 --> 00:18:38,460
+yeah networked stuff we'll see I can't
+
+528
+00:18:36,960 --> 00:18:40,620
+make any promises about what we'll do
+
+529
+00:18:38,460 --> 00:18:42,900
+but I try to implement what people ask
+
+530
+00:18:40,620 --> 00:18:44,400
+for all right let's uh do a little bit
+
+531
+00:18:42,900 --> 00:18:45,480
+of a close-up of the accountant so
+
+532
+00:18:44,400 --> 00:18:47,520
+you'll be able to see the display and
+
+533
+00:18:45,480 --> 00:18:49,620
+everything uh bear it go over everything
+
+534
+00:18:47,520 --> 00:18:51,059
+I just think this is really cool so
+
+535
+00:18:49,620 --> 00:18:52,620
+let's take a look at that so here we
+
+536
+00:18:51,059 --> 00:18:54,780
+have the front of the device we have the
+
+537
+00:18:52,620 --> 00:18:56,760
+the catch cup here and it's currently
+
+538
+00:18:54,780 --> 00:18:59,340
+off so any of the buttons will turn it
+
+539
+00:18:56,760 --> 00:19:01,080
+on needs a few seconds to stabilize the
+
+540
+00:18:59,340 --> 00:19:03,720
+load cell in there so it's best to not
+
+541
+00:19:01,080 --> 00:19:05,700
+touch the device or push on the scale
+
+542
+00:19:03,720 --> 00:19:06,900
+while it's doing that and then we have
+
+543
+00:19:05,700 --> 00:19:08,340
+here
+
+544
+00:19:06,900 --> 00:19:10,559
+um the display just kind of like the
+
+545
+00:19:08,340 --> 00:19:13,500
+minimum amount of information that you
+
+546
+00:19:10,559 --> 00:19:15,840
+need the number on the top is the
+
+547
+00:19:13,500 --> 00:19:18,419
+requested dose so it's currently set to
+
+548
+00:19:15,840 --> 00:19:20,039
+18. there is a dose menu in the settings
+
+549
+00:19:18,419 --> 00:19:22,080
+that I'll show later that you can really
+
+550
+00:19:20,039 --> 00:19:24,059
+go in and tune but if you just want to
+
+551
+00:19:22,080 --> 00:19:27,179
+make quick adjustments the d-pad here
+
+552
+00:19:24,059 --> 00:19:28,679
+can make whole gram adjustment or tenths
+
+553
+00:19:27,179 --> 00:19:30,960
+of gram adjustments
+
+554
+00:19:28,679 --> 00:19:33,539
+and then the number on the bottom is the
+
+555
+00:19:30,960 --> 00:19:35,160
+weight on the scale so it boots up into
+
+556
+00:19:33,539 --> 00:19:37,020
+manual mode which means that if you want
+
+557
+00:19:35,160 --> 00:19:38,460
+to get coffee out of it you have to push
+
+558
+00:19:37,020 --> 00:19:39,960
+a button so when you put the cup on
+
+559
+00:19:38,460 --> 00:19:41,520
+nothing happens it just registers the
+
+560
+00:19:39,960 --> 00:19:43,020
+cup weight and then if you push the the
+
+561
+00:19:41,520 --> 00:19:45,720
+middle button over here and this is all
+
+562
+00:19:43,020 --> 00:19:47,900
+in the manual it goes ahead and do a
+
+563
+00:19:45,720 --> 00:19:47,900
+tear
+
+564
+00:19:50,160 --> 00:19:55,860
+and there you go 4.6 seconds
+
+565
+00:19:53,600 --> 00:19:57,240
+17.998 98 grams
+
+566
+00:19:55,860 --> 00:19:58,919
+um so that's manual mode
+
+567
+00:19:57,240 --> 00:20:00,539
+um and that works well if you've kind of
+
+568
+00:19:58,919 --> 00:20:03,600
+got it set up and you only want to dose
+
+569
+00:20:00,539 --> 00:20:04,919
+every once in a while uh but kind of the
+
+570
+00:20:03,600 --> 00:20:06,179
+really the only mode that I use is
+
+571
+00:20:04,919 --> 00:20:08,460
+manual mode so if you put the mode
+
+572
+00:20:06,179 --> 00:20:10,740
+button it will go and tell you when it's
+
+573
+00:20:08,460 --> 00:20:12,780
+ready it'll say Auto ready and then now
+
+574
+00:20:10,740 --> 00:20:14,220
+it will simply detect the cup when you
+
+575
+00:20:12,780 --> 00:20:16,799
+put it on there and one thing I want to
+
+576
+00:20:14,220 --> 00:20:19,020
+note is that the amount of time it waits
+
+577
+00:20:16,799 --> 00:20:20,340
+is a is a setting you can adjust so if
+
+578
+00:20:19,020 --> 00:20:22,020
+you you know if you have difficulty
+
+579
+00:20:20,340 --> 00:20:24,720
+getting things lined up you can make
+
+580
+00:20:22,020 --> 00:20:26,100
+that time longer or if you get a hang of
+
+581
+00:20:24,720 --> 00:20:28,860
+it and you can just throw the cup in
+
+582
+00:20:26,100 --> 00:20:30,480
+really fast you can make that tear delay
+
+583
+00:20:28,860 --> 00:20:31,260
+shorter so that overall it takes less
+
+584
+00:20:30,480 --> 00:20:34,820
+time
+
+585
+00:20:31,260 --> 00:20:34,820
+and when the cup goes on there it goes
+
+586
+00:20:39,000 --> 00:20:43,799
+so 18.01 in 5.9 seconds
+
+587
+00:20:42,059 --> 00:20:45,840
+so that's kind of the general
+
+588
+00:20:43,799 --> 00:20:47,520
+functionality of the two main modes and
+
+589
+00:20:45,840 --> 00:20:48,960
+then everything else is fine tuning and
+
+590
+00:20:47,520 --> 00:20:51,120
+settings and updating and things like
+
+591
+00:20:48,960 --> 00:20:53,520
+that now I'm going to do a walkthrough
+
+592
+00:20:51,120 --> 00:20:55,140
+of the menu system which you can use to
+
+593
+00:20:53,520 --> 00:20:57,900
+fine tune some parameters and update the
+
+594
+00:20:55,140 --> 00:21:00,299
+device so here it's off and pushing any
+
+595
+00:20:57,900 --> 00:21:03,660
+of the eight buttons here will wake it
+
+596
+00:21:00,299 --> 00:21:05,940
+up and again it will stabilize
+
+597
+00:21:03,660 --> 00:21:08,400
+and it boots up automatically into
+
+598
+00:21:05,940 --> 00:21:09,780
+manual mode and like before pressing the
+
+599
+00:21:08,400 --> 00:21:12,660
+mode button switches between the two
+
+600
+00:21:09,780 --> 00:21:14,100
+modes now it says Auto ready so for the
+
+601
+00:21:12,660 --> 00:21:15,480
+just so that it doesn't trigger anything
+
+602
+00:21:14,100 --> 00:21:18,360
+I'm going to leave it in manual for now
+
+603
+00:21:15,480 --> 00:21:19,919
+and the uh using the settings button we
+
+604
+00:21:18,360 --> 00:21:21,480
+can enter the settings menu and there
+
+605
+00:21:19,919 --> 00:21:23,520
+are just a couple Fields here that I
+
+606
+00:21:21,480 --> 00:21:25,440
+wanted to highlight so the first is
+
+607
+00:21:23,520 --> 00:21:27,600
+actually the dose menu this is where you
+
+608
+00:21:25,440 --> 00:21:29,400
+can go to really fine-tuned stuff again
+
+609
+00:21:27,600 --> 00:21:30,600
+the way I ship it from the factory you
+
+610
+00:21:29,400 --> 00:21:32,220
+shouldn't really have to mess with this
+
+611
+00:21:30,600 --> 00:21:34,200
+unless you're really hunting really high
+
+612
+00:21:32,220 --> 00:21:38,100
+speeds or want to do something specific
+
+613
+00:21:34,200 --> 00:21:41,400
+so if we go into the dose menu
+
+614
+00:21:38,100 --> 00:21:43,620
+we have a target an offset and an
+
+615
+00:21:41,400 --> 00:21:45,539
+undershoot value and the way that this
+
+616
+00:21:43,620 --> 00:21:48,360
+works is the target is what you're
+
+617
+00:21:45,539 --> 00:21:50,460
+aiming to get your final dose to and the
+
+618
+00:21:48,360 --> 00:21:53,520
+offset has to do with when it decides to
+
+619
+00:21:50,460 --> 00:21:56,220
+switch from the fast dosing process to
+
+620
+00:21:53,520 --> 00:21:58,740
+the slow precise and generally the way I
+
+621
+00:21:56,220 --> 00:22:00,840
+have this set it will just work uh
+
+622
+00:21:58,740 --> 00:22:02,460
+pretty well for all beans but you you
+
+623
+00:22:00,840 --> 00:22:04,200
+may want to go in here adjust it in
+
+624
+00:22:02,460 --> 00:22:05,820
+specific ways that I I won't go into
+
+625
+00:22:04,200 --> 00:22:07,260
+here because I think it's better written
+
+626
+00:22:05,820 --> 00:22:10,080
+out in the manual and then the
+
+627
+00:22:07,260 --> 00:22:12,419
+undershoot is uh you can tell the device
+
+628
+00:22:10,080 --> 00:22:14,340
+how much it's acceptable to undershoot
+
+629
+00:22:12,419 --> 00:22:15,960
+the Target by because the issue is if
+
+630
+00:22:14,340 --> 00:22:17,700
+you set your target to 18 it's always
+
+631
+00:22:15,960 --> 00:22:19,980
+going to try to get to 18. so it's
+
+632
+00:22:17,700 --> 00:22:22,260
+either going to hit 18 exactly or go one
+
+633
+00:22:19,980 --> 00:22:24,419
+being passed and really you want to get
+
+634
+00:22:22,260 --> 00:22:27,179
+like plus minus a half being around your
+
+635
+00:22:24,419 --> 00:22:29,580
+target so in the default is a tenth of a
+
+636
+00:22:27,179 --> 00:22:32,760
+gram so what that means for an 18 gram
+
+637
+00:22:29,580 --> 00:22:34,500
+Target is that it will say that a 17.9
+
+638
+00:22:32,760 --> 00:22:35,700
+is acceptable if that makes sense and
+
+639
+00:22:34,500 --> 00:22:37,500
+that kind of helps you hit that window
+
+640
+00:22:35,700 --> 00:22:39,000
+of a single Bean weight but again
+
+641
+00:22:37,500 --> 00:22:41,159
+totally configurable to whatever you
+
+642
+00:22:39,000 --> 00:22:42,419
+want uh so that's the dose menu next we
+
+643
+00:22:41,159 --> 00:22:45,120
+have the preferences menu which just
+
+644
+00:22:42,419 --> 00:22:46,559
+covers uh three things the first is the
+
+645
+00:22:45,120 --> 00:22:48,600
+uh the Beeper to let you know when it's
+
+646
+00:22:46,559 --> 00:22:50,159
+finished so again a cool customer
+
+647
+00:22:48,600 --> 00:22:52,140
+request that I've really liked ever
+
+648
+00:22:50,159 --> 00:22:53,820
+since you can turn it on and off all it
+
+649
+00:22:52,140 --> 00:22:55,559
+will do is it beeps once when it's
+
+650
+00:22:53,820 --> 00:22:57,059
+finished with an accurate dose and it
+
+651
+00:22:55,559 --> 00:22:59,460
+will give you a triple beep if something
+
+652
+00:22:57,059 --> 00:23:01,980
+went wrong and the dose is off by more
+
+653
+00:22:59,460 --> 00:23:03,480
+than uh two tenths of a gram next we
+
+654
+00:23:01,980 --> 00:23:05,340
+have the timer which just displays how
+
+655
+00:23:03,480 --> 00:23:07,080
+long it's been dosing on the screen I
+
+656
+00:23:05,340 --> 00:23:08,940
+originally wrote this as a debugging
+
+657
+00:23:07,080 --> 00:23:10,620
+feature and more for me to collect data
+
+658
+00:23:08,940 --> 00:23:12,539
+but since I had written it I left it in
+
+659
+00:23:10,620 --> 00:23:14,880
+there for people who want to see it and
+
+660
+00:23:12,539 --> 00:23:16,980
+then the delay here is what allows you
+
+661
+00:23:14,880 --> 00:23:19,799
+to tell it how long you want it to wait
+
+662
+00:23:16,980 --> 00:23:21,539
+before it starts when you set the cup on
+
+663
+00:23:19,799 --> 00:23:23,220
+it so if you find that you've really
+
+664
+00:23:21,539 --> 00:23:24,360
+gotten the hang of getting the cup in
+
+665
+00:23:23,220 --> 00:23:26,580
+there quickly and accurately you can
+
+666
+00:23:24,360 --> 00:23:28,500
+make that really fast and then you're
+
+667
+00:23:26,580 --> 00:23:31,620
+waiting less time before it starts then
+
+668
+00:23:28,500 --> 00:23:33,659
+there's a calibration Sub menu where it
+
+669
+00:23:31,620 --> 00:23:35,580
+does come factory calibrated but if
+
+670
+00:23:33,659 --> 00:23:36,960
+something were to happen to load cell or
+
+671
+00:23:35,580 --> 00:23:39,000
+you know for some reason it's not
+
+672
+00:23:36,960 --> 00:23:41,460
+reading accurately you can re-tear
+
+673
+00:23:39,000 --> 00:23:43,559
+excuse me recalibrate the scale using
+
+674
+00:23:41,460 --> 00:23:45,600
+any reference weight that you have and
+
+675
+00:23:43,559 --> 00:23:48,360
+then my favorite and most recent menu is
+
+676
+00:23:45,600 --> 00:23:50,940
+the update menu so with the new
+
+677
+00:23:48,360 --> 00:23:53,700
+um uh electronics that I I have in this
+
+678
+00:23:50,940 --> 00:23:55,080
+device it has Wi-Fi capability and no it
+
+679
+00:23:53,700 --> 00:23:56,460
+doesn't need any network connectivity
+
+680
+00:23:55,080 --> 00:23:58,140
+it's not going to be connected to your
+
+681
+00:23:56,460 --> 00:23:59,880
+local network it's not going to say hi
+
+682
+00:23:58,140 --> 00:24:02,460
+to all of your other computers but when
+
+683
+00:23:59,880 --> 00:24:04,080
+this menu is activated it will create a
+
+684
+00:24:02,460 --> 00:24:05,760
+Wi-Fi access point that you can then
+
+685
+00:24:04,080 --> 00:24:07,260
+just directly connect to with your phone
+
+686
+00:24:05,760 --> 00:24:09,659
+or your computer or your tablet or
+
+687
+00:24:07,260 --> 00:24:11,520
+whatever it is navigate to the IP
+
+688
+00:24:09,659 --> 00:24:13,020
+address on the screen and then there'll
+
+689
+00:24:11,520 --> 00:24:14,640
+be a very simple web page where you can
+
+690
+00:24:13,020 --> 00:24:16,140
+upload whichever firmware you would like
+
+691
+00:24:14,640 --> 00:24:17,940
+to flash to the device and then it just
+
+692
+00:24:16,140 --> 00:24:20,580
+shows the current version at the very
+
+693
+00:24:17,940 --> 00:24:22,980
+bottom here and then the last actual
+
+694
+00:24:20,580 --> 00:24:24,120
+menu new here is just reset so you went
+
+695
+00:24:22,980 --> 00:24:26,340
+in you played with all the parameters
+
+696
+00:24:24,120 --> 00:24:29,640
+and now it's not working right well not
+
+697
+00:24:26,340 --> 00:24:31,440
+to worry in the reset menu you can
+
+698
+00:24:29,640 --> 00:24:34,380
+choose to reset the factory settings
+
+699
+00:24:31,440 --> 00:24:35,760
+that I sent it with or if you've decided
+
+700
+00:24:34,380 --> 00:24:37,679
+that you now have better factory
+
+701
+00:24:35,760 --> 00:24:39,360
+settings than it was sent with you can
+
+702
+00:24:37,679 --> 00:24:40,919
+use the overwrite to write those to
+
+703
+00:24:39,360 --> 00:24:42,480
+memory so that the next time you reset
+
+704
+00:24:40,919 --> 00:24:45,120
+it it will use the settings that you
+
+705
+00:24:42,480 --> 00:24:46,740
+have made yourself and then last but not
+
+706
+00:24:45,120 --> 00:24:48,419
+least if you want to tell it to go to
+
+707
+00:24:46,740 --> 00:24:50,400
+sleep rather than just waiting you can
+
+708
+00:24:48,419 --> 00:24:51,900
+use the Sleep selection here and that
+
+709
+00:24:50,400 --> 00:24:53,159
+will just put it to sleep you're
+
+710
+00:24:51,900 --> 00:24:56,960
+literally trying to shave off like
+
+711
+00:24:53,159 --> 00:24:56,960
+tenths of a second right here yeah yeah
+
+712
+00:24:59,360 --> 00:25:05,460
+I've gotten it down to like four three
+
+713
+00:25:02,820 --> 00:25:08,340
+five to four before so that's the basic
+
+714
+00:25:05,460 --> 00:25:10,500
+operation of the accountant uh you can
+
+715
+00:25:08,340 --> 00:25:13,140
+just really bang out all the doses you
+
+716
+00:25:10,500 --> 00:25:14,820
+have and um it's incredibly
+
+717
+00:25:13,140 --> 00:25:16,320
+straightforward it's also a lot of cool
+
+718
+00:25:14,820 --> 00:25:18,600
+feature updates that will come on both
+
+719
+00:25:16,320 --> 00:25:21,000
+like you know physical and also firmware
+
+720
+00:25:18,600 --> 00:25:24,120
+but how much coffee can you hold in this
+
+721
+00:25:21,000 --> 00:25:25,679
+uh right now and also in the dosing cup
+
+722
+00:25:24,120 --> 00:25:27,299
+here right I think that's probably the
+
+723
+00:25:25,679 --> 00:25:29,460
+most important question that people want
+
+724
+00:25:27,299 --> 00:25:32,700
+to know um so the hopper will hold about
+
+725
+00:25:29,460 --> 00:25:35,400
+400 grams or you know about a pound of
+
+726
+00:25:32,700 --> 00:25:37,559
+coffee but it depends heavily on this
+
+727
+00:25:35,400 --> 00:25:39,539
+you know yeah like relatively you got
+
+728
+00:25:37,559 --> 00:25:42,900
+some like real big beans you know then
+
+729
+00:25:39,539 --> 00:25:44,279
+big bean Vibes it'll change how much
+
+730
+00:25:42,900 --> 00:25:46,980
+coffee you could you can pour in here
+
+731
+00:25:44,279 --> 00:25:48,900
+exactly but I would say like any
+
+732
+00:25:46,980 --> 00:25:51,000
+standard bag even up to the pretty big
+
+733
+00:25:48,900 --> 00:25:52,260
+one pound bags seems to fit again if you
+
+734
+00:25:51,000 --> 00:25:54,059
+want a shorter hopper for Less you can
+
+735
+00:25:52,260 --> 00:25:55,740
+going taller probably isn't a good idea
+
+736
+00:25:54,059 --> 00:25:57,600
+it's gonna get really top heavy
+
+737
+00:25:55,740 --> 00:25:58,980
+um and then in the Cup itself this is is
+
+738
+00:25:57,600 --> 00:26:01,679
+the standard version that it ships with
+
+739
+00:25:58,980 --> 00:26:03,799
+but again because someone asked for it I
+
+740
+00:26:01,679 --> 00:26:06,600
+made a larger cup that's like the XL cup
+
+741
+00:26:03,799 --> 00:26:08,880
+that will hold more so the small cup
+
+742
+00:26:06,600 --> 00:26:11,700
+here will probably go up to like 25
+
+743
+00:26:08,880 --> 00:26:13,260
+again depends on the density and size of
+
+744
+00:26:11,700 --> 00:26:15,240
+the bean but at that point it starts to
+
+745
+00:26:13,260 --> 00:26:17,580
+kind of reach the edge and a bean is uh
+
+746
+00:26:15,240 --> 00:26:19,860
+might trickle out and then the new XL
+
+747
+00:26:17,580 --> 00:26:22,020
+cup will probably comfortably go up to
+
+748
+00:26:19,860 --> 00:26:23,640
+like 45 grams and that's kind of pushing
+
+749
+00:26:22,020 --> 00:26:25,559
+the limit of what you can fit in this
+
+750
+00:26:23,640 --> 00:26:27,120
+space right um and then yeah beyond that
+
+751
+00:26:25,559 --> 00:26:29,880
+you you may have to break things up into
+
+752
+00:26:27,120 --> 00:26:33,059
+multiple doses yeah so for general
+
+753
+00:26:29,880 --> 00:26:36,299
+purposes unless you're doing very big
+
+754
+00:26:33,059 --> 00:26:37,740
+doses of coffee uh for most espresso and
+
+755
+00:26:36,299 --> 00:26:39,720
+you know pour over stuff that is
+
+756
+00:26:37,740 --> 00:26:43,200
+completely fine especially if you're
+
+757
+00:26:39,720 --> 00:26:45,000
+dosing out into typical sized uh types
+
+758
+00:26:43,200 --> 00:26:46,559
+of containers then this totally you know
+
+759
+00:26:45,000 --> 00:26:48,120
+this totally makes sense for for that
+
+760
+00:26:46,559 --> 00:26:51,900
+use case and then on the current version
+
+761
+00:26:48,120 --> 00:26:55,260
+of this there's now a battery in it uh
+
+762
+00:26:51,900 --> 00:26:58,640
+and you also have a USBC Port here so
+
+763
+00:26:55,260 --> 00:27:00,900
+what's the battery like it's super funny
+
+764
+00:26:58,640 --> 00:27:03,360
+with a battery you can be out in the
+
+765
+00:27:00,900 --> 00:27:04,679
+woods and and dose your coffee out as
+
+766
+00:27:03,360 --> 00:27:07,020
+long as you have a solar panel it'll
+
+767
+00:27:04,679 --> 00:27:09,120
+work for you yeah yes so per customer
+
+768
+00:27:07,020 --> 00:27:11,039
+request um it now has a lithium ion
+
+769
+00:27:09,120 --> 00:27:14,460
+battery in it um one of the standard
+
+770
+00:27:11,039 --> 00:27:16,380
+like Samsung 18650 cells so I don't
+
+771
+00:27:14,460 --> 00:27:17,520
+anticipate it ever wearing out but if
+
+772
+00:27:16,380 --> 00:27:19,200
+you needed to you can just take the back
+
+773
+00:27:17,520 --> 00:27:20,460
+off and put another one in or you can
+
+774
+00:27:19,200 --> 00:27:22,440
+bring multiple if you're really going
+
+775
+00:27:20,460 --> 00:27:23,940
+into the woods to dose a lot of coffee
+
+776
+00:27:22,440 --> 00:27:25,799
+um and then also because I dislike
+
+777
+00:27:23,940 --> 00:27:28,440
+cables and I want to simplify it as much
+
+778
+00:27:25,799 --> 00:27:30,539
+as possible it's just USBC now okay so
+
+779
+00:27:28,440 --> 00:27:33,659
+there's no longer that power jack it's
+
+780
+00:27:30,539 --> 00:27:35,640
+just USBC and it will charge on anything
+
+781
+00:27:33,659 --> 00:27:38,400
+there's no power delivery requirements
+
+782
+00:27:35,640 --> 00:27:40,320
+okay your computer your car Outlet as
+
+783
+00:27:38,400 --> 00:27:41,640
+long as it's 5 volts which is you know
+
+784
+00:27:40,320 --> 00:27:44,220
+standard very standard yeah it's gonna
+
+785
+00:27:41,640 --> 00:27:46,200
+work and in terms of battery life this
+
+786
+00:27:44,220 --> 00:27:48,419
+is a question that I have yet to be able
+
+787
+00:27:46,200 --> 00:27:50,940
+to answer because I have run out of
+
+788
+00:27:48,419 --> 00:27:52,500
+patience testing it oh and one of the I
+
+789
+00:27:50,940 --> 00:27:55,140
+went on the Discord to ask people like
+
+790
+00:27:52,500 --> 00:27:56,700
+hey has anyone like we ran out of
+
+791
+00:27:55,140 --> 00:27:58,919
+battery yeah yeah how long does it last
+
+792
+00:27:56,700 --> 00:28:01,200
+like I don't don't know and they one guy
+
+793
+00:27:58,919 --> 00:28:02,400
+said that it arrived with 85 percent
+
+794
+00:28:01,200 --> 00:28:04,559
+because I you know I'd give an overnight
+
+795
+00:28:02,400 --> 00:28:07,020
+charge before I send it and he ran I
+
+796
+00:28:04,559 --> 00:28:09,539
+think he said 24 bags and it was still
+
+797
+00:28:07,020 --> 00:28:11,279
+85 wow so it had not changed I mean I
+
+798
+00:28:09,539 --> 00:28:13,200
+used like five percent
+
+799
+00:28:11,279 --> 00:28:16,440
+um increments for reporting the percent
+
+800
+00:28:13,200 --> 00:28:19,260
+charge but I mean I I think that would
+
+801
+00:28:16,440 --> 00:28:20,640
+be good yeah for most people uh yeah I'm
+
+802
+00:28:19,260 --> 00:28:22,559
+just like if you were very curious about
+
+803
+00:28:20,640 --> 00:28:24,659
+how long with the battery life on your
+
+804
+00:28:22,559 --> 00:28:26,640
+your bean Dozer lasts longer than you
+
+805
+00:28:24,659 --> 00:28:28,559
+want to find out yeah and that's because
+
+806
+00:28:26,640 --> 00:28:30,000
+the motor is like you know the motors
+
+807
+00:28:28,559 --> 00:28:32,400
+you're using in here are very efficient
+
+808
+00:28:30,000 --> 00:28:34,740
+right yeah they're very very small very
+
+809
+00:28:32,400 --> 00:28:37,620
+efficient by Design to use the smallest
+
+810
+00:28:34,740 --> 00:28:40,260
+cheapest Parts because I I was my goal
+
+811
+00:28:37,620 --> 00:28:43,200
+the hunt here is for maximum accuracy
+
+812
+00:28:40,260 --> 00:28:44,820
+smallest and as cheap as possible the
+
+813
+00:28:43,200 --> 00:28:46,380
+the kind of Novel part about how this
+
+814
+00:28:44,820 --> 00:28:48,299
+works is that there are two separate
+
+815
+00:28:46,380 --> 00:28:49,980
+dosing mechanisms inside one of them is
+
+816
+00:28:48,299 --> 00:28:52,020
+larger and one of them is smaller so the
+
+817
+00:28:49,980 --> 00:28:53,400
+larger one handles the high speed you'll
+
+818
+00:28:52,020 --> 00:28:55,740
+get close to your target but don't
+
+819
+00:28:53,400 --> 00:28:57,360
+overshoot and then the smaller one kind
+
+820
+00:28:55,740 --> 00:28:58,740
+of you know inches its way up to the
+
+821
+00:28:57,360 --> 00:29:01,080
+Target and that's what allows me to get
+
+822
+00:28:58,740 --> 00:29:03,000
+within a single bean and there were you
+
+823
+00:29:01,080 --> 00:29:05,039
+know probably hundreds of iterations of
+
+824
+00:29:03,000 --> 00:29:06,659
+the sizes the motors all that kind of
+
+825
+00:29:05,039 --> 00:29:08,580
+stuff and I finally settled on something
+
+826
+00:29:06,659 --> 00:29:10,200
+that works and then you have to now
+
+827
+00:29:08,580 --> 00:29:12,539
+consider you know manufacturability and
+
+828
+00:29:10,200 --> 00:29:14,700
+how how easy it is to assemble how many
+
+829
+00:29:12,539 --> 00:29:16,260
+hours of me you've tried to yeah fit in
+
+830
+00:29:14,700 --> 00:29:17,520
+there there is yeah but when you pour
+
+831
+00:29:16,260 --> 00:29:19,980
+your beans in here you just want to make
+
+832
+00:29:17,520 --> 00:29:22,679
+sure that uh both of those areas are are
+
+833
+00:29:19,980 --> 00:29:24,960
+covered and then you're good to go
+
+834
+00:29:22,679 --> 00:29:27,720
+um but you're making this all in your
+
+835
+00:29:24,960 --> 00:29:30,299
+house right now correct 3D printed yes
+
+836
+00:29:27,720 --> 00:29:31,799
+yeah so what's that been like
+
+837
+00:29:30,299 --> 00:29:33,899
+it's been fun
+
+838
+00:29:31,799 --> 00:29:35,760
+as they are 3D printed and and you know
+
+839
+00:29:33,899 --> 00:29:38,159
+the downside of that is that your volume
+
+840
+00:29:35,760 --> 00:29:40,320
+is limited as a niche product that
+
+841
+00:29:38,159 --> 00:29:43,799
+hasn't really been an issue um but the
+
+842
+00:29:40,320 --> 00:29:45,720
+upside of that is that if someone asks
+
+843
+00:29:43,799 --> 00:29:48,000
+for a future or I make an improvement
+
+844
+00:29:45,720 --> 00:29:49,679
+that means the unit that ships the next
+
+845
+00:29:48,000 --> 00:29:52,380
+day essentially has the latest and
+
+846
+00:29:49,679 --> 00:29:54,659
+greatest feature um and it's been
+
+847
+00:29:52,380 --> 00:29:56,100
+manageable I have I had three 3D
+
+848
+00:29:54,659 --> 00:29:57,659
+printers I'm building a fourth one right
+
+849
+00:29:56,100 --> 00:29:59,399
+now they're all kind of for different
+
+850
+00:29:57,659 --> 00:30:01,260
+things yeah but I have a pretty big one
+
+851
+00:29:59,399 --> 00:30:03,240
+that I can get a decent number of these
+
+852
+00:30:01,260 --> 00:30:04,559
+units out and you know every day I'm
+
+853
+00:30:03,240 --> 00:30:07,980
+just working how do I make the parts
+
+854
+00:30:04,559 --> 00:30:09,600
+faster simpler more reliable and easier
+
+855
+00:30:07,980 --> 00:30:12,240
+to put together because I I have
+
+856
+00:30:09,600 --> 00:30:14,159
+developed a huge amount of respect for
+
+857
+00:30:12,240 --> 00:30:17,279
+the manufacturing side of Industry
+
+858
+00:30:14,159 --> 00:30:19,080
+designing is you know fun and cool but
+
+859
+00:30:17,279 --> 00:30:21,120
+making something that you can reliably
+
+860
+00:30:19,080 --> 00:30:23,159
+assemble so that each one works the same
+
+861
+00:30:21,120 --> 00:30:25,320
+way with the same quality is a whole
+
+862
+00:30:23,159 --> 00:30:26,820
+other level of difficulty yeah and
+
+863
+00:30:25,320 --> 00:30:29,940
+you're doing that while also
+
+864
+00:30:26,820 --> 00:30:32,279
+implementing a ton of requests from the
+
+865
+00:30:29,940 --> 00:30:35,880
+Discord and these forums and and it's
+
+866
+00:30:32,279 --> 00:30:37,380
+just so cool to to see this have come to
+
+867
+00:30:35,880 --> 00:30:40,140
+life like you know we have all the
+
+868
+00:30:37,380 --> 00:30:42,360
+different iterations but it's like this
+
+869
+00:30:40,140 --> 00:30:43,919
+here is like you know really pushing the
+
+870
+00:30:42,360 --> 00:30:46,260
+optimizations of what you can get with
+
+871
+00:30:43,919 --> 00:30:47,880
+it with a bean doser right uh you know
+
+872
+00:30:46,260 --> 00:30:50,039
+I'm like very excited to see what what
+
+873
+00:30:47,880 --> 00:30:53,039
+else can come from this like you know
+
+874
+00:30:50,039 --> 00:30:54,419
+you now like control your maybe an app I
+
+875
+00:30:53,039 --> 00:30:56,159
+don't know if you want an app I want to
+
+876
+00:30:54,419 --> 00:30:58,200
+control my my things like someone wants
+
+877
+00:30:56,159 --> 00:30:59,340
+to write the app for me great I don't
+
+878
+00:30:58,200 --> 00:31:00,720
+know if I have the bandwidth for that
+
+879
+00:30:59,340 --> 00:31:03,299
+right now but yeah so this version is
+
+880
+00:31:00,720 --> 00:31:04,860
+now available as a non-pre-order you
+
+881
+00:31:03,299 --> 00:31:07,320
+know the shipping times vary based on
+
+882
+00:31:04,860 --> 00:31:09,779
+how many I have uh of the shells I have
+
+883
+00:31:07,320 --> 00:31:12,480
+ready but generally my goal is you know
+
+884
+00:31:09,779 --> 00:31:13,799
+guaranteed within three weeks usually
+
+885
+00:31:12,480 --> 00:31:15,960
+within a week or week and a half
+
+886
+00:31:13,799 --> 00:31:17,880
+depending on when the order Falls yes I
+
+887
+00:31:15,960 --> 00:31:19,440
+usually ship on Saturdays yeah well you
+
+888
+00:31:17,880 --> 00:31:20,820
+know people can email you and they can
+
+889
+00:31:19,440 --> 00:31:23,520
+go check out all of the specific
+
+890
+00:31:20,820 --> 00:31:25,620
+information on the website it's it's
+
+891
+00:31:23,520 --> 00:31:27,899
+pretty transparent I mean it's a you
+
+892
+00:31:25,620 --> 00:31:29,399
+know one one-man operation here like
+
+893
+00:31:27,899 --> 00:31:31,380
+join the Discord you can ask current
+
+894
+00:31:29,399 --> 00:31:33,360
+users um you can ask about you know
+
+895
+00:31:31,380 --> 00:31:35,340
+maybe stuff we didn't cover here um and
+
+896
+00:31:33,360 --> 00:31:36,539
+yeah there's a I don't remember how many
+
+897
+00:31:35,340 --> 00:31:38,159
+people were last time but there's a lot
+
+898
+00:31:36,539 --> 00:31:39,779
+so if there's a very Niche application
+
+899
+00:31:38,159 --> 00:31:42,059
+question someone there might be doing it
+
+900
+00:31:39,779 --> 00:31:44,159
+so well the thing is it's along those
+
+901
+00:31:42,059 --> 00:31:45,480
+lines when people hear oh you can tune
+
+902
+00:31:44,159 --> 00:31:48,419
+all these parameters that makes them
+
+903
+00:31:45,480 --> 00:31:49,919
+think not approachable complex requiring
+
+904
+00:31:48,419 --> 00:31:51,360
+a lot of interaction with it where my
+
+905
+00:31:49,919 --> 00:31:53,520
+goal was the opposite like you throw the
+
+906
+00:31:51,360 --> 00:31:55,500
+cup on it goes yeah so you can tune it
+
+907
+00:31:53,520 --> 00:31:57,419
+as much as you want but it's going to
+
+908
+00:31:55,500 --> 00:32:00,419
+just work out yeah it just works every
+
+909
+00:31:57,419 --> 00:32:02,460
+time like yeah like this is just a very
+
+910
+00:32:00,419 --> 00:32:04,260
+cool project for me it just makes my
+
+911
+00:32:02,460 --> 00:32:06,120
+life a lot easier I'm just trying to
+
+912
+00:32:04,260 --> 00:32:07,500
+reduce points of friction whenever I'm
+
+913
+00:32:06,120 --> 00:32:09,240
+making coffee or if I'm trying to like
+
+914
+00:32:07,500 --> 00:32:10,679
+do splits with people like you know I
+
+915
+00:32:09,240 --> 00:32:12,419
+want something that just like makes my
+
+916
+00:32:10,679 --> 00:32:13,799
+life easy and it lets me fill up all
+
+917
+00:32:12,419 --> 00:32:15,840
+these copies but
+
+918
+00:32:13,799 --> 00:32:18,120
+um yeah it's just so cool to be able to
+
+919
+00:32:15,840 --> 00:32:20,640
+Showcase how this project started and
+
+920
+00:32:18,120 --> 00:32:22,200
+and all of this and you know please let
+
+921
+00:32:20,640 --> 00:32:23,580
+us know what you guys think about this
+
+922
+00:32:22,200 --> 00:32:25,559
+if you have any questions for for
+
+923
+00:32:23,580 --> 00:32:27,480
+Barrett as well leave them in in the
+
+924
+00:32:25,559 --> 00:32:28,980
+comments uh below but you know he's
+
+925
+00:32:27,480 --> 00:32:30,539
+local to me so we can always come back
+
+926
+00:32:28,980 --> 00:32:33,360
+and film more videos and show off
+
+927
+00:32:30,539 --> 00:32:36,000
+anything uh cool like that but yeah
+
+928
+00:32:33,360 --> 00:32:37,500
+otherwise this was the accountant and I
+
+929
+00:32:36,000 --> 00:32:39,960
+want to thank Barrett for coming here
+
+930
+00:32:37,500 --> 00:32:41,700
+and filming with us and yeah thanks for
+
+931
+00:32:39,960 --> 00:32:43,799
+having me it's been fun yeah finally
+
+932
+00:32:41,700 --> 00:32:45,179
+gonna see the coffee cave yeah all right
+
+933
+00:32:43,799 --> 00:32:47,720
+thank you so much
+
+934
+00:32:45,179 --> 00:32:47,720
+all right
+

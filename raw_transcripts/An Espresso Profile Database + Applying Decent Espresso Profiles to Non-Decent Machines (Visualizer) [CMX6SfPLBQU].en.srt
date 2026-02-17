@@ -1,0 +1,1308 @@
+1
+00:00:00,080 --> 00:00:04,480
+today i'm talking about the visualizer
+
+2
+00:00:01,920 --> 00:00:06,640
+which is basically a amazing database of
+
+3
+00:00:04,480 --> 00:00:08,080
+profiles pulled from all these decent
+
+4
+00:00:06,640 --> 00:00:09,920
+owners if you have your machine hooked
+
+5
+00:00:08,080 --> 00:00:11,360
+up to the visualizer your profile of
+
+6
+00:00:09,920 --> 00:00:13,440
+what you pulled will sync up here and
+
+7
+00:00:11,360 --> 00:00:14,880
+it's a really great way to take a look
+
+8
+00:00:13,440 --> 00:00:17,440
+at shots you've pulled and kind of
+
+9
+00:00:14,880 --> 00:00:19,680
+dissect them and really ultimately share
+
+10
+00:00:17,440 --> 00:00:21,439
+them share these profiles with other
+
+11
+00:00:19,680 --> 00:00:23,119
+decent owners as well as other people
+
+12
+00:00:21,439 --> 00:00:24,800
+but i think what's most applicable with
+
+13
+00:00:23,119 --> 00:00:27,119
+the visualizer is for those of you who
+
+14
+00:00:24,800 --> 00:00:28,720
+don't own decent machines because what
+
+15
+00:00:27,119 --> 00:00:30,320
+you can do with the visualizer is you
+
+16
+00:00:28,720 --> 00:00:32,640
+can actually take a profile and
+
+17
+00:00:30,320 --> 00:00:34,480
+interpret it and apply it to say a
+
+18
+00:00:32,640 --> 00:00:36,640
+manual lever machine or something like
+
+19
+00:00:34,480 --> 00:00:39,120
+an e61 flow profiling machine before you
+
+20
+00:00:36,640 --> 00:00:41,120
+get started check visualizer dot coffee
+
+21
+00:00:39,120 --> 00:00:43,040
+out there is a subscription that you can
+
+22
+00:00:41,120 --> 00:00:44,640
+participate in i currently am just on
+
+23
+00:00:43,040 --> 00:00:47,039
+the free account but i want to shout out
+
+24
+00:00:44,640 --> 00:00:49,600
+my friend miha rekkar for creating all
+
+25
+00:00:47,039 --> 00:00:51,840
+of this and creating an amazing amazing
+
+26
+00:00:49,600 --> 00:00:53,600
+way for decent owners to share your
+
+27
+00:00:51,840 --> 00:00:56,719
+profiles and really just a amazing
+
+28
+00:00:53,600 --> 00:00:58,399
+database of espresso profiles check out
+
+29
+00:00:56,719 --> 00:01:00,160
+visualizer.coffee and the second thing
+
+30
+00:00:58,399 --> 00:01:02,960
+that you should do is download the
+
+31
+00:01:00,160 --> 00:01:04,239
+decent app i'm on windows right now so i
+
+32
+00:01:02,960 --> 00:01:06,320
+just download it check out
+
+33
+00:01:04,239 --> 00:01:08,720
+decentespresso.com
+
+34
+00:01:06,320 --> 00:01:10,960
+downloads so once you get the app in uh
+
+35
+00:01:08,720 --> 00:01:12,880
+you'll see that there's a pro there's a
+
+36
+00:01:10,960 --> 00:01:14,799
+decent.bat file i don't know what it
+
+37
+00:01:12,880 --> 00:01:16,720
+looks like on everything else but open
+
+38
+00:01:14,799 --> 00:01:19,200
+that up and there you go we now
+
+39
+00:01:16,720 --> 00:01:21,119
+magically have the decent app on our
+
+40
+00:01:19,200 --> 00:01:23,600
+computer and it looks exactly the same
+
+41
+00:01:21,119 --> 00:01:25,759
+like on the tablet so if you wanted to
+
+42
+00:01:23,600 --> 00:01:27,439
+get familiar with how the decent machine
+
+43
+00:01:25,759 --> 00:01:28,799
+works or how the ui works this is just a
+
+44
+00:01:27,439 --> 00:01:31,119
+stock skin and you can totally play
+
+45
+00:01:28,799 --> 00:01:33,360
+around with it you can start and stop
+
+46
+00:01:31,119 --> 00:01:35,280
+things and it looks exactly and feels
+
+47
+00:01:33,360 --> 00:01:37,520
+exactly the same like the actual tablet
+
+48
+00:01:35,280 --> 00:01:40,720
+does there are of course also other
+
+49
+00:01:37,520 --> 00:01:42,479
+skins uh that you can apply now let's
+
+50
+00:01:40,720 --> 00:01:44,320
+exit the app real quick and let's take a
+
+51
+00:01:42,479 --> 00:01:46,640
+look at the visualizer because this is
+
+52
+00:01:44,320 --> 00:01:48,720
+going to be very helpful so if we look
+
+53
+00:01:46,640 --> 00:01:50,960
+at the visualizer it's basically again
+
+54
+00:01:48,720 --> 00:01:53,520
+it's a it's a database for all these
+
+55
+00:01:50,960 --> 00:01:55,600
+profiles and here's my profile i love
+
+56
+00:01:53,520 --> 00:01:58,000
+that you can use gifs in your profile
+
+57
+00:01:55,600 --> 00:02:00,079
+pictures uh my profile is completely
+
+58
+00:01:58,000 --> 00:02:02,719
+public so you can totally stalk me and
+
+59
+00:02:00,079 --> 00:02:05,840
+look at what profiles and random things
+
+60
+00:02:02,719 --> 00:02:07,520
+that i do with my decent and uh i am a
+
+61
+00:02:05,840 --> 00:02:10,080
+little bit lazy i don't put in all of
+
+62
+00:02:07,520 --> 00:02:12,239
+the information into some of my profiles
+
+63
+00:02:10,080 --> 00:02:14,480
+but i'll be showing you what you can do
+
+64
+00:02:12,239 --> 00:02:15,840
+so if we for example i'm gonna go and
+
+65
+00:02:14,480 --> 00:02:19,360
+look at one of these profiles here
+
+66
+00:02:15,840 --> 00:02:20,959
+damien's lr v2 at six bars i pulled this
+
+67
+00:02:19,360 --> 00:02:22,640
+the other day
+
+68
+00:02:20,959 --> 00:02:24,800
+this looks pretty all right so this is
+
+69
+00:02:22,640 --> 00:02:26,000
+just a profile but i think for decent
+
+70
+00:02:24,800 --> 00:02:26,640
+owners this is going to make sense
+
+71
+00:02:26,000 --> 00:02:28,480
+you're going to look at this you're
+
+72
+00:02:26,640 --> 00:02:30,800
+going to be like oh cool we see all
+
+73
+00:02:28,480 --> 00:02:32,800
+these things and it executed all right
+
+74
+00:02:30,800 --> 00:02:34,959
+close enough to what the actual file is
+
+75
+00:02:32,800 --> 00:02:36,400
+but for non-decent owners this is going
+
+76
+00:02:34,959 --> 00:02:37,440
+to be like very confusing you're going
+
+77
+00:02:36,400 --> 00:02:38,800
+to be able to see this and you're going
+
+78
+00:02:37,440 --> 00:02:40,239
+to be like well is that actually right i
+
+79
+00:02:38,800 --> 00:02:42,319
+don't know what what's going on here
+
+80
+00:02:40,239 --> 00:02:45,200
+what is going to be very very helpful
+
+81
+00:02:42,319 --> 00:02:47,599
+for you is to actually look at how a
+
+82
+00:02:45,200 --> 00:02:49,440
+profile like this develops and this is
+
+83
+00:02:47,599 --> 00:02:51,440
+why you get the decent app so for
+
+84
+00:02:49,440 --> 00:02:53,840
+example here you can go into i'll just
+
+85
+00:02:51,440 --> 00:02:54,800
+go into my good friend joe d's profile
+
+86
+00:02:53,840 --> 00:02:57,519
+here
+
+87
+00:02:54,800 --> 00:02:59,200
+here's jody's profile i'm gonna steal
+
+88
+00:02:57,519 --> 00:03:00,640
+where i'm gonna borrow his extracted
+
+89
+00:02:59,200 --> 00:03:01,760
+window profile so this is where if
+
+90
+00:03:00,640 --> 00:03:03,519
+you're a decent owner you wanna share
+
+91
+00:03:01,760 --> 00:03:05,360
+profile with your friend to do that and
+
+92
+00:03:03,519 --> 00:03:07,599
+as you can see joe has done a much
+
+93
+00:03:05,360 --> 00:03:10,319
+better job had uh filling out his
+
+94
+00:03:07,599 --> 00:03:12,319
+information compared to me he put in the
+
+95
+00:03:10,319 --> 00:03:14,959
+actual coffee he's using the roast level
+
+96
+00:03:12,319 --> 00:03:17,599
+he also put in the grinder what burr set
+
+97
+00:03:14,959 --> 00:03:19,040
+and his uh setting that he's using and
+
+98
+00:03:17,599 --> 00:03:20,959
+we're taking a look at here this is an
+
+99
+00:03:19,040 --> 00:03:23,120
+extracted mundo pro this is his profile
+
+100
+00:03:20,959 --> 00:03:24,959
+the extractor mundo and what you can do
+
+101
+00:03:23,120 --> 00:03:27,280
+here is this little button on the top
+
+102
+00:03:24,959 --> 00:03:30,080
+right which is download profile so once
+
+103
+00:03:27,280 --> 00:03:31,599
+i download the profile i am going to
+
+104
+00:03:30,080 --> 00:03:34,560
+then
+
+105
+00:03:31,599 --> 00:03:36,239
+then go into this folder which is the
+
+106
+00:03:34,560 --> 00:03:38,480
+decent underscore when underscore stable
+
+107
+00:03:36,239 --> 00:03:40,879
+folder click into src and you can do
+
+108
+00:03:38,480 --> 00:03:42,720
+this with your actual tablet too so if
+
+109
+00:03:40,879 --> 00:03:45,440
+you're a decent owner just make sure you
+
+110
+00:03:42,720 --> 00:03:47,680
+find this profiles folder and you'll see
+
+111
+00:03:45,440 --> 00:03:49,280
+these dot tickle files here this is
+
+112
+00:03:47,680 --> 00:03:52,080
+these are pretty much all of the
+
+113
+00:03:49,280 --> 00:03:55,599
+profiles i just take the extract mundo
+
+114
+00:03:52,080 --> 00:03:57,200
+file and i drag it in and there we go
+
+115
+00:03:55,599 --> 00:03:58,959
+and as you can see here i'm going to
+
+116
+00:03:57,200 --> 00:04:00,480
+just click into this is the inside skin
+
+117
+00:03:58,959 --> 00:04:03,280
+so we'll just click into advanced
+
+118
+00:04:00,480 --> 00:04:05,760
+profile and there we go we have the
+
+119
+00:04:03,280 --> 00:04:07,680
+profile here under the visualizer if you
+
+120
+00:04:05,760 --> 00:04:09,840
+if your profiles are hidden what you can
+
+121
+00:04:07,680 --> 00:04:11,680
+do is you can click this little i icon
+
+122
+00:04:09,840 --> 00:04:13,519
+with the search button you click into
+
+123
+00:04:11,680 --> 00:04:15,920
+here and uh here you see all the
+
+124
+00:04:13,519 --> 00:04:18,720
+different profiles i also really like
+
+125
+00:04:15,920 --> 00:04:20,239
+that it is labeled under a section that
+
+126
+00:04:18,720 --> 00:04:22,320
+says hey these are all the profiles that
+
+127
+00:04:20,239 --> 00:04:24,320
+you got from the visualizer so as you
+
+128
+00:04:22,320 --> 00:04:26,560
+see here i have a few profiles i have
+
+129
+00:04:24,320 --> 00:04:28,960
+two profiles stolen from joe the
+
+130
+00:04:26,560 --> 00:04:30,320
+extractor window and the turbo bloom but
+
+131
+00:04:28,960 --> 00:04:32,479
+we'll take like the extract window so
+
+132
+00:04:30,320 --> 00:04:35,360
+here what you can see is if you click
+
+133
+00:04:32,479 --> 00:04:37,919
+into that little show more info button
+
+134
+00:04:35,360 --> 00:04:40,960
+you'll see that here is the exact uh
+
+135
+00:04:37,919 --> 00:04:42,560
+profile joe said it's by joe and then
+
+136
+00:04:40,960 --> 00:04:43,680
+you'll see there's a little bit no
+
+137
+00:04:42,560 --> 00:04:46,320
+little note down here that says
+
+138
+00:04:43,680 --> 00:04:47,840
+downloaded from uh visualizer so here's
+
+139
+00:04:46,320 --> 00:04:50,320
+what's really going to be very helpful
+
+140
+00:04:47,840 --> 00:04:52,320
+here say is hold uh just have the actual
+
+141
+00:04:50,320 --> 00:04:54,880
+profile that someone's pulled and you
+
+142
+00:04:52,320 --> 00:04:56,560
+can oftentimes take the actual graph
+
+143
+00:04:54,880 --> 00:04:59,040
+with a grain of salt because the graph
+
+144
+00:04:56,560 --> 00:05:01,039
+is really dependent on coffee don't
+
+145
+00:04:59,040 --> 00:05:03,199
+you know graphs can look perfect but it
+
+146
+00:05:01,039 --> 00:05:04,400
+might not actually taste good and some
+
+147
+00:05:03,199 --> 00:05:06,080
+of these graphs that look really really
+
+148
+00:05:04,400 --> 00:05:07,600
+weird might actually taste absolutely
+
+149
+00:05:06,080 --> 00:05:09,680
+amazing and that's going to depend on
+
+150
+00:05:07,600 --> 00:05:11,600
+what coffee you're using so what you
+
+151
+00:05:09,680 --> 00:05:14,479
+what is going to be most helpful for you
+
+152
+00:05:11,600 --> 00:05:16,880
+though is to emulate the style of
+
+153
+00:05:14,479 --> 00:05:18,240
+profile if you don't own a decent and of
+
+154
+00:05:16,880 --> 00:05:20,160
+course if you own a decent all you got
+
+155
+00:05:18,240 --> 00:05:21,600
+to do is push the button and you're good
+
+156
+00:05:20,160 --> 00:05:24,080
+to go but you know just load up the
+
+157
+00:05:21,600 --> 00:05:26,400
+profile and push the button but we'll
+
+158
+00:05:24,080 --> 00:05:27,600
+take a look into here is is you know if
+
+159
+00:05:26,400 --> 00:05:30,080
+you're not decent owner this is going to
+
+160
+00:05:27,600 --> 00:05:31,520
+be most helpful click into advanced and
+
+161
+00:05:30,080 --> 00:05:34,160
+we're going to be able to see all the
+
+162
+00:05:31,520 --> 00:05:35,919
+different steps of what this profile is
+
+163
+00:05:34,160 --> 00:05:37,759
+doing and you'll be able to see the
+
+164
+00:05:35,919 --> 00:05:39,680
+individual sections of the individual
+
+165
+00:05:37,759 --> 00:05:41,120
+parameters of each of the steps so we
+
+166
+00:05:39,680 --> 00:05:43,360
+have temperature pressure goal maximum
+
+167
+00:05:41,120 --> 00:05:45,280
+and a amazing move on if conditional
+
+168
+00:05:43,360 --> 00:05:46,800
+love level of that and you're going to
+
+169
+00:05:45,280 --> 00:05:49,120
+be able to see this if we if we just
+
+170
+00:05:46,800 --> 00:05:50,840
+kind of take a side by side of what his
+
+171
+00:05:49,120 --> 00:05:53,199
+profile pulled we noticed that there's a
+
+172
+00:05:50,840 --> 00:05:55,520
+pre-infusion it um
+
+173
+00:05:53,199 --> 00:05:57,600
+it targets eight bars or he set it up
+
+174
+00:05:55,520 --> 00:05:59,680
+really really high here so the flow rate
+
+175
+00:05:57,600 --> 00:06:02,400
+goes really really high and then we
+
+176
+00:05:59,680 --> 00:06:04,319
+notice that his pressure hit five bars
+
+177
+00:06:02,400 --> 00:06:06,000
+here and you'll see kind of see in the
+
+178
+00:06:04,319 --> 00:06:08,560
+actual visualizer graph you'll see how
+
+179
+00:06:06,000 --> 00:06:09,680
+these steps are actually taken or when
+
+180
+00:06:08,560 --> 00:06:11,120
+the machine is moving on to the next
+
+181
+00:06:09,680 --> 00:06:12,479
+step here and you can also look at the
+
+182
+00:06:11,120 --> 00:06:13,919
+temperature adjustments here in this
+
+183
+00:06:12,479 --> 00:06:16,319
+particular profile
+
+184
+00:06:13,919 --> 00:06:17,199
+is uh we now enter this dynamic bloom
+
+185
+00:06:16,319 --> 00:06:19,520
+stage
+
+186
+00:06:17,199 --> 00:06:22,240
+so we see the second step occur in the
+
+187
+00:06:19,520 --> 00:06:24,880
+profile here where uh nothing occurs
+
+188
+00:06:22,240 --> 00:06:26,960
+zero flow and we see that the pressure
+
+189
+00:06:24,880 --> 00:06:32,240
+drops the flow rate drops we see the
+
+190
+00:06:26,960 --> 00:06:36,160
+temperature drop from 80 80 ish pro 83.5
+
+191
+00:06:32,240 --> 00:06:38,080
+celsius to 67.5 celsius and then we see
+
+192
+00:06:36,160 --> 00:06:41,199
+that the third part of step uh profile
+
+193
+00:06:38,080 --> 00:06:43,440
+goes where he starts to target six bars
+
+194
+00:06:41,199 --> 00:06:46,560
+and then you kind of see that it targets
+
+195
+00:06:43,440 --> 00:06:48,319
+kind of this constant uh six bars here
+
+196
+00:06:46,560 --> 00:06:51,360
+and uh you see the temperature drop as
+
+197
+00:06:48,319 --> 00:06:53,199
+well so that's basically the broken down
+
+198
+00:06:51,360 --> 00:06:55,120
+section of the profile of how the
+
+199
+00:06:53,199 --> 00:06:57,840
+profile is actually executing on the
+
+200
+00:06:55,120 --> 00:07:00,639
+visualizer and the exact parameters or
+
+201
+00:06:57,840 --> 00:07:02,800
+steps it's targeting in the actual app
+
+202
+00:07:00,639 --> 00:07:05,039
+and that's and i think holding up these
+
+203
+00:07:02,800 --> 00:07:07,039
+both side to side is very very helpful
+
+204
+00:07:05,039 --> 00:07:09,120
+and you should totally thank people like
+
+205
+00:07:07,039 --> 00:07:11,840
+joe for creating these amazing uh
+
+206
+00:07:09,120 --> 00:07:13,680
+profiles and it's a really great way to
+
+207
+00:07:11,840 --> 00:07:15,039
+learn about different styles of shots
+
+208
+00:07:13,680 --> 00:07:17,840
+different things people are doing and
+
+209
+00:07:15,039 --> 00:07:19,680
+just get a really great idea of how to
+
+210
+00:07:17,840 --> 00:07:22,479
+pull better shots or apply certain
+
+211
+00:07:19,680 --> 00:07:24,160
+profiles on your machine regardless if
+
+212
+00:07:22,479 --> 00:07:25,680
+you have a decent or not let's do
+
+213
+00:07:24,160 --> 00:07:27,120
+something fun and let's look up search
+
+214
+00:07:25,680 --> 00:07:29,599
+this is going to be really helpful to
+
+215
+00:07:27,120 --> 00:07:31,440
+see how people are extracting coffees
+
+216
+00:07:29,599 --> 00:07:33,280
+depending on what grinders they have and
+
+217
+00:07:31,440 --> 00:07:35,440
+i think the really fun one is looking at
+
+218
+00:07:33,280 --> 00:07:37,280
+the niche zero because so many people
+
+219
+00:07:35,440 --> 00:07:39,199
+have niche zeros here so i typed in
+
+220
+00:07:37,280 --> 00:07:42,400
+nissan okay there's a hundred and one
+
+221
+00:07:39,199 --> 00:07:45,280
+over probably 101 pages of niche zero
+
+222
+00:07:42,400 --> 00:07:47,520
+profiles and uh we can see that a lot of
+
+223
+00:07:45,280 --> 00:07:49,120
+people are using like gmc which is great
+
+224
+00:07:47,520 --> 00:07:51,120
+four-barrel you know more these are
+
+225
+00:07:49,120 --> 00:07:54,080
+these look like pretty traditional uh
+
+226
+00:07:51,120 --> 00:07:56,000
+traditional coffees here um
+
+227
+00:07:54,080 --> 00:07:57,919
+you know we see a lot of people with
+
+228
+00:07:56,000 --> 00:07:59,520
+all these and it's just really cool
+
+229
+00:07:57,919 --> 00:08:01,520
+because you're going to be able to say
+
+230
+00:07:59,520 --> 00:08:03,039
+click into this guy's profile here thank
+
+231
+00:08:01,520 --> 00:08:04,000
+you lantran we're going to steal your
+
+232
+00:08:03,039 --> 00:08:05,440
+we're going to take a look at what
+
+233
+00:08:04,000 --> 00:08:07,599
+you're doing here he has adjusted his
+
+234
+00:08:05,440 --> 00:08:09,680
+criminal lever profile he's adjusted his
+
+235
+00:08:07,599 --> 00:08:12,400
+criminal level machine to 911 celsius
+
+236
+00:08:09,680 --> 00:08:14,560
+and we can kind of see whoa how his uh
+
+237
+00:08:12,400 --> 00:08:16,639
+flow rate's going i think he's doing um
+
+238
+00:08:14,560 --> 00:08:19,680
+some manual stuff for i'm not sure
+
+239
+00:08:16,639 --> 00:08:21,680
+what's going on here uh but we clearly
+
+240
+00:08:19,680 --> 00:08:23,680
+see that you know say he wanted to share
+
+241
+00:08:21,680 --> 00:08:26,080
+this profile or with his friends or say
+
+242
+00:08:23,680 --> 00:08:27,520
+you wanted to compare it to uh even some
+
+243
+00:08:26,080 --> 00:08:29,680
+of your own shots here right we can
+
+244
+00:08:27,520 --> 00:08:32,000
+totally do that we can take a look at uh
+
+245
+00:08:29,680 --> 00:08:33,760
+you know one profile versus another we
+
+246
+00:08:32,000 --> 00:08:37,200
+see that for example so this profile
+
+247
+00:08:33,760 --> 00:08:39,360
+here was pulled on the um the titus
+
+248
+00:08:37,200 --> 00:08:41,440
+nautilus with i think the uh critic
+
+249
+00:08:39,360 --> 00:08:43,839
+burst so i only needed about 20 seconds
+
+250
+00:08:41,440 --> 00:08:46,240
+to fully extract or get a tasty espresso
+
+251
+00:08:43,839 --> 00:08:47,680
+as we see here uh this is a much longer
+
+252
+00:08:46,240 --> 00:08:50,000
+shot because it's a new stereo for
+
+253
+00:08:47,680 --> 00:08:52,160
+example so you know you can see how
+
+254
+00:08:50,000 --> 00:08:54,480
+shots develop between different grinders
+
+255
+00:08:52,160 --> 00:08:56,080
+different profiles and even uh different
+
+256
+00:08:54,480 --> 00:08:59,120
+coffees i also think something that's
+
+257
+00:08:56,080 --> 00:09:01,600
+really fun uh with this is to go ahead
+
+258
+00:08:59,120 --> 00:09:05,360
+and just look up the enjoyment factor so
+
+259
+00:09:01,600 --> 00:09:07,760
+let's look at all the 100 enjoyments so
+
+260
+00:09:05,360 --> 00:09:09,680
+all these people okay this guy's pulling
+
+261
+00:09:07,760 --> 00:09:11,360
+uh luna strawberry sunday luna is a
+
+262
+00:09:09,680 --> 00:09:14,720
+really great roaster and he's doing
+
+263
+00:09:11,360 --> 00:09:17,519
+filter 2.1 and we see this and say we
+
+264
+00:09:14,720 --> 00:09:19,120
+wanted to steal his filter 2.1 profile
+
+265
+00:09:17,519 --> 00:09:22,399
+we'll go and steal this filter 2.1
+
+266
+00:09:19,120 --> 00:09:26,160
+profile go into here
+
+267
+00:09:22,399 --> 00:09:28,720
+drop that profile into the profiles
+
+268
+00:09:26,160 --> 00:09:32,880
+folder go back out here go into the
+
+269
+00:09:28,720 --> 00:09:34,880
+search and here we go we have filter 2.1
+
+270
+00:09:32,880 --> 00:09:36,399
+and uh
+
+271
+00:09:34,880 --> 00:09:38,640
+let's take a look at that so here's a
+
+272
+00:09:36,399 --> 00:09:40,399
+filter 2.1 profile downloaded from the
+
+273
+00:09:38,640 --> 00:09:43,279
+visualizer this is the most updated
+
+274
+00:09:40,399 --> 00:09:47,600
+field 3.1 profile but we see that uh
+
+275
+00:09:43,279 --> 00:09:49,360
+this guy gave his profile 100 loved it
+
+276
+00:09:47,600 --> 00:09:51,519
+loved it loved it so you know great
+
+277
+00:09:49,360 --> 00:09:53,920
+profile and all we would have to do is
+
+278
+00:09:51,519 --> 00:09:56,399
+maybe try to emulate what he's doing
+
+279
+00:09:53,920 --> 00:09:58,720
+with the same exact coffees with uh
+
+280
+00:09:56,399 --> 00:09:59,760
+whatever grinder setting he has but i
+
+281
+00:09:58,720 --> 00:10:01,600
+think this is really fun for decent
+
+282
+00:09:59,760 --> 00:10:03,279
+hours to say you have five other friends
+
+283
+00:10:01,600 --> 00:10:05,279
+with decents you guys all just go and
+
+284
+00:10:03,279 --> 00:10:07,360
+buy this zigzag coffee hopefully have
+
+285
+00:10:05,279 --> 00:10:09,120
+the same grinder and you all kind of
+
+286
+00:10:07,360 --> 00:10:12,240
+just share profiles with each other it's
+
+287
+00:10:09,120 --> 00:10:14,720
+just really really fun uh to do and i
+
+288
+00:10:12,240 --> 00:10:17,360
+really love that and it's this is just
+
+289
+00:10:14,720 --> 00:10:19,839
+is this is just such a great database to
+
+290
+00:10:17,360 --> 00:10:22,000
+share profiles and also to learn
+
+291
+00:10:19,839 --> 00:10:24,160
+more about espresso learn about how some
+
+292
+00:10:22,000 --> 00:10:25,600
+of these profiles develop and it's
+
+293
+00:10:24,160 --> 00:10:27,680
+really cool to just see like all these
+
+294
+00:10:25,600 --> 00:10:31,839
+different profiles that people have
+
+295
+00:10:27,680 --> 00:10:33,680
+created and there's so many uh of them
+
+296
+00:10:31,839 --> 00:10:36,399
+but it's just such a great way to take a
+
+297
+00:10:33,680 --> 00:10:38,480
+look at what people are doing and see
+
+298
+00:10:36,399 --> 00:10:40,079
+how it works for you and of course if
+
+299
+00:10:38,480 --> 00:10:42,240
+you look in the decent app itself there
+
+300
+00:10:40,079 --> 00:10:44,480
+are already a variety
+
+301
+00:10:42,240 --> 00:10:47,360
+of profiles that you can play around
+
+302
+00:10:44,480 --> 00:10:49,920
+with but this is more so to for those of
+
+303
+00:10:47,360 --> 00:10:51,519
+you who want to explore a bit more and
+
+304
+00:10:49,920 --> 00:10:52,880
+also have if you have friends with
+
+305
+00:10:51,519 --> 00:10:54,880
+decent and you don't want to buy a
+
+306
+00:10:52,880 --> 00:10:57,200
+decent you just want to see how they're
+
+307
+00:10:54,880 --> 00:10:59,360
+pulling profiles looking at graphs kind
+
+308
+00:10:57,200 --> 00:11:02,000
+of is a little complicated at times i
+
+309
+00:10:59,360 --> 00:11:04,320
+think it's much easier to take a look at
+
+310
+00:11:02,000 --> 00:11:07,040
+what these profiles are doing in the
+
+311
+00:11:04,320 --> 00:11:08,800
+actual app itself and looking at the
+
+312
+00:11:07,040 --> 00:11:11,600
+diet looking at the parameters and
+
+313
+00:11:08,800 --> 00:11:13,440
+looking at how each step develops but
+
+314
+00:11:11,600 --> 00:11:15,600
+that's all i wanted to show off today
+
+315
+00:11:13,440 --> 00:11:17,519
+this is the visualizers i want to thank
+
+316
+00:11:15,600 --> 00:11:19,360
+miha for making this and i also want to
+
+317
+00:11:17,519 --> 00:11:22,320
+thank joe for letting me uh take a look
+
+318
+00:11:19,360 --> 00:11:24,079
+at his profiles and also uh
+
+319
+00:11:22,320 --> 00:11:25,600
+borrow his pharaohs for this amount of
+
+320
+00:11:24,079 --> 00:11:27,360
+time but that's all i want to show off
+
+321
+00:11:25,600 --> 00:11:29,200
+today if you have any questions feel
+
+322
+00:11:27,360 --> 00:11:31,760
+free to let me know and of course feel
+
+323
+00:11:29,200 --> 00:11:34,640
+free to check out my amazing profile on
+
+324
+00:11:31,760 --> 00:11:36,640
+the visualizer nothing special here but
+
+325
+00:11:34,640 --> 00:11:37,680
+that's all i want to share today thank
+
+326
+00:11:36,640 --> 00:11:41,360
+you for spending the time watching the
+
+327
+00:11:37,680 --> 00:11:41,360
+video i'll see you around
+

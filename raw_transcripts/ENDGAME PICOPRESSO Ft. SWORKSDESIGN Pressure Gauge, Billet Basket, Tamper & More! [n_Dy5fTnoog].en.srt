@@ -1,0 +1,1276 @@
+1
+00:00:00,060 --> 00:00:05,339
+okay hello I'm here with Sheldon of
+
+2
+00:00:02,639 --> 00:00:08,400
+s-works design we're at a Bay Area
+
+3
+00:00:05,339 --> 00:00:09,780
+coffee Meetup it is insanely loud uh as
+
+4
+00:00:08,400 --> 00:00:11,219
+you see we're in a room with a ton of
+
+5
+00:00:09,780 --> 00:00:13,320
+different people
+
+6
+00:00:11,219 --> 00:00:16,440
+um Sheldon has a lot of cool stuff as
+
+7
+00:00:13,320 --> 00:00:22,260
+usual but of all the cool things I want
+
+8
+00:00:16,440 --> 00:00:25,080
+to show this glorious Pico Presto off
+
+9
+00:00:22,260 --> 00:00:28,680
+Pico Presto the world's most expensive
+
+10
+00:00:25,080 --> 00:00:31,460
+he go build right here so why don't you
+
+11
+00:00:28,680 --> 00:00:36,200
+tell us a little bit about what this is
+
+12
+00:00:31,460 --> 00:00:40,320
+so I took your everyday travel
+
+13
+00:00:36,200 --> 00:00:45,500
+economical Brewer and thought how could
+
+14
+00:00:40,320 --> 00:00:45,500
+I put all my stuff into it well
+
+15
+00:00:45,600 --> 00:00:49,800
+oh I'm not done yet all right you know
+
+16
+00:00:47,700 --> 00:00:53,219
+you got a tamper
+
+17
+00:00:49,800 --> 00:00:55,620
+yeah that comes with it
+
+18
+00:00:53,219 --> 00:00:57,420
+you got my baskets
+
+19
+00:00:55,620 --> 00:00:59,340
+the basket is already more expensive
+
+20
+00:00:57,420 --> 00:01:01,320
+than the Pico Presto by itself yep
+
+21
+00:00:59,340 --> 00:01:03,359
+nearly double the price nice I don't
+
+22
+00:01:01,320 --> 00:01:07,380
+make things just to be expensive but I
+
+23
+00:01:03,359 --> 00:01:09,540
+you know I try to make things uh to my
+
+24
+00:01:07,380 --> 00:01:12,900
+to a level of standard where I would be
+
+25
+00:01:09,540 --> 00:01:14,760
+satisfied to use it and you know that
+
+26
+00:01:12,900 --> 00:01:19,320
+comes with you know Advanced Materials
+
+27
+00:01:14,760 --> 00:01:22,680
+and a lot of design time and prototyping
+
+28
+00:01:19,320 --> 00:01:24,840
+so like this material it the the piece
+
+29
+00:01:22,680 --> 00:01:27,540
+of material to make this thing already
+
+30
+00:01:24,840 --> 00:01:30,360
+cost more than the most expensive normal
+
+31
+00:01:27,540 --> 00:01:32,460
+basket on the market yeah so you know
+
+32
+00:01:30,360 --> 00:01:34,860
+it's not going to be cheap but yeah
+
+33
+00:01:32,460 --> 00:01:36,360
+you've got baskets you got a shower
+
+34
+00:01:34,860 --> 00:01:38,640
+screen why do you need a new shower
+
+35
+00:01:36,360 --> 00:01:41,040
+screen is because this is actually a 49
+
+36
+00:01:38,640 --> 00:01:43,979
+millimeter basket and so you need a
+
+37
+00:01:41,040 --> 00:01:46,200
+special shower screen for that and you
+
+38
+00:01:43,979 --> 00:01:47,280
+got a pressure game today finally you
+
+39
+00:01:46,200 --> 00:01:49,439
+know when you're Brewing this thing
+
+40
+00:01:47,280 --> 00:01:51,119
+you're just honking honking down on it
+
+41
+00:01:49,439 --> 00:01:53,100
+and you don't know what it's what it's
+
+42
+00:01:51,119 --> 00:01:56,159
+going to you don't know how to dial in
+
+43
+00:01:53,100 --> 00:01:58,500
+your coffee you're just guessing so you
+
+44
+00:01:56,159 --> 00:02:00,299
+know why not put some data on it so
+
+45
+00:01:58,500 --> 00:02:03,479
+you know it's supposed to be a simple
+
+46
+00:02:00,299 --> 00:02:05,520
+thing where who cares about the data you
+
+47
+00:02:03,479 --> 00:02:09,179
+just want something fast and cool and
+
+48
+00:02:05,520 --> 00:02:10,020
+enjoyable well I like to do that but
+
+49
+00:02:09,179 --> 00:02:12,120
+also
+
+50
+00:02:10,020 --> 00:02:14,040
+give you some options right so I'm all
+
+51
+00:02:12,120 --> 00:02:15,780
+about the options yeah liking to see
+
+52
+00:02:14,040 --> 00:02:18,180
+with this thing there's so many options
+
+53
+00:02:15,780 --> 00:02:20,280
+you can swap this out for all the
+
+54
+00:02:18,180 --> 00:02:23,340
+different screens and
+
+55
+00:02:20,280 --> 00:02:25,980
+it's so unnecessary but that's part of
+
+56
+00:02:23,340 --> 00:02:28,200
+what I do and it's fun right it's fun
+
+57
+00:02:25,980 --> 00:02:29,280
+it's super fun I mean you look at stuff
+
+58
+00:02:28,200 --> 00:02:30,780
+like this you know I know people are
+
+59
+00:02:29,280 --> 00:02:32,879
+gonna be like well it's ridiculous to
+
+60
+00:02:30,780 --> 00:02:34,800
+make a 200 basket for a like 100
+
+61
+00:02:32,879 --> 00:02:37,020
+something dollar machine well here's the
+
+62
+00:02:34,800 --> 00:02:39,420
+thing is this is actually already a
+
+63
+00:02:37,020 --> 00:02:40,560
+pretty capable Machine by itself this
+
+64
+00:02:39,420 --> 00:02:42,420
+will let you just take things to the
+
+65
+00:02:40,560 --> 00:02:44,819
+next level I mean we're seeing this with
+
+66
+00:02:42,420 --> 00:02:46,980
+a lot of different baskets anyway of
+
+67
+00:02:44,819 --> 00:02:49,560
+giving us more performance like you know
+
+68
+00:02:46,980 --> 00:02:52,560
+more ways to unlock flavors and coffee
+
+69
+00:02:49,560 --> 00:02:54,420
+why not bring that to every machine you
+
+70
+00:02:52,560 --> 00:02:56,400
+know you can do that now on a hundred
+
+71
+00:02:54,420 --> 00:02:58,379
+something dollar machine and you know it
+
+72
+00:02:56,400 --> 00:03:01,860
+does require stuff like this but it's
+
+73
+00:02:58,379 --> 00:03:03,660
+fun and it's cool and I bet you on this
+
+74
+00:03:01,860 --> 00:03:05,819
+we could pull some better shots than a
+
+75
+00:03:03,660 --> 00:03:07,980
+lot of machines already which is very
+
+76
+00:03:05,819 --> 00:03:10,860
+funny that is hilarious yeah I totally
+
+77
+00:03:07,980 --> 00:03:12,480
+agree when I when I got this thing and I
+
+78
+00:03:10,860 --> 00:03:14,300
+just I just tried it out like right off
+
+79
+00:03:12,480 --> 00:03:16,920
+the bat and
+
+80
+00:03:14,300 --> 00:03:19,260
+I'm always like really critical and
+
+81
+00:03:16,920 --> 00:03:21,599
+telling nitpick things but this I love
+
+82
+00:03:19,260 --> 00:03:23,879
+it this is this thing is is awesome so
+
+83
+00:03:21,599 --> 00:03:26,340
+that's why I decided to start making
+
+84
+00:03:23,879 --> 00:03:28,200
+things for it just to take it to that
+
+85
+00:03:26,340 --> 00:03:30,720
+next level let's go ahead and pull a
+
+86
+00:03:28,200 --> 00:03:32,940
+shot on the basically the best
+
+87
+00:03:30,720 --> 00:03:34,440
+picopresso build right now right you
+
+88
+00:03:32,940 --> 00:03:36,959
+know you got a lot of stuff like oh
+
+89
+00:03:34,440 --> 00:03:39,599
+let's add a IMS Basket in there and a
+
+90
+00:03:36,959 --> 00:03:43,140
+puck street but this is the next level
+
+91
+00:03:39,599 --> 00:03:45,060
+and it's super fun I mean you know this
+
+92
+00:03:43,140 --> 00:03:46,860
+is the type of coffee nerdy that we love
+
+93
+00:03:45,060 --> 00:03:48,180
+and you know when you have someone like
+
+94
+00:03:46,860 --> 00:03:49,440
+Sheldon who's capable of actually
+
+95
+00:03:48,180 --> 00:03:52,440
+building some of these products and
+
+96
+00:03:49,440 --> 00:03:54,420
+bringing uh these these just amazing
+
+97
+00:03:52,440 --> 00:03:57,000
+improvements to whatever you currently
+
+98
+00:03:54,420 --> 00:03:58,980
+have it's just it just makes it awesome
+
+99
+00:03:57,000 --> 00:04:00,840
+and you know you already see Sheldon's
+
+100
+00:03:58,980 --> 00:04:03,000
+products especially if you're a decent
+
+101
+00:04:00,840 --> 00:04:05,879
+owner you've bought any of his baskets
+
+102
+00:04:03,000 --> 00:04:09,180
+before a lot of the really cool stuff
+
+103
+00:04:05,879 --> 00:04:10,920
+like this lightest corn filter lightest
+
+104
+00:04:09,180 --> 00:04:12,959
+pork filter ever like
+
+105
+00:04:10,920 --> 00:04:15,420
+is there a is there a purpose for it
+
+106
+00:04:12,959 --> 00:04:17,760
+does it really matter you know mostly
+
+107
+00:04:15,420 --> 00:04:20,579
+most people say no but it's because it's
+
+108
+00:04:17,760 --> 00:04:24,180
+fun like right I don't have a normal
+
+109
+00:04:20,579 --> 00:04:26,100
+oh for all this like you got this big
+
+110
+00:04:24,180 --> 00:04:27,600
+old standard Port filter and it's fine
+
+111
+00:04:26,100 --> 00:04:29,759
+but then you have this one that's like
+
+112
+00:04:27,600 --> 00:04:31,800
+ultra light and it's just fun it's just
+
+113
+00:04:29,759 --> 00:04:33,120
+cool it's fun it's interesting yeah and
+
+114
+00:04:31,800 --> 00:04:34,440
+all these people are always like oh you
+
+115
+00:04:33,120 --> 00:04:36,180
+know why is it so expensive why is this
+
+116
+00:04:34,440 --> 00:04:37,259
+right and it's like you know people just
+
+117
+00:04:36,180 --> 00:04:39,960
+want to make stuff because it's cool
+
+118
+00:04:37,259 --> 00:04:41,880
+it's fun and I really respect that and
+
+119
+00:04:39,960 --> 00:04:44,040
+this is just another way to do that so
+
+120
+00:04:41,880 --> 00:04:45,780
+let's go and actually make some coffee
+
+121
+00:04:44,040 --> 00:04:48,199
+with this thing let's have all of these
+
+122
+00:04:45,780 --> 00:04:48,199
+baskets
+
+123
+00:04:49,520 --> 00:04:55,259
+faster for Yale faster for you what's
+
+124
+00:04:52,620 --> 00:04:57,720
+the basket I got a basket
+
+125
+00:04:55,259 --> 00:04:59,460
+so for the Pico Presto and for all of
+
+126
+00:04:57,720 --> 00:05:02,400
+Sheldon's bassets you have a variety of
+
+127
+00:04:59,460 --> 00:05:03,720
+options uh which is super funny that you
+
+128
+00:05:02,400 --> 00:05:05,580
+have that level of control now for
+
+129
+00:05:03,720 --> 00:05:08,160
+something like a Pico Presto but we have
+
+130
+00:05:05,580 --> 00:05:11,820
+standard and high flow so I got the 16
+
+131
+00:05:08,160 --> 00:05:15,360
+to 18 gram in standard or standard and
+
+132
+00:05:11,820 --> 00:05:19,580
+high flow and then also standard and
+
+133
+00:05:15,360 --> 00:05:19,580
+high flow in the 14 to 16 gram
+
+134
+00:05:19,740 --> 00:05:23,220
+and then the pull pattern is what's
+
+135
+00:05:21,540 --> 00:05:26,419
+different between the two yeah so the
+
+136
+00:05:23,220 --> 00:05:26,419
+whole pattern is
+
+137
+00:05:26,720 --> 00:05:32,180
+is cool
+
+138
+00:05:29,100 --> 00:05:34,020
+oh if that will focus
+
+139
+00:05:32,180 --> 00:05:36,180
+you don't like
+
+140
+00:05:34,020 --> 00:05:38,400
+yeah so the patterns are quite different
+
+141
+00:05:36,180 --> 00:05:39,479
+between the two and your flow rates and
+
+142
+00:05:38,400 --> 00:05:40,740
+pressures are also going to be different
+
+143
+00:05:39,479 --> 00:05:42,720
+between two you'll get a different
+
+144
+00:05:40,740 --> 00:05:44,460
+flavor profile but that is the level of
+
+145
+00:05:42,720 --> 00:05:47,820
+control now that you can have with the
+
+146
+00:05:44,460 --> 00:05:49,560
+Pico peso yep so you know why why you
+
+147
+00:05:47,820 --> 00:05:52,199
+would pick one or the other it's really
+
+148
+00:05:49,560 --> 00:05:54,360
+based on the coffee that you're you're
+
+149
+00:05:52,199 --> 00:05:56,940
+drinking and how you want to prepare the
+
+150
+00:05:54,360 --> 00:05:58,440
+coffee what kind of Brew ratios you want
+
+151
+00:05:56,940 --> 00:06:00,900
+so you know if you if you want
+
+152
+00:05:58,440 --> 00:06:02,940
+traditional one to two ratio you know
+
+153
+00:06:00,900 --> 00:06:05,400
+you probably want standard but if you're
+
+154
+00:06:02,940 --> 00:06:06,840
+looking at light roast coffee and you
+
+155
+00:06:05,400 --> 00:06:09,960
+want to push the extraction and you want
+
+156
+00:06:06,840 --> 00:06:12,300
+higher yields like I mean though the
+
+157
+00:06:09,960 --> 00:06:15,000
+Pico Presto can't hold that much water
+
+158
+00:06:12,300 --> 00:06:18,000
+you know you some people still want more
+
+159
+00:06:15,000 --> 00:06:19,560
+greater than one to two so then you know
+
+160
+00:06:18,000 --> 00:06:22,440
+high flow could be where you're where
+
+161
+00:06:19,560 --> 00:06:25,199
+you're going for we have 17 grams here
+
+162
+00:06:22,440 --> 00:06:27,060
+we're gonna do a kind of a guess on the
+
+163
+00:06:25,199 --> 00:06:28,139
+mx4 we'll see what our grind size is
+
+164
+00:06:27,060 --> 00:06:29,580
+like
+
+165
+00:06:28,139 --> 00:06:33,180
+um but we're grinding pretty fine
+
+166
+00:06:29,580 --> 00:06:36,000
+because that is what you can do with
+
+167
+00:06:33,180 --> 00:06:37,860
+these higher flow baskets and it's very
+
+168
+00:06:36,000 --> 00:06:40,800
+interesting to be able to even have the
+
+169
+00:06:37,860 --> 00:06:42,960
+thought of pushing extraction on a Pico
+
+170
+00:06:40,800 --> 00:06:45,120
+yep I think a lot of people never even
+
+171
+00:06:42,960 --> 00:06:47,880
+seen one oh yeah yeah I've never seen
+
+172
+00:06:45,120 --> 00:06:49,740
+one yeah this is a Taiwan company that
+
+173
+00:06:47,880 --> 00:06:52,380
+uh just came out with this grinder but I
+
+174
+00:06:49,740 --> 00:06:54,660
+love the Finish yeah it's only 1200
+
+175
+00:06:52,380 --> 00:06:56,880
+bucks too 12 1300 bucks it's pretty nice
+
+176
+00:06:54,660 --> 00:07:00,600
+but what is kind of the reasoning for
+
+177
+00:06:56,880 --> 00:07:03,840
+this new pattern on on here the spiral
+
+178
+00:07:00,600 --> 00:07:06,419
+pattern yeah it's because it's fun it
+
+179
+00:07:03,840 --> 00:07:07,740
+it's probably no different than the hex
+
+180
+00:07:06,419 --> 00:07:09,300
+pattern
+
+181
+00:07:07,740 --> 00:07:12,120
+um the hex pattern is actually more
+
+182
+00:07:09,300 --> 00:07:16,560
+evenly uh spaced out yeah but the spiral
+
+183
+00:07:12,120 --> 00:07:19,259
+is it's just fun and people like it yeah
+
+184
+00:07:16,560 --> 00:07:21,360
+it also uh the finish on this does look
+
+185
+00:07:19,259 --> 00:07:23,460
+a bit nicer like way nicer than the
+
+186
+00:07:21,360 --> 00:07:27,319
+stock yeah I should run compresso I
+
+187
+00:07:23,460 --> 00:07:27,319
+should have brought mine too oh well
+
+188
+00:07:30,199 --> 00:07:36,199
+I'm always
+
+189
+00:07:31,940 --> 00:07:36,199
+always scared whenever I'm doing that
+
+190
+00:07:37,199 --> 00:07:44,099
+whiskey oh www.t so
+
+191
+00:07:40,860 --> 00:07:45,419
+why not use this one
+
+192
+00:07:44,099 --> 00:07:49,520
+all right
+
+193
+00:07:45,419 --> 00:07:51,240
+holy whoa
+
+194
+00:07:49,520 --> 00:07:52,919
+camera
+
+195
+00:07:51,240 --> 00:07:55,620
+look at that
+
+196
+00:07:52,919 --> 00:07:57,979
+The Bling how heavy is this it's pretty
+
+197
+00:07:55,620 --> 00:07:57,979
+heavy
+
+198
+00:07:59,039 --> 00:08:03,780
+85 wait that's
+
+199
+00:08:01,220 --> 00:08:05,900
+that's heavier than your pork let's try
+
+200
+00:08:03,780 --> 00:08:05,900
+that
+
+201
+00:08:06,060 --> 00:08:10,979
+86. this this WT weighs as much as my
+
+202
+00:08:09,300 --> 00:08:13,500
+portafilter
+
+203
+00:08:10,979 --> 00:08:16,639
+all right this will make sure our copy
+
+204
+00:08:13,500 --> 00:08:16,639
+is perfect
+
+205
+00:08:21,440 --> 00:08:28,379
+and then this is also my pancake Tampa
+
+206
+00:08:25,379 --> 00:08:30,360
+is pancake tamper so before on the sock
+
+207
+00:08:28,379 --> 00:08:32,459
+one uh you know you just have like these
+
+208
+00:08:30,360 --> 00:08:35,760
+ridges here but this we finally actually
+
+209
+00:08:32,459 --> 00:08:38,219
+have a nice solution here a little bit
+
+210
+00:08:35,760 --> 00:08:40,740
+of leveling yep and it still fits inside
+
+211
+00:08:38,219 --> 00:08:41,760
+the case yeah that's really cool so here
+
+212
+00:08:40,740 --> 00:08:45,380
+we go
+
+213
+00:08:41,760 --> 00:08:45,380
+gonna tap in the air
+
+214
+00:08:49,019 --> 00:08:52,440
+so yep nice and tan throw a screen in
+
+215
+00:08:51,660 --> 00:08:54,899
+there
+
+216
+00:08:52,440 --> 00:08:57,260
+and then we even have the s-works screen
+
+217
+00:08:54,899 --> 00:08:57,260
+here
+
+218
+00:08:59,519 --> 00:09:03,660
+put that in there and let's go and pull
+
+219
+00:09:01,680 --> 00:09:06,180
+a shot we don't have a kettle here but
+
+220
+00:09:03,660 --> 00:09:07,740
+we can go and pull a shot over there
+
+221
+00:09:06,180 --> 00:09:10,459
+from the group head give it a little
+
+222
+00:09:07,740 --> 00:09:10,459
+preheat
+
+223
+00:09:12,120 --> 00:09:15,120
+slowly
+
+224
+00:09:16,920 --> 00:09:20,940
+just like all right so now we're gonna
+
+225
+00:09:19,500 --> 00:09:22,860
+pull a shot
+
+226
+00:09:20,940 --> 00:09:26,339
+no water here
+
+227
+00:09:22,860 --> 00:09:27,000
+and hopefully we have this
+
+228
+00:09:26,339 --> 00:09:29,760
+um
+
+229
+00:09:27,000 --> 00:09:31,320
+readily dialed in
+
+230
+00:09:29,760 --> 00:09:33,500
+you can tell me what my fractures are
+
+231
+00:09:31,320 --> 00:09:33,500
+yeah
+
+232
+00:09:35,399 --> 00:09:38,300
+you want to start the timer
+
+233
+00:09:39,480 --> 00:09:46,019
+yeah two no way should I keep going go
+
+234
+00:09:43,080 --> 00:09:47,399
+six I'm gonna go slow
+
+235
+00:09:46,019 --> 00:09:49,980
+six
+
+236
+00:09:47,399 --> 00:09:52,760
+six bars okay
+
+237
+00:09:49,980 --> 00:09:55,740
+so eight six
+
+238
+00:09:52,760 --> 00:09:59,279
+I'm gonna try to maintain that that flow
+
+239
+00:09:55,740 --> 00:10:00,440
+rate six to eight yeah all right your
+
+240
+00:09:59,279 --> 00:10:02,760
+ten
+
+241
+00:10:00,440 --> 00:10:04,459
+I'm gonna back off push it a little
+
+242
+00:10:02,760 --> 00:10:08,940
+slower
+
+243
+00:10:04,459 --> 00:10:11,880
+yeah 16 grams 17 yep I'm gonna pull to
+
+244
+00:10:08,940 --> 00:10:16,399
+uh 34. I'm gonna pull a one to two
+
+245
+00:10:11,880 --> 00:10:16,399
+if I can or maybe a shorter one
+
+246
+00:10:20,100 --> 00:10:24,500
+25 slightly sharp that's okay
+
+247
+00:10:26,060 --> 00:10:30,180
+all right 28.
+
+248
+00:10:32,700 --> 00:10:38,519
+so that's basically 30 grams so 17 in 30
+
+249
+00:10:36,120 --> 00:10:40,080
+out we did have a pretty thick Puck
+
+250
+00:10:38,519 --> 00:10:41,880
+though
+
+251
+00:10:40,080 --> 00:10:43,800
+but just pour me a little bit in there
+
+252
+00:10:41,880 --> 00:10:46,019
+this is gonna be this is gonna be high
+
+253
+00:10:43,800 --> 00:10:48,079
+extraction man
+
+254
+00:10:46,019 --> 00:10:48,079
+yeah
+
+255
+00:10:49,399 --> 00:10:54,560
+I'm just gonna dump hot espresso on your
+
+256
+00:10:52,320 --> 00:10:57,620
+hands I'm sorry
+
+257
+00:10:54,560 --> 00:10:57,620
+don't forget
+
+258
+00:11:03,980 --> 00:11:08,279
+that's pretty good that's pretty good I
+
+259
+00:11:06,120 --> 00:11:10,140
+like it yeah it's a definite short ratio
+
+260
+00:11:08,279 --> 00:11:12,300
+the grinder we use actually does work
+
+261
+00:11:10,140 --> 00:11:14,640
+pretty well at these ratios but
+
+262
+00:11:12,300 --> 00:11:16,320
+that is high extraction Man actually
+
+263
+00:11:14,640 --> 00:11:18,600
+very surprising to get that out of a
+
+264
+00:11:16,320 --> 00:11:20,820
+Pico pretzel sometimes with pico Presto
+
+265
+00:11:18,600 --> 00:11:22,140
+I get I guess sometimes like thinner
+
+266
+00:11:20,820 --> 00:11:24,000
+shots
+
+267
+00:11:22,140 --> 00:11:25,079
+um because I just think you know it's
+
+268
+00:11:24,000 --> 00:11:26,339
+hard to push some of the higher
+
+269
+00:11:25,079 --> 00:11:28,860
+attractors respecting for some of these
+
+270
+00:11:26,339 --> 00:11:31,440
+lighter us copies so that's pretty cool
+
+271
+00:11:28,860 --> 00:11:34,500
+to actually be able to do that on a Pico
+
+272
+00:11:31,440 --> 00:11:36,120
+Presto yeah I'm glad you like it yeah I
+
+273
+00:11:34,500 --> 00:11:39,000
+think we could have fit more water in
+
+274
+00:11:36,120 --> 00:11:41,700
+but you know for fun and for for doing
+
+275
+00:11:39,000 --> 00:11:43,560
+this like that is pretty good I actually
+
+276
+00:11:41,700 --> 00:11:46,560
+don't think you can pull a shot like
+
+277
+00:11:43,560 --> 00:11:48,420
+that on a lot of machines this what it's
+
+278
+00:11:46,560 --> 00:11:51,540
+like 300 400 bucks at this price point
+
+279
+00:11:48,420 --> 00:11:53,339
+with this uh maybe yeah
+
+280
+00:11:51,540 --> 00:11:55,019
+yeah you're exactly right like yeah what
+
+281
+00:11:53,339 --> 00:11:57,060
+do you have in that price range like a
+
+282
+00:11:55,019 --> 00:11:58,200
+travel you know they're still and
+
+283
+00:11:57,060 --> 00:11:59,339
+there's they're still good they're good
+
+284
+00:11:58,200 --> 00:12:03,240
+but like if you're looking like straight
+
+285
+00:11:59,339 --> 00:12:05,399
+espresso like high impact yeah it's kind
+
+286
+00:12:03,240 --> 00:12:08,399
+of hard to beat but which is super funny
+
+287
+00:12:05,399 --> 00:12:09,899
+and it but it's in a fun fun package and
+
+288
+00:12:08,399 --> 00:12:12,240
+you can bring it out Bring it wherever
+
+289
+00:12:09,899 --> 00:12:14,579
+you want to go like to this Meetup yeah
+
+290
+00:12:12,240 --> 00:12:17,640
+uh you can be out in the woods and
+
+291
+00:12:14,579 --> 00:12:19,380
+pulling very high extraction espresso or
+
+292
+00:12:17,640 --> 00:12:20,820
+it's quite surprising actually when like
+
+293
+00:12:19,380 --> 00:12:22,260
+when you look at how small this is uh
+
+294
+00:12:20,820 --> 00:12:24,240
+because also a child that's done is you
+
+295
+00:12:22,260 --> 00:12:27,300
+can fit all the accessories for this
+
+296
+00:12:24,240 --> 00:12:28,680
+back in the stock form here so
+
+297
+00:12:27,300 --> 00:12:29,940
+um I mean obviously it's a little bigger
+
+298
+00:12:28,680 --> 00:12:32,279
+because we have the pressure gauge but
+
+299
+00:12:29,940 --> 00:12:35,160
+yeah minus that minus that but yeah it's
+
+300
+00:12:32,279 --> 00:12:36,839
+pretty good okay well this is I I think
+
+301
+00:12:35,160 --> 00:12:38,459
+Lance needs to do a re-review of the
+
+302
+00:12:36,839 --> 00:12:41,279
+People Press yeah yeah I give the Pico
+
+303
+00:12:38,459 --> 00:12:44,579
+Presto another chance uh especially now
+
+304
+00:12:41,279 --> 00:12:47,279
+we have the upgrades the s4x design
+
+305
+00:12:44,579 --> 00:12:49,380
+upgrade kit for the Pico Presto okay
+
+306
+00:12:47,279 --> 00:12:52,500
+well uh yeah that was like probably this
+
+307
+00:12:49,380 --> 00:12:54,360
+is the the literally the end game Last
+
+308
+00:12:52,500 --> 00:12:55,920
+Mile they're squeezing out the last
+
+309
+00:12:54,360 --> 00:12:57,240
+percentages of what you can out of a
+
+310
+00:12:55,920 --> 00:12:59,940
+Biko presto
+
+311
+00:12:57,240 --> 00:13:02,220
+that's what this is Ultimate travel
+
+312
+00:12:59,940 --> 00:13:04,440
+espresso maker I don't know literally
+
+313
+00:13:02,220 --> 00:13:06,120
+ultimate travel espresso maker okay all
+
+314
+00:13:04,440 --> 00:13:08,579
+right well definitely I think Sheldon
+
+315
+00:13:06,120 --> 00:13:11,279
+for uh being here and making this
+
+316
+00:13:08,579 --> 00:13:12,360
+amazing hicopresso and I think and I
+
+317
+00:13:11,279 --> 00:13:13,560
+want to thank you guys for watching this
+
+318
+00:13:12,360 --> 00:13:17,660
+so all right we'll see you guys around
+
+319
+00:13:13,560 --> 00:13:17,660
+bye good what do you think
+

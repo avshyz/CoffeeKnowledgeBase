@@ -1,0 +1,1584 @@
+1
+00:00:00,440 --> 00:00:07,759
+okay we are at cfch and let's kind of
+
+2
+00:00:04,520 --> 00:00:09,360
+talk a little bit about flat and conical
+
+3
+00:00:07,759 --> 00:00:11,480
+flats and conical everybody always ask
+
+4
+00:00:09,360 --> 00:00:13,160
+question uh do I buy the flat bur
+
+5
+00:00:11,480 --> 00:00:15,000
+grinder do I buy the conle bur grinder
+
+6
+00:00:13,160 --> 00:00:16,359
+and this is more of like a broader level
+
+7
+00:00:15,000 --> 00:00:18,000
+video where we're talking about these
+
+8
+00:00:16,359 --> 00:00:20,400
+from from like a high level and we we'll
+
+9
+00:00:18,000 --> 00:00:22,000
+kind of have Dennis go you know nerd out
+
+10
+00:00:20,400 --> 00:00:23,720
+and talk about you know very specific
+
+11
+00:00:22,000 --> 00:00:25,000
+things with design and then we can also
+
+12
+00:00:23,720 --> 00:00:28,760
+talk about you know if you were looking
+
+13
+00:00:25,000 --> 00:00:30,080
+at picking up a monolith MH you why
+
+14
+00:00:28,760 --> 00:00:32,680
+should you get the flat and why should
+
+15
+00:00:30,080 --> 00:00:35,160
+the conle you have different uh Grinders
+
+16
+00:00:32,680 --> 00:00:38,160
+but otherwise let's kind of start with
+
+17
+00:00:35,160 --> 00:00:40,160
+the the broader overview of flat versus
+
+18
+00:00:38,160 --> 00:00:42,520
+conical obviously first of all these
+
+19
+00:00:40,160 --> 00:00:45,280
+Burrs look very different very different
+
+20
+00:00:42,520 --> 00:00:49,879
+so with a flat bur you
+
+21
+00:00:45,280 --> 00:00:52,440
+have flat cutting flat cutting two discs
+
+22
+00:00:49,879 --> 00:00:55,280
+that are flat and then with a cicle you
+
+23
+00:00:52,440 --> 00:00:57,680
+have the cone yes and then you have the
+
+24
+00:00:55,280 --> 00:01:01,000
+outer bur and the coffee pretty much
+
+25
+00:00:57,680 --> 00:01:03,559
+flows from top to bottom you usually the
+
+26
+00:01:01,000 --> 00:01:06,000
+cone will spin but there are designs
+
+27
+00:01:03,559 --> 00:01:08,759
+where the outer bu spins instead and The
+
+28
+00:01:06,000 --> 00:01:11,040
+Cone is stationary okay and that's
+
+29
+00:01:08,759 --> 00:01:14,040
+pretty much you know on the surface of
+
+30
+00:01:11,040 --> 00:01:16,240
+it that's it and I know for many many
+
+31
+00:01:14,040 --> 00:01:17,759
+years a lot of people always talk about
+
+32
+00:01:16,240 --> 00:01:20,040
+if you're doing light roast and you're
+
+33
+00:01:17,759 --> 00:01:22,159
+doing pourover get flats and if you're
+
+34
+00:01:20,040 --> 00:01:25,159
+doing dark roast and espresso get
+
+35
+00:01:22,159 --> 00:01:27,200
+conical but I think nowadays you we have
+
+36
+00:01:25,159 --> 00:01:29,400
+found many different bird designs that
+
+37
+00:01:27,200 --> 00:01:31,600
+can kind of do uh the Opposites right
+
+38
+00:01:29,400 --> 00:01:32,960
+you have Conor I that can do light roast
+
+39
+00:01:31,600 --> 00:01:34,840
+really well you have flats that can do
+
+40
+00:01:32,960 --> 00:01:36,119
+dark roast really well so it's kind of
+
+41
+00:01:34,840 --> 00:01:37,600
+like now it's like okay well what are
+
+42
+00:01:36,119 --> 00:01:40,720
+what are the actual differences if if
+
+43
+00:01:37,600 --> 00:01:42,399
+you can design burst to do what things
+
+44
+00:01:40,720 --> 00:01:44,280
+are you know do what it's not intended
+
+45
+00:01:42,399 --> 00:01:46,240
+to do right for example so I guess
+
+46
+00:01:44,280 --> 00:01:48,920
+what's kind of your take on that like
+
+47
+00:01:46,240 --> 00:01:51,640
+just why would somebody pick a flat
+
+48
+00:01:48,920 --> 00:01:54,079
+versus a a conle yeah for me like I
+
+49
+00:01:51,640 --> 00:01:56,680
+often people ask me that and you like
+
+50
+00:01:54,079 --> 00:01:59,920
+the first thing I say if you are into
+
+51
+00:01:56,680 --> 00:02:04,200
+the light roasted coffee as espresso get
+
+52
+00:01:59,920 --> 00:02:06,880
+get the max get the flat burs and reason
+
+53
+00:02:04,200 --> 00:02:08,759
+being the clarity you're going to have a
+
+54
+00:02:06,880 --> 00:02:11,360
+lot of clarity you know you're going to
+
+55
+00:02:08,759 --> 00:02:13,400
+have a great extractions because these
+
+56
+00:02:11,360 --> 00:02:15,680
+you know the sugar canes they extract
+
+57
+00:02:13,400 --> 00:02:18,239
+really really well the conicals
+
+58
+00:02:15,680 --> 00:02:20,840
+especially the shuri cons they extract
+
+59
+00:02:18,239 --> 00:02:24,040
+very well too but the flavors I feel are
+
+60
+00:02:20,840 --> 00:02:25,959
+more Blended so you know there are Peaks
+
+61
+00:02:24,040 --> 00:02:28,959
+you know the flavors are maybe on the
+
+62
+00:02:25,959 --> 00:02:32,959
+Peaks I would say sharper tasting as
+
+63
+00:02:28,959 --> 00:02:36,280
+opposed to like a smoother flavors on a
+
+64
+00:02:32,959 --> 00:02:40,280
+flats and then the
+
+65
+00:02:36,280 --> 00:02:42,000
+chicles do not be as clear as the flat
+
+66
+00:02:40,280 --> 00:02:44,440
+yeah so those are like the you know the
+
+67
+00:02:42,000 --> 00:02:46,319
+general like General differences now
+
+68
+00:02:44,440 --> 00:02:48,959
+let's talk a let's kind of get a little
+
+69
+00:02:46,319 --> 00:02:50,519
+more specific right because basically
+
+70
+00:02:48,959 --> 00:02:52,920
+the first kind of thing I think we can
+
+71
+00:02:50,519 --> 00:02:54,760
+talk about is surface area or spur size
+
+72
+00:02:52,920 --> 00:02:56,640
+differences between conical cuz for
+
+73
+00:02:54,760 --> 00:03:00,879
+example you can have uh well you can
+
+74
+00:02:56,640 --> 00:03:03,959
+have big conical today so like 71 mm
+
+75
+00:03:00,879 --> 00:03:06,200
+these are 98 Flats here how are how is
+
+76
+00:03:03,959 --> 00:03:07,879
+surface area measured or like how's size
+
+77
+00:03:06,200 --> 00:03:10,560
+like dictated with some of these birs
+
+78
+00:03:07,879 --> 00:03:12,239
+nowadays yeah it's got like you know the
+
+79
+00:03:10,560 --> 00:03:16,120
+the one of the things that it does is a
+
+80
+00:03:12,239 --> 00:03:18,120
+speed like how fast they grind and then
+
+81
+00:03:16,120 --> 00:03:20,760
+you know but that's controlled by many
+
+82
+00:03:18,120 --> 00:03:23,440
+factors you know like how many teeth
+
+83
+00:03:20,760 --> 00:03:25,879
+does the bird has and like the more
+
+84
+00:03:23,440 --> 00:03:29,000
+teeth the faster it's going to grind
+
+85
+00:03:25,879 --> 00:03:31,879
+then how aggressive these teeth are so I
+
+86
+00:03:29,000 --> 00:03:35,360
+think the the time the coffee spends in
+
+87
+00:03:31,879 --> 00:03:37,959
+this conical bur largely affects that
+
+88
+00:03:35,360 --> 00:03:40,040
+particle size distribution of the conle
+
+89
+00:03:37,959 --> 00:03:44,319
+bur and I think because the coffee kind
+
+90
+00:03:40,040 --> 00:03:46,920
+of rolls over all around before exiting
+
+91
+00:03:44,319 --> 00:03:50,360
+so the more it goes around and around
+
+92
+00:03:46,920 --> 00:03:53,079
+before getting out of the bur the more
+
+93
+00:03:50,360 --> 00:03:55,599
+fines you will get and it's you know
+
+94
+00:03:53,079 --> 00:03:59,040
+that's different from the flat
+
+95
+00:03:55,599 --> 00:04:01,760
+bur because the coffee usually will go
+
+96
+00:03:59,040 --> 00:04:03,799
+faster through these this is where bir
+
+97
+00:04:01,760 --> 00:04:06,680
+design all this it's like incredibly
+
+98
+00:04:03,799 --> 00:04:09,280
+convoluted right like how fast does the
+
+99
+00:04:06,680 --> 00:04:11,000
+coffee go in how fast does it spend in
+
+100
+00:04:09,280 --> 00:04:14,200
+here and then how fast does it go out of
+
+101
+00:04:11,000 --> 00:04:16,799
+here and how long does it take to go out
+
+102
+00:04:14,200 --> 00:04:18,720
+of there and then the surface finish oh
+
+103
+00:04:16,799 --> 00:04:22,479
+and then yeah and then like
+
+104
+00:04:18,720 --> 00:04:25,440
+how smooth is the surface so there are a
+
+105
+00:04:22,479 --> 00:04:27,800
+lot of very specific things to these
+
+106
+00:04:25,440 --> 00:04:30,759
+with something like chicles what making
+
+107
+00:04:27,800 --> 00:04:32,199
+small versus large chicles what are the
+
+108
+00:04:30,759 --> 00:04:37,240
+differences there like why do you end up
+
+109
+00:04:32,199 --> 00:04:39,360
+with 71 mm versus say 68 or 48 or 38
+
+110
+00:04:37,240 --> 00:04:42,479
+yeah it's a same like you know kind of
+
+111
+00:04:39,360 --> 00:04:44,240
+thinking that we had in coffee Community
+
+112
+00:04:42,479 --> 00:04:47,440
+years ago probably from the Titan
+
+113
+00:04:44,240 --> 00:04:49,560
+project like a larger bir better taste
+
+114
+00:04:47,440 --> 00:04:51,960
+so that's you know I was like okay I'm
+
+115
+00:04:49,560 --> 00:04:54,800
+making a large bir you know like a
+
+116
+00:04:51,960 --> 00:04:57,840
+larger bir and I think it does taste a
+
+117
+00:04:54,800 --> 00:05:01,400
+better you know it's like a larger sweet
+
+118
+00:04:57,840 --> 00:05:03,759
+spot as you say taste it's better easier
+
+119
+00:05:01,400 --> 00:05:07,000
+to use like the conical bird grinders
+
+120
+00:05:03,759 --> 00:05:10,039
+are easier to use big yes in the terms
+
+121
+00:05:07,000 --> 00:05:12,800
+of the puck preparation like you don't
+
+122
+00:05:10,039 --> 00:05:15,000
+have to do like you can usually skip the
+
+123
+00:05:12,800 --> 00:05:17,520
+wdt even with the conical B you can just
+
+124
+00:05:15,000 --> 00:05:19,560
+shake it and Tamp it and it's good to go
+
+125
+00:05:17,520 --> 00:05:22,919
+yeah yeah you know it's much easier to
+
+126
+00:05:19,560 --> 00:05:25,560
+use while the flat purs are a little bit
+
+127
+00:05:22,919 --> 00:05:29,400
+harder and I think that comes down to
+
+128
+00:05:25,560 --> 00:05:32,280
+that fines like how much how many fines
+
+129
+00:05:29,400 --> 00:05:34,400
+is is in the you know ground coffee or
+
+130
+00:05:32,280 --> 00:05:36,639
+when you were designing the shur cones
+
+131
+00:05:34,400 --> 00:05:38,520
+and shur kins was it harder to design
+
+132
+00:05:36,639 --> 00:05:40,560
+for conle or was it or flat like what
+
+133
+00:05:38,520 --> 00:05:43,560
+are flat was much harder flat okay why
+
+134
+00:05:40,560 --> 00:05:46,400
+is that I it's hard to say I don't know
+
+135
+00:05:43,560 --> 00:05:49,639
+like the these ones these ones kind of
+
+136
+00:05:46,400 --> 00:05:52,800
+went easier than this like you know but
+
+137
+00:05:49,639 --> 00:05:54,400
+that maybe because I did these first you
+
+138
+00:05:52,800 --> 00:05:56,520
+know so you went through your hundreds
+
+139
+00:05:54,400 --> 00:05:58,919
+of iterations of and then I was like
+
+140
+00:05:56,520 --> 00:06:01,360
+okay now I know what I want and I know
+
+141
+00:05:58,919 --> 00:06:04,479
+how to get this there you know so I know
+
+142
+00:06:01,360 --> 00:06:06,919
+okay I need these surfaces smooth I want
+
+143
+00:06:04,479 --> 00:06:10,680
+to polish that you know I want to have
+
+144
+00:06:06,919 --> 00:06:12,680
+my curved surfaces here M you know stuff
+
+145
+00:06:10,680 --> 00:06:15,160
+like that so that might be the reason
+
+146
+00:06:12,680 --> 00:06:17,720
+that went faster I see but like the
+
+147
+00:06:15,160 --> 00:06:20,120
+conal the shuri cons even have much more
+
+148
+00:06:17,720 --> 00:06:21,080
+clarity than the traditional con right
+
+149
+00:06:20,120 --> 00:06:22,160
+yeah and and that's what's the
+
+150
+00:06:21,080 --> 00:06:23,360
+interesting thing is like you know we
+
+151
+00:06:22,160 --> 00:06:26,440
+mentioning this at the beginning of the
+
+152
+00:06:23,360 --> 00:06:29,800
+video this is my example of you can take
+
+153
+00:06:26,440 --> 00:06:31,400
+this thing that is not actually you know
+
+154
+00:06:29,800 --> 00:06:32,639
+oh they're not good for light roast but
+
+155
+00:06:31,400 --> 00:06:34,199
+then you take something like CH con and
+
+156
+00:06:32,639 --> 00:06:35,520
+you're like oh wait actually these work
+
+157
+00:06:34,199 --> 00:06:38,120
+really well for light roast you you can
+
+158
+00:06:35,520 --> 00:06:39,919
+pull fast flowing turbos and you can do
+
+159
+00:06:38,120 --> 00:06:41,919
+pour over with these and it'll taste
+
+160
+00:06:39,919 --> 00:06:45,400
+great but it's just kind of interesting
+
+161
+00:06:41,919 --> 00:06:47,560
+it's like it's it's like does it matter
+
+162
+00:06:45,400 --> 00:06:49,639
+and nowadays right is like do does the
+
+163
+00:06:47,560 --> 00:06:51,840
+flat versus conical debate even matter
+
+164
+00:06:49,639 --> 00:06:55,080
+nowadays right like my my take is it's
+
+165
+00:06:51,840 --> 00:06:57,000
+less less so of a thing now yeah the Gap
+
+166
+00:06:55,080 --> 00:06:59,039
+narrowed yeah the Gap is very narrow
+
+167
+00:06:57,000 --> 00:07:01,240
+like at the end of the day you can make
+
+168
+00:06:59,039 --> 00:07:02,520
+really great coffee out of both at least
+
+169
+00:07:01,240 --> 00:07:04,560
+at this level right when we're talking
+
+170
+00:07:02,520 --> 00:07:06,199
+like these types of birds right really
+
+171
+00:07:04,560 --> 00:07:09,240
+the biggest difference today still is
+
+172
+00:07:06,199 --> 00:07:11,199
+something like workflow is that like so
+
+173
+00:07:09,240 --> 00:07:13,240
+why do the these generate so much more
+
+174
+00:07:11,199 --> 00:07:14,720
+static it or like these seem Flats seem
+
+175
+00:07:13,240 --> 00:07:17,360
+to generate so much more static much
+
+176
+00:07:14,720 --> 00:07:19,479
+more okay I think so I think so too it's
+
+177
+00:07:17,360 --> 00:07:22,400
+it's just the how coffee
+
+178
+00:07:19,479 --> 00:07:25,039
+rubs like you know the rubbing action of
+
+179
+00:07:22,400 --> 00:07:26,720
+the coffee as it goes out you know
+
+180
+00:07:25,039 --> 00:07:28,800
+creates more static it just creates more
+
+181
+00:07:26,720 --> 00:07:31,720
+static and I think in the conic because
+
+182
+00:07:28,800 --> 00:07:33,639
+you get and like we know like if you
+
+183
+00:07:31,720 --> 00:07:36,280
+have that coffee that a statically if
+
+184
+00:07:33,639 --> 00:07:38,520
+you just steer it you are helping
+
+185
+00:07:36,280 --> 00:07:41,319
+dissipate that so in a vave as the
+
+186
+00:07:38,520 --> 00:07:43,039
+coffee spends time in this conic bur
+
+187
+00:07:41,319 --> 00:07:45,199
+it's getting getting stirred it's
+
+188
+00:07:43,039 --> 00:07:47,960
+getting stirred inside too I mean it
+
+189
+00:07:45,199 --> 00:07:50,599
+happens here too but not to the same
+
+190
+00:07:47,960 --> 00:07:52,479
+extent extent as in the conic culture I
+
+191
+00:07:50,599 --> 00:07:53,960
+think see yeah so it's it's just like
+
+192
+00:07:52,479 --> 00:07:56,599
+you know now
+
+193
+00:07:53,960 --> 00:07:58,560
+nowadays I'm like I don't know anymore I
+
+194
+00:07:56,599 --> 00:08:00,960
+can make great coffee on Flats I can
+
+195
+00:07:58,560 --> 00:08:03,360
+make great coffee on chicles I do think
+
+196
+00:08:00,960 --> 00:08:04,960
+maybe something it might just be Placebo
+
+197
+00:08:03,360 --> 00:08:06,280
+now for me I'm like oh if I'm brewing
+
+198
+00:08:04,960 --> 00:08:08,120
+light roast I need to use the flat
+
+199
+00:08:06,280 --> 00:08:10,280
+otherwise it won tast as good that's
+
+200
+00:08:08,120 --> 00:08:13,319
+what I do that's what I do like if I'm
+
+201
+00:08:10,280 --> 00:08:15,720
+using but on the on the flip note if I'm
+
+202
+00:08:13,319 --> 00:08:17,520
+using dark roast I want to use con I
+
+203
+00:08:15,720 --> 00:08:20,759
+mean you can observe this too if you did
+
+204
+00:08:17,520 --> 00:08:22,720
+psds and if you look at the coffee even
+
+205
+00:08:20,759 --> 00:08:24,800
+with something like very very high-end
+
+206
+00:08:22,720 --> 00:08:27,960
+coffee grinders like Mon conle and flat
+
+207
+00:08:24,800 --> 00:08:31,440
+Max you get them side by side and you
+
+208
+00:08:27,960 --> 00:08:31,440
+grind you will see differences
+
+209
+00:08:37,760 --> 00:08:42,800
+profile difference but is it as big as
+
+210
+00:08:41,200 --> 00:08:45,839
+you know people make it out to be
+
+211
+00:08:42,800 --> 00:08:48,720
+nowadays I don't think as much yeah no I
+
+212
+00:08:45,839 --> 00:08:51,959
+think like you know if you were not
+
+213
+00:08:48,720 --> 00:08:53,959
+trying them side by side like I don't
+
+214
+00:08:51,959 --> 00:08:56,240
+know like could you be able to pick the
+
+215
+00:08:53,959 --> 00:08:58,000
+difference like if you wear it like at
+
+216
+00:08:56,240 --> 00:08:59,800
+your friend's house and you are trying
+
+217
+00:08:58,000 --> 00:09:01,640
+the conical and then you come back cor
+
+218
+00:08:59,800 --> 00:09:03,279
+trying to Flat Max yeah you're like I
+
+219
+00:09:01,640 --> 00:09:05,040
+don't know ah I don't know if you're
+
+220
+00:09:03,279 --> 00:09:07,560
+going to be able to tell the difference
+
+221
+00:09:05,040 --> 00:09:09,399
+yeah cuz cuz like hard I I I agree too
+
+222
+00:09:07,560 --> 00:09:11,360
+cuz like now nowadays at least even the
+
+223
+00:09:09,399 --> 00:09:13,240
+in the from a coffee perspective like
+
+224
+00:09:11,360 --> 00:09:16,040
+the coffees have gotten so much better
+
+225
+00:09:13,240 --> 00:09:17,079
+people are using really good water you
+
+226
+00:09:16,040 --> 00:09:18,600
+it's like you're going to get great
+
+227
+00:09:17,079 --> 00:09:20,480
+results from either of them even though
+
+228
+00:09:18,600 --> 00:09:22,120
+there are physical differences with how
+
+229
+00:09:20,480 --> 00:09:24,079
+your coffee is being ground and there is
+
+230
+00:09:22,120 --> 00:09:26,040
+a you know visual difference and
+
+231
+00:09:24,079 --> 00:09:28,160
+measurable difference between fines and
+
+232
+00:09:26,040 --> 00:09:30,399
+all that and even an extraction like
+
+233
+00:09:28,160 --> 00:09:34,720
+that's that's another interesting thing
+
+234
+00:09:30,399 --> 00:09:37,680
+like we can easily get like 26 27
+
+235
+00:09:34,720 --> 00:09:39,480
+extraction yields out of the 98s but
+
+236
+00:09:37,680 --> 00:09:41,279
+that's much harder to get with a conical
+
+237
+00:09:39,480 --> 00:09:42,519
+Bird yeah and then even if you can
+
+238
+00:09:41,279 --> 00:09:44,480
+extract this side it doesn't necessarily
+
+239
+00:09:42,519 --> 00:09:45,800
+taste good no yeah the extraction it
+
+240
+00:09:44,480 --> 00:09:46,839
+doesn't matter we're trying to clarify
+
+241
+00:09:45,800 --> 00:09:48,839
+things but we may have made them more
+
+242
+00:09:46,839 --> 00:09:50,399
+convoluted for you probably but but
+
+243
+00:09:48,839 --> 00:09:53,079
+that's the thing is like you know when
+
+244
+00:09:50,399 --> 00:09:56,079
+you're trying to buy these Grinders in
+
+245
+00:09:53,079 --> 00:09:58,760
+today's landscape I think you know from
+
+246
+00:09:56,079 --> 00:10:01,959
+as long as they're good right it's it's
+
+247
+00:09:58,760 --> 00:10:04,480
+hard to go wrong right um I think really
+
+248
+00:10:01,959 --> 00:10:07,079
+what you should evaluate is like the the
+
+249
+00:10:04,480 --> 00:10:08,800
+cost right like I think I mean my
+
+250
+00:10:07,079 --> 00:10:12,480
+understanding is it more expensive to
+
+251
+00:10:08,800 --> 00:10:15,160
+produce Flats than conical or yes more
+
+252
+00:10:12,480 --> 00:10:16,880
+steps more steps yeah so like you that's
+
+253
+00:10:15,160 --> 00:10:19,399
+why you know you generally see the the
+
+254
+00:10:16,880 --> 00:10:21,120
+flat birg Grinders cost more money cuz
+
+255
+00:10:19,399 --> 00:10:24,160
+there's more work
+
+256
+00:10:21,120 --> 00:10:25,760
+and to to do that and then from there
+
+257
+00:10:24,160 --> 00:10:27,839
+it's like you know if if you if money is
+
+258
+00:10:25,760 --> 00:10:29,760
+of no constraint then you know pick
+
+259
+00:10:27,839 --> 00:10:31,880
+which one you like the most yeah right
+
+260
+00:10:29,760 --> 00:10:34,639
+but that's my take too is like nowadays
+
+261
+00:10:31,880 --> 00:10:37,760
+today the Gap is so close between these
+
+262
+00:10:34,639 --> 00:10:40,000
+two unless you are going for very very
+
+263
+00:10:37,760 --> 00:10:43,440
+specific things like pushing for the
+
+264
+00:10:40,000 --> 00:10:45,959
+maximum extraction or if you are into
+
+265
+00:10:43,440 --> 00:10:48,680
+dark cross yeah then I would say get a
+
+266
+00:10:45,959 --> 00:10:50,399
+conle there's no reason to get a Max
+
+267
+00:10:48,680 --> 00:10:54,120
+yeah well because you know on the conle
+
+268
+00:10:50,399 --> 00:10:56,040
+more more fines chocolatier shots right
+
+269
+00:10:54,120 --> 00:10:59,440
+but you probably don't want that maximum
+
+270
+00:10:56,040 --> 00:11:00,800
+Clarity 27% extraction yield dark no no
+
+271
+00:10:59,440 --> 00:11:02,079
+it doesn't taste good yeah you know I
+
+272
+00:11:00,800 --> 00:11:05,160
+just want to talk about this right like
+
+273
+00:11:02,079 --> 00:11:07,760
+conal versus flat but from somebody who
+
+274
+00:11:05,160 --> 00:11:09,160
+actually makes these all day right um is
+
+275
+00:11:07,760 --> 00:11:11,279
+there anything else you want to add well
+
+276
+00:11:09,160 --> 00:11:13,880
+the most important thing like on any of
+
+277
+00:11:11,279 --> 00:11:17,040
+these burds then pretty much comes down
+
+278
+00:11:13,880 --> 00:11:18,839
+to the Precision of the grinder and the
+
+279
+00:11:17,040 --> 00:11:23,200
+that is important because like on the
+
+280
+00:11:18,839 --> 00:11:25,959
+flat burs to control the the grind size
+
+281
+00:11:23,200 --> 00:11:28,519
+it's pretty much how these birds come
+
+282
+00:11:25,959 --> 00:11:30,639
+close together that controls the size
+
+283
+00:11:28,519 --> 00:11:32,720
+and when you turn the funnel you are
+
+284
+00:11:30,639 --> 00:11:35,120
+actually spreading them further apart or
+
+285
+00:11:32,720 --> 00:11:37,399
+bring them closer together so then
+
+286
+00:11:35,120 --> 00:11:39,360
+that's where the Precision comes in like
+
+287
+00:11:37,399 --> 00:11:43,079
+if they are not coming
+
+288
+00:11:39,360 --> 00:11:45,160
+together perfectly parallel then you're
+
+289
+00:11:43,079 --> 00:11:47,920
+going to have a coarse grind coming out
+
+290
+00:11:45,160 --> 00:11:50,320
+of here and fine grind coming out of
+
+291
+00:11:47,920 --> 00:11:51,959
+here yeah not a good idea yeah so so
+
+292
+00:11:50,320 --> 00:11:54,120
+that's the other thing too is is with
+
+293
+00:11:51,959 --> 00:11:56,360
+the flats you know alignment is
+
+294
+00:11:54,120 --> 00:12:00,440
+something that matters it's got to be
+
+295
+00:11:56,360 --> 00:12:02,959
+parallel yeah and but on the conle
+
+296
+00:12:00,440 --> 00:12:05,360
+that's not that important on the conle
+
+297
+00:12:02,959 --> 00:12:07,680
+what's important is how concentric these
+
+298
+00:12:05,360 --> 00:12:09,480
+two go together I see so like if they
+
+299
+00:12:07,680 --> 00:12:11,480
+are a little bit tough like this it's
+
+300
+00:12:09,480 --> 00:12:15,360
+not going to be the end of the world
+
+301
+00:12:11,480 --> 00:12:19,680
+like not on the Flats on the flats 50
+
+302
+00:12:15,360 --> 00:12:21,959
+microns is noticeable you know on the
+
+303
+00:12:19,680 --> 00:12:25,600
+conical I don't think 50 microns will do
+
+304
+00:12:21,959 --> 00:12:28,600
+much but it will if it's a concentric
+
+305
+00:12:25,600 --> 00:12:31,440
+alignment so like here you are bringing
+
+306
+00:12:28,600 --> 00:12:33,440
+them closer together like this but if
+
+307
+00:12:31,440 --> 00:12:35,560
+you are off like this then you suddenly
+
+308
+00:12:33,440 --> 00:12:37,440
+have yeah you have different size that's
+
+309
+00:12:35,560 --> 00:12:40,160
+going through but but yeah that's that's
+
+310
+00:12:37,440 --> 00:12:41,720
+the thing is like you know a lot of what
+
+311
+00:12:40,160 --> 00:12:43,480
+we are discussing here is not
+
+312
+00:12:41,720 --> 00:12:46,320
+necessarily exactly things related to
+
+313
+00:12:43,480 --> 00:12:48,279
+flavor profile right it's more like well
+
+314
+00:12:46,320 --> 00:12:49,639
+if you own one of these alignment
+
+315
+00:12:48,279 --> 00:12:52,160
+matters the workflow is going to be
+
+316
+00:12:49,639 --> 00:12:54,639
+different but flavor profiles nowadays
+
+317
+00:12:52,160 --> 00:12:57,639
+they're getting pretty close together
+
+318
+00:12:54,639 --> 00:12:58,800
+and and in addition from that right like
+
+319
+00:12:57,639 --> 00:13:00,959
+the only thing that I think you should
+
+320
+00:12:58,800 --> 00:13:03,320
+be concerned about is and this is more
+
+321
+00:13:00,959 --> 00:13:04,880
+so for flaters is like you know you can
+
+322
+00:13:03,320 --> 00:13:06,040
+buy these flats and a lot of these
+
+323
+00:13:04,880 --> 00:13:07,720
+flaters you can stick them in all these
+
+324
+00:13:06,040 --> 00:13:10,240
+different Grinders but you have to then
+
+325
+00:13:07,720 --> 00:13:12,440
+look at you know the tolerances right
+
+326
+00:13:10,240 --> 00:13:14,079
+like the bur carrier how's the alignment
+
+327
+00:13:12,440 --> 00:13:17,120
+right because this is where you need to
+
+328
+00:13:14,079 --> 00:13:17,959
+then worry more about okay well maybe
+
+329
+00:13:17,120 --> 00:13:19,399
+you're not going to get the best
+
+330
+00:13:17,959 --> 00:13:21,760
+performance out of the Burr because of
+
+331
+00:13:19,399 --> 00:13:23,440
+the actual housing right and then that's
+
+332
+00:13:21,760 --> 00:13:25,120
+like a whole entire other conversation
+
+333
+00:13:23,440 --> 00:13:26,760
+but that's the that's the thing with
+
+334
+00:13:25,120 --> 00:13:29,880
+with these Flats is just be aware of
+
+335
+00:13:26,760 --> 00:13:31,800
+that right yeah but otherwise yeah like
+
+336
+00:13:29,880 --> 00:13:34,160
+I just wanted to have this quick little
+
+337
+00:13:31,800 --> 00:13:35,639
+discussion on Flats versus conical with
+
+338
+00:13:34,160 --> 00:13:38,360
+Dennis you know it's just cool to be
+
+339
+00:13:35,639 --> 00:13:40,360
+able to have a discussion on these
+
+340
+00:13:38,360 --> 00:13:42,639
+differences nowadays because I don't
+
+341
+00:13:40,360 --> 00:13:44,920
+really think they're that big anymore
+
+342
+00:13:42,639 --> 00:13:47,360
+yeah it's not like it's not like in the
+
+343
+00:13:44,920 --> 00:13:49,639
+you know previous versions like in the
+
+344
+00:13:47,360 --> 00:13:51,959
+old conical birs the difference was
+
+345
+00:13:49,639 --> 00:13:53,959
+massive you know I think these days like
+
+346
+00:13:51,959 --> 00:13:55,800
+that narrowed down a lot and I think the
+
+347
+00:13:53,959 --> 00:13:59,120
+biggest difference is actually on the
+
+348
+00:13:55,800 --> 00:14:00,839
+edge and especially with the dark rosts
+
+349
+00:13:59,120 --> 00:14:02,399
+I think is where you're going to see the
+
+350
+00:14:00,839 --> 00:14:05,160
+biggest difference I see I don't think
+
+351
+00:14:02,399 --> 00:14:06,880
+not that much in a in a light roast but
+
+352
+00:14:05,160 --> 00:14:09,079
+it's like if you're really pushing it
+
+353
+00:14:06,880 --> 00:14:10,560
+right you want like the maximum
+
+354
+00:14:09,079 --> 00:14:12,759
+extractions that's where you'll notice
+
+355
+00:14:10,560 --> 00:14:14,320
+it but also it's like you know that is
+
+356
+00:14:12,759 --> 00:14:16,639
+of what we can measure right it's still
+
+357
+00:14:14,320 --> 00:14:18,480
+going to come down to how you taste and
+
+358
+00:14:16,639 --> 00:14:19,720
+what you're into right you're going to
+
+359
+00:14:18,480 --> 00:14:21,839
+be able to taste those different like
+
+360
+00:14:19,720 --> 00:14:24,320
+you know I I do genuinely think if you
+
+361
+00:14:21,839 --> 00:14:26,279
+have a good flat and a good conle side
+
+362
+00:14:24,320 --> 00:14:28,560
+by side you should be able to taste
+
+363
+00:14:26,279 --> 00:14:30,279
+those differences but most people
+
+364
+00:14:28,560 --> 00:14:32,959
+probably just running one grinder if you
+
+365
+00:14:30,279 --> 00:14:34,759
+only one run one grinder you're probably
+
+366
+00:14:32,959 --> 00:14:36,680
+going to be good either ways if you're
+
+367
+00:14:34,759 --> 00:14:39,040
+getting a higher end flat or a higher
+
+368
+00:14:36,680 --> 00:14:41,120
+end conical in today's landscape right
+
+369
+00:14:39,040 --> 00:14:43,800
+but just wanted to provide a different
+
+370
+00:14:41,120 --> 00:14:45,440
+perspective there and and it's a journey
+
+371
+00:14:43,800 --> 00:14:47,560
+oh yeah it's fun it's a journey that's
+
+372
+00:14:45,440 --> 00:14:49,959
+where the fun is you know that's how I
+
+373
+00:14:47,560 --> 00:14:52,320
+started too you know it's like you go
+
+374
+00:14:49,959 --> 00:14:54,320
+through the Journey of enjoying coffee
+
+375
+00:14:52,320 --> 00:14:56,720
+and discovering things and it's like
+
+376
+00:14:54,320 --> 00:14:58,000
+it's fun yeah so it's that's that's
+
+377
+00:14:56,720 --> 00:14:59,160
+thing you know getting into the Hobby
+
+378
+00:14:58,000 --> 00:15:00,880
+and playing around with the different
+
+379
+00:14:59,160 --> 00:15:02,880
+Grinders and and different burs nowaday
+
+380
+00:15:00,880 --> 00:15:05,839
+it's like it's pretty hard to go wrong
+
+381
+00:15:02,880 --> 00:15:08,399
+if you pick a good manufacturer and good
+
+382
+00:15:05,839 --> 00:15:10,000
+grinder you pick a good flat conle
+
+383
+00:15:08,399 --> 00:15:11,480
+they're going to make you great coffee
+
+384
+00:15:10,000 --> 00:15:13,240
+it's really going to come down to what
+
+385
+00:15:11,480 --> 00:15:14,440
+coffee you're using and also the water
+
+386
+00:15:13,240 --> 00:15:16,920
+that's just still the end of the day
+
+387
+00:15:14,440 --> 00:15:18,519
+right the grinder is a tool for that but
+
+388
+00:15:16,920 --> 00:15:21,360
+you got to use good water and coffee
+
+389
+00:15:18,519 --> 00:15:23,480
+that is reality so yeah otherwise that
+
+390
+00:15:21,360 --> 00:15:25,160
+just a quick take on you know Flats
+
+391
+00:15:23,480 --> 00:15:26,519
+versus conical some slight difference
+
+392
+00:15:25,160 --> 00:15:28,560
+you know high level and some of the
+
+393
+00:15:26,519 --> 00:15:30,920
+closer things hope that was helpful
+
+394
+00:15:28,560 --> 00:15:32,959
+Maybe made things more confusing but
+
+395
+00:15:30,920 --> 00:15:36,000
+yeah thank you so much for watching see
+
+396
+00:15:32,959 --> 00:15:36,000
+you guys later
+

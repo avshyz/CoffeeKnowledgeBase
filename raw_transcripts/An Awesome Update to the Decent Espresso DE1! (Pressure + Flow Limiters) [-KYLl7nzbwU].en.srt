@@ -1,0 +1,1412 @@
+1
+00:00:00,000 --> 00:00:04,080
+hey everyone really quick video because
+
+2
+00:00:02,000 --> 00:00:06,319
+this is such an exciting thing that i've
+
+3
+00:00:04,080 --> 00:00:07,120
+really been waiting for for forever
+
+4
+00:00:06,319 --> 00:00:09,760
+actually
+
+5
+00:00:07,120 --> 00:00:11,679
+in the most recent decent du1 app beta
+
+6
+00:00:09,760 --> 00:00:14,719
+we now have the ability to control
+
+7
+00:00:11,679 --> 00:00:16,000
+flow and pressure in the same step
+
+8
+00:00:14,719 --> 00:00:17,920
+essentially what you would have to do
+
+9
+00:00:16,000 --> 00:00:20,080
+before if you wanted to
+
+10
+00:00:17,920 --> 00:00:21,439
+have a profile go to the next step based
+
+11
+00:00:20,080 --> 00:00:23,519
+on certain conditions was
+
+12
+00:00:21,439 --> 00:00:25,439
+just make another step for example if
+
+13
+00:00:23,519 --> 00:00:28,160
+you had a shot that you wanted to
+
+14
+00:00:25,439 --> 00:00:29,359
+reach a maximum of nine bars before
+
+15
+00:00:28,160 --> 00:00:32,480
+going on to like
+
+16
+00:00:29,359 --> 00:00:33,120
+maybe eight bars six bars and gradually
+
+17
+00:00:32,480 --> 00:00:34,480
+decline
+
+18
+00:00:33,120 --> 00:00:36,559
+what you would have to do is you would
+
+19
+00:00:34,480 --> 00:00:39,040
+have to have made multiple steps
+
+20
+00:00:36,559 --> 00:00:39,680
+in order to compensate for that now what
+
+21
+00:00:39,040 --> 00:00:41,680
+you can do
+
+22
+00:00:39,680 --> 00:00:42,960
+is you can just have it all in one step
+
+23
+00:00:41,680 --> 00:00:44,320
+let me show you how it works so i have
+
+24
+00:00:42,960 --> 00:00:45,920
+the tablet here i'm going to show you
+
+25
+00:00:44,320 --> 00:00:47,520
+guys how to do it
+
+26
+00:00:45,920 --> 00:00:49,440
+first of all make sure your machine is
+
+27
+00:00:47,520 --> 00:00:52,719
+on the current beta as well as
+
+28
+00:00:49,440 --> 00:00:54,559
+the most recent software version uh
+
+29
+00:00:52,719 --> 00:00:56,559
+this probably will not be in beta
+
+30
+00:00:54,559 --> 00:00:58,719
+anymore as time goes on but
+
+31
+00:00:56,559 --> 00:01:00,640
+do that then what you'll do is i'm going
+
+32
+00:00:58,719 --> 00:01:03,600
+to use the rao a lounge as
+
+33
+00:01:00,640 --> 00:01:05,680
+my example profile because it's kind of
+
+34
+00:01:03,600 --> 00:01:08,240
+my favorite profile recently for
+
+35
+00:01:05,680 --> 00:01:09,680
+a straight espresso or not even a spread
+
+36
+00:01:08,240 --> 00:01:10,640
+i mean it's like a hybrid espresso but i
+
+37
+00:01:09,680 --> 00:01:12,799
+really like it
+
+38
+00:01:10,640 --> 00:01:13,920
+and what we'll want to do is go into the
+
+39
+00:01:12,799 --> 00:01:17,759
+advanced tab
+
+40
+00:01:13,920 --> 00:01:19,520
+here you'll see that we have one
+
+41
+00:01:17,759 --> 00:01:21,040
+this is only one step and it's an
+
+42
+00:01:19,520 --> 00:01:23,280
+advanced profile because
+
+43
+00:01:21,040 --> 00:01:25,040
+we now have access to all of this stuff
+
+44
+00:01:23,280 --> 00:01:27,680
+here and what you'll notice
+
+45
+00:01:25,040 --> 00:01:28,720
+is there is now an additional section
+
+46
+00:01:27,680 --> 00:01:29,759
+here if i can
+
+47
+00:01:28,720 --> 00:01:31,520
+show you here it's not even an
+
+48
+00:01:29,759 --> 00:01:32,960
+additional section but before if you
+
+49
+00:01:31,520 --> 00:01:35,119
+wanted to adjust
+
+50
+00:01:32,960 --> 00:01:36,640
+uh pressure or flow you would have to
+
+51
+00:01:35,119 --> 00:01:37,439
+pick between them you would have to be
+
+52
+00:01:36,640 --> 00:01:40,240
+like i want
+
+53
+00:01:37,439 --> 00:01:41,040
+this machine i want things to be set to
+
+54
+00:01:40,240 --> 00:01:43,759
+one flow
+
+55
+00:01:41,040 --> 00:01:44,880
+or one pressure you can never have both
+
+56
+00:01:43,759 --> 00:01:47,520
+now we can have both
+
+57
+00:01:44,880 --> 00:01:49,600
+so what does that actually mean well
+
+58
+00:01:47,520 --> 00:01:51,439
+previous to this if you wanted your pres
+
+59
+00:01:49,600 --> 00:01:52,399
+your shot to say decline if you hit a
+
+60
+00:01:51,439 --> 00:01:55,759
+certain
+
+61
+00:01:52,399 --> 00:01:58,880
+value you would use move on if down here
+
+62
+00:01:55,759 --> 00:02:00,880
+uh so say you wanted a shot to always
+
+63
+00:01:58,880 --> 00:02:03,119
+decline once it hits like nine bars you
+
+64
+00:02:00,880 --> 00:02:04,799
+would just have to make a lot of steps
+
+65
+00:02:03,119 --> 00:02:06,159
+now what we can do is we can have the
+
+66
+00:02:04,799 --> 00:02:09,759
+machine do it by itself
+
+67
+00:02:06,159 --> 00:02:10,879
+so it is now in here and we can just
+
+68
+00:02:09,759 --> 00:02:12,879
+have it say
+
+69
+00:02:10,879 --> 00:02:14,239
+flow at four and a half mils per second
+
+70
+00:02:12,879 --> 00:02:16,720
+but once
+
+71
+00:02:14,239 --> 00:02:18,480
+you limit at ni once you hit nine bars
+
+72
+00:02:16,720 --> 00:02:22,480
+decrease the flow essentially
+
+73
+00:02:18,480 --> 00:02:23,920
+so what will happen is uh it will
+
+74
+00:02:22,480 --> 00:02:25,599
+basically make sure your shot never
+
+75
+00:02:23,920 --> 00:02:28,000
+peaks above nine bars
+
+76
+00:02:25,599 --> 00:02:29,120
+and that really ensures that your at
+
+77
+00:02:28,000 --> 00:02:31,599
+least in this profile
+
+78
+00:02:29,120 --> 00:02:32,959
+things don't taste i guess that bad if
+
+79
+00:02:31,599 --> 00:02:35,040
+you truly mess up your
+
+80
+00:02:32,959 --> 00:02:36,640
+grind size if you wanted to do some more
+
+81
+00:02:35,040 --> 00:02:38,480
+adjustments to this
+
+82
+00:02:36,640 --> 00:02:39,920
+what you would do is at the bottom here
+
+83
+00:02:38,480 --> 00:02:41,680
+which you can't see because of android
+
+84
+00:02:39,920 --> 00:02:43,840
+there's a limits tab you click the
+
+85
+00:02:41,680 --> 00:02:44,160
+limits you'll see you'll notice this
+
+86
+00:02:43,840 --> 00:02:47,920
+here
+
+87
+00:02:44,160 --> 00:02:50,560
+this is new the uh limiter
+
+88
+00:02:47,920 --> 00:02:52,400
+range of actions uh i haven't fully ful
+
+89
+00:02:50,560 --> 00:02:52,640
+explored this but essentially what this
+
+90
+00:02:52,400 --> 00:02:55,599
+is
+
+91
+00:02:52,640 --> 00:02:56,560
+is this is like a deviation so for
+
+92
+00:02:55,599 --> 00:02:58,959
+example if
+
+93
+00:02:56,560 --> 00:03:00,959
+the machine detects that you hit
+
+94
+00:02:58,959 --> 00:03:03,440
+nine-ish bars or around that area
+
+95
+00:03:00,959 --> 00:03:04,959
+it could potentially peak or lower based
+
+96
+00:03:03,440 --> 00:03:06,720
+on 0.7 bars or
+
+97
+00:03:04,959 --> 00:03:08,400
+in this case 0.6 mils per second it's
+
+98
+00:03:06,720 --> 00:03:11,280
+kind of a deviation
+
+99
+00:03:08,400 --> 00:03:12,480
+this doesn't really happen unless the
+
+100
+00:03:11,280 --> 00:03:15,760
+first part
+
+101
+00:03:12,480 --> 00:03:17,440
+of your shot here isn't
+
+102
+00:03:15,760 --> 00:03:19,360
+uh be like you can't meet that
+
+103
+00:03:17,440 --> 00:03:20,319
+essentially uh so i don't really worry
+
+104
+00:03:19,360 --> 00:03:23,599
+about
+
+105
+00:03:20,319 --> 00:03:24,640
+the limits limiter action part what i do
+
+106
+00:03:23,599 --> 00:03:28,560
+really like
+
+107
+00:03:24,640 --> 00:03:30,080
+is this uh so now i can basically have
+
+108
+00:03:28,560 --> 00:03:32,640
+the machine do everything
+
+109
+00:03:30,080 --> 00:03:34,480
+in one step here instead of me making
+
+110
+00:03:32,640 --> 00:03:37,519
+like four different steps and keep
+
+111
+00:03:34,480 --> 00:03:39,200
+making like move on by so for example if
+
+112
+00:03:37,519 --> 00:03:40,560
+the machine peaks to nine bars then
+
+113
+00:03:39,200 --> 00:03:42,640
+decline the flow
+
+114
+00:03:40,560 --> 00:03:43,760
+it will now do it automatically and let
+
+115
+00:03:42,640 --> 00:03:46,720
+me show you real quick
+
+116
+00:03:43,760 --> 00:03:47,840
+uh some shots of what happens with and
+
+117
+00:03:46,720 --> 00:03:51,519
+without the
+
+118
+00:03:47,840 --> 00:03:54,239
+uh interlinking between the flow and
+
+119
+00:03:51,519 --> 00:03:56,400
+pressure limits so i have turned off
+
+120
+00:03:54,239 --> 00:03:58,080
+pump by flow here as you can see so
+
+121
+00:03:56,400 --> 00:03:59,920
+there's no pressure limit
+
+122
+00:03:58,080 --> 00:04:01,680
+what i'm going to do is i'm just going
+
+123
+00:03:59,920 --> 00:04:03,360
+to grind really fine
+
+124
+00:04:01,680 --> 00:04:04,720
+to show you what happens essentially
+
+125
+00:04:03,360 --> 00:04:08,080
+what will occur with the raw
+
+126
+00:04:04,720 --> 00:04:09,360
+launch at this value is the pressure
+
+127
+00:04:08,080 --> 00:04:10,319
+just going to spike off it's just going
+
+128
+00:04:09,360 --> 00:04:12,159
+to be insane
+
+129
+00:04:10,319 --> 00:04:14,080
+because we're grinding really fine then
+
+130
+00:04:12,159 --> 00:04:15,920
+what i'll do after is i'll turn on the
+
+131
+00:04:14,080 --> 00:04:17,519
+pressure limit for it to
+
+132
+00:04:15,920 --> 00:04:19,759
+start basically the machine to start
+
+133
+00:04:17,519 --> 00:04:22,320
+compensating if i if my pressure peaks
+
+134
+00:04:19,759 --> 00:04:24,479
+above nine bars it'll start decreasing
+
+135
+00:04:22,320 --> 00:04:25,759
+the flow and i'll have a shot that well
+
+136
+00:04:24,479 --> 00:04:29,520
+could be drinkable or
+
+137
+00:04:25,759 --> 00:04:32,479
+saved so i have prepared a shot and uh
+
+138
+00:04:29,520 --> 00:04:34,240
+what we'll do is i will just begin
+
+139
+00:04:32,479 --> 00:04:35,759
+pulling it right now
+
+140
+00:04:34,240 --> 00:04:37,360
+and actually i'll show you the data
+
+141
+00:04:35,759 --> 00:04:40,400
+basically what will happen
+
+142
+00:04:37,360 --> 00:04:42,160
+is this will just completely go crazy
+
+143
+00:04:40,400 --> 00:04:43,120
+because i ground really fine and the
+
+144
+00:04:42,160 --> 00:04:57,840
+pressure
+
+145
+00:04:43,120 --> 00:04:57,840
+uh there's no pressure limit set here
+
+146
+00:05:00,960 --> 00:05:06,479
+yep so our pressure is literally off the
+
+147
+00:05:03,680 --> 00:05:09,199
+chart at least with the inside skin here
+
+148
+00:05:06,479 --> 00:05:10,240
+because we've gone way too fine and uh
+
+149
+00:05:09,199 --> 00:05:13,600
+we're barely getting
+
+150
+00:05:10,240 --> 00:05:17,919
+any liquid uh so
+
+151
+00:05:13,600 --> 00:05:20,479
+that makes sense you know there you go
+
+152
+00:05:17,919 --> 00:05:22,960
+the profile stopped because uh i think
+
+153
+00:05:20,479 --> 00:05:24,800
+of time here if we look at this
+
+154
+00:05:22,960 --> 00:05:27,039
+that's what happens if you don't have
+
+155
+00:05:24,800 --> 00:05:30,160
+pressure limiter the pressure limit set
+
+156
+00:05:27,039 --> 00:05:32,160
+within the flow step now what i'll do
+
+157
+00:05:30,160 --> 00:05:34,400
+is i'm going to go back into advanced
+
+158
+00:05:32,160 --> 00:05:34,880
+and i am going to turn the pressure
+
+159
+00:05:34,400 --> 00:05:38,240
+limit
+
+160
+00:05:34,880 --> 00:05:41,039
+on so how all you have to do is you just
+
+161
+00:05:38,240 --> 00:05:41,600
+start hitting the hit hitting the plus
+
+162
+00:05:41,039 --> 00:05:45,280
+here
+
+163
+00:05:41,600 --> 00:05:46,720
+it's going to take a while two nine bars
+
+164
+00:05:45,280 --> 00:05:48,240
+and let's pull a shot using the same
+
+165
+00:05:46,720 --> 00:05:49,120
+exact grind setting and what you'll
+
+166
+00:05:48,240 --> 00:05:52,479
+notice
+
+167
+00:05:49,120 --> 00:05:54,639
+if is that the machine will try to
+
+168
+00:05:52,479 --> 00:05:58,240
+compensate for the fact that well
+
+169
+00:05:54,639 --> 00:05:59,600
+my grind is too fine and it's going to
+
+170
+00:05:58,240 --> 00:06:03,039
+try to basically
+
+171
+00:05:59,600 --> 00:06:06,160
+make sure that i don't spike to
+
+172
+00:06:03,039 --> 00:06:08,400
+13 bars we have now turned on pump uh
+
+173
+00:06:06,160 --> 00:06:09,520
+this pressure limit section so what the
+
+174
+00:06:08,400 --> 00:06:12,160
+machine should try to do
+
+175
+00:06:09,520 --> 00:06:13,520
+is it should try to prevent my pressure
+
+176
+00:06:12,160 --> 00:06:17,360
+from spiking above
+
+177
+00:06:13,520 --> 00:06:19,680
+nine bars as we see it's trying
+
+178
+00:06:17,360 --> 00:06:21,280
+here so instead of it spiking all the
+
+179
+00:06:19,680 --> 00:06:24,319
+way above 13
+
+180
+00:06:21,280 --> 00:06:27,840
+it has now decreased the flow
+
+181
+00:06:24,319 --> 00:06:30,560
+and now i'm actually getting some liquid
+
+182
+00:06:27,840 --> 00:06:31,600
+even though my grind size is so fine so
+
+183
+00:06:30,560 --> 00:06:34,080
+you can kind of see where
+
+184
+00:06:31,600 --> 00:06:34,880
+where this is going here uh this is not
+
+185
+00:06:34,080 --> 00:06:37,600
+dialed in
+
+186
+00:06:34,880 --> 00:06:38,960
+i'll grind one more example i'll make it
+
+187
+00:06:37,600 --> 00:06:42,960
+a little bit coarser
+
+188
+00:06:38,960 --> 00:06:45,840
+but as you see our pressure is not
+
+189
+00:06:42,960 --> 00:06:47,680
+it's like trying to actually go down to
+
+190
+00:06:45,840 --> 00:06:49,280
+that nine bar limit and we can see that
+
+191
+00:06:47,680 --> 00:06:51,759
+this is the section
+
+192
+00:06:49,280 --> 00:06:52,800
+where the machine has really tried to
+
+193
+00:06:51,759 --> 00:06:54,639
+compensate
+
+194
+00:06:52,800 --> 00:06:56,319
+this is a bit of an extreme example
+
+195
+00:06:54,639 --> 00:06:59,759
+because i ground so fine
+
+196
+00:06:56,319 --> 00:07:00,319
+we let the machine try to compensate by
+
+197
+00:06:59,759 --> 00:07:02,880
+lowering
+
+198
+00:07:00,319 --> 00:07:04,000
+the flow so our pressure did not spike
+
+199
+00:07:02,880 --> 00:07:06,319
+to like 13
+
+200
+00:07:04,000 --> 00:07:08,000
+12 and 13 bars this was a shot we just
+
+201
+00:07:06,319 --> 00:07:08,960
+pulled where we had the pressure limit
+
+202
+00:07:08,000 --> 00:07:10,960
+occur so
+
+203
+00:07:08,960 --> 00:07:12,160
+obviously if you grind too fine your
+
+204
+00:07:10,960 --> 00:07:14,639
+pressures will go crazy
+
+205
+00:07:12,160 --> 00:07:17,840
+and the machine did try to compensate
+
+206
+00:07:14,639 --> 00:07:17,840
+for that so look at this
+
+207
+00:07:18,560 --> 00:07:22,800
+so that right there is the machine
+
+208
+00:07:21,039 --> 00:07:25,280
+lowering the flow here
+
+209
+00:07:22,800 --> 00:07:27,199
+to compensate for the crazy pressure now
+
+210
+00:07:25,280 --> 00:07:30,319
+if we go here to the first shot
+
+211
+00:07:27,199 --> 00:07:30,960
+you'll see that we're literally off the
+
+212
+00:07:30,319 --> 00:07:32,240
+chart there
+
+213
+00:07:30,960 --> 00:07:34,800
+and you'll see at the bottom here the
+
+214
+00:07:32,240 --> 00:07:36,639
+machine did not try to
+
+215
+00:07:34,800 --> 00:07:38,639
+fully decrease the flow in order to
+
+216
+00:07:36,639 --> 00:07:41,759
+compensate for the crazy pressure
+
+217
+00:07:38,639 --> 00:07:43,120
+whereas this one did
+
+218
+00:07:41,759 --> 00:07:45,039
+by the way if you were curious the
+
+219
+00:07:43,120 --> 00:07:59,840
+reason why it stops is because our
+
+220
+00:07:45,039 --> 00:07:59,840
+volume is set to 100 mils here
+
+221
+00:08:34,110 --> 00:08:38,340
+[Applause]
+
+222
+00:08:50,800 --> 00:08:54,320
+okay so i hope you can see why i'm
+
+223
+00:08:52,880 --> 00:08:57,040
+really excited about this
+
+224
+00:08:54,320 --> 00:08:58,320
+this is basically that safety measure
+
+225
+00:08:57,040 --> 00:09:00,959
+that we can now have
+
+226
+00:08:58,320 --> 00:09:01,360
+that ensures that our shots don't well
+
+227
+00:09:00,959 --> 00:09:04,959
+go
+
+228
+00:09:01,360 --> 00:09:06,880
+too crazy i really like it for my longer
+
+229
+00:09:04,959 --> 00:09:08,240
+blooming profiles that are very very
+
+230
+00:09:06,880 --> 00:09:11,279
+grind size dependent
+
+231
+00:09:08,240 --> 00:09:14,000
+so if i'm just in the range of say that
+
+232
+00:09:11,279 --> 00:09:16,000
+nine to ten bars the profile and step
+
+233
+00:09:14,000 --> 00:09:18,480
+will now compensate for that
+
+234
+00:09:16,000 --> 00:09:20,240
+overall you know quick video but this is
+
+235
+00:09:18,480 --> 00:09:21,200
+a feature that you should totally take
+
+236
+00:09:20,240 --> 00:09:23,120
+advantage of your
+
+237
+00:09:21,200 --> 00:09:24,640
+advantage of if you're a de1 owner
+
+238
+00:09:23,120 --> 00:09:25,200
+because you really are missing out if
+
+239
+00:09:24,640 --> 00:09:27,519
+you
+
+240
+00:09:25,200 --> 00:09:28,399
+are trying to keep at if you're adding
+
+241
+00:09:27,519 --> 00:09:29,440
+all these steps
+
+242
+00:09:28,399 --> 00:09:31,440
+and it's really nice to have that
+
+243
+00:09:29,440 --> 00:09:32,880
+additional safety measure especially if
+
+244
+00:09:31,440 --> 00:09:34,640
+you are using
+
+245
+00:09:32,880 --> 00:09:36,080
+some of these very very grind size
+
+246
+00:09:34,640 --> 00:09:37,839
+dependent profiles
+
+247
+00:09:36,080 --> 00:09:39,680
+now that we have some sort of assistance
+
+248
+00:09:37,839 --> 00:09:40,160
+here within the step it makes styling in
+
+249
+00:09:39,680 --> 00:09:42,160
+those
+
+250
+00:09:40,160 --> 00:09:43,440
+a bit easier or at least you're not
+
+251
+00:09:42,160 --> 00:09:45,360
+wasting so much coffee
+
+252
+00:09:43,440 --> 00:09:46,640
+because the machine is actively trying
+
+253
+00:09:45,360 --> 00:09:48,480
+to save you
+
+254
+00:09:46,640 --> 00:09:49,680
+from those super crazy high pressure
+
+255
+00:09:48,480 --> 00:09:51,279
+coffee
+
+256
+00:09:49,680 --> 00:09:52,800
+you know the flavors that we don't like
+
+257
+00:09:51,279 --> 00:09:54,399
+crazy that there's now an
+
+258
+00:09:52,800 --> 00:09:57,440
+awesome update that just interlinking
+
+259
+00:09:54,399 --> 00:09:59,440
+those two and setting a fail safe now
+
+260
+00:09:57,440 --> 00:10:00,720
+built in condition to that particular
+
+261
+00:09:59,440 --> 00:10:03,279
+section of the step
+
+262
+00:10:00,720 --> 00:10:04,800
+really saves us a lot of time and effort
+
+263
+00:10:03,279 --> 00:10:05,839
+and we'll probably have a lot of shots
+
+264
+00:10:04,800 --> 00:10:07,920
+that now
+
+265
+00:10:05,839 --> 00:10:09,360
+work a lot better yeah the machine keeps
+
+266
+00:10:07,920 --> 00:10:12,240
+getting better as time goes on
+
+267
+00:10:09,360 --> 00:10:14,079
+this is currently in beta so you may
+
+268
+00:10:12,240 --> 00:10:17,600
+experience some weird things that happen
+
+269
+00:10:14,079 --> 00:10:19,360
+in the tablet but overall as time goes
+
+270
+00:10:17,600 --> 00:10:21,040
+on this is something that i'm fully
+
+271
+00:10:19,360 --> 00:10:22,800
+expecting to be implemented
+
+272
+00:10:21,040 --> 00:10:24,320
+and i'm very happy that the machine is
+
+273
+00:10:22,800 --> 00:10:26,560
+getting better as time goes on
+
+274
+00:10:24,320 --> 00:10:27,920
+so yeah thanks for watching okay i did
+
+275
+00:10:26,560 --> 00:10:30,800
+want to showcase
+
+276
+00:10:27,920 --> 00:10:32,560
+a flow profile for you guys this here is
+
+277
+00:10:30,800 --> 00:10:33,600
+the innovative long pre-infusion or
+
+278
+00:10:32,560 --> 00:10:35,680
+slayer profile
+
+279
+00:10:33,600 --> 00:10:37,920
+now the thing with the slayer profile is
+
+280
+00:10:35,680 --> 00:10:39,120
+uh some sometimes you
+
+281
+00:10:37,920 --> 00:10:40,320
+you know you'll look at this you'll be
+
+282
+00:10:39,120 --> 00:10:43,200
+like what the heck does this mean
+
+283
+00:10:40,320 --> 00:10:45,279
+because all you see is just a flow
+
+284
+00:10:43,200 --> 00:10:46,959
+parameter and until you start pulling
+
+285
+00:10:45,279 --> 00:10:49,680
+from some shots you won't
+
+286
+00:10:46,959 --> 00:10:51,519
+figure out what the pressure is now what
+
+287
+00:10:49,680 --> 00:10:54,800
+this does
+
+288
+00:10:51,519 --> 00:10:56,959
+is uh this profile is we pre-infuse for
+
+289
+00:10:54,800 --> 00:10:58,240
+37 seconds at 1.5 mils per second trying
+
+290
+00:10:56,959 --> 00:11:00,880
+to simulate the previous
+
+291
+00:10:58,240 --> 00:11:01,600
+pre-brew stage of the slayer machine
+
+292
+00:11:00,880 --> 00:11:03,680
+then
+
+293
+00:11:01,600 --> 00:11:04,720
+you ramp up your flow which will then
+
+294
+00:11:03,680 --> 00:11:07,440
+generate pressure
+
+295
+00:11:04,720 --> 00:11:08,480
+the thing is is oftentimes if you didn't
+
+296
+00:11:07,440 --> 00:11:10,399
+have this limiting
+
+297
+00:11:08,480 --> 00:11:13,040
+uh pressure option down here which you
+
+298
+00:11:10,399 --> 00:11:15,519
+will which i turned on by the way
+
+299
+00:11:13,040 --> 00:11:16,320
+you will get shots that ramp into 10 11
+
+300
+00:11:15,519 --> 00:11:18,480
+12 bars
+
+301
+00:11:16,320 --> 00:11:19,839
+so what happens down here is the top bar
+
+302
+00:11:18,480 --> 00:11:22,880
+here limits
+
+303
+00:11:19,839 --> 00:11:25,760
+our overall pressure and our bottom bar
+
+304
+00:11:22,880 --> 00:11:27,600
+down there is kind of that upper and
+
+305
+00:11:25,760 --> 00:11:28,640
+lower limit range that i was talking to
+
+306
+00:11:27,600 --> 00:11:31,040
+you guys about
+
+307
+00:11:28,640 --> 00:11:32,959
+in your advanced profiles so if i go
+
+308
+00:11:31,040 --> 00:11:33,680
+here and i pick like an advanced profile
+
+309
+00:11:32,959 --> 00:11:37,279
+and we
+
+310
+00:11:33,680 --> 00:11:39,920
+go into here say i turn on this uh
+
+311
+00:11:37,279 --> 00:11:41,040
+this flow limit here you'll you'll see
+
+312
+00:11:39,920 --> 00:11:43,839
+down here in
+
+313
+00:11:41,040 --> 00:11:45,440
+limits this is the limiter range
+
+314
+00:11:43,839 --> 00:11:46,959
+essentially so i'm not going to save
+
+315
+00:11:45,440 --> 00:11:48,959
+this but i'm going to go back to the
+
+316
+00:11:46,959 --> 00:11:50,399
+innovative long pre-infusion and and
+
+317
+00:11:48,959 --> 00:11:54,760
+that's really what this is here
+
+318
+00:11:50,399 --> 00:11:58,320
+so i want my shot to start essentially
+
+319
+00:11:54,760 --> 00:12:01,440
+declining its flow you know de1
+
+320
+00:11:58,320 --> 00:12:02,240
+fix the problem if the pressure goes
+
+321
+00:12:01,440 --> 00:12:05,600
+above
+
+322
+00:12:02,240 --> 00:12:08,240
+nine bars in this case if we rock it
+
+323
+00:12:05,600 --> 00:12:09,600
+over nine or nine and a half the flow
+
+324
+00:12:08,240 --> 00:12:11,519
+rate should decrease
+
+325
+00:12:09,600 --> 00:12:13,600
+from that two and a half mils per second
+
+326
+00:12:11,519 --> 00:12:15,839
+once the machine is actually
+
+327
+00:12:13,600 --> 00:12:17,279
+well trying to build pressure uh but
+
+328
+00:12:15,839 --> 00:12:18,639
+obviously it's layer profile so we're
+
+329
+00:12:17,279 --> 00:12:22,240
+pre-infusing at one and a half
+
+330
+00:12:18,639 --> 00:12:25,279
+mils per second and then once this
+
+331
+00:12:22,240 --> 00:12:29,279
+goes up to two and a half mils we
+
+332
+00:12:25,279 --> 00:12:33,279
+should be able to see um a
+
+333
+00:12:29,279 --> 00:12:36,959
+decline in pressure if our grind size is
+
+334
+00:12:33,279 --> 00:12:37,760
+fine enough okay so now we're seeing a
+
+335
+00:12:36,959 --> 00:12:40,639
+pressure
+
+336
+00:12:37,760 --> 00:12:41,360
+increase because of our flow and you'll
+
+337
+00:12:40,639 --> 00:12:42,560
+see
+
+338
+00:12:41,360 --> 00:12:44,959
+right there the machine try to
+
+339
+00:12:42,560 --> 00:12:45,760
+compensate just a little bit by reducing
+
+340
+00:12:44,959 --> 00:12:48,320
+the flow
+
+341
+00:12:45,760 --> 00:12:50,000
+and we're at that nine bars and now it's
+
+342
+00:12:48,320 --> 00:12:53,279
+decreasing
+
+343
+00:12:50,000 --> 00:12:53,839
+so this is an example of if we were to
+
+344
+00:12:53,279 --> 00:12:57,040
+grind
+
+345
+00:12:53,839 --> 00:13:00,399
+a little like if i didn't have the uh
+
+346
+00:12:57,040 --> 00:13:02,480
+pressure limit set there at this point
+
+347
+00:13:00,399 --> 00:13:03,519
+there our pressure would have probably
+
+348
+00:13:02,480 --> 00:13:07,360
+skyrocketed
+
+349
+00:13:03,519 --> 00:13:09,440
+above nine bars into say like 10 or 11
+
+350
+00:13:07,360 --> 00:13:10,560
+but this is just a quick example to show
+
+351
+00:13:09,440 --> 00:13:14,240
+you that yeah
+
+352
+00:13:10,560 --> 00:13:17,760
+the pressure limit here in this profile
+
+353
+00:13:14,240 --> 00:13:17,760
+actually is doing something
+

@@ -1,0 +1,1548 @@
+1
+00:00:00,440 --> 00:00:08,080
+okay I am here at cafet we got Mike and
+
+2
+00:00:05,279 --> 00:00:10,559
+he's going to talk a little bit about uh
+
+3
+00:00:08,080 --> 00:00:12,280
+Burr manufacturing because the last time
+
+4
+00:00:10,559 --> 00:00:14,400
+we were here we we didn't really show
+
+5
+00:00:12,280 --> 00:00:16,480
+the Burrs getting made we went over the
+
+6
+00:00:14,400 --> 00:00:18,320
+machines and all of that but we're going
+
+7
+00:00:16,480 --> 00:00:20,840
+to fire this machine up and talk a
+
+8
+00:00:18,320 --> 00:00:23,400
+little bit about how that uh works
+
+9
+00:00:20,840 --> 00:00:25,199
+because flat burs are you know really
+
+10
+00:00:23,400 --> 00:00:27,880
+interesting if you see here we have the
+
+11
+00:00:25,199 --> 00:00:31,279
+kind of the life cycle yeah of a birth
+
+12
+00:00:27,880 --> 00:00:33,360
+set um but I want wanted Mike to talk a
+
+13
+00:00:31,279 --> 00:00:35,960
+bit about this cuz he's in here every
+
+14
+00:00:33,360 --> 00:00:37,680
+day working on the burs and everything
+
+15
+00:00:35,960 --> 00:00:40,520
+else so we're going to make one of those
+
+16
+00:00:37,680 --> 00:00:44,600
+CR paddle burs for the new
+
+17
+00:00:40,520 --> 00:00:47,199
+98v so we've got it queued up over
+
+18
+00:00:44,600 --> 00:00:50,440
+here now this is a
+
+19
+00:00:47,199 --> 00:00:53,000
+blank that's all been ground super super
+
+20
+00:00:50,440 --> 00:00:54,640
+flat on both sides it's been heat
+
+21
+00:00:53,000 --> 00:00:57,399
+treated before it's
+
+22
+00:00:54,640 --> 00:01:00,440
+machined so there's not going to be any
+
+23
+00:00:57,399 --> 00:01:03,840
+Distortion it's mounted
+
+24
+00:01:00,440 --> 00:01:06,960
+at 2 Newton met which is the mounting
+
+25
+00:01:03,840 --> 00:01:10,119
+torque once it's inside the grinder so
+
+26
+00:01:06,960 --> 00:01:11,759
+the Machining torque and the install is
+
+27
+00:01:10,119 --> 00:01:13,920
+going to be the same so there's no
+
+28
+00:01:11,759 --> 00:01:15,640
+variance there and that's why it's
+
+29
+00:01:13,920 --> 00:01:18,200
+extremely extremely important to use
+
+30
+00:01:15,640 --> 00:01:20,200
+torque wrenches if you have a flat blade
+
+31
+00:01:18,200 --> 00:01:22,040
+screwdriver that mounts your Burr and
+
+32
+00:01:20,200 --> 00:01:24,320
+you don't have a way of knowing what
+
+33
+00:01:22,040 --> 00:01:26,960
+Distortion you're putting in there and
+
+34
+00:01:24,320 --> 00:01:29,600
+then you want to use a marker test you
+
+35
+00:01:26,960 --> 00:01:31,079
+may or may not um be happy with what you
+
+36
+00:01:29,600 --> 00:01:32,680
+get
+
+37
+00:01:31,079 --> 00:01:35,280
+all right so here we are we're all set
+
+38
+00:01:32,680 --> 00:01:40,200
+up we are going to
+
+39
+00:01:35,280 --> 00:01:44,799
+grab number nine we going to save
+
+40
+00:01:40,200 --> 00:01:44,799
+that and the robot will grab number
+
+41
+00:01:45,680 --> 00:01:53,240
+nine there he goes and so we've got an
+
+42
+00:01:50,320 --> 00:01:58,200
+RFID chip and an
+
+43
+00:01:53,240 --> 00:01:58,200
+antenna and it's going to read the RFID
+
+44
+00:01:58,280 --> 00:02:01,840
+chip pick it up
+
+45
+00:02:02,560 --> 00:02:09,039
+and that program for that specific
+
+46
+00:02:04,719 --> 00:02:11,480
+geometry is loaded up on that RFID chip
+
+47
+00:02:09,039 --> 00:02:15,920
+it will tell this CNC machine which is
+
+48
+00:02:11,480 --> 00:02:17,840
+like 18,000 lb so we get the Precision
+
+49
+00:02:15,920 --> 00:02:19,800
+out of the super heavyduty machine it
+
+50
+00:02:17,840 --> 00:02:24,200
+doesn't move it doesn't
+
+51
+00:02:19,800 --> 00:02:27,040
+vibrate so it'll stay very very aligned
+
+52
+00:02:24,200 --> 00:02:30,879
+while it's Machining five axis so it can
+
+53
+00:02:27,040 --> 00:02:36,000
+get this curved grinding path
+
+54
+00:02:30,879 --> 00:02:38,280
+by being able to rotate up and rotate on
+
+55
+00:02:36,000 --> 00:02:38,280
+that
+
+56
+00:02:40,840 --> 00:02:46,200
+axis so now the machine it's loaded and
+
+57
+00:02:44,200 --> 00:02:49,480
+it has been communicated to that we are
+
+58
+00:02:46,200 --> 00:02:52,159
+going to make that CR bur geometry so
+
+59
+00:02:49,480 --> 00:02:54,319
+all the different tools
+
+60
+00:02:52,159 --> 00:02:57,560
+required it's going to just cycle
+
+61
+00:02:54,319 --> 00:03:01,000
+through them and this is one of the
+
+62
+00:02:57,560 --> 00:03:03,640
+where we look at our tool
+
+63
+00:03:01,000 --> 00:03:07,519
+wear we have all we've got like 60 Tools
+
+64
+00:03:03,640 --> 00:03:10,280
+in here and like I think 15 of them make
+
+65
+00:03:07,519 --> 00:03:12,840
+a bur but we only get maybe 120 Minutes
+
+66
+00:03:10,280 --> 00:03:15,000
+of grind time out of one of these tools
+
+67
+00:03:12,840 --> 00:03:18,000
+because this material is so
+
+68
+00:03:15,000 --> 00:03:21,680
+hard so it's closing the Vie up on that
+
+69
+00:03:18,000 --> 00:03:21,680
+pallet into the
+
+70
+00:03:23,360 --> 00:03:30,680
+table and then what'll happen is we'll
+
+71
+00:03:26,720 --> 00:03:32,000
+have a probe come in and probe
+
+72
+00:03:30,680 --> 00:03:34,959
+that
+
+73
+00:03:32,000 --> 00:03:39,239
+Burr as a way to
+
+74
+00:03:34,959 --> 00:03:44,200
+verify that the machine is has what it's
+
+75
+00:03:39,239 --> 00:03:44,200
+expected to have so what the robot told
+
+76
+00:03:44,280 --> 00:03:50,959
+it it's going to come on and it's going
+
+77
+00:03:46,760 --> 00:03:54,360
+to test the thickness of that
+
+78
+00:03:50,959 --> 00:03:59,439
+and that's Z and it's going to do X and
+
+79
+00:03:54,360 --> 00:03:59,439
+Y AIS to find the center
+
+80
+00:04:00,000 --> 00:04:08,040
+so that all the cuts are radiated from
+
+81
+00:04:03,400 --> 00:04:08,040
+the center out and even all the way
+
+82
+00:04:09,799 --> 00:04:14,760
+around and then once it's happy with
+
+83
+00:04:12,000 --> 00:04:14,760
+that it'll go
+
+84
+00:04:15,720 --> 00:04:23,040
+up right here and it's happy and now
+
+85
+00:04:20,479 --> 00:04:25,320
+it'll go into the actual program and
+
+86
+00:04:23,040 --> 00:04:27,840
+start changing tools out and start
+
+87
+00:04:25,320 --> 00:04:29,720
+cutting that's so swapping the tools out
+
+88
+00:04:27,840 --> 00:04:32,240
+so that's the first cutting tool to run
+
+89
+00:04:29,720 --> 00:04:33,000
+roughing tool the coolant is going to
+
+90
+00:04:32,240 --> 00:04:37,440
+come
+
+91
+00:04:33,000 --> 00:04:40,039
+on and in about an hour we'll have a
+
+92
+00:04:37,440 --> 00:04:42,840
+finished almost finished it still has a
+
+93
+00:04:40,039 --> 00:04:46,000
+few steps in the process we still need
+
+94
+00:04:42,840 --> 00:04:48,479
+to polish it and clean it up and send it
+
+95
+00:04:46,000 --> 00:04:50,720
+out for coating of course but it takes
+
+96
+00:04:48,479 --> 00:04:53,199
+about an hour to get all the geometry
+
+97
+00:04:50,720 --> 00:04:53,199
+cut and
+
+98
+00:04:53,800 --> 00:04:59,000
+miled
+
+99
+00:04:55,759 --> 00:05:00,199
+wow so you'll come back and it'll look
+
+100
+00:04:59,000 --> 00:05:04,560
+like
+
+101
+00:05:00,199 --> 00:05:07,080
+um it'll look like that new bur yeah so
+
+102
+00:05:04,560 --> 00:05:09,320
+it'll look like which one over here the
+
+103
+00:05:07,080 --> 00:05:11,080
+new one from the 98 that we just talked
+
+104
+00:05:09,320 --> 00:05:12,400
+about but like we have to it has to get
+
+105
+00:05:11,080 --> 00:05:14,759
+coated and all of that right it has to
+
+106
+00:05:12,400 --> 00:05:17,160
+get coated and Polished and all that
+
+107
+00:05:14,759 --> 00:05:20,880
+first and we need another one to make it
+
+108
+00:05:17,160 --> 00:05:23,919
+a pair right so we really need 2 hours
+
+109
+00:05:20,880 --> 00:05:26,520
+to get one grinder uh just cut we still
+
+110
+00:05:23,919 --> 00:05:28,120
+have all those other processes so we'll
+
+111
+00:05:26,520 --> 00:05:30,280
+come back in an hour and we'll take a
+
+112
+00:05:28,120 --> 00:05:33,560
+look at that and we'll see what it looks
+
+113
+00:05:30,280 --> 00:05:35,319
+like welcome back back all right well we
+
+114
+00:05:33,560 --> 00:05:37,160
+stepped away and we came back right and
+
+115
+00:05:35,319 --> 00:05:39,160
+the it's now done so this is what does
+
+116
+00:05:37,160 --> 00:05:41,240
+it look like now so now you have all
+
+117
+00:05:39,160 --> 00:05:46,199
+your geometry
+
+118
+00:05:41,240 --> 00:05:50,000
+cut this is the new 98v CR 3 version
+
+119
+00:05:46,199 --> 00:05:52,680
+three but before I take it off every
+
+120
+00:05:50,000 --> 00:05:55,600
+single Burr we inspect under our
+
+121
+00:05:52,680 --> 00:05:58,400
+microscope for things like depth of cut
+
+122
+00:05:55,600 --> 00:06:00,919
+and width of exit as those are really
+
+123
+00:05:58,400 --> 00:06:04,520
+critical to to getting good flow rate
+
+124
+00:06:00,919 --> 00:06:06,360
+out or holding the coffee in and getting
+
+125
+00:06:04,520 --> 00:06:07,919
+it to grind to the right particle side
+
+126
+00:06:06,360 --> 00:06:10,520
+and this is pre-coating right this so
+
+127
+00:06:07,919 --> 00:06:12,520
+this was just cut from just cut from you
+
+128
+00:06:10,520 --> 00:06:16,199
+know the raw blank that's been heat
+
+129
+00:06:12,520 --> 00:06:19,199
+treated so 20 15 or 20 tools have gone
+
+130
+00:06:16,199 --> 00:06:21,880
+in there and cut this different geometry
+
+131
+00:06:19,199 --> 00:06:23,479
+and then came back out and is ready for
+
+132
+00:06:21,880 --> 00:06:27,199
+inspection now yeah I mean it's
+
+133
+00:06:23,479 --> 00:06:30,759
+beautiful looking yeah so every single
+
+134
+00:06:27,199 --> 00:06:33,680
+one whether it's 98 or 7 5 and even our
+
+135
+00:06:30,759 --> 00:06:36,720
+conical burs we put under the microscope
+
+136
+00:06:33,680 --> 00:06:40,560
+and things we are looking
+
+137
+00:06:36,720 --> 00:06:42,599
+for are again this depth of cut that it
+
+138
+00:06:40,560 --> 00:06:44,560
+makes it this is chamfered all the way
+
+139
+00:06:42,599 --> 00:06:48,440
+around the edge and we want to make sure
+
+140
+00:06:44,560 --> 00:06:51,680
+that exit goes all the way to or past
+
+141
+00:06:48,440 --> 00:06:54,680
+that champer and that allows the coffee
+
+142
+00:06:51,680 --> 00:06:57,400
+to exit the bur so we'll generally go
+
+143
+00:06:54,680 --> 00:06:59,639
+around and just look at all of those and
+
+144
+00:06:57,400 --> 00:07:02,759
+then this surface right here let me get
+
+145
+00:06:59,639 --> 00:07:02,759
+rid of the scale for a
+
+146
+00:07:02,800 --> 00:07:07,800
+second this surface right here that
+
+147
+00:07:04,919 --> 00:07:10,599
+we're looking at is
+
+148
+00:07:07,800 --> 00:07:13,639
+untouched surface from the surface
+
+149
+00:07:10,599 --> 00:07:16,240
+grinder so that's where we grind
+
+150
+00:07:13,639 --> 00:07:19,280
+everything super super flat so this is
+
+151
+00:07:16,240 --> 00:07:21,000
+untouched so we know that that is still
+
+152
+00:07:19,280 --> 00:07:23,440
+perfect that's why you see those streaks
+
+153
+00:07:21,000 --> 00:07:25,680
+so this is perfectly smooth and the End
+
+154
+00:07:23,440 --> 00:07:28,080
+Mill has come in and just cut the
+
+155
+00:07:25,680 --> 00:07:30,440
+geometry in
+
+156
+00:07:28,080 --> 00:07:32,039
+between and then we look down a little
+
+157
+00:07:30,440 --> 00:07:33,199
+further we can see some of the different
+
+158
+00:07:32,039 --> 00:07:35,240
+cuts and
+
+159
+00:07:33,199 --> 00:07:38,440
+Transitions and we're looking at these
+
+160
+00:07:35,240 --> 00:07:41,879
+like razor sharp edges and this is where
+
+161
+00:07:38,440 --> 00:07:42,960
+I will see like if a tool is wearing you
+
+162
+00:07:41,879 --> 00:07:44,479
+know I will
+
+163
+00:07:42,960 --> 00:07:47,759
+see
+
+164
+00:07:44,479 --> 00:07:50,319
+less smooth knife razor edges I will see
+
+165
+00:07:47,759 --> 00:07:54,560
+more Jagged
+
+166
+00:07:50,319 --> 00:07:56,120
+um similar to this yeah so you don't
+
+167
+00:07:54,560 --> 00:07:58,120
+want any of that you don't want that
+
+168
+00:07:56,120 --> 00:08:00,280
+these are going to flake off
+
+169
+00:07:58,120 --> 00:08:03,280
+eventually this is different bur
+
+170
+00:08:00,280 --> 00:08:04,759
+different Burr not ours I say whose but
+
+171
+00:08:03,280 --> 00:08:08,360
+it's just a
+
+172
+00:08:04,759 --> 00:08:11,039
+bur it exists um but you can see that is
+
+173
+00:08:08,360 --> 00:08:12,639
+not that's like a serrated bread knife
+
+174
+00:08:11,039 --> 00:08:15,440
+Jagged those things will break off and
+
+175
+00:08:12,639 --> 00:08:17,440
+end up in your coffee and we certainly
+
+176
+00:08:15,440 --> 00:08:19,520
+don't want that so that's what we're
+
+177
+00:08:17,440 --> 00:08:22,159
+looking at here when we do our
+
+178
+00:08:19,520 --> 00:08:25,479
+inspections is like the Precision there
+
+179
+00:08:22,159 --> 00:08:27,840
+you know and uh you can see some of this
+
+180
+00:08:25,479 --> 00:08:30,599
+patterning
+
+181
+00:08:27,840 --> 00:08:33,360
+here and and the tool for this only
+
+182
+00:08:30,599 --> 00:08:37,360
+lasts like what 10 uses or some I get
+
+183
+00:08:33,360 --> 00:08:39,200
+like 120 minutes out of the the the
+
+184
+00:08:37,360 --> 00:08:40,640
+finishing tool so the one that does the
+
+185
+00:08:39,200 --> 00:08:42,959
+finishing work the one that does the
+
+186
+00:08:40,640 --> 00:08:46,240
+rougher and does the hard cutting like
+
+187
+00:08:42,959 --> 00:08:49,040
+the Deep hard Fast Cuts I get way less
+
+188
+00:08:46,240 --> 00:08:51,399
+okay cuz this material is hardened
+
+189
+00:08:49,040 --> 00:08:52,760
+stainless steel so it's already like way
+
+190
+00:08:51,399 --> 00:08:56,519
+up there
+
+191
+00:08:52,760 --> 00:08:59,680
+on yep I got to make two of them so you
+
+192
+00:08:56,519 --> 00:09:03,760
+can see that super smooth finish
+
+193
+00:08:59,680 --> 00:09:05,720
+and then once we're happy with that and
+
+194
+00:09:03,760 --> 00:09:08,040
+we've put the scale up there and
+
+195
+00:09:05,720 --> 00:09:08,880
+depending upon you know what geometry
+
+196
+00:09:08,040 --> 00:09:11,200
+I'm
+
+197
+00:09:08,880 --> 00:09:13,519
+measuring I think we did this before in
+
+198
+00:09:11,200 --> 00:09:16,200
+the other yeah when you were here in
+
+199
+00:09:13,519 --> 00:09:19,560
+September but just measuring the width
+
+200
+00:09:16,200 --> 00:09:22,240
+of our exit so we know that that's
+
+201
+00:09:19,560 --> 00:09:24,399
+within what we want for this geometry so
+
+202
+00:09:22,240 --> 00:09:26,880
+for the CR it's not super critical but
+
+203
+00:09:24,399 --> 00:09:28,959
+for like our espresso lember it's super
+
+204
+00:09:26,880 --> 00:09:32,519
+hyper critical that that hits a certain
+
+205
+00:09:28,959 --> 00:09:35,320
+dimension of thickness um if it's too
+
+206
+00:09:32,519 --> 00:09:38,000
+small it's going to choke right
+
+207
+00:09:35,320 --> 00:09:41,079
+so but yeah at this stage once I'm happy
+
+208
+00:09:38,000 --> 00:09:43,600
+with it I make another so I have a
+
+209
+00:09:41,079 --> 00:09:46,240
+pair but then we'll throw them through
+
+210
+00:09:43,600 --> 00:09:49,200
+our tumblers and polish them up M so we
+
+211
+00:09:46,240 --> 00:09:51,120
+get this slick surface even Slicker then
+
+212
+00:09:49,200 --> 00:09:53,440
+we send it out for coating and then when
+
+213
+00:09:51,120 --> 00:09:56,279
+it comes back you know it'll look super
+
+214
+00:09:53,440 --> 00:09:58,800
+sandpapery like this
+
+215
+00:09:56,279 --> 00:10:00,079
+one this looks like you know pure
+
+216
+00:09:58,800 --> 00:10:02,440
+sandpaper
+
+217
+00:10:00,079 --> 00:10:03,920
+pits and you know Peaks and valleys
+
+218
+00:10:02,440 --> 00:10:06,680
+which is great that's the coating that's
+
+219
+00:10:03,920 --> 00:10:08,279
+what you're going to get you know but
+
+220
+00:10:06,680 --> 00:10:10,519
+different style right depending on what
+
+221
+00:10:08,279 --> 00:10:13,720
+you're going for exactly so we would
+
+222
+00:10:10,519 --> 00:10:15,760
+then throw this back in the tumbler and
+
+223
+00:10:13,720 --> 00:10:17,839
+level and even out all those Peaks and
+
+224
+00:10:15,760 --> 00:10:19,560
+valleys so it's not like your coffee is
+
+225
+00:10:17,839 --> 00:10:22,200
+going on rough
+
+226
+00:10:19,560 --> 00:10:26,120
+sandpaper but that
+
+227
+00:10:22,200 --> 00:10:28,200
+is a fur making in a nutshell yeah let's
+
+228
+00:10:26,120 --> 00:10:31,560
+go a little more in depth now into the
+
+229
+00:10:28,200 --> 00:10:32,760
+stages of the bir you bet so here's the
+
+230
+00:10:31,560 --> 00:10:35,680
+entire
+
+231
+00:10:32,760 --> 00:10:38,720
+lifespan from raw
+
+232
+00:10:35,680 --> 00:10:39,440
+material and every step along the way to
+
+233
+00:10:38,720 --> 00:10:43,200
+a
+
+234
+00:10:39,440 --> 00:10:49,079
+coated ready to be installed Burr and it
+
+235
+00:10:43,200 --> 00:10:52,680
+starts with a blank of stainless
+
+236
+00:10:49,079 --> 00:10:54,800
+steel that's not heat treated yet so
+
+237
+00:10:52,680 --> 00:10:57,959
+that will be what we do first is we will
+
+238
+00:10:54,800 --> 00:11:01,360
+heat treat these in our ovens at the
+
+239
+00:10:57,959 --> 00:11:03,760
+other space mhm bring it up to like
+
+240
+00:11:01,360 --> 00:11:05,800
+900° and we hold it there for a certain
+
+241
+00:11:03,760 --> 00:11:08,200
+amount of time and then we let it cool
+
+242
+00:11:05,800 --> 00:11:11,360
+down at a certain rate and what that
+
+243
+00:11:08,200 --> 00:11:15,600
+does is it it's like toast you got this
+
+244
+00:11:11,360 --> 00:11:17,639
+nice toasted burnt crispy crispy metal
+
+245
+00:11:15,600 --> 00:11:19,800
+right so that's kind of what it looks
+
+246
+00:11:17,639 --> 00:11:24,000
+like after the fact after it's been this
+
+247
+00:11:19,800 --> 00:11:28,240
+bronze color is is after it's been
+
+248
+00:11:24,000 --> 00:11:31,040
+toasted from this point once it's
+
+249
+00:11:28,240 --> 00:11:34,240
+toasted we will throw it into our lathe
+
+250
+00:11:31,040 --> 00:11:35,240
+and it will turn the outer Dimension and
+
+251
+00:11:34,240 --> 00:11:38,720
+inner
+
+252
+00:11:35,240 --> 00:11:41,200
+Dimension that we need it to be so 98 M
+
+253
+00:11:38,720 --> 00:11:43,639
+we need it to be 98 M and we need it to
+
+254
+00:11:41,200 --> 00:11:47,200
+be this diameter
+
+255
+00:11:43,639 --> 00:11:50,720
+for our bur carrier and our bur carrier
+
+256
+00:11:47,200 --> 00:11:52,519
+clamp so we have a machine that will do
+
+257
+00:11:50,720 --> 00:11:54,800
+it will hold it on the outside it'll
+
+258
+00:11:52,519 --> 00:11:57,040
+work on one side the machine will come
+
+259
+00:11:54,800 --> 00:11:58,920
+in and grab it from the inside and work
+
+260
+00:11:57,040 --> 00:12:01,920
+on the other side so that's how we get
+
+261
+00:11:58,920 --> 00:12:05,480
+hold on both sides at
+
+262
+00:12:01,920 --> 00:12:09,399
+once after that
+
+263
+00:12:05,480 --> 00:12:12,480
+point then I'm ready to take that crispy
+
+264
+00:12:09,399 --> 00:12:14,800
+toasty Burr and I'm ready to get rid of
+
+265
+00:12:12,480 --> 00:12:17,399
+all that burnt layer and that's what
+
+266
+00:12:14,800 --> 00:12:21,040
+happens in our surface grinder so I can
+
+267
+00:12:17,399 --> 00:12:24,399
+fit about 18 of these 98 Burrs side by
+
+268
+00:12:21,040 --> 00:12:27,639
+side on a electromagnetic Chuck so it
+
+269
+00:12:24,399 --> 00:12:29,800
+holds it down by magnet and then a
+
+270
+00:12:27,639 --> 00:12:32,920
+grinding wheel it's just a m a stone
+
+271
+00:12:29,800 --> 00:12:36,560
+wheel with a fine fine grit comes in
+
+272
+00:12:32,920 --> 00:12:39,720
+there and shaves it down Micron by
+
+273
+00:12:36,560 --> 00:12:42,199
+Micron um till I get all that toasty
+
+274
+00:12:39,720 --> 00:12:44,000
+crispiness off and I get this nice
+
+275
+00:12:42,199 --> 00:12:46,240
+smooth surface
+
+276
+00:12:44,000 --> 00:12:48,760
+finish I then I have to repeat the
+
+277
+00:12:46,240 --> 00:12:51,760
+process on the other side of all
+
+278
+00:12:48,760 --> 00:12:53,720
+18 until that's also smooth and then you
+
+279
+00:12:51,760 --> 00:12:57,279
+can see every
+
+280
+00:12:53,720 --> 00:12:59,760
+Burr is going to be tested for flatness
+
+281
+00:12:57,279 --> 00:13:02,760
+and so here's a blind version
+
+282
+00:12:59,760 --> 00:13:05,480
+no holes on one side mounting holes and
+
+283
+00:13:02,760 --> 00:13:08,320
+pin locators on the other so then I'll
+
+284
+00:13:05,480 --> 00:13:10,560
+take it and you can see here I've made a
+
+285
+00:13:08,320 --> 00:13:13,440
+sweep around you might be able to see
+
+286
+00:13:10,560 --> 00:13:16,000
+that in the reflection yep but we use a
+
+287
+00:13:13,440 --> 00:13:17,839
+another measuring device that I use that
+
+288
+00:13:16,000 --> 00:13:19,480
+has a carbide tip so that's how I can
+
+289
+00:13:17,839 --> 00:13:22,199
+look and see that it's actually been
+
+290
+00:13:19,480 --> 00:13:24,279
+tested is by that swirl and I'll just
+
+291
+00:13:22,199 --> 00:13:27,560
+test for flatness with that I'll go
+
+292
+00:13:24,279 --> 00:13:30,120
+along the outside and just measure that
+
+293
+00:13:27,560 --> 00:13:33,760
+it's within our tolerance for flatness
+
+294
+00:13:30,120 --> 00:13:36,560
+which is almost totally completely flat
+
+295
+00:13:33,760 --> 00:13:39,600
+at this stage that's when it goes into
+
+296
+00:13:36,560 --> 00:13:44,000
+the machine so we mounted it
+
+297
+00:13:39,600 --> 00:13:46,800
+up and we mount it at the install torque
+
+298
+00:13:44,000 --> 00:13:50,199
+and that's really really important
+
+299
+00:13:46,800 --> 00:13:52,920
+because we're pulling it down at 2
+
+300
+00:13:50,199 --> 00:13:54,720
+Newton met of torque so it's flat and
+
+301
+00:13:52,920 --> 00:13:56,519
+that's what it's going to get machined
+
+302
+00:13:54,720 --> 00:13:59,480
+at and that's what it's going to get
+
+303
+00:13:56,519 --> 00:14:01,399
+installed in your grinder at
+
+304
+00:13:59,480 --> 00:14:03,959
+but wait we're not
+
+305
+00:14:01,399 --> 00:14:05,040
+done so then you have your geometry cut
+
+306
+00:14:03,959 --> 00:14:09,519
+which we just
+
+307
+00:14:05,040 --> 00:14:11,279
+saw and then it goes into polishing so
+
+308
+00:14:09,519 --> 00:14:15,079
+you can see the difference
+
+309
+00:14:11,279 --> 00:14:16,800
+here super shiny and reflective kind of
+
+310
+00:14:15,079 --> 00:14:20,279
+dull
+
+311
+00:14:16,800 --> 00:14:22,800
+finish right yep you can see
+
+312
+00:14:20,279 --> 00:14:24,480
+that so we get that nice and smooth
+
+313
+00:14:22,800 --> 00:14:26,680
+because we know that this coating
+
+314
+00:14:24,480 --> 00:14:29,399
+process is going to be
+
+315
+00:14:26,680 --> 00:14:31,800
+rough and so if we can have a c surface
+
+316
+00:14:29,399 --> 00:14:33,839
+that's already smooth that will help
+
+317
+00:14:31,800 --> 00:14:34,600
+even out that coating that gets placed
+
+318
+00:14:33,839 --> 00:14:37,480
+on
+
+319
+00:14:34,600 --> 00:14:42,720
+there so after that then it actually has
+
+320
+00:14:37,480 --> 00:14:44,720
+to go back and get polished up so from
+
+321
+00:14:42,720 --> 00:14:49,360
+blank
+
+322
+00:14:44,720 --> 00:14:51,759
+in the the oven to the lathe to get
+
+323
+00:14:49,360 --> 00:14:55,399
+turned so that's two
+
+324
+00:14:51,759 --> 00:14:58,199
+machines right to the surface grinder
+
+325
+00:14:55,399 --> 00:15:00,959
+that's three machines to the geometry
+
+326
+00:14:58,199 --> 00:15:03,959
+cut that's four four machines to the
+
+327
+00:15:00,959 --> 00:15:06,040
+tumbling that's a machine so that's five
+
+328
+00:15:03,959 --> 00:15:08,639
+machines however many machines are
+
+329
+00:15:06,040 --> 00:15:10,560
+involved over here once we send them out
+
+330
+00:15:08,639 --> 00:15:13,920
+and then back to our
+
+331
+00:15:10,560 --> 00:15:17,639
+Tumblr and then so that's five different
+
+332
+00:15:13,920 --> 00:15:20,000
+machines just in house for one grind for
+
+333
+00:15:17,639 --> 00:15:22,399
+one for one ver for one and I got to do
+
+334
+00:15:20,000 --> 00:15:24,079
+a pair of those but I got to send a
+
+335
+00:15:22,399 --> 00:15:26,600
+batch out I'm not just sending one at a
+
+336
+00:15:24,079 --> 00:15:28,600
+time so I got to build up a stock of
+
+337
+00:15:26,600 --> 00:15:30,880
+them yeah and send it out yeah and then
+
+338
+00:15:28,600 --> 00:15:34,120
+send them out but like this takes some
+
+339
+00:15:30,880 --> 00:15:37,000
+time but that's the flavor as we just
+
+340
+00:15:34,120 --> 00:15:39,199
+saw it's kind of worth the time yeah I
+
+341
+00:15:37,000 --> 00:15:41,399
+think well it makes the coffee taste
+
+342
+00:15:39,199 --> 00:15:43,120
+good right that's right I mean
+
+343
+00:15:41,399 --> 00:15:44,759
+everything else aside the shape the
+
+344
+00:15:43,120 --> 00:15:46,319
+outside the base whatever that doesn't
+
+345
+00:15:44,759 --> 00:15:48,399
+matter you're not going to taste that in
+
+346
+00:15:46,319 --> 00:15:51,240
+the cup this is what matters right so
+
+347
+00:15:48,399 --> 00:15:53,759
+this is why we spend the most time on
+
+348
+00:15:51,240 --> 00:15:57,000
+this and the most amount of you know
+
+349
+00:15:53,759 --> 00:15:59,000
+machine resources and such on making and
+
+350
+00:15:57,000 --> 00:16:03,800
+tweaking and changing and getting new
+
+351
+00:15:59,000 --> 00:16:05,000
+ones so yeah that's for Life 101 thank
+
+352
+00:16:03,800 --> 00:16:07,399
+you for watching thank you for
+
+353
+00:16:05,000 --> 00:16:08,279
+explaining this you all right all right
+
+354
+00:16:07,399 --> 00:16:10,839
+see
+
+355
+00:16:08,279 --> 00:16:13,000
+you but yeah it's just to polish stuff
+
+356
+00:16:10,839 --> 00:16:15,639
+up yeah this is I mean if you want this
+
+357
+00:16:13,000 --> 00:16:18,680
+is a walnut
+
+358
+00:16:15,639 --> 00:16:19,600
+media so this is just walnut shell mhm
+
+359
+00:16:18,680 --> 00:16:24,000
+in
+
+360
+00:16:19,600 --> 00:16:27,600
+different finesses or courses uh coarses
+
+361
+00:16:24,000 --> 00:16:30,519
+and this is 3D printed my son actually
+
+362
+00:16:27,600 --> 00:16:31,959
+designed this as divider for these so I
+
+363
+00:16:30,519 --> 00:16:33,319
+took one of these home and we measured
+
+364
+00:16:31,959 --> 00:16:35,920
+everything on the inside and we threw it
+
+365
+00:16:33,319 --> 00:16:37,680
+in our 3D printer and we made them for
+
+366
+00:16:35,920 --> 00:16:41,959
+all these and you can see this Walnut
+
+367
+00:16:37,680 --> 00:16:44,319
+tumbling does a number on the plastic so
+
+368
+00:16:41,959 --> 00:16:46,600
+we have extra bits and Bobs you know
+
+369
+00:16:44,319 --> 00:16:48,519
+that we can just replace them cuz after
+
+370
+00:16:46,600 --> 00:16:50,560
+a while of those steel things in here
+
+371
+00:16:48,519 --> 00:16:53,279
+bouncing around in this you know walnut
+
+372
+00:16:50,560 --> 00:16:55,839
+shell wearing this stuff down so that's
+
+373
+00:16:53,279 --> 00:16:57,480
+really what gets that polish and it
+
+374
+00:16:55,839 --> 00:16:59,480
+looks and then you have to do this
+
+375
+00:16:57,480 --> 00:17:02,160
+process twice have to do this process
+
+376
+00:16:59,480 --> 00:17:04,880
+twice and we do it with the conical as
+
+377
+00:17:02,160 --> 00:17:07,640
+well um we'll throw inners in you know
+
+378
+00:17:04,880 --> 00:17:10,640
+two and we'll throw outers in the other
+
+379
+00:17:07,640 --> 00:17:13,120
+um back and forth back and forth
+
+380
+00:17:10,640 --> 00:17:16,839
+so that's tumbling and we usually run
+
+381
+00:17:13,120 --> 00:17:19,839
+these at night overnight um how many
+
+382
+00:17:16,839 --> 00:17:23,000
+hours well at 24 we start at night um
+
+383
+00:17:19,839 --> 00:17:24,839
+and then we can come back um and get it
+
+384
+00:17:23,000 --> 00:17:26,559
+back done you know in the afternoon
+
+385
+00:17:24,839 --> 00:17:30,080
+before we leave we can swap everything
+
+386
+00:17:26,559 --> 00:17:33,840
+out and turn them on and walk away so
+
+387
+00:17:30,080 --> 00:17:33,840
+yeah very cool
+

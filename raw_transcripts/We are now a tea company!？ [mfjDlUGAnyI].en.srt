@@ -1,0 +1,1328 @@
+1
+00:00:00,520 --> 00:00:06,440
+what are you doing hey
+
+2
+00:00:03,520 --> 00:00:10,400
+um I'm trying to I'm trying to Bro tea
+
+3
+00:00:06,440 --> 00:00:14,120
+so okay so secret technology that we
+
+4
+00:00:10,400 --> 00:00:15,559
+will eventually release on X Bloom but
+
+5
+00:00:14,120 --> 00:00:17,039
+um yeah we're just here for fun we
+
+6
+00:00:15,559 --> 00:00:20,600
+Richard we're hang out all right so we
+
+7
+00:00:17,039 --> 00:00:23,000
+have some Chinese red tea here and I'm
+
+8
+00:00:20,600 --> 00:00:25,119
+just going to this is my daily afternoon
+
+9
+00:00:23,000 --> 00:00:28,039
+routine so we we were this is a
+
+10
+00:00:25,119 --> 00:00:30,320
+prototype for T Brewer I'm can take a
+
+11
+00:00:28,039 --> 00:00:32,800
+close look I uh I actually did bring
+
+12
+00:00:30,320 --> 00:00:34,800
+this to a Bay Area coffee Meetup and I
+
+13
+00:00:32,800 --> 00:00:36,760
+showed people what it looked like but
+
+14
+00:00:34,800 --> 00:00:39,440
+we've never put it in we've never put it
+
+15
+00:00:36,760 --> 00:00:40,760
+out into the internet until now right so
+
+16
+00:00:39,440 --> 00:00:42,360
+you can of course you can use a scale
+
+17
+00:00:40,760 --> 00:00:45,320
+but I'm not that you know particular
+
+18
+00:00:42,360 --> 00:00:49,760
+about the ratio so you
+
+19
+00:00:45,320 --> 00:00:51,640
+can put this so so loose SLE tea put
+
+20
+00:00:49,760 --> 00:00:54,239
+this on loose sleeve tea and then you
+
+21
+00:00:51,640 --> 00:00:56,600
+can choose the CLE mode set the
+
+22
+00:00:54,239 --> 00:00:59,239
+temperature this is red tea a fermented
+
+23
+00:00:56,600 --> 00:01:01,800
+te so I go very high temperature and
+
+24
+00:00:59,239 --> 00:01:03,800
+then you press
+
+25
+00:01:01,800 --> 00:01:07,080
+so the water is going to come out very
+
+26
+00:01:03,800 --> 00:01:08,799
+hot so just be careful and it's going to
+
+27
+00:01:07,080 --> 00:01:12,920
+notice it's not going to
+
+28
+00:01:08,799 --> 00:01:16,400
+drip because it the the this dis Brewer
+
+29
+00:01:12,920 --> 00:01:18,360
+will actually do the steeping um how it
+
+30
+00:01:16,400 --> 00:01:20,439
+works is basically it rise to a certain
+
+31
+00:01:18,360 --> 00:01:23,280
+level and the Machine is going to
+
+32
+00:01:20,439 --> 00:01:25,720
+control the height of the water level so
+
+33
+00:01:23,280 --> 00:01:30,000
+it allows it to you know sit there and
+
+34
+00:01:25,720 --> 00:01:33,520
+steep right so typically I do 100 100 m
+
+35
+00:01:30,000 --> 00:01:36,360
+L and then I stop there just let Ste
+
+36
+00:01:33,520 --> 00:01:40,520
+just let it steep for a couple
+
+37
+00:01:36,360 --> 00:01:43,200
+minutes and once it's ready you just
+
+38
+00:01:40,520 --> 00:01:45,600
+pull in more water and the when the
+
+39
+00:01:43,200 --> 00:01:48,719
+water level above this this this cap
+
+40
+00:01:45,600 --> 00:01:51,360
+here it's going to drain everything down
+
+41
+00:01:48,719 --> 00:01:55,000
+right to this cup so you can do multiple
+
+42
+00:01:51,360 --> 00:01:57,439
+PS and eventually this can be done by uh
+
+43
+00:01:55,000 --> 00:02:00,200
+by by recipe so yeah I'm not looking
+
+44
+00:01:57,439 --> 00:02:02,360
+forward to figuring that out
+
+45
+00:02:00,200 --> 00:02:04,280
+yeah so um anybody who actually follows
+
+46
+00:02:02,360 --> 00:02:05,840
+along cuz like you know we we put this
+
+47
+00:02:04,280 --> 00:02:07,439
+goofy stuff out here I put it on my
+
+48
+00:02:05,840 --> 00:02:08,840
+YouTube channel because it's it you know
+
+49
+00:02:07,439 --> 00:02:12,680
+this is like we're we're playing around
+
+50
+00:02:08,840 --> 00:02:15,440
+with it but basically um the thought is
+
+51
+00:02:12,680 --> 00:02:17,440
+we want to look at doing tea and we are
+
+52
+00:02:15,440 --> 00:02:18,640
+doing we have a te Brewer but the kind
+
+53
+00:02:17,440 --> 00:02:20,000
+of same idea where it's like you know
+
+54
+00:02:18,640 --> 00:02:21,840
+you can control everything with the app
+
+55
+00:02:20,000 --> 00:02:25,319
+and we've built we spent so much time
+
+56
+00:02:21,840 --> 00:02:28,519
+building out apps and all of that is um
+
+57
+00:02:25,319 --> 00:02:31,959
+you know maybe like a card that says put
+
+58
+00:02:28,519 --> 00:02:33,200
+5 G of slea T into there and then run
+
+59
+00:02:31,959 --> 00:02:35,200
+the thing and then it does everything
+
+60
+00:02:33,200 --> 00:02:37,239
+for you but I actually been really
+
+61
+00:02:35,200 --> 00:02:39,400
+enjoying this uh just doing this where
+
+62
+00:02:37,239 --> 00:02:42,519
+we're just hanging out we're brewing tea
+
+63
+00:02:39,400 --> 00:02:44,760
+kind of like style right yeah so I
+
+64
+00:02:42,519 --> 00:02:47,879
+usually do do work while have my machine
+
+65
+00:02:44,760 --> 00:02:50,680
+that sit next to me and if I'm Cy I want
+
+66
+00:02:47,879 --> 00:02:53,680
+to have a tea just look at this like if
+
+67
+00:02:50,680 --> 00:02:55,400
+one minute passed so if you want like oh
+
+68
+00:02:53,680 --> 00:02:57,840
+I'm feel like I'm drink just just put
+
+69
+00:02:55,400 --> 00:02:59,360
+water into it and see the water level
+
+70
+00:02:57,840 --> 00:03:00,440
+when the water level arrives to a
+
+71
+00:02:59,360 --> 00:03:04,480
+certain point
+
+72
+00:03:00,440 --> 00:03:07,280
+it is I think called a Pythagoras siphon
+
+73
+00:03:04,480 --> 00:03:09,599
+siphon yeah so and now it start draining
+
+74
+00:03:07,280 --> 00:03:11,720
+and it will drain all the way and so
+
+75
+00:03:09,599 --> 00:03:13,120
+that's going to be your first pull right
+
+76
+00:03:11,720 --> 00:03:16,319
+first pool of tea and then usually for
+
+77
+00:03:13,120 --> 00:03:18,280
+the red tea um you can do multiple pulls
+
+78
+00:03:16,319 --> 00:03:20,040
+uh I don't care too much of the number
+
+79
+00:03:18,280 --> 00:03:23,200
+of the pools it would typically last me
+
+80
+00:03:20,040 --> 00:03:25,280
+for like a whole after maybe two hours T
+
+81
+00:03:23,200 --> 00:03:26,799
+Brewing session cuz that's a that's a
+
+82
+00:03:25,280 --> 00:03:28,799
+very different thing for anyone who has
+
+83
+00:03:26,799 --> 00:03:31,280
+not done like a t- brewing session is it
+
+84
+00:03:28,799 --> 00:03:34,879
+is like a whole experience we're talking
+
+85
+00:03:31,280 --> 00:03:36,560
+this is a thing we taste this one then
+
+86
+00:03:34,879 --> 00:03:38,439
+make yeah yeah we'll go ahead and taste
+
+87
+00:03:36,560 --> 00:03:41,200
+it you know you do one steep here it's
+
+88
+00:03:38,439 --> 00:03:44,040
+like The gung Fu style where you keep um
+
+89
+00:03:41,200 --> 00:03:47,239
+steeping and you can experience how the
+
+90
+00:03:44,040 --> 00:03:48,560
+tea flavor changes um and you know you
+
+91
+00:03:47,239 --> 00:03:53,200
+can kind of keep getting it over and
+
+92
+00:03:48,560 --> 00:03:56,920
+over uh because this guy won't release
+
+93
+00:03:53,200 --> 00:03:59,040
+until we hit a certain value but yeah
+
+94
+00:03:56,920 --> 00:04:00,400
+you can have like your long half an hour
+
+95
+00:03:59,040 --> 00:04:03,760
+to an hour
+
+96
+00:04:00,400 --> 00:04:06,159
+te sessions yeah cuz the skill knows how
+
+97
+00:04:03,760 --> 00:04:07,799
+much water is getting drin and you know
+
+98
+00:04:06,159 --> 00:04:09,439
+how much water is pulled out so you know
+
+99
+00:04:07,799 --> 00:04:12,239
+you can't calculate in real time the
+
+100
+00:04:09,439 --> 00:04:14,599
+water levels um in the
+
+101
+00:04:12,239 --> 00:04:16,519
+dripper oh you call it bre right we
+
+102
+00:04:14,599 --> 00:04:18,440
+should call it Brewer yeah this is a tea
+
+103
+00:04:16,519 --> 00:04:20,040
+Brewer yeah so that there's our first
+
+104
+00:04:18,440 --> 00:04:24,000
+steep right we're getting the next steep
+
+105
+00:04:20,040 --> 00:04:26,240
+going I still am learning about tea yeah
+
+106
+00:04:24,000 --> 00:04:29,039
+we're still learning um but it's been
+
+107
+00:04:26,240 --> 00:04:30,240
+fun y this has been the secret thing
+
+108
+00:04:29,039 --> 00:04:33,000
+that we
+
+109
+00:04:30,240 --> 00:04:35,880
+are now publicly talking about but it's
+
+110
+00:04:33,000 --> 00:04:39,199
+not actually on any of our public
+
+111
+00:04:35,880 --> 00:04:41,759
+channels yeah yeah um I think nobody has
+
+112
+00:04:39,199 --> 00:04:43,320
+used this the siphon idea right in a
+
+113
+00:04:41,759 --> 00:04:46,520
+brewer of T I don't know we we haven't
+
+114
+00:04:43,320 --> 00:04:48,520
+done a really IP research but it seems
+
+115
+00:04:46,520 --> 00:04:50,120
+we're very proud of this this design
+
+116
+00:04:48,520 --> 00:04:52,479
+yeah I mean it's just fun too right this
+
+117
+00:04:50,120 --> 00:04:55,280
+is fun where you guys may have seen the
+
+118
+00:04:52,479 --> 00:04:56,759
+cup of noodle ad where you you use this
+
+119
+00:04:55,280 --> 00:04:58,960
+guy just to heat of water for a cup of
+
+120
+00:04:56,759 --> 00:05:00,400
+noodles um but if you really think about
+
+121
+00:04:58,960 --> 00:05:02,840
+it right this is is a variable
+
+122
+00:05:00,400 --> 00:05:04,560
+temperature spout and you can heat up
+
+123
+00:05:02,840 --> 00:05:07,800
+water and you can you know we we got the
+
+124
+00:05:04,560 --> 00:05:10,360
+tea now tea recipes kind of we got to
+
+125
+00:05:07,800 --> 00:05:14,039
+look into figure it all out um this is
+
+126
+00:05:10,360 --> 00:05:16,880
+the same material as our dripper if I
+
+127
+00:05:14,039 --> 00:05:19,440
+believe yes it should be the TR it's
+
+128
+00:05:16,880 --> 00:05:21,319
+just transparent it was a matth finish
+
+129
+00:05:19,440 --> 00:05:25,080
+yeah so it's cool you can see the tea
+
+130
+00:05:21,319 --> 00:05:29,280
+being brewed uh there maybe a colored
+
+131
+00:05:25,080 --> 00:05:31,360
+Omni dripper for coffee coming soon oh
+
+132
+00:05:29,280 --> 00:05:32,919
+spoiler but obviously we can app control
+
+133
+00:05:31,360 --> 00:05:34,520
+everything and whatever but I think it's
+
+134
+00:05:32,919 --> 00:05:36,319
+more fun right whatever we're doing
+
+135
+00:05:34,520 --> 00:05:39,199
+right now you just hang out put the
+
+136
+00:05:36,319 --> 00:05:42,680
+thing on the table brew coffee or brw
+
+137
+00:05:39,199 --> 00:05:44,000
+tea brw tea and coffee um make cup of
+
+138
+00:05:42,680 --> 00:05:46,479
+noodles too yeah we'll find some good
+
+139
+00:05:44,000 --> 00:05:48,840
+teas for for you guys yeah
+
+140
+00:05:46,479 --> 00:05:50,520
+yeah that's I'm supposed to do that
+
+141
+00:05:48,840 --> 00:05:53,199
+right yeah you're supposed to do that
+
+142
+00:05:50,520 --> 00:05:55,160
+yeah yeah so um this is coming out at
+
+143
+00:05:53,199 --> 00:05:57,280
+some point in time hopefully hopefully
+
+144
+00:05:55,160 --> 00:05:58,600
+we get it out end of the year or maybe
+
+145
+00:05:57,280 --> 00:06:00,400
+you know maybe if you guys like it we'll
+
+146
+00:05:58,600 --> 00:06:03,080
+just throw it up on the website and you
+
+147
+00:06:00,400 --> 00:06:06,520
+can just play around with it but um yeah
+
+148
+00:06:03,080 --> 00:06:09,240
+you do multiple seeps here it does
+
+149
+00:06:06,520 --> 00:06:10,880
+produce I'm learning more about teas and
+
+150
+00:06:09,240 --> 00:06:13,199
+I have really enjoyed the te's coming
+
+151
+00:06:10,880 --> 00:06:16,360
+off of this I generally find I like a
+
+152
+00:06:13,199 --> 00:06:18,720
+stronger cup where you need to just let
+
+153
+00:06:16,360 --> 00:06:21,599
+it steep longer and we just add more
+
+154
+00:06:18,720 --> 00:06:25,319
+water in here there you go it goes over
+
+155
+00:06:21,599 --> 00:06:28,080
+I'm going to get you guys into there so
+
+156
+00:06:25,319 --> 00:06:30,120
+see it it just goes out there yeah the
+
+157
+00:06:28,080 --> 00:06:31,479
+second second push should be stronger
+
+158
+00:06:30,120 --> 00:06:32,599
+yeah but it's but that's the fun thing
+
+159
+00:06:31,479 --> 00:06:36,240
+with tea is like you know here I'm going
+
+160
+00:06:32,599 --> 00:06:36,240
+to taste this first
+
+161
+00:06:37,639 --> 00:06:43,800
+layer te is so interesting yeah um
+
+162
+00:06:41,639 --> 00:06:48,599
+really a really transformative beverage
+
+163
+00:06:43,800 --> 00:06:51,360
+actually at least this style one more me
+
+164
+00:06:48,599 --> 00:06:53,800
+mhm thank you yeah see the color is is
+
+165
+00:06:51,360 --> 00:06:55,879
+definitely yeah the color changes and
+
+166
+00:06:53,800 --> 00:06:57,080
+you can definitely get around at least
+
+167
+00:06:55,879 --> 00:06:59,639
+I'm learning you know you can get like
+
+168
+00:06:57,080 --> 00:07:02,280
+three to five different Steeps depending
+
+169
+00:06:59,639 --> 00:07:05,000
+on tea um how this works is you know
+
+170
+00:07:02,280 --> 00:07:07,199
+works much better with the loose leaf
+
+171
+00:07:05,000 --> 00:07:11,160
+right this these are like you know the
+
+172
+00:07:07,199 --> 00:07:14,319
+whole leaves here and then when you're
+
+173
+00:07:11,160 --> 00:07:16,120
+done with it you just kind of rinse it
+
+174
+00:07:14,319 --> 00:07:17,800
+out and we'll show you that later might
+
+175
+00:07:16,120 --> 00:07:19,160
+as well do more Steeps cuz that's the
+
+176
+00:07:17,800 --> 00:07:22,680
+fun thing with tea is you can get such a
+
+177
+00:07:19,160 --> 00:07:25,319
+large extension of flavors you know you
+
+178
+00:07:22,680 --> 00:07:27,400
+just like play around with it and it's
+
+179
+00:07:25,319 --> 00:07:29,400
+relatively easy to do cuz you just press
+
+180
+00:07:27,400 --> 00:07:31,879
+the button and set the temperature right
+
+181
+00:07:29,400 --> 00:07:34,440
+yeah um just have to watch watch the
+
+182
+00:07:31,879 --> 00:07:37,240
+level yeah or you can be a nerd and use
+
+183
+00:07:34,440 --> 00:07:38,639
+the app and program everything yeah I
+
+184
+00:07:37,240 --> 00:07:41,240
+know a lot of people are going another
+
+185
+00:07:38,639 --> 00:07:44,080
+way that's another way of um doing it
+
+186
+00:07:41,240 --> 00:07:46,440
+yeah but I'll find your favorite like
+
+187
+00:07:44,080 --> 00:07:48,479
+tea vendor and work with them and figure
+
+188
+00:07:46,440 --> 00:07:50,440
+out a recipe for the team you going
+
+189
+00:07:48,479 --> 00:07:52,159
+spend a whole afternoon just doing yeah
+
+190
+00:07:50,440 --> 00:07:53,759
+I mean it's fun right that's the type of
+
+191
+00:07:52,159 --> 00:07:57,440
+thing hello there
+
+192
+00:07:53,759 --> 00:08:00,000
+it don't lick don't lick the lens yeah
+
+193
+00:07:57,440 --> 00:08:03,639
+so you can just brew a bunch of tea
+
+194
+00:08:00,000 --> 00:08:05,919
+it's fun um I'm actually really curious
+
+195
+00:08:03,639 --> 00:08:09,879
+what people do with this
+
+196
+00:08:05,919 --> 00:08:12,360
+I we are now a Tea Company it's over
+
+197
+00:08:09,879 --> 00:08:15,680
+well anything that requires steeping you
+
+198
+00:08:12,360 --> 00:08:18,120
+can use the stu oh right is it right
+
+199
+00:08:15,680 --> 00:08:22,000
+yeah you can make soup
+
+200
+00:08:18,120 --> 00:08:26,240
+now you make soup yeah we the sou
+
+201
+00:08:22,000 --> 00:08:28,120
+business now uh pasta I don't know
+
+202
+00:08:26,240 --> 00:08:30,919
+somebody can cook I mean we've already
+
+203
+00:08:28,120 --> 00:08:32,839
+had people make up noodles with this I
+
+204
+00:08:30,919 --> 00:08:34,120
+think a lot of the higher end te's or
+
+205
+00:08:32,839 --> 00:08:36,000
+you know I don't know much about te but
+
+206
+00:08:34,120 --> 00:08:38,200
+a lot of the a lot of people really like
+
+207
+00:08:36,000 --> 00:08:40,640
+the the bigger leaves right or like the
+
+208
+00:08:38,200 --> 00:08:44,240
+loose leav or it's stuff that expand
+
+209
+00:08:40,640 --> 00:08:45,760
+when you add um hot water on it right
+
+210
+00:08:44,240 --> 00:08:47,000
+yeah everybody is in the companies
+
+211
+00:08:45,760 --> 00:08:47,959
+learning about tea right now there so
+
+212
+00:08:47,000 --> 00:08:49,720
+we're so
+
+213
+00:08:47,959 --> 00:08:54,399
+excited
+
+214
+00:08:49,720 --> 00:08:56,240
+yeah yeah this is our uh our next next
+
+215
+00:08:54,399 --> 00:08:58,600
+release we're in the tea business
+
+216
+00:08:56,240 --> 00:09:00,839
+now it's very enjoyable it's like a
+
+217
+00:08:58,600 --> 00:09:02,839
+different type of caffeine or least how
+
+218
+00:09:00,839 --> 00:09:04,360
+it hits me it's I think like the
+
+219
+00:09:02,839 --> 00:09:06,480
+caffeine I get from the from the teas
+
+220
+00:09:04,360 --> 00:09:08,600
+when I've been brewing with it is more
+
+221
+00:09:06,480 --> 00:09:11,760
+it's not like so upfront it's more like
+
+222
+00:09:08,600 --> 00:09:14,680
+extension of energy so it's a bit
+
+223
+00:09:11,760 --> 00:09:16,720
+different but I don't know well it has
+
+224
+00:09:14,680 --> 00:09:18,440
+caffeine that hits you in about like
+
+225
+00:09:16,720 --> 00:09:21,120
+after 30 minutes and then you have
+
+226
+00:09:18,440 --> 00:09:23,640
+another compound chemical I don't know
+
+227
+00:09:21,120 --> 00:09:25,560
+the name of it in English but okay it
+
+228
+00:09:23,640 --> 00:09:27,079
+actually will calm you down that's why a
+
+229
+00:09:25,560 --> 00:09:28,880
+lot of monks and when they do the
+
+230
+00:09:27,079 --> 00:09:32,120
+meditation they they like to drink the
+
+231
+00:09:28,880 --> 00:09:36,079
+tea it's really um and it's like
+
+232
+00:09:32,120 --> 00:09:38,079
+therapeutic um for tea yeah that's I
+
+233
+00:09:36,079 --> 00:09:40,279
+think that's the main difference between
+
+234
+00:09:38,079 --> 00:09:41,760
+but but that's like the fun thing or you
+
+235
+00:09:40,279 --> 00:09:44,640
+know we'll we'll we'll see how people
+
+236
+00:09:41,760 --> 00:09:46,839
+like this when we release it I I have a
+
+237
+00:09:44,640 --> 00:09:47,880
+feeling that people will this is going
+
+238
+00:09:46,839 --> 00:09:48,720
+to take you know people going to have to
+
+239
+00:09:47,880 --> 00:09:50,000
+learn about it you're going to need to
+
+240
+00:09:48,720 --> 00:09:52,600
+learn about tea you know if you've
+
+241
+00:09:50,000 --> 00:09:55,880
+gotten through coffee with us we are
+
+242
+00:09:52,600 --> 00:09:57,680
+also learning about tea with you so yeah
+
+243
+00:09:55,880 --> 00:09:59,399
+hopefully we have some very smart
+
+244
+00:09:57,680 --> 00:10:02,120
+customers out there who are tea
+
+245
+00:09:59,399 --> 00:10:04,079
+Enthusiast but um so far it's been fun
+
+246
+00:10:02,120 --> 00:10:05,399
+and at least from my coffee palette I've
+
+247
+00:10:04,079 --> 00:10:08,360
+really been enjoying the te's that
+
+248
+00:10:05,399 --> 00:10:10,079
+coming off of the the machine um right
+
+249
+00:10:08,360 --> 00:10:11,200
+but it's just fun you know put on the
+
+250
+00:10:10,079 --> 00:10:14,320
+table you know we put the machine on the
+
+251
+00:10:11,200 --> 00:10:14,320
+table and just brewed
+
+252
+00:10:24,000 --> 00:10:29,399
+tea so you can also if you want to spend
+
+253
+00:10:27,720 --> 00:10:32,040
+a lot of time programming it you could
+
+254
+00:10:29,399 --> 00:10:34,560
+just make a whole entire cup of tea or a
+
+255
+00:10:32,040 --> 00:10:36,360
+caraffe of tea if you wanted to just
+
+256
+00:10:34,560 --> 00:10:40,279
+have all those different layers mixed
+
+257
+00:10:36,360 --> 00:10:41,959
+together but I find that if you uh do
+
+258
+00:10:40,279 --> 00:10:43,000
+multiple Steeps and you enjoy it that
+
+259
+00:10:41,959 --> 00:10:44,560
+way I think that's how you're supposed
+
+260
+00:10:43,000 --> 00:10:48,240
+to enjoy it anyway like The gung Fu
+
+261
+00:10:44,560 --> 00:10:50,560
+style um it will you know you'll enjoy
+
+262
+00:10:48,240 --> 00:10:53,680
+the the tea a lot more but I have seen
+
+263
+00:10:50,560 --> 00:10:55,519
+some tea shops and cafes now say like oh
+
+264
+00:10:53,680 --> 00:10:57,519
+you can buy a Gung Fu style beverage and
+
+265
+00:10:55,519 --> 00:10:59,440
+it's just multiple Steeps combined
+
+266
+00:10:57,519 --> 00:11:02,600
+together um so you could do something
+
+267
+00:10:59,440 --> 00:11:05,839
+like that with this but um yep yeah
+
+268
+00:11:02,600 --> 00:11:08,600
+we've kind of thank you we've kind of
+
+269
+00:11:05,839 --> 00:11:12,000
+been um experimenting with the Brewer
+
+270
+00:11:08,600 --> 00:11:14,240
+more um and this is like I think our
+
+271
+00:11:12,000 --> 00:11:16,240
+fifth or six want some so yeah when
+
+272
+00:11:14,240 --> 00:11:19,600
+you're done brewing tea it comes off
+
+273
+00:11:16,240 --> 00:11:22,519
+just like our other Brewers the tea
+
+274
+00:11:19,600 --> 00:11:24,120
+leaves there you can be careful I think
+
+275
+00:11:22,519 --> 00:11:28,079
+it's pretty yeah it'll get
+
+276
+00:11:24,120 --> 00:11:29,720
+hot yeah it'll be hot so take it out
+
+277
+00:11:28,079 --> 00:11:31,320
+take it out and then you can see the
+
+278
+00:11:29,720 --> 00:11:32,160
+structure there and you're just rinsing
+
+279
+00:11:31,320 --> 00:11:34,680
+the water yeah you should rinse
+
+280
+00:11:32,160 --> 00:11:36,880
+everything out but how this works and
+
+281
+00:11:34,680 --> 00:11:39,040
+and basically that is it's just a t
+
+282
+00:11:36,880 --> 00:11:40,480
+filter it's piece of metal piece of
+
+283
+00:11:39,040 --> 00:11:42,600
+metal and the water actually goes
+
+284
+00:11:40,480 --> 00:11:45,839
+there's only one hole here and so it
+
+285
+00:11:42,600 --> 00:11:47,639
+goes from this hole to um the bottom
+
+286
+00:11:45,839 --> 00:11:50,120
+yeah and that's a and the bottom the
+
+287
+00:11:47,639 --> 00:11:52,160
+base looks like our dripper yeah you
+
+288
+00:11:50,120 --> 00:11:54,240
+could take that piece out as well I
+
+289
+00:11:52,160 --> 00:11:56,560
+think it's very yeah I think this one we
+
+290
+00:11:54,240 --> 00:11:58,639
+might have glued it on more tight very
+
+291
+00:11:56,560 --> 00:12:00,760
+tight yeah but anyway you don't need to
+
+292
+00:11:58,639 --> 00:12:02,399
+take it off but yeah on our Omni dripper
+
+293
+00:12:00,760 --> 00:12:03,800
+we have the interchangeable bases and
+
+294
+00:12:02,399 --> 00:12:06,320
+all that I I mean I don't know do the
+
+295
+00:12:03,800 --> 00:12:09,519
+bases matter for Te Brewing probably not
+
+296
+00:12:06,320 --> 00:12:12,320
+but um yeah there you go it just we we
+
+297
+00:12:09,519 --> 00:12:12,320
+can use the same
+
+298
+00:12:12,600 --> 00:12:17,199
+mode same cost right we may would come
+
+299
+00:12:15,480 --> 00:12:19,720
+up with a different different uh
+
+300
+00:12:17,199 --> 00:12:22,240
+mechanisms of bre that we just swap
+
+301
+00:12:19,720 --> 00:12:24,639
+that very easy well I mean that was the
+
+302
+00:12:22,240 --> 00:12:26,600
+idea is we have a thing that can pour
+
+303
+00:12:24,639 --> 00:12:28,440
+hot water and you can program it and all
+
+304
+00:12:26,600 --> 00:12:30,040
+of that but yeah this is kind of this
+
+305
+00:12:28,440 --> 00:12:33,199
+fun thing where our whole team's been
+
+306
+00:12:30,040 --> 00:12:34,440
+working on it for a bit of time and uh I
+
+307
+00:12:33,199 --> 00:12:36,079
+don't know it's just fun we just happen
+
+308
+00:12:34,440 --> 00:12:38,279
+to be in town and we're at Richards and
+
+309
+00:12:36,079 --> 00:12:39,600
+we're GNA we've been brewing tea I was
+
+310
+00:12:38,279 --> 00:12:40,839
+like I'll just throw a video on it see
+
+311
+00:12:39,600 --> 00:12:42,440
+you guys we'll see what you I think
+
+312
+00:12:40,839 --> 00:12:44,519
+we're very close to the finish line so
+
+313
+00:12:42,440 --> 00:12:46,320
+that's why we're very excited to give
+
+314
+00:12:44,519 --> 00:12:50,000
+you guys a preview about what's going to
+
+315
+00:12:46,320 --> 00:12:51,399
+happen um marketpl you know uh yeah I
+
+316
+00:12:50,000 --> 00:12:53,959
+got to find some te's now yeah we're
+
+317
+00:12:51,399 --> 00:12:56,000
+also working with some tea vendors both
+
+318
+00:12:53,959 --> 00:12:59,639
+China and us so CH China has a lot of
+
+319
+00:12:56,000 --> 00:13:02,240
+producers very good tea Farms yeah yeah
+
+320
+00:12:59,639 --> 00:13:04,399
+uh you've created more work for me yes
+
+321
+00:13:02,240 --> 00:13:07,480
+that that's the point right okay well
+
+322
+00:13:04,399 --> 00:13:09,399
+there you go t Brewer just a random side
+
+323
+00:13:07,480 --> 00:13:10,839
+video with Richard cuz we've been
+
+324
+00:13:09,399 --> 00:13:12,320
+enjoying some teas and I was like oh
+
+325
+00:13:10,839 --> 00:13:14,839
+yeah know we've actually never talked
+
+326
+00:13:12,320 --> 00:13:17,480
+about this and we haven't posted about
+
+327
+00:13:14,839 --> 00:13:20,279
+this ever so now this will this will go
+
+328
+00:13:17,480 --> 00:13:23,040
+on we we we'll make an official video on
+
+329
+00:13:20,279 --> 00:13:25,920
+this at some point hopefully definitely
+
+330
+00:13:23,040 --> 00:13:27,600
+this is for fun right yeah for fun yeah
+
+331
+00:13:25,920 --> 00:13:32,079
+okay all right see you guys thanks for
+
+332
+00:13:27,600 --> 00:13:32,079
+showing us the T by Robin
+

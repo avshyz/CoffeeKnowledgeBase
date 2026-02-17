@@ -1,0 +1,508 @@
+1
+00:00:00,560 --> 00:00:04,080
+all right hey everyone uh i'm just gonna
+
+2
+00:00:02,879 --> 00:00:06,319
+be showcasing off
+
+3
+00:00:04,080 --> 00:00:07,279
+uh how to real quick connect your acai
+
+4
+00:00:06,319 --> 00:00:10,800
+lunar
+
+5
+00:00:07,279 --> 00:00:12,559
+to your decent de1 and also
+
+6
+00:00:10,800 --> 00:00:14,880
+just talk about some little quirks that
+
+7
+00:00:12,559 --> 00:00:15,679
+i've noticed uh with this particular
+
+8
+00:00:14,880 --> 00:00:16,960
+setup so
+
+9
+00:00:15,679 --> 00:00:18,640
+once you've turned your lunar on you've
+
+10
+00:00:16,960 --> 00:00:20,320
+turned your machine on what you want to
+
+11
+00:00:18,640 --> 00:00:22,160
+do is you go into your settings
+
+12
+00:00:20,320 --> 00:00:23,840
+make sure in the menu settings i think
+
+13
+00:00:22,160 --> 00:00:26,320
+by default the lunar comes with the
+
+14
+00:00:23,840 --> 00:00:28,640
+bluetooth on so you should be okay
+
+15
+00:00:26,320 --> 00:00:30,080
+what you want to do is go into the
+
+16
+00:00:28,640 --> 00:00:32,880
+search section here
+
+17
+00:00:30,080 --> 00:00:33,200
+you'll your scale should show up or you
+
+18
+00:00:32,880 --> 00:00:35,360
+should
+
+19
+00:00:33,200 --> 00:00:36,480
+you can force it to search for it and
+
+20
+00:00:35,360 --> 00:00:39,760
+once it does
+
+21
+00:00:36,480 --> 00:00:42,000
+as you as you notice here the machine
+
+22
+00:00:39,760 --> 00:00:43,040
+thinks it's connected or there's like a
+
+23
+00:00:42,000 --> 00:00:44,559
+check mark here
+
+24
+00:00:43,040 --> 00:00:46,480
+because this is the machine here and
+
+25
+00:00:44,559 --> 00:00:47,760
+then the scale it doesn't actually think
+
+26
+00:00:46,480 --> 00:00:49,440
+the scale is connected
+
+27
+00:00:47,760 --> 00:00:50,879
+all right like it it's not actually
+
+28
+00:00:49,440 --> 00:00:51,600
+connected so what you have to do is you
+
+29
+00:00:50,879 --> 00:00:54,399
+have to tap
+
+30
+00:00:51,600 --> 00:00:56,079
+on this tiny little check mark box on
+
+31
+00:00:54,399 --> 00:00:59,280
+the left hand side
+
+32
+00:00:56,079 --> 00:01:03,280
+and there we have the uh bluetooth
+
+33
+00:00:59,280 --> 00:01:04,799
+indicator light on the lunar um
+
+34
+00:01:03,280 --> 00:01:06,159
+so you can't tap in the middle you can
+
+35
+00:01:04,799 --> 00:01:09,040
+tap on the right you have to tap on this
+
+36
+00:01:06,159 --> 00:01:11,680
+little precise section so don't worry if
+
+37
+00:01:09,040 --> 00:01:13,200
+you know it's not doesn't seem like it's
+
+38
+00:01:11,680 --> 00:01:14,479
+actually connecting you maybe it just
+
+39
+00:01:13,200 --> 00:01:15,200
+actually didn't tap in the right section
+
+40
+00:01:14,479 --> 00:01:18,159
+so
+
+41
+00:01:15,200 --> 00:01:19,600
+um a little cork there but anyway here's
+
+42
+00:01:18,159 --> 00:01:21,840
+the dsx skin
+
+43
+00:01:19,600 --> 00:01:23,360
+and it's all zeroed out i really like
+
+44
+00:01:21,840 --> 00:01:26,720
+the lunar set to
+
+45
+00:01:23,360 --> 00:01:27,119
+the auto tear and and start weighing at
+
+46
+00:01:26,720 --> 00:01:30,159
+a
+
+47
+00:01:27,119 --> 00:01:32,799
+flow so like if i put a cup here
+
+48
+00:01:30,159 --> 00:01:33,759
+it'll auto tear so that's like super
+
+49
+00:01:32,799 --> 00:01:36,799
+awesome
+
+50
+00:01:33,759 --> 00:01:37,520
+and um what's really cool too is the
+
+51
+00:01:36,799 --> 00:01:40,400
+machine
+
+52
+00:01:37,520 --> 00:01:41,119
+detects all the way i i put on it
+
+53
+00:01:40,400 --> 00:01:43,920
+another
+
+54
+00:01:41,119 --> 00:01:44,880
+really nice feature is when you start
+
+55
+00:01:43,920 --> 00:01:46,560
+pulling a shot
+
+56
+00:01:44,880 --> 00:01:48,640
+it will just automatically tear so you
+
+57
+00:01:46,560 --> 00:01:51,520
+don't have to actually wait
+
+58
+00:01:48,640 --> 00:01:53,360
+for the cup to or the scale to fully
+
+59
+00:01:51,520 --> 00:01:55,759
+auto tear and you don't even need to
+
+60
+00:01:53,360 --> 00:01:57,119
+touch anything on the scale um and then
+
+61
+00:01:55,759 --> 00:01:59,439
+what's really cool of course
+
+62
+00:01:57,119 --> 00:02:00,880
+is you can get the time of when the
+
+63
+00:01:59,439 --> 00:02:03,680
+first drop hits
+
+64
+00:02:00,880 --> 00:02:04,560
+uh if you have it set to to i think it's
+
+65
+00:02:03,680 --> 00:02:07,280
+like
+
+66
+00:02:04,560 --> 00:02:08,560
+auto tear and flow on the lunar and you
+
+67
+00:02:07,280 --> 00:02:12,000
+also will be able to get the
+
+68
+00:02:08,560 --> 00:02:15,280
+full on uh timing from your
+
+69
+00:02:12,000 --> 00:02:19,200
+machine when you pull a shot okay
+
+70
+00:02:15,280 --> 00:02:21,440
+take two on actually showing you guys uh
+
+71
+00:02:19,200 --> 00:02:22,480
+the the shot because uh the other shot i
+
+72
+00:02:21,440 --> 00:02:24,800
+pulled did not
+
+73
+00:02:22,480 --> 00:02:26,080
+turn around very well uh very good at
+
+74
+00:02:24,800 --> 00:02:29,599
+all so
+
+75
+00:02:26,080 --> 00:02:32,800
+as you see it auto teared out zero grams
+
+76
+00:02:29,599 --> 00:02:36,319
+zero grams and then when i actually pull
+
+77
+00:02:32,800 --> 00:02:36,800
+a shot here then i i've set it at stop
+
+78
+00:02:36,319 --> 00:02:39,599
+at
+
+79
+00:02:36,800 --> 00:02:41,040
+1 2 ratio i put 18 grams of beans in and
+
+80
+00:02:39,599 --> 00:02:44,640
+i'm going to get 36
+
+81
+00:02:41,040 --> 00:02:48,840
+out um and
+
+82
+00:02:44,640 --> 00:02:50,319
+new zero grinder very cool okay watch
+
+83
+00:02:48,840 --> 00:02:54,319
+this
+
+84
+00:02:50,319 --> 00:02:56,239
+okay now we're getting our little cool
+
+85
+00:02:54,319 --> 00:02:57,760
+really nice pre-envisioned things there
+
+86
+00:02:56,239 --> 00:03:00,319
+so now detected
+
+87
+00:02:57,760 --> 00:03:01,280
+that i've that it's getting something
+
+88
+00:03:00,319 --> 00:03:04,879
+now it's weighing
+
+89
+00:03:01,280 --> 00:03:07,920
+and it's timing
+
+90
+00:03:04,879 --> 00:03:12,159
+and then uh this probably isn't the best
+
+91
+00:03:07,920 --> 00:03:15,120
+puck prep that you you'll see but
+
+92
+00:03:12,159 --> 00:03:15,599
+i can brighten this up real quick you'll
+
+93
+00:03:15,120 --> 00:03:18,800
+see
+
+94
+00:03:15,599 --> 00:03:20,959
+that it's pretty close um sometimes it
+
+95
+00:03:18,800 --> 00:03:24,080
+goes to like 36
+
+96
+00:03:20,959 --> 00:03:28,319
+uh 35.9 36.1
+
+97
+00:03:24,080 --> 00:03:29,200
+but extremely accurate and uh i'm very
+
+98
+00:03:28,319 --> 00:03:32,319
+happy with
+
+99
+00:03:29,200 --> 00:03:33,680
+this the scale integration so
+
+100
+00:03:32,319 --> 00:03:35,680
+thanks for watching and let me know if
+
+101
+00:03:33,680 --> 00:03:39,040
+you have any other questions or any
+
+102
+00:03:35,680 --> 00:03:40,959
+thing you'd like me to explore all right
+
+103
+00:03:39,040 --> 00:03:43,040
+oh and i just wanted to show you
+
+104
+00:03:40,959 --> 00:03:44,799
+something so if i'm pulling a shot i
+
+105
+00:03:43,040 --> 00:03:46,480
+there's nothing in here but if i if i
+
+106
+00:03:44,799 --> 00:03:47,120
+just this is all bluetooth connected if
+
+107
+00:03:46,480 --> 00:03:49,040
+i just
+
+108
+00:03:47,120 --> 00:03:50,720
+add a little bit of weight here it it'll
+
+109
+00:03:49,040 --> 00:03:52,640
+just stop um
+
+110
+00:03:50,720 --> 00:03:54,400
+so i set it at 36 grams i just put more
+
+111
+00:03:52,640 --> 00:04:00,159
+than 36 grams of force
+
+112
+00:03:54,400 --> 00:04:02,879
+on the scale it will indeed stop
+
+113
+00:04:00,159 --> 00:04:03,840
+aft after the fill stage there we go so
+
+114
+00:04:02,879 --> 00:04:07,280
+now it
+
+115
+00:04:03,840 --> 00:04:10,000
+it just uh decided to stop and it
+
+116
+00:04:07,280 --> 00:04:10,319
+um anyway that's kind of a little quirk
+
+117
+00:04:10,000 --> 00:04:12,319
+as
+
+118
+00:04:10,319 --> 00:04:13,439
+as i was mentioning when you have your
+
+119
+00:04:12,319 --> 00:04:15,280
+scale on here you
+
+120
+00:04:13,439 --> 00:04:16,799
+don't want to touch everything if you
+
+121
+00:04:15,280 --> 00:04:17,519
+accidentally have a cup here and you
+
+122
+00:04:16,799 --> 00:04:20,160
+move it
+
+123
+00:04:17,519 --> 00:04:21,840
+you might exert more than 36 grams of
+
+124
+00:04:20,160 --> 00:04:25,280
+force or whatever you've
+
+125
+00:04:21,840 --> 00:04:28,639
+set your profile to stop at
+
+126
+00:04:25,280 --> 00:04:32,160
+so that's just a little cork there
+
+127
+00:04:28,639 --> 00:04:32,160
+anyway thanks for watching
+

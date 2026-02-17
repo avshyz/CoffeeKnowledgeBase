@@ -1,0 +1,880 @@
+1
+00:00:00,080 --> 00:00:04,080
+all right today i'm here to talk to you
+
+2
+00:00:02,399 --> 00:00:07,520
+guys about this
+
+3
+00:00:04,080 --> 00:00:09,599
+the people's wdt tool so this is a wdt
+
+4
+00:00:07,520 --> 00:00:10,400
+tool that was designed and community
+
+5
+00:00:09,599 --> 00:00:12,880
+created
+
+6
+00:00:10,400 --> 00:00:14,240
+by the espresso aficionados discord
+
+7
+00:00:12,880 --> 00:00:16,080
+mainly by a guy named
+
+8
+00:00:14,240 --> 00:00:17,279
+john or chilled feel free to join the
+
+9
+00:00:16,080 --> 00:00:18,960
+discord it will be
+
+10
+00:00:17,279 --> 00:00:21,520
+linked in the description below so
+
+11
+00:00:18,960 --> 00:00:22,080
+basically this is a really nice wd2 tool
+
+12
+00:00:21,520 --> 00:00:25,279
+the
+
+13
+00:00:22,080 --> 00:00:27,039
+uh actual body of it is 3d printed and
+
+14
+00:00:25,279 --> 00:00:29,359
+you basically will insert
+
+15
+00:00:27,039 --> 00:00:30,080
+these acupuncture needles that will come
+
+16
+00:00:29,359 --> 00:00:33,440
+in a
+
+17
+00:00:30,080 --> 00:00:36,239
+little packet like this in to the
+
+18
+00:00:33,440 --> 00:00:37,520
+tool then you'll screw it back in and
+
+19
+00:00:36,239 --> 00:00:39,600
+you'll basically end up
+
+20
+00:00:37,520 --> 00:00:41,280
+with this here so this is a fully
+
+21
+00:00:39,600 --> 00:00:43,120
+assembled wdt tool
+
+22
+00:00:41,280 --> 00:00:45,440
+and on the back of it you'll see that
+
+23
+00:00:43,120 --> 00:00:47,200
+there are engravings so if you were part
+
+24
+00:00:45,440 --> 00:00:48,960
+of the first drop of the for or the
+
+25
+00:00:47,200 --> 00:00:50,399
+first 50 that have now sold out and
+
+26
+00:00:48,960 --> 00:00:51,120
+you're part of eaf you're probably
+
+27
+00:00:50,399 --> 00:00:53,760
+watching this
+
+28
+00:00:51,120 --> 00:00:55,199
+and you'll see that there is a silver
+
+29
+00:00:53,760 --> 00:00:58,320
+engraving on the bottom here
+
+30
+00:00:55,199 --> 00:00:59,199
+whereas on the current version the
+
+31
+00:00:58,320 --> 00:01:01,199
+engraving is
+
+32
+00:00:59,199 --> 00:01:02,800
+is in black so that doesn't affect
+
+33
+00:01:01,199 --> 00:01:04,000
+functionality but pretty cool if you're
+
+34
+00:01:02,800 --> 00:01:07,200
+part of the first
+
+35
+00:01:04,000 --> 00:01:08,960
+few batches of this tool now i'll just
+
+36
+00:01:07,200 --> 00:01:10,720
+of course do a quick demonstration and
+
+37
+00:01:08,960 --> 00:01:13,280
+show you guys how do you
+
+38
+00:01:10,720 --> 00:01:15,680
+use a tool like this but this is
+
+39
+00:01:13,280 --> 00:01:18,159
+basically wdt on easy mode
+
+40
+00:01:15,680 --> 00:01:20,799
+it is so simple and straightforward to
+
+41
+00:01:18,159 --> 00:01:23,680
+wdt with this type of tool with
+
+42
+00:01:20,799 --> 00:01:25,200
+nine needles you can also take away the
+
+43
+00:01:23,680 --> 00:01:26,479
+middle needle if you're interested in
+
+44
+00:01:25,200 --> 00:01:29,360
+trying that out
+
+45
+00:01:26,479 --> 00:01:30,640
+quick note on this this is five dollars
+
+46
+00:01:29,360 --> 00:01:34,240
+and 3.50
+
+47
+00:01:30,640 --> 00:01:37,040
+to ship if you are in the usa uh lucas
+
+48
+00:01:34,240 --> 00:01:38,159
+in the group also can send it to you if
+
+49
+00:01:37,040 --> 00:01:41,119
+you're in the eu
+
+50
+00:01:38,159 --> 00:01:42,799
+uh check this doc again i'm reminding
+
+51
+00:01:41,119 --> 00:01:46,640
+you probably in a textbox somewhere
+
+52
+00:01:42,799 --> 00:01:48,159
+check the doc for the faq on exactly
+
+53
+00:01:46,640 --> 00:01:50,000
+what you're supposed to do when you do
+
+54
+00:01:48,159 --> 00:01:50,399
+get the acupuncture needles and you use
+
+55
+00:01:50,000 --> 00:01:53,200
+them
+
+56
+00:01:50,399 --> 00:01:54,640
+you can file them just so they might be
+
+57
+00:01:53,200 --> 00:01:56,880
+a little bit too sharp so
+
+58
+00:01:54,640 --> 00:01:57,920
+you just want to make sure they are
+
+59
+00:01:56,880 --> 00:02:00,960
+properly
+
+60
+00:01:57,920 --> 00:02:01,439
+set up for uh the tool and you know you
+
+61
+00:02:00,960 --> 00:02:03,439
+aren't like
+
+62
+00:02:01,439 --> 00:02:06,000
+completely destroying your basket when
+
+63
+00:02:03,439 --> 00:02:09,119
+you uh puck rake and wdt
+
+64
+00:02:06,000 --> 00:02:09,759
+but otherwise this is just an amazing
+
+65
+00:02:09,119 --> 00:02:12,480
+tool
+
+66
+00:02:09,759 --> 00:02:13,680
+there's a drop that's coming today or
+
+67
+00:02:12,480 --> 00:02:15,280
+whenever this video comes out which is
+
+68
+00:02:13,680 --> 00:02:17,520
+should be the 23rd
+
+69
+00:02:15,280 --> 00:02:19,280
+and uh we'll be giving one away so uh
+
+70
+00:02:17,520 --> 00:02:21,120
+we'll just put you know just enter
+
+71
+00:02:19,280 --> 00:02:22,640
+in the description below there's going
+
+72
+00:02:21,120 --> 00:02:24,239
+to be a link just
+
+73
+00:02:22,640 --> 00:02:26,480
+do that and then you'll be entered and
+
+74
+00:02:24,239 --> 00:02:27,920
+you'll you'll get sent a wdt tool if you
+
+75
+00:02:26,480 --> 00:02:30,400
+say for some reason did not want to
+
+76
+00:02:27,920 --> 00:02:32,879
+spend about five to ten dollars
+
+77
+00:02:30,400 --> 00:02:33,920
+on on the tool here and you know you
+
+78
+00:02:32,879 --> 00:02:36,560
+miss the drop
+
+79
+00:02:33,920 --> 00:02:37,840
+you can actually 3d print one so those
+
+80
+00:02:36,560 --> 00:02:40,000
+files are listed
+
+81
+00:02:37,840 --> 00:02:41,200
+on thingiverse and you can print those
+
+82
+00:02:40,000 --> 00:02:44,239
+out and you can order
+
+83
+00:02:41,200 --> 00:02:44,959
+these needles from aliexpress so don't
+
+84
+00:02:44,239 --> 00:02:47,200
+worry that
+
+85
+00:02:44,959 --> 00:02:48,080
+this is not super limited the files are
+
+86
+00:02:47,200 --> 00:02:50,720
+out there because
+
+87
+00:02:48,080 --> 00:02:52,160
+again this is a community sourced and
+
+88
+00:02:50,720 --> 00:02:54,879
+community created
+
+89
+00:02:52,160 --> 00:02:56,160
+project and that's super awesome to
+
+90
+00:02:54,879 --> 00:02:58,239
+quickly demonstrate
+
+91
+00:02:56,160 --> 00:03:00,720
+how the heck do you wgt or at least my
+
+92
+00:02:58,239 --> 00:03:02,800
+process and show you guys how easy it is
+
+93
+00:03:00,720 --> 00:03:04,000
+i'll just record a quick clip on my
+
+94
+00:03:02,800 --> 00:03:07,040
+phone and i'll show you guys how
+
+95
+00:03:04,000 --> 00:03:10,000
+iwdt so here is what the
+
+96
+00:03:07,040 --> 00:03:10,959
+uh mound of grounds look like in my
+
+97
+00:03:10,000 --> 00:03:13,120
+portafilter
+
+98
+00:03:10,959 --> 00:03:15,360
+and what i'll do is i'll put it onto the
+
+99
+00:03:13,120 --> 00:03:16,080
+little decent tamping stand here i'll
+
+100
+00:03:15,360 --> 00:03:19,200
+take
+
+101
+00:03:16,080 --> 00:03:22,640
+the wdt tool and uh what i'll do
+
+102
+00:03:19,200 --> 00:03:23,440
+is i'll basically go in and i'll really
+
+103
+00:03:22,640 --> 00:03:24,879
+break up
+
+104
+00:03:23,440 --> 00:03:26,319
+you know you could do this faster it's a
+
+105
+00:03:24,879 --> 00:03:27,360
+bit hard to do this one-handed i like to
+
+106
+00:03:26,319 --> 00:03:29,599
+hold the portafilter
+
+107
+00:03:27,360 --> 00:03:31,040
+but as you can see and maybe here i'm
+
+108
+00:03:29,599 --> 00:03:34,319
+actually scraping the bottom
+
+109
+00:03:31,040 --> 00:03:36,080
+of my basket a little because i'm
+
+110
+00:03:34,319 --> 00:03:37,360
+willing to do that you know this is
+
+111
+00:03:36,080 --> 00:03:39,040
+baskets are consumable
+
+112
+00:03:37,360 --> 00:03:40,799
+i'm willing to scrape it just a little
+
+113
+00:03:39,040 --> 00:03:42,000
+to really ensure that i'm breaking up
+
+114
+00:03:40,799 --> 00:03:44,560
+the clumps
+
+115
+00:03:42,000 --> 00:03:45,840
+and what uh what i'm doing and by doing
+
+116
+00:03:44,560 --> 00:03:49,120
+this essentially this is
+
+117
+00:03:45,840 --> 00:03:51,360
+also uh distributing the
+
+118
+00:03:49,120 --> 00:03:53,120
+the grounds throughout the puck and i'm
+
+119
+00:03:51,360 --> 00:03:53,840
+also leveling the grounds at the same
+
+120
+00:03:53,120 --> 00:03:55,840
+time
+
+121
+00:03:53,840 --> 00:03:57,760
+so um essentially i don't know if you
+
+122
+00:03:55,840 --> 00:03:59,599
+can see this but i'm going in and i'm
+
+123
+00:03:57,760 --> 00:04:01,519
+trying to make the top of this as
+
+124
+00:03:59,599 --> 00:04:03,840
+level as possible now what i'll do
+
+125
+00:04:01,519 --> 00:04:05,200
+afterwards this is my part of my prep is
+
+126
+00:04:03,840 --> 00:04:05,920
+i'll just take this dosing ring off i'll
+
+127
+00:04:05,200 --> 00:04:08,159
+do a quick
+
+128
+00:04:05,920 --> 00:04:09,200
+slam to basically collapse all of the
+
+129
+00:04:08,159 --> 00:04:14,159
+air pockets
+
+130
+00:04:09,200 --> 00:04:18,320
+and then that's good to tamp so
+
+131
+00:04:14,159 --> 00:04:21,440
+okay and uh it does look like i could do
+
+132
+00:04:18,320 --> 00:04:24,160
+make this part a little bit flatter so
+
+133
+00:04:21,440 --> 00:04:27,360
+i'm just gonna go and do that
+
+134
+00:04:24,160 --> 00:04:29,919
+okay so yeah you know you can be
+
+135
+00:04:27,360 --> 00:04:31,680
+you can spend a lot of time on wdt but
+
+136
+00:04:29,919 --> 00:04:32,960
+this is so simple and this will really
+
+137
+00:04:31,680 --> 00:04:35,040
+get you just to
+
+138
+00:04:32,960 --> 00:04:36,320
+like good enough territory better than a
+
+139
+00:04:35,040 --> 00:04:42,080
+lot of other tools
+
+140
+00:04:36,320 --> 00:04:45,120
+and then you're ready to tamp okay
+
+141
+00:04:42,080 --> 00:04:46,960
+all right yeah looks pretty
+
+142
+00:04:45,120 --> 00:04:48,320
+okay considering i'm tamping at this
+
+143
+00:04:46,960 --> 00:04:49,440
+really weird angle do you really want to
+
+144
+00:04:48,320 --> 00:04:52,000
+be careful with
+
+145
+00:04:49,440 --> 00:04:53,600
+the needles on here that's also why it
+
+146
+00:04:52,000 --> 00:04:55,680
+is recommended to
+
+147
+00:04:53,600 --> 00:04:57,520
+uh you know try to file it down a little
+
+148
+00:04:55,680 --> 00:04:59,919
+make read the faq on this
+
+149
+00:04:57,520 --> 00:05:01,440
+but what you can do is use a piece use a
+
+150
+00:04:59,919 --> 00:05:01,919
+bunch of rice and then you stick it in
+
+151
+00:05:01,440 --> 00:05:04,400
+there or
+
+152
+00:05:01,919 --> 00:05:06,080
+a piece of foam so you don't uh poke
+
+153
+00:05:04,400 --> 00:05:06,720
+yourself like like i'm doing there if
+
+154
+00:05:06,080 --> 00:05:09,440
+you want
+
+155
+00:05:06,720 --> 00:05:10,800
+to order one of these join espresso
+
+156
+00:05:09,440 --> 00:05:12,800
+aficionados discord
+
+157
+00:05:10,800 --> 00:05:14,720
+you'll look at the google doc look at
+
+158
+00:05:12,800 --> 00:05:16,960
+the forum look at all of that
+
+159
+00:05:14,720 --> 00:05:18,720
+read the faqs before you order so again
+
+160
+00:05:16,960 --> 00:05:22,080
+i'm giving one of these guys away
+
+161
+00:05:18,720 --> 00:05:23,039
+all you have to do is go in and uh go to
+
+162
+00:05:22,080 --> 00:05:25,600
+the link in the build
+
+163
+00:05:23,039 --> 00:05:27,120
+below and do that standard stuff and i
+
+164
+00:05:25,600 --> 00:05:28,880
+will pick someone out and you'll
+
+165
+00:05:27,120 --> 00:05:30,320
+get announced in the espresso
+
+166
+00:05:28,880 --> 00:05:32,000
+aficionados discord
+
+167
+00:05:30,320 --> 00:05:34,000
+and also maybe on my instagram or
+
+168
+00:05:32,000 --> 00:05:35,759
+something like that it's awesome to see
+
+169
+00:05:34,000 --> 00:05:37,919
+that the community especially
+
+170
+00:05:35,759 --> 00:05:39,600
+coffee community and you know enthusiast
+
+171
+00:05:37,919 --> 00:05:41,840
+community is willing to
+
+172
+00:05:39,600 --> 00:05:42,960
+spend time and effort to create products
+
+173
+00:05:41,840 --> 00:05:44,639
+like this and
+
+174
+00:05:42,960 --> 00:05:46,240
+share them with everyone then multiple
+
+175
+00:05:44,639 --> 00:05:46,560
+needles here really really help with
+
+176
+00:05:46,240 --> 00:05:49,199
+just
+
+177
+00:05:46,560 --> 00:05:51,680
+breaking up those clumps and helping
+
+178
+00:05:49,199 --> 00:05:54,800
+level and distribute your grounds within
+
+179
+00:05:51,680 --> 00:05:56,319
+your puck again this is available
+
+180
+00:05:54,800 --> 00:05:58,080
+for a limited amount of time there's
+
+181
+00:05:56,319 --> 00:05:59,759
+only so many that
+
+182
+00:05:58,080 --> 00:06:01,280
+can be made because it does take a lot
+
+183
+00:05:59,759 --> 00:06:03,520
+of time and effort to
+
+184
+00:06:01,280 --> 00:06:05,039
+you know print this out package it ship
+
+185
+00:06:03,520 --> 00:06:07,840
+it out if you do not
+
+186
+00:06:05,039 --> 00:06:08,560
+make it into the upcoming drop what you
+
+187
+00:06:07,840 --> 00:06:10,800
+can do
+
+188
+00:06:08,560 --> 00:06:12,319
+is those files are publicly available
+
+189
+00:06:10,800 --> 00:06:13,919
+you can 3d print them
+
+190
+00:06:12,319 --> 00:06:16,560
+you know find a friend or use a service
+
+191
+00:06:13,919 --> 00:06:18,880
+online and you can 3d print
+
+192
+00:06:16,560 --> 00:06:20,960
+your wdet tool and then you'll just have
+
+193
+00:06:18,880 --> 00:06:23,440
+to order uh the needles
+
+194
+00:06:20,960 --> 00:06:24,479
+but yeah this has been awesome i use
+
+195
+00:06:23,440 --> 00:06:27,759
+this tool every single day
+
+196
+00:06:24,479 --> 00:06:28,479
+it's super convenient and the price is
+
+197
+00:06:27,759 --> 00:06:31,840
+of course
+
+198
+00:06:28,479 --> 00:06:33,600
+really cheap and this is born out of an
+
+199
+00:06:31,840 --> 00:06:35,440
+enthusiast community and it's a
+
+200
+00:06:33,600 --> 00:06:36,479
+community that i'm a part of that i
+
+201
+00:06:35,440 --> 00:06:38,880
+participate in
+
+202
+00:06:36,479 --> 00:06:40,960
+so i'm really hoping you can join us too
+
+203
+00:06:38,880 --> 00:06:42,720
+in the espresso efficient iowa's discord
+
+204
+00:06:40,960 --> 00:06:45,840
+and hopefully if you can pick one of
+
+205
+00:06:42,720 --> 00:06:48,880
+these tools up uh and if you aren't wdt
+
+206
+00:06:45,840 --> 00:06:50,960
+you should be wdt'ing so there you go
+
+207
+00:06:48,880 --> 00:06:52,960
+thanks for watching and again i'm giving
+
+208
+00:06:50,960 --> 00:06:55,039
+one of these guys away so enter
+
+209
+00:06:52,960 --> 00:06:56,639
+in the description uh just you know
+
+210
+00:06:55,039 --> 00:06:58,639
+click click the link on the description
+
+211
+00:06:56,639 --> 00:07:00,479
+enter it i'll announce the winner either
+
+212
+00:06:58,639 --> 00:07:02,000
+in the discord or on my instagram pretty
+
+213
+00:07:00,479 --> 00:07:04,560
+pretty straightforward stuff
+
+214
+00:07:02,000 --> 00:07:05,759
+there because i want one of you guys to
+
+215
+00:07:04,560 --> 00:07:08,319
+use a good tool
+
+216
+00:07:05,759 --> 00:07:09,440
+to prep your espresso pucks all right
+
+217
+00:07:08,319 --> 00:07:11,360
+thanks again for watching
+
+218
+00:07:09,440 --> 00:07:13,599
+let me know if you have any questions
+
+219
+00:07:11,360 --> 00:07:16,639
+and we'll be visiting some cool products
+
+220
+00:07:13,599 --> 00:07:16,639
+in the future
+

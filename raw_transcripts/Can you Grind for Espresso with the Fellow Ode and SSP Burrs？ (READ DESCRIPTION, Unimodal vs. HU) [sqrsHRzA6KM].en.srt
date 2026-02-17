@@ -1,0 +1,1252 @@
+1
+00:00:00,080 --> 00:00:04,400
+hey everyone brian here today i wanted
+
+2
+00:00:02,320 --> 00:00:07,919
+to do a quick video talking about
+
+3
+00:00:04,400 --> 00:00:10,000
+ssp burrs and the ode uh to knock this
+
+4
+00:00:07,919 --> 00:00:12,080
+burning question you probably have out
+
+5
+00:00:10,000 --> 00:00:15,280
+of the way of can you grind
+
+6
+00:00:12,080 --> 00:00:17,920
+for espresso with the ssp red speed burs
+
+7
+00:00:15,280 --> 00:00:18,640
+the answer is yes you you absolutely can
+
+8
+00:00:17,920 --> 00:00:20,720
+however
+
+9
+00:00:18,640 --> 00:00:22,080
+the company stance and there's an
+
+10
+00:00:20,720 --> 00:00:23,680
+article on this that i'll link in the
+
+11
+00:00:22,080 --> 00:00:26,080
+description uh below
+
+12
+00:00:23,680 --> 00:00:27,920
+is that if you do grind for espresso
+
+13
+00:00:26,080 --> 00:00:29,359
+with the multi-purpose burs
+
+14
+00:00:27,920 --> 00:00:32,000
+in here that's what i currently have in
+
+15
+00:00:29,359 --> 00:00:32,480
+here you are going to void your warranty
+
+16
+00:00:32,000 --> 00:00:36,079
+and
+
+17
+00:00:32,480 --> 00:00:38,000
+if you also use these high uniformity
+
+18
+00:00:36,079 --> 00:00:39,360
+burrs as well or you know different
+
+19
+00:00:38,000 --> 00:00:40,160
+burst sets you are also avoiding your
+
+20
+00:00:39,360 --> 00:00:41,840
+warranty so
+
+21
+00:00:40,160 --> 00:00:44,000
+if that's a risk you're willing to take
+
+22
+00:00:41,840 --> 00:00:46,800
+more power to you but uh
+
+23
+00:00:44,000 --> 00:00:47,920
+for me i am doing it out of pure
+
+24
+00:00:46,800 --> 00:00:49,120
+experimentation
+
+25
+00:00:47,920 --> 00:00:51,680
+you know as an employee i wouldn't
+
+26
+00:00:49,120 --> 00:00:52,399
+really recommend you uh to grind for
+
+27
+00:00:51,680 --> 00:00:54,879
+espresso
+
+28
+00:00:52,399 --> 00:00:57,280
+yeah your mileage may vary and if that's
+
+29
+00:00:54,879 --> 00:00:58,719
+a risk you want to take
+
+30
+00:00:57,280 --> 00:01:00,640
+then that's something you'll have to
+
+31
+00:00:58,719 --> 00:01:03,199
+think about if it's worth doing
+
+32
+00:01:00,640 --> 00:01:04,320
+now let me talk a little bit about how i
+
+33
+00:01:03,199 --> 00:01:06,159
+have my owed
+
+34
+00:01:04,320 --> 00:01:07,360
+set up so when you install your ssp
+
+35
+00:01:06,159 --> 00:01:10,080
+birds you can follow an
+
+36
+00:01:07,360 --> 00:01:11,119
+article uh or and video that shows you
+
+37
+00:01:10,080 --> 00:01:13,600
+how to
+
+38
+00:01:11,119 --> 00:01:15,200
+install the burrs basically you do that
+
+39
+00:01:13,600 --> 00:01:17,040
+but all you have to do differently
+
+40
+00:01:15,200 --> 00:01:18,640
+is you just want to make sure your
+
+41
+00:01:17,040 --> 00:01:19,759
+finest point is set a little bit
+
+42
+00:01:18,640 --> 00:01:22,880
+differently
+
+43
+00:01:19,759 --> 00:01:25,759
+for me i actually have mine set fairly
+
+44
+00:01:22,880 --> 00:01:26,080
+coarse and then how fine the ssp burst
+
+45
+00:01:25,759 --> 00:01:28,880
+can
+
+46
+00:01:26,080 --> 00:01:30,560
+actually go just simply to help
+
+47
+00:01:28,880 --> 00:01:33,439
+hopefully promote better
+
+48
+00:01:30,560 --> 00:01:35,680
+motor life span essentially what i have
+
+49
+00:01:33,439 --> 00:01:38,960
+it set to is that the finest point
+
+50
+00:01:35,680 --> 00:01:41,040
+on my ode one down here
+
+51
+00:01:38,960 --> 00:01:42,399
+uh will just allow me to grind fine
+
+52
+00:01:41,040 --> 00:01:45,680
+enough for something like
+
+53
+00:01:42,399 --> 00:01:47,759
+a lever style uh shot so your profiles
+
+54
+00:01:45,680 --> 00:01:50,079
+on the decent such as the londinium
+
+55
+00:01:47,759 --> 00:01:50,880
+leva cremina they all work perfectly
+
+56
+00:01:50,079 --> 00:01:53,600
+fine for me
+
+57
+00:01:50,880 --> 00:01:54,240
+but i do not allow my ode to grind finer
+
+58
+00:01:53,600 --> 00:01:55,840
+than that
+
+59
+00:01:54,240 --> 00:01:57,280
+for something like a slayer style
+
+60
+00:01:55,840 --> 00:02:00,640
+profile just simply
+
+61
+00:01:57,280 --> 00:02:01,600
+uh because i think that is just putting
+
+62
+00:02:00,640 --> 00:02:04,000
+too much stress
+
+63
+00:02:01,600 --> 00:02:05,520
+on this motor here the other thing that
+
+64
+00:02:04,000 --> 00:02:06,799
+i think you might want to keep in mind
+
+65
+00:02:05,520 --> 00:02:08,319
+too is what types of beans you're
+
+66
+00:02:06,799 --> 00:02:09,920
+running through this guy especially when
+
+67
+00:02:08,319 --> 00:02:12,319
+you're grinding finer
+
+68
+00:02:09,920 --> 00:02:13,120
+for me i've been sticking with medium
+
+69
+00:02:12,319 --> 00:02:15,360
+medium light
+
+70
+00:02:13,120 --> 00:02:17,040
+is kind of the max i'll go i have not
+
+71
+00:02:15,360 --> 00:02:19,840
+run any nordic roasts in here or
+
+72
+00:02:17,040 --> 00:02:22,480
+anything crazy hard crazy light in here
+
+73
+00:02:19,840 --> 00:02:24,160
+just simply because i think uh that
+
+74
+00:02:22,480 --> 00:02:26,959
+could be really really bad for
+
+75
+00:02:24,160 --> 00:02:28,160
+the motor and also um you know some of
+
+76
+00:02:26,959 --> 00:02:29,920
+those harder beans are just
+
+77
+00:02:28,160 --> 00:02:31,519
+you you need to kind of like feed them
+
+78
+00:02:29,920 --> 00:02:32,640
+in individually but i haven't
+
+79
+00:02:31,519 --> 00:02:34,959
+experimented
+
+80
+00:02:32,640 --> 00:02:36,239
+uh at all with any um done just because
+
+81
+00:02:34,959 --> 00:02:38,160
+i don't want to take that risk
+
+82
+00:02:36,239 --> 00:02:39,680
+the thing i want to talk about now is i
+
+83
+00:02:38,160 --> 00:02:42,959
+guess the workflow
+
+84
+00:02:39,680 --> 00:02:44,879
+and usage for this like what is the ode
+
+85
+00:02:42,959 --> 00:02:47,280
+like as an espresso grinder
+
+86
+00:02:44,879 --> 00:02:48,400
+and what i will tell you right now is
+
+87
+00:02:47,280 --> 00:02:50,319
+that it's
+
+88
+00:02:48,400 --> 00:02:51,599
+like this guy here like the monolith
+
+89
+00:02:50,319 --> 00:02:54,000
+that you see here you
+
+90
+00:02:51,599 --> 00:02:54,800
+still have to rdt you still have to deal
+
+91
+00:02:54,000 --> 00:02:57,360
+with
+
+92
+00:02:54,800 --> 00:02:58,000
+the static that comes out of this what
+
+93
+00:02:57,360 --> 00:03:01,840
+is really
+
+94
+00:02:58,000 --> 00:03:03,760
+interesting is that um this
+
+95
+00:03:01,840 --> 00:03:04,959
+grinder is actually really lower
+
+96
+00:03:03,760 --> 00:03:07,200
+attention right
+
+97
+00:03:04,959 --> 00:03:08,000
+the but what is not low retention is
+
+98
+00:03:07,200 --> 00:03:10,720
+actually the
+
+99
+00:03:08,000 --> 00:03:12,239
+dosing cup or dosing container where if
+
+100
+00:03:10,720 --> 00:03:13,920
+you grind a little bit finer at least in
+
+101
+00:03:12,239 --> 00:03:17,120
+my experience i'm finding
+
+102
+00:03:13,920 --> 00:03:18,800
+grinds stuck over here but
+
+103
+00:03:17,120 --> 00:03:21,680
+honestly i don't really care that much
+
+104
+00:03:18,800 --> 00:03:22,480
+of having maybe this is like 0.1.2 grams
+
+105
+00:03:21,680 --> 00:03:24,480
+of retention
+
+106
+00:03:22,480 --> 00:03:26,480
+not a big deal but what you'll want to
+
+107
+00:03:24,480 --> 00:03:28,400
+make sure you do is use some sort of
+
+108
+00:03:26,480 --> 00:03:30,799
+dosing funnel and then you can
+
+109
+00:03:28,400 --> 00:03:32,720
+knock your grinds into your portafilter
+
+110
+00:03:30,799 --> 00:03:34,239
+and you should be good to go
+
+111
+00:03:32,720 --> 00:03:35,920
+but yeah make sure you rdt otherwise
+
+112
+00:03:34,239 --> 00:03:37,200
+it's going to be a mess uh use the
+
+113
+00:03:35,920 --> 00:03:39,440
+grinds knocker
+
+114
+00:03:37,200 --> 00:03:41,040
+all of that stuff honestly you should be
+
+115
+00:03:39,440 --> 00:03:42,480
+doing that even if you aren't grinding
+
+116
+00:03:41,040 --> 00:03:44,799
+for espresso
+
+117
+00:03:42,480 --> 00:03:47,360
+but yeah i still do i still wdt and do
+
+118
+00:03:44,799 --> 00:03:48,959
+all that good stuff and uh yeah you
+
+119
+00:03:47,360 --> 00:03:50,480
+are going to get good results and the
+
+120
+00:03:48,959 --> 00:03:51,200
+reason why well we're going to talk
+
+121
+00:03:50,480 --> 00:03:52,560
+about flavors now
+
+122
+00:03:51,200 --> 00:03:54,879
+the reason why you're going to you're
+
+123
+00:03:52,560 --> 00:03:56,720
+going to get good results is uh
+
+124
+00:03:54,879 --> 00:03:58,080
+simply because you're using really great
+
+125
+00:03:56,720 --> 00:04:01,200
+burrs we're using
+
+126
+00:03:58,080 --> 00:04:04,400
+the same exact ssp brew
+
+127
+00:04:01,200 --> 00:04:06,720
+multi-purpose unimodal burs that you can
+
+128
+00:04:04,400 --> 00:04:07,280
+stick in the lagum you can stick in the
+
+129
+00:04:06,720 --> 00:04:10,159
+mazer
+
+130
+00:04:07,280 --> 00:04:11,599
+you can stick in the gioda solo turin
+
+131
+00:04:10,159 --> 00:04:12,879
+df64 whatever you want to call that
+
+132
+00:04:11,599 --> 00:04:14,720
+grinder
+
+133
+00:04:12,879 --> 00:04:16,400
+and the same thing applies for this
+
+134
+00:04:14,720 --> 00:04:18,959
+which is the 64 millimeter
+
+135
+00:04:16,400 --> 00:04:19,440
+high uniformity espresso bears if you
+
+136
+00:04:18,959 --> 00:04:22,800
+want a
+
+137
+00:04:19,440 --> 00:04:26,000
+quick rundown of flavors uh the
+
+138
+00:04:22,800 --> 00:04:28,800
+unimodals in here are really what i like
+
+139
+00:04:26,000 --> 00:04:30,639
+the most and i like them because they
+
+140
+00:04:28,800 --> 00:04:31,759
+offer me incredibly high clarity
+
+141
+00:04:30,639 --> 00:04:34,800
+it doesn't matter what i'm really
+
+142
+00:04:31,759 --> 00:04:36,320
+brewing i can feel like i just get those
+
+143
+00:04:34,800 --> 00:04:39,120
+flavor notes a little bit
+
+144
+00:04:36,320 --> 00:04:39,600
+better out of the unimodals here but
+
+145
+00:04:39,120 --> 00:04:42,240
+i've
+
+146
+00:04:39,600 --> 00:04:42,880
+always sort of tended to like the one to
+
+147
+00:04:42,240 --> 00:04:45,759
+three
+
+148
+00:04:42,880 --> 00:04:46,320
+longer unimodal styles of espresso
+
+149
+00:04:45,759 --> 00:04:48,800
+whereas
+
+150
+00:04:46,320 --> 00:04:50,080
+the one to two ratios and you know more
+
+151
+00:04:48,800 --> 00:04:53,040
+traditional stuff
+
+152
+00:04:50,080 --> 00:04:54,560
+like the high uniformity burs i just
+
+153
+00:04:53,040 --> 00:04:56,400
+didn't like them as much
+
+154
+00:04:54,560 --> 00:04:58,880
+but if you take a step back you'll
+
+155
+00:04:56,400 --> 00:05:00,639
+realize that all of this tastes good
+
+156
+00:04:58,880 --> 00:05:03,120
+you would probably be happy with with
+
+157
+00:05:00,639 --> 00:05:03,520
+any of them but for a better rundown
+
+158
+00:05:03,120 --> 00:05:06,479
+just
+
+159
+00:05:03,520 --> 00:05:08,639
+look at this flow chart from option o
+
+160
+00:05:06,479 --> 00:05:11,759
+link is also in the description for it
+
+161
+00:05:08,639 --> 00:05:13,360
+and um yeah that's that's kind of my
+
+162
+00:05:11,759 --> 00:05:14,720
+answer there is that depending on what
+
+163
+00:05:13,360 --> 00:05:17,120
+your flavor preferences are
+
+164
+00:05:14,720 --> 00:05:18,880
+that's what you'll pick a burst it on i
+
+165
+00:05:17,120 --> 00:05:20,960
+like the unimodals the best
+
+166
+00:05:18,880 --> 00:05:23,039
+it's my preference now you're probably
+
+167
+00:05:20,960 --> 00:05:24,960
+wondering well would you use this as
+
+168
+00:05:23,039 --> 00:05:26,639
+an espresso only grinder and my answer
+
+169
+00:05:24,960 --> 00:05:29,919
+to that is no
+
+170
+00:05:26,639 --> 00:05:32,400
+simply because well two things
+
+171
+00:05:29,919 --> 00:05:34,000
+one the motor you're putting a lot of
+
+172
+00:05:32,400 --> 00:05:35,759
+stress on that's what it feels like you
+
+173
+00:05:34,000 --> 00:05:37,520
+know i'm not an engineer but it doesn't
+
+174
+00:05:35,759 --> 00:05:38,880
+like i don't have that peace of mind
+
+175
+00:05:37,520 --> 00:05:41,919
+that i i have with
+
+176
+00:05:38,880 --> 00:05:43,759
+an espresso a dedicated espresso grinder
+
+177
+00:05:41,919 --> 00:05:45,520
+um you know this is kind of like turbo
+
+178
+00:05:43,759 --> 00:05:48,560
+charging your honda civic here
+
+179
+00:05:45,520 --> 00:05:51,360
+but uh the other thing too is that
+
+180
+00:05:48,560 --> 00:05:52,000
+because this is a stepped grinder and
+
+181
+00:05:51,360 --> 00:05:54,880
+the ranges
+
+182
+00:05:52,000 --> 00:05:55,520
+here are are fairly large sometimes at
+
+183
+00:05:54,880 --> 00:05:57,280
+least for
+
+184
+00:05:55,520 --> 00:05:58,639
+a lot of the shots that i'm pulling if
+
+185
+00:05:57,280 --> 00:06:00,080
+you're off by like
+
+186
+00:05:58,639 --> 00:06:01,919
+one third of a click that you'll see
+
+187
+00:06:00,080 --> 00:06:04,240
+here your pressure is just wrong like
+
+188
+00:06:01,919 --> 00:06:07,280
+you're just not going to be dialed in
+
+189
+00:06:04,240 --> 00:06:07,680
+and for me i don't like to i like to
+
+190
+00:06:07,280 --> 00:06:10,319
+have
+
+191
+00:06:07,680 --> 00:06:10,960
+you know more control over my grind
+
+192
+00:06:10,319 --> 00:06:13,039
+range so
+
+193
+00:06:10,960 --> 00:06:14,400
+i don't really think this is a very good
+
+194
+00:06:13,039 --> 00:06:16,319
+espresso grinder
+
+195
+00:06:14,400 --> 00:06:18,400
+uh if you were to only use it for
+
+196
+00:06:16,319 --> 00:06:20,400
+espresso if you're doing like maybe
+
+197
+00:06:18,400 --> 00:06:21,759
+occasional espresso mostly pour over i
+
+198
+00:06:20,400 --> 00:06:24,000
+think it's fine
+
+199
+00:06:21,759 --> 00:06:25,360
+but please keep in mind if you are
+
+200
+00:06:24,000 --> 00:06:27,360
+guiding first pso you're
+
+201
+00:06:25,360 --> 00:06:28,400
+avoiding your warranty you're taking the
+
+202
+00:06:27,360 --> 00:06:30,400
+risk of
+
+203
+00:06:28,400 --> 00:06:32,080
+killing the grinder you know we don't
+
+204
+00:06:30,400 --> 00:06:32,720
+want to put additional stress on the
+
+205
+00:06:32,080 --> 00:06:35,199
+grinder
+
+206
+00:06:32,720 --> 00:06:36,560
+the point here is that when it comes to
+
+207
+00:06:35,199 --> 00:06:38,160
+flavors
+
+208
+00:06:36,560 --> 00:06:39,680
+we're not even comparing grinders
+
+209
+00:06:38,160 --> 00:06:42,880
+anymore we're really talking about
+
+210
+00:06:39,680 --> 00:06:46,000
+burrs and this is still
+
+211
+00:06:42,880 --> 00:06:47,280
+the smallest grinder that you can fit on
+
+212
+00:06:46,000 --> 00:06:49,280
+your countertop
+
+213
+00:06:47,280 --> 00:06:51,520
+that i would make the argument looks
+
+214
+00:06:49,280 --> 00:06:52,160
+looks okay i think the the giota is a
+
+215
+00:06:51,520 --> 00:06:54,160
+little
+
+216
+00:06:52,160 --> 00:06:56,319
+you know not the nicest looking grinder
+
+217
+00:06:54,160 --> 00:06:56,960
+out there uh but it's also a lot larger
+
+218
+00:06:56,319 --> 00:06:58,720
+than this
+
+219
+00:06:56,960 --> 00:07:00,080
+but you know they all use the same exact
+
+220
+00:06:58,720 --> 00:07:03,759
+burst set
+
+221
+00:07:00,080 --> 00:07:06,240
+so if you're just chasing pure flavor
+
+222
+00:07:03,759 --> 00:07:06,960
+performance here or flavor differences
+
+223
+00:07:06,240 --> 00:07:09,919
+or
+
+224
+00:07:06,960 --> 00:07:11,199
+you know the ability to use ssp burs
+
+225
+00:07:09,919 --> 00:07:14,319
+then this is still
+
+226
+00:07:11,199 --> 00:07:15,360
+i in my opinion the best option on the
+
+227
+00:07:14,319 --> 00:07:17,919
+market
+
+228
+00:07:15,360 --> 00:07:19,280
+uh for for today at least uh we'll be
+
+229
+00:07:17,919 --> 00:07:23,280
+getting the giota
+
+230
+00:07:19,280 --> 00:07:25,199
+turin solo d6 df-64 in for testing
+
+231
+00:07:23,280 --> 00:07:26,639
+uh in in the future when it comes
+
+232
+00:07:25,199 --> 00:07:30,479
+becomes available in the us
+
+233
+00:07:26,639 --> 00:07:33,199
+market for now i like sspo it's
+
+234
+00:07:30,479 --> 00:07:34,639
+enjoyable to use to an extent but really
+
+235
+00:07:33,199 --> 00:07:35,520
+the coffee coming out of it is great
+
+236
+00:07:34,639 --> 00:07:38,720
+because we're using
+
+237
+00:07:35,520 --> 00:07:39,039
+great bur sets here i will be comparing
+
+238
+00:07:38,720 --> 00:07:41,759
+the
+
+239
+00:07:39,039 --> 00:07:43,919
+ssp ode with the unimodals if i have
+
+240
+00:07:41,759 --> 00:07:47,120
+time i'll do the high uniformities
+
+241
+00:07:43,919 --> 00:07:48,000
+to a stock ode but really quick high
+
+242
+00:07:47,120 --> 00:07:51,039
+uniformity
+
+243
+00:07:48,000 --> 00:07:54,639
+64 mil versus 75 mil high uniformity
+
+244
+00:07:51,039 --> 00:07:56,560
+in the flat here even though they are
+
+245
+00:07:54,639 --> 00:07:58,000
+very very similar burst sets the
+
+246
+00:07:56,560 --> 00:07:59,840
+geometries are i think are
+
+247
+00:07:58,000 --> 00:08:01,280
+really really similar it's like same but
+
+248
+00:07:59,840 --> 00:08:03,280
+different type of thing here
+
+249
+00:08:01,280 --> 00:08:05,199
+um the difference between the 64 mil
+
+250
+00:08:03,280 --> 00:08:05,919
+high uniformity and 75mm high uniformity
+
+251
+00:08:05,199 --> 00:08:08,960
+at least in
+
+252
+00:08:05,919 --> 00:08:09,360
+my testing uh i think they taste really
+
+253
+00:08:08,960 --> 00:08:12,319
+good
+
+254
+00:08:09,360 --> 00:08:13,280
+there is a slight edge to the 75 mil in
+
+255
+00:08:12,319 --> 00:08:15,840
+clarity
+
+256
+00:08:13,280 --> 00:08:16,639
+as well as body at least i found in like
+
+257
+00:08:15,840 --> 00:08:20,160
+the one to
+
+258
+00:08:16,639 --> 00:08:23,680
+two ish land or one to 2.5 ish world
+
+259
+00:08:20,160 --> 00:08:25,599
+um where the 75 ml had a slight
+
+260
+00:08:23,680 --> 00:08:27,120
+advantage but i bet you if i was
+
+261
+00:08:25,599 --> 00:08:28,800
+blindfolded i wouldn't be able to tell
+
+262
+00:08:27,120 --> 00:08:31,199
+the difference and i would be happy
+
+263
+00:08:28,800 --> 00:08:33,039
+with 75 ml or 64 mil at least when it
+
+264
+00:08:31,199 --> 00:08:36,159
+comes to the high uniformity
+
+265
+00:08:33,039 --> 00:08:38,320
+uh espresso brew burs now
+
+266
+00:08:36,159 --> 00:08:40,000
+that kind of sums it up uh if you want
+
+267
+00:08:38,320 --> 00:08:42,080
+to hear more thoughts about this
+
+268
+00:08:40,000 --> 00:08:44,080
+stuff when it comes to birth just take a
+
+269
+00:08:42,080 --> 00:08:46,320
+look at option o's website
+
+270
+00:08:44,080 --> 00:08:49,360
+their flow chart really really sums up
+
+271
+00:08:46,320 --> 00:08:51,519
+exactly my findings that's pretty much
+
+272
+00:08:49,360 --> 00:08:53,120
+what it is but my personal preference i
+
+273
+00:08:51,519 --> 00:08:55,120
+like the unimodals the best
+
+274
+00:08:53,120 --> 00:08:56,959
+they are the most aligned with my
+
+275
+00:08:55,120 --> 00:09:00,080
+personal favorite preferences so i
+
+276
+00:08:56,959 --> 00:09:02,160
+obviously prefer the unimodals the best
+
+277
+00:09:00,080 --> 00:09:04,080
+and uh if you have any specific requests
+
+278
+00:09:02,160 --> 00:09:05,760
+and things that you are interested in
+
+279
+00:09:04,080 --> 00:09:09,360
+seeing please let me know
+
+280
+00:09:05,760 --> 00:09:11,360
+but uh this is my conclusion so far with
+
+281
+00:09:09,360 --> 00:09:12,399
+by you know using the ode as an espresso
+
+282
+00:09:11,360 --> 00:09:13,920
+grinder so far
+
+283
+00:09:12,399 --> 00:09:15,519
+that doesn't mean i'm getting rid of my
+
+284
+00:09:13,920 --> 00:09:17,920
+niche anytime soon
+
+285
+00:09:15,519 --> 00:09:18,560
+uh in fact if i were to really really
+
+286
+00:09:17,920 --> 00:09:20,320
+just
+
+287
+00:09:18,560 --> 00:09:22,160
+go on it i actually prefer the flavors
+
+288
+00:09:20,320 --> 00:09:23,519
+out of the 64 million models over the
+
+289
+00:09:22,160 --> 00:09:24,880
+niche because it's just more aligned
+
+290
+00:09:23,519 --> 00:09:26,320
+with my flavor preferences
+
+291
+00:09:24,880 --> 00:09:28,080
+however the niche is a way more
+
+292
+00:09:26,320 --> 00:09:28,959
+convenient grinder to use simply because
+
+293
+00:09:28,080 --> 00:09:31,920
+you don't have to
+
+294
+00:09:28,959 --> 00:09:32,320
+rdt and you don't have to deal with this
+
+295
+00:09:31,920 --> 00:09:34,640
+uh
+
+296
+00:09:32,320 --> 00:09:36,080
+container but it is nice to have auto
+
+297
+00:09:34,640 --> 00:09:38,160
+stop yeah those are my quick
+
+298
+00:09:36,080 --> 00:09:39,839
+conclusions of using the ode as an
+
+299
+00:09:38,160 --> 00:09:42,880
+espresso only grinder
+
+300
+00:09:39,839 --> 00:09:44,959
+uh i don't really recommend you do this
+
+301
+00:09:42,880 --> 00:09:46,399
+i am willing to take a risk here because
+
+302
+00:09:44,959 --> 00:09:47,760
+i'm experimenting
+
+303
+00:09:46,399 --> 00:09:49,680
+we'll be doing a more comprehensive
+
+304
+00:09:47,760 --> 00:09:53,200
+comparison video but of the
+
+305
+00:09:49,680 --> 00:09:55,680
+1.1 burs to the ssp unimodals
+
+306
+00:09:53,200 --> 00:09:56,320
+again if i have time high uniformity but
+
+307
+00:09:55,680 --> 00:09:58,880
+we'll just have
+
+308
+00:09:56,320 --> 00:09:59,680
+you know stock code next to sspo and
+
+309
+00:09:58,880 --> 00:10:01,680
+we'll see
+
+310
+00:09:59,680 --> 00:10:03,120
+what we like better but yeah thanks
+
+311
+00:10:01,680 --> 00:10:04,320
+again for watching please let me know if
+
+312
+00:10:03,120 --> 00:10:07,760
+you have any questions
+
+313
+00:10:04,320 --> 00:10:07,760
+and i'll see you around
+

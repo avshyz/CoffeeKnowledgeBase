@@ -1,0 +1,256 @@
+1
+00:00:00,040 --> 00:00:04,279
+what do you have okay real quick um you
+
+2
+00:00:02,320 --> 00:00:06,560
+can tell that I put paper here because
+
+3
+00:00:04,279 --> 00:00:10,000
+I'm still working on it but I have a
+
+4
+00:00:06,560 --> 00:00:15,000
+slow Bean feeder look look at this
+
+5
+00:00:10,000 --> 00:00:15,000
+magic so just direct drive
+
+6
+00:00:15,039 --> 00:00:19,920
+voger cuz like people Robert's been hand
+
+7
+00:00:18,400 --> 00:00:24,160
+feeding things so I'm just going to try
+
+8
+00:00:19,920 --> 00:00:26,640
+doing this okay and this is the 01 it's
+
+9
+00:00:24,160 --> 00:00:28,720
+the o one I'm going to I don't even know
+
+10
+00:00:26,640 --> 00:00:30,480
+how I'm supposed to like I made it this
+
+11
+00:00:28,720 --> 00:00:33,440
+size so I can do some weird crap like
+
+12
+00:00:30,480 --> 00:00:38,360
+that got my 12 G of
+
+13
+00:00:33,440 --> 00:00:41,000
+coffee just thump it all in all right so
+
+14
+00:00:38,360 --> 00:00:44,520
+I'm going to set this o1 to like an RPM
+
+15
+00:00:41,000 --> 00:00:46,840
+of two just turn it on on indefinite is
+
+16
+00:00:44,520 --> 00:00:49,239
+it the top or bottom uh bottom all right
+
+17
+00:00:46,840 --> 00:00:49,239
+so it's just
+
+18
+00:00:54,520 --> 00:00:57,410
+on oh that's so
+
+19
+00:00:56,580 --> 00:00:58,920
+[Applause]
+
+20
+00:00:57,410 --> 00:01:03,079
+[Music]
+
+21
+00:00:58,920 --> 00:01:06,080
+wow is it broken no is it not working oh
+
+22
+00:01:03,079 --> 00:01:08,159
+yeah it's not working that well okay all
+
+23
+00:01:06,080 --> 00:01:11,480
+right never
+
+24
+00:01:08,159 --> 00:01:13,840
+mind it is working it's just really
+
+25
+00:01:11,480 --> 00:01:16,479
+[Applause]
+
+26
+00:01:13,840 --> 00:01:19,240
+slow but it's jamming cuz I haven't
+
+27
+00:01:16,479 --> 00:01:21,680
+gotten some of the measurements right
+
+28
+00:01:19,240 --> 00:01:24,479
+I'm surprised it like kept going
+
+29
+00:01:21,680 --> 00:01:26,680
+again so the beans are basically falling
+
+30
+00:01:24,479 --> 00:01:28,759
+into that augur and then they're then
+
+31
+00:01:26,680 --> 00:01:31,840
+going to the grinder yeah here let's
+
+32
+00:01:28,759 --> 00:01:31,840
+just let's just
+
+33
+00:01:32,640 --> 00:01:36,960
+just just put the beans into the actual
+
+34
+00:01:34,600 --> 00:01:38,840
+augur oh they're getting stuck all right
+
+35
+00:01:36,960 --> 00:01:40,920
+well the the the the driver the the
+
+36
+00:01:38,840 --> 00:01:43,159
+augur is actually stuck cuz I don't have
+
+37
+00:01:40,920 --> 00:01:46,560
+the there we
+
+38
+00:01:43,159 --> 00:01:49,320
+go see like it's not spinning hey this
+
+39
+00:01:46,560 --> 00:01:52,640
+is a prototype okay this is a proof of
+
+40
+00:01:49,320 --> 00:01:55,079
+concept it's a proof of concept um it
+
+41
+00:01:52,640 --> 00:01:56,920
+seems like you just need to optimize the
+
+42
+00:01:55,079 --> 00:02:01,439
+size for all the different coffees or
+
+43
+00:01:56,920 --> 00:02:05,079
+like optimize the bean uh
+
+44
+00:02:01,439 --> 00:02:08,440
+oh that's okay you just have this on and
+
+45
+00:02:05,079 --> 00:02:12,000
+then it'll feed the beans in so the way
+
+46
+00:02:08,440 --> 00:02:14,040
+the shoot Works needs to be
+
+47
+00:02:12,000 --> 00:02:16,640
+adjusted and then you can then have
+
+48
+00:02:14,040 --> 00:02:19,360
+different RPMs for this and you could
+
+49
+00:02:16,640 --> 00:02:22,239
+change your feed rate well no I'm just
+
+50
+00:02:19,360 --> 00:02:25,519
+going to keep it as slow as possible oh
+
+51
+00:02:22,239 --> 00:02:25,519
+cuz slow is best right
+
+52
+00:02:26,519 --> 00:02:31,360
+yeah oh that's cool how many how many be
+
+53
+00:02:29,280 --> 00:02:33,560
+like what happens you load it up well I
+
+54
+00:02:31,360 --> 00:02:37,120
+can't load it up cuz once it overloads
+
+55
+00:02:33,560 --> 00:02:39,159
+right now it it stop the the the motor
+
+56
+00:02:37,120 --> 00:02:40,000
+comes off of the augur and it doesn't
+
+57
+00:02:39,159 --> 00:02:42,720
+just
+
+58
+00:02:40,000 --> 00:02:45,400
+spins but it works it sort of works it
+
+59
+00:02:42,720 --> 00:02:47,720
+sort of works this is a very first proof
+
+60
+00:02:45,400 --> 00:02:49,800
+of concept yeah someone make something
+
+61
+00:02:47,720 --> 00:02:52,920
+better there we go this is the
+
+62
+00:02:49,800 --> 00:02:52,920
+contribution to the
+
+63
+00:02:53,000 --> 00:02:59,400
+internet I'm not selling this too
+
+64
+00:02:56,400 --> 00:02:59,400
+bad
+

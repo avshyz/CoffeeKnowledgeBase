@@ -1,0 +1,2436 @@
+1
+00:00:00,620 --> 00:00:04,840
+[Music]
+
+2
+00:00:01,840 --> 00:00:04,840
+drop
+
+3
+00:00:08,180 --> 00:00:25,850
+[Music]
+
+4
+00:00:28,119 --> 00:00:33,399
+TR cyber truck coffee setup this is uh
+
+5
+00:00:32,200 --> 00:00:34,840
+something that we've been working on for
+
+6
+00:00:33,399 --> 00:00:36,800
+a bit of time and I really want to share
+
+7
+00:00:34,840 --> 00:00:38,840
+that with you all today it's a big
+
+8
+00:00:36,800 --> 00:00:41,559
+collaboration between myself Mo Coffee
+
+9
+00:00:38,840 --> 00:00:43,320
+Roasters and voltage coffee Supply uh we
+
+10
+00:00:41,559 --> 00:00:46,480
+have so many cool things to share with
+
+11
+00:00:43,320 --> 00:00:48,879
+you today this is Ming yeah so um named
+
+12
+00:00:46,480 --> 00:00:51,120
+TBD but uh we call this our coffee
+
+13
+00:00:48,879 --> 00:00:53,039
+technology platform yeah like Brian said
+
+14
+00:00:51,120 --> 00:00:55,160
+this is a really fun collaboration that
+
+15
+00:00:53,039 --> 00:00:56,760
+we've had like brewing for quite a while
+
+16
+00:00:55,160 --> 00:00:58,879
+it's going to be probably the most
+
+17
+00:00:56,760 --> 00:01:00,680
+ridiculous setup for serving coffee out
+
+18
+00:00:58,879 --> 00:01:02,680
+in the world out outside of a coffee
+
+19
+00:01:00,680 --> 00:01:04,680
+shop and we can't wait to show you kind
+
+20
+00:01:02,680 --> 00:01:09,040
+of what we have planned we're here at uh
+
+21
+00:01:04,680 --> 00:01:12,159
+moonwake Coffee Roasters HQ R&D Center
+
+22
+00:01:09,040 --> 00:01:14,119
+AKA our house but yeah we just got this
+
+23
+00:01:12,159 --> 00:01:15,960
+truck wrapped and uh we're going to
+
+24
+00:01:14,119 --> 00:01:18,000
+hopefully do some quick demos and proof
+
+25
+00:01:15,960 --> 00:01:19,840
+of Concepts today to see if it all works
+
+26
+00:01:18,000 --> 00:01:21,920
+but it'll give you a really good idea of
+
+27
+00:01:19,840 --> 00:01:23,439
+what's to come yeah and we definitely
+
+28
+00:01:21,920 --> 00:01:25,759
+want to see what you guys are interested
+
+29
+00:01:23,439 --> 00:01:27,840
+in any sort of ridiculous coffee
+
+30
+00:01:25,759 --> 00:01:29,640
+equipment all of that that is something
+
+31
+00:01:27,840 --> 00:01:31,280
+that we will most likely be able to put
+
+32
+00:01:29,640 --> 00:01:32,759
+on the truck but we'll show you guys
+
+33
+00:01:31,280 --> 00:01:35,439
+what we have now I'm going to have Ming
+
+34
+00:01:32,759 --> 00:01:37,680
+do a tour of the truck as well this is
+
+35
+00:01:35,439 --> 00:01:40,759
+such a dope project like I I'm so
+
+36
+00:01:37,680 --> 00:01:42,799
+excited this is happening and um it's
+
+37
+00:01:40,759 --> 00:01:45,119
+just going to be such a amazing
+
+38
+00:01:42,799 --> 00:01:46,920
+presentation of what you can do in the
+
+39
+00:01:45,119 --> 00:01:49,719
+coffee world it is possible to have
+
+40
+00:01:46,920 --> 00:01:52,079
+ridiculously amazing coffee in a mobile
+
+41
+00:01:49,719 --> 00:01:54,079
+setup and this is going to be one of the
+
+42
+00:01:52,079 --> 00:01:55,360
+very few that's just fully electric but
+
+43
+00:01:54,079 --> 00:01:57,399
+yeah without further Ado Let's Go and
+
+44
+00:01:55,360 --> 00:02:00,799
+show off the truck and show off what has
+
+45
+00:01:57,399 --> 00:02:03,759
+been done so this is a 2024 uh cyber Tru
+
+46
+00:02:00,799 --> 00:02:06,000
+it is the uh dual motor version um we
+
+47
+00:02:03,759 --> 00:02:09,039
+just had it wrapped so this is the the
+
+48
+00:02:06,000 --> 00:02:10,440
+moonwake blue as well as our logos and
+
+49
+00:02:09,039 --> 00:02:12,760
+my favorite part which I can't wait to
+
+50
+00:02:10,440 --> 00:02:13,760
+show is unintentionally we didn't think
+
+51
+00:02:12,760 --> 00:02:15,959
+about what it would look like when you
+
+52
+00:02:13,760 --> 00:02:17,560
+only have one door open but it says moo
+
+53
+00:02:15,959 --> 00:02:19,800
+coffee which is better than we could
+
+54
+00:02:17,560 --> 00:02:21,440
+have ever planned it but yeah let me uh
+
+55
+00:02:19,800 --> 00:02:22,879
+let me show you guys what we got so far
+
+56
+00:02:21,440 --> 00:02:25,280
+go through some basic features of the
+
+57
+00:02:22,879 --> 00:02:27,879
+truck it makes sense to use this as a
+
+58
+00:02:25,280 --> 00:02:29,959
+technology platform cuz it itself is
+
+59
+00:02:27,879 --> 00:02:31,800
+quite an advancement in technology want
+
+60
+00:02:29,959 --> 00:02:34,319
+to take a look in here this is the
+
+61
+00:02:31,800 --> 00:02:36,480
+foundation series um so it's the the
+
+62
+00:02:34,319 --> 00:02:38,440
+first group of trucks that came out has
+
+63
+00:02:36,480 --> 00:02:40,400
+a couple of unique things because of
+
+64
+00:02:38,440 --> 00:02:43,040
+that some unique Foundation badges kind
+
+65
+00:02:40,400 --> 00:02:44,959
+of throughout nice white interior one of
+
+66
+00:02:43,040 --> 00:02:47,560
+the cool things is the the amount of
+
+67
+00:02:44,959 --> 00:02:49,720
+like storage and power that this thing
+
+68
+00:02:47,560 --> 00:02:52,920
+can supply which is super relevant for
+
+69
+00:02:49,720 --> 00:02:56,080
+coffee um one of the nice things is like
+
+70
+00:02:52,920 --> 00:02:57,599
+a lot of 120 volt Outlets everywhere uh
+
+71
+00:02:56,080 --> 00:02:59,319
+don't see a lot of people talking about
+
+72
+00:02:57,599 --> 00:03:02,680
+it but one of the big reasons we got it
+
+73
+00:02:59,319 --> 00:03:05,840
+is like this back area
+
+74
+00:03:02,680 --> 00:03:08,319
+um folds up and it's a huge amount of
+
+75
+00:03:05,840 --> 00:03:11,040
+space and we're going to store a lot of
+
+76
+00:03:08,319 --> 00:03:13,120
+like you know refrigerator freezer type
+
+77
+00:03:11,040 --> 00:03:15,319
+equipment in here there's a 120 volt
+
+78
+00:03:13,120 --> 00:03:17,360
+Outlet down there in the secondary
+
+79
+00:03:15,319 --> 00:03:19,560
+display in the back um so it's going to
+
+80
+00:03:17,360 --> 00:03:22,159
+be great in terms of the interior in
+
+81
+00:03:19,560 --> 00:03:23,400
+terms of like other ways to show off
+
+82
+00:03:22,159 --> 00:03:27,000
+coffee
+
+83
+00:03:23,400 --> 00:03:29,080
+Tech we have a powered frunk as well so
+
+84
+00:03:27,000 --> 00:03:31,599
+not a ton of room but because it's
+
+85
+00:03:29,080 --> 00:03:34,680
+powered and it's easy to access uh and
+
+86
+00:03:31,599 --> 00:03:37,959
+there's no like lip in front quick grab
+
+87
+00:03:34,680 --> 00:03:39,879
+easy things we can you know store here
+
+88
+00:03:37,959 --> 00:03:42,560
+for quick storage or we can actually
+
+89
+00:03:39,879 --> 00:03:45,799
+display like products yeah put put your
+
+90
+00:03:42,560 --> 00:03:48,439
+coffee boxes here have drinks here
+
+91
+00:03:45,799 --> 00:03:50,760
+people grab drinks Ser serve your drinks
+
+92
+00:03:48,439 --> 00:03:53,159
+out of here yeah or even just spare
+
+93
+00:03:50,760 --> 00:03:54,680
+supplies a lot of really cool options
+
+94
+00:03:53,159 --> 00:03:57,760
+let me take you guys around the back
+
+95
+00:03:54,680 --> 00:03:59,439
+where most of the really really magical
+
+96
+00:03:57,760 --> 00:04:01,480
+stuff is going to happen now we're at
+
+97
+00:03:59,439 --> 00:04:03,560
+the back and I think this is what is
+
+98
+00:04:01,480 --> 00:04:05,840
+going to be super cool for us to show
+
+99
+00:04:03,560 --> 00:04:08,560
+you yeah
+
+100
+00:04:05,840 --> 00:04:11,040
+yeah so this is where we're going to
+
+101
+00:04:08,560 --> 00:04:13,280
+store a lot of the equipment and have a
+
+102
+00:04:11,040 --> 00:04:17,320
+lot of that come out and be used at
+
+103
+00:04:13,280 --> 00:04:19,000
+Farmers Market at events um one of the
+
+104
+00:04:17,320 --> 00:04:21,440
+the coolest things about this truck that
+
+105
+00:04:19,000 --> 00:04:24,120
+really can't be replicated anywhere else
+
+106
+00:04:21,440 --> 00:04:27,560
+is it is a massive power plant for
+
+107
+00:04:24,120 --> 00:04:29,800
+electrical equipment um we have plugs
+
+108
+00:04:27,560 --> 00:04:32,039
+throughout the cabin but we also have
+
+109
+00:04:29,800 --> 00:04:34,800
+you know our main Outlets here including
+
+110
+00:04:32,039 --> 00:04:38,680
+finally what I've wanted forever uh 240
+
+111
+00:04:34,800 --> 00:04:41,759
+volt 240 in a electric truck yeah that
+
+112
+00:04:38,680 --> 00:04:45,479
+means a lot yeah yeah and it's you know
+
+113
+00:04:41,759 --> 00:04:48,759
+power levels over 9,000
+
+114
+00:04:45,479 --> 00:04:51,520
+Watts um and it's finally enough to you
+
+115
+00:04:48,759 --> 00:04:53,080
+know be able to bring like True
+
+116
+00:04:51,520 --> 00:04:55,000
+commercial equipment wherever you need
+
+117
+00:04:53,080 --> 00:04:56,919
+to go um that's what we've struggled
+
+118
+00:04:55,000 --> 00:04:58,800
+with and what we've actually needed you
+
+119
+00:04:56,919 --> 00:05:01,280
+know combining multiple prosumer
+
+120
+00:04:58,800 --> 00:05:03,759
+equipment and now we can finally do that
+
+121
+00:05:01,280 --> 00:05:05,840
+and we can do it in a you know s a nice
+
+122
+00:05:03,759 --> 00:05:08,000
+size six and 1 half foot bed with a
+
+123
+00:05:05,840 --> 00:05:10,160
+tunel cover which is you know for the
+
+124
+00:05:08,000 --> 00:05:12,680
+most part pretty much waterproof um so
+
+125
+00:05:10,160 --> 00:05:15,000
+for transport and for even like
+
+126
+00:05:12,680 --> 00:05:17,880
+displaying uh all the equipment and then
+
+127
+00:05:15,000 --> 00:05:19,960
+having like the space um it's just going
+
+128
+00:05:17,880 --> 00:05:21,479
+to be an awesome way to Showcase all
+
+129
+00:05:19,960 --> 00:05:24,039
+sorts of technology and then there's
+
+130
+00:05:21,479 --> 00:05:26,319
+this Smuggler Bay so usually there's a
+
+131
+00:05:24,039 --> 00:05:28,960
+like a a flip up lid that kind of like
+
+132
+00:05:26,319 --> 00:05:30,759
+covers this area um we've removed it and
+
+133
+00:05:28,960 --> 00:05:32,520
+actually having this is super nice cuz
+
+134
+00:05:30,759 --> 00:05:34,840
+we can put a lot of like our drain
+
+135
+00:05:32,520 --> 00:05:36,440
+stations uh things that wouldn't look
+
+136
+00:05:34,840 --> 00:05:39,080
+nice to just put on the ground you can
+
+137
+00:05:36,440 --> 00:05:42,400
+just keep that underneath the equipment
+
+138
+00:05:39,080 --> 00:05:44,280
+um and that this this thing can uh house
+
+139
+00:05:42,400 --> 00:05:46,479
+water as well um you can use it as a
+
+140
+00:05:44,280 --> 00:05:48,680
+cooler so even if something leaks we can
+
+141
+00:05:46,479 --> 00:05:51,080
+let it drain out and it'll just go
+
+142
+00:05:48,680 --> 00:05:52,800
+underneath um yeah and you can already
+
+143
+00:05:51,080 --> 00:05:55,160
+get a sense of what mods we're starting
+
+144
+00:05:52,800 --> 00:05:58,759
+to do I've custom welded these adapters
+
+145
+00:05:55,160 --> 00:06:01,120
+that bolt into the like stock bolt
+
+146
+00:05:58,759 --> 00:06:04,080
+locations for a truck bed and then what
+
+147
+00:06:01,120 --> 00:06:07,080
+that does is allows me to then bolt on
+
+148
+00:06:04,080 --> 00:06:09,720
+these linear guide rails and so this is
+
+149
+00:06:07,080 --> 00:06:12,199
+going to be the the slide platform where
+
+150
+00:06:09,720 --> 00:06:13,759
+what it's s resting on most of the time
+
+151
+00:06:12,199 --> 00:06:16,720
+and'll allow us to pull things in and
+
+152
+00:06:13,759 --> 00:06:19,199
+out uh easily and quickly and yeah be
+
+153
+00:06:16,720 --> 00:06:22,520
+able to set up super easily and be able
+
+154
+00:06:19,199 --> 00:06:24,720
+to take it all away and be Ultra Mobile
+
+155
+00:06:22,520 --> 00:06:26,319
+with it and being full electric you know
+
+156
+00:06:24,720 --> 00:06:27,680
+it's not like going to generate fumes
+
+157
+00:06:26,319 --> 00:06:29,960
+there's not going to be a ton of noise
+
+158
+00:06:27,680 --> 00:06:31,360
+it's not going to be like a a food truck
+
+159
+00:06:29,960 --> 00:06:34,000
+where they have generators coming out
+
+160
+00:06:31,360 --> 00:06:36,120
+the side it's going to be quiet and um
+
+161
+00:06:34,000 --> 00:06:37,759
+we didn't want to go that route too cuz
+
+162
+00:06:36,120 --> 00:06:39,599
+you know whenever you're at a food truck
+
+163
+00:06:37,759 --> 00:06:40,919
+you're like super disconnected from
+
+164
+00:06:39,599 --> 00:06:43,160
+whatever is happening in there you just
+
+165
+00:06:40,919 --> 00:06:45,080
+get your food or your items and you go
+
+166
+00:06:43,160 --> 00:06:46,880
+this way we're just going to have like a
+
+167
+00:06:45,080 --> 00:06:48,599
+wide open platform people can come up
+
+168
+00:06:46,880 --> 00:06:50,680
+and talk to us we can interact with
+
+169
+00:06:48,599 --> 00:06:53,039
+people um it's going to be a really cool
+
+170
+00:06:50,680 --> 00:06:56,560
+way to Showcase and yeah no generator no
+
+171
+00:06:53,039 --> 00:06:58,400
+noise so um it's going to be amazing I
+
+172
+00:06:56,560 --> 00:07:01,840
+think all right I'm going to carry it
+
+173
+00:06:58,400 --> 00:07:03,039
+over it's uh it's I'm contributing a lot
+
+174
+00:07:01,840 --> 00:07:05,919
+as you
+
+175
+00:07:03,039 --> 00:07:08,919
+see this is the idea with these uh these
+
+176
+00:07:05,919 --> 00:07:12,160
+rails is we can basically interchange
+
+177
+00:07:08,919 --> 00:07:14,319
+different machines in here and all right
+
+178
+00:07:12,160 --> 00:07:17,160
+all right so I'm going to put it here
+
+179
+00:07:14,319 --> 00:07:19,560
+and then uh what I need help with is
+
+180
+00:07:17,160 --> 00:07:21,680
+those two guides they need to like line
+
+181
+00:07:19,560 --> 00:07:25,400
+up perfectly with those
+
+182
+00:07:21,680 --> 00:07:27,160
+rails and then one more set here yeah so
+
+183
+00:07:25,400 --> 00:07:30,400
+hopefully this should be good this will
+
+184
+00:07:27,160 --> 00:07:32,039
+need to hold like 300 lb so
+
+185
+00:07:30,400 --> 00:07:33,800
+we're going to see if that works yeah
+
+186
+00:07:32,039 --> 00:07:36,479
+this is the first machine we're going to
+
+187
+00:07:33,800 --> 00:07:39,960
+put on the truck so again we got a shout
+
+188
+00:07:36,479 --> 00:07:44,639
+out voltage Supply and also Sano
+
+189
+00:07:39,960 --> 00:07:46,879
+USA uh so this is a two group Cafe Racer
+
+190
+00:07:44,639 --> 00:07:48,639
+and uh it is amazing a big reason why I
+
+191
+00:07:46,879 --> 00:07:50,400
+picked this machine is cuz uh for for
+
+192
+00:07:48,639 --> 00:07:53,400
+power reasons right it's we have a lot
+
+193
+00:07:50,400 --> 00:07:55,479
+more control on how much power the uh
+
+194
+00:07:53,400 --> 00:07:57,440
+Cafe Racer can draw so you can kind of
+
+195
+00:07:55,479 --> 00:08:00,360
+keep it in spec for what the truck can
+
+196
+00:07:57,440 --> 00:08:01,720
+output um and still will get a two group
+
+197
+00:08:00,360 --> 00:08:02,800
+machine which is awesome but yeah this
+
+198
+00:08:01,720 --> 00:08:04,800
+is the first machine we're going to
+
+199
+00:08:02,800 --> 00:08:06,280
+stick on here and uh this is something
+
+200
+00:08:04,800 --> 00:08:07,599
+that I want me to really talk about cuz
+
+201
+00:08:06,280 --> 00:08:09,840
+this is what's really really cool is
+
+202
+00:08:07,599 --> 00:08:11,759
+swapping out the machines and how
+
+203
+00:08:09,840 --> 00:08:13,599
+modular this uh type of setup can
+
+204
+00:08:11,759 --> 00:08:15,840
+actually be that was the intent and a
+
+205
+00:08:13,599 --> 00:08:18,280
+lot of this credit to David from voltage
+
+206
+00:08:15,840 --> 00:08:19,919
+from you know being so open to like
+
+207
+00:08:18,280 --> 00:08:21,560
+swapping out so and trying so many
+
+208
+00:08:19,919 --> 00:08:23,479
+different uh types of equipment to
+
+209
+00:08:21,560 --> 00:08:25,280
+review what you guys just saw was like
+
+210
+00:08:23,479 --> 00:08:26,919
+the steel frame which will permanently
+
+211
+00:08:25,280 --> 00:08:29,919
+stay in the truck and then these are
+
+212
+00:08:26,919 --> 00:08:31,879
+just like wood inserts so basically make
+
+213
+00:08:29,919 --> 00:08:33,560
+like a a template a wood insert for
+
+214
+00:08:31,879 --> 00:08:35,839
+every single piece of equipment we want
+
+215
+00:08:33,560 --> 00:08:38,120
+to display every equipment mounts
+
+216
+00:08:35,839 --> 00:08:40,200
+slightly differently so this is like a
+
+217
+00:08:38,120 --> 00:08:41,719
+really quick easy way to do that so the
+
+218
+00:08:40,200 --> 00:08:43,719
+espresso machine is actually bolted to
+
+219
+00:08:41,719 --> 00:08:46,720
+this platform and this platform just
+
+220
+00:08:43,719 --> 00:08:48,720
+sits right in the uh right in that main
+
+221
+00:08:46,720 --> 00:08:50,480
+frame that we showed so then it'll like
+
+222
+00:08:48,720 --> 00:08:52,519
+bolt in from underneath and everything
+
+223
+00:08:50,480 --> 00:08:54,480
+will be secure um but we can quickly
+
+224
+00:08:52,519 --> 00:08:56,640
+take out a machine put in another
+
+225
+00:08:54,480 --> 00:08:59,880
+machine assuming we have a couple of
+
+226
+00:08:56,640 --> 00:09:01,720
+people willing toh help lift it if you
+
+227
+00:08:59,880 --> 00:09:03,800
+are a new coffee shop if you are even
+
+228
+00:09:01,720 --> 00:09:05,480
+looking at commercial machines there
+
+229
+00:09:03,800 --> 00:09:07,760
+really isn't that much content out there
+
+230
+00:09:05,480 --> 00:09:09,519
+big reason why we making this modular is
+
+231
+00:09:07,760 --> 00:09:11,360
+we're able to rotate through all these
+
+232
+00:09:09,519 --> 00:09:13,839
+different pieces of equipment put it
+
+233
+00:09:11,360 --> 00:09:15,519
+through the real world use it in service
+
+234
+00:09:13,839 --> 00:09:18,880
+like I I feel like I've spent hours
+
+235
+00:09:15,519 --> 00:09:21,079
+watching content on like Lego mini
+
+236
+00:09:18,880 --> 00:09:23,560
+versus sorry you
+
+237
+00:09:21,079 --> 00:09:25,680
+know U which was amazing because like
+
+238
+00:09:23,560 --> 00:09:27,079
+you know even for a couple hundred
+
+239
+00:09:25,680 --> 00:09:28,760
+purchase like there's so much good
+
+240
+00:09:27,079 --> 00:09:30,800
+content to help me like feel really
+
+241
+00:09:28,760 --> 00:09:33,480
+confident my decision and then as a
+
+242
+00:09:30,800 --> 00:09:35,200
+future Cafe owner like there's almost
+
+243
+00:09:33,480 --> 00:09:37,040
+nothing out there and I'm making like
+
+244
+00:09:35,200 --> 00:09:38,760
+you know these purchases are going to be
+
+245
+00:09:37,040 --> 00:09:40,680
+in the tens of thousands of dollars and
+
+246
+00:09:38,760 --> 00:09:43,200
+it's crazy to think that there's no good
+
+247
+00:09:40,680 --> 00:09:45,560
+content no like completely unbiased
+
+248
+00:09:43,200 --> 00:09:47,240
+Reviews of This and like head to-head
+
+249
+00:09:45,560 --> 00:09:49,920
+comparison so I think Brian is going to
+
+250
+00:09:47,240 --> 00:09:52,320
+have a really good like venue for us to
+
+251
+00:09:49,920 --> 00:09:53,720
+like give that information to people and
+
+252
+00:09:52,320 --> 00:09:55,279
+information that I looked for and
+
+253
+00:09:53,720 --> 00:09:58,200
+couldn't find so and you're going to
+
+254
+00:09:55,279 --> 00:09:59,800
+review it yourself apparently right
+
+255
+00:09:58,200 --> 00:10:01,120
+definitely that's kind of my goal is to
+
+256
+00:09:59,800 --> 00:10:02,920
+be able to show off the cool stuff but
+
+257
+00:10:01,120 --> 00:10:05,040
+also if you wanted to make an informed
+
+258
+00:10:02,920 --> 00:10:07,760
+purchase decision on a very expensive
+
+259
+00:10:05,040 --> 00:10:09,959
+machine for your Cafe uh this would be
+
+260
+00:10:07,760 --> 00:10:11,720
+also a a type of area that we're trying
+
+261
+00:10:09,959 --> 00:10:13,600
+to focus on creating some some videos
+
+262
+00:10:11,720 --> 00:10:15,079
+for you guys there but yeah otherwise
+
+263
+00:10:13,600 --> 00:10:17,040
+it's really cool and again shout out
+
+264
+00:10:15,079 --> 00:10:19,839
+voltage this feet luckily already
+
+265
+00:10:17,040 --> 00:10:21,839
+accepts like a M10 bolt so we just drill
+
+266
+00:10:19,839 --> 00:10:23,600
+a hole underneath and it's bolted to the
+
+267
+00:10:21,839 --> 00:10:25,839
+platform and then yeah with the nice
+
+268
+00:10:23,600 --> 00:10:27,000
+covers you can just cover that right up
+
+269
+00:10:25,839 --> 00:10:29,560
+and it looks like it's just sitting
+
+270
+00:10:27,000 --> 00:10:32,160
+there naturally but should be Rock
+
+271
+00:10:29,560 --> 00:10:34,000
+for transport yeah I mean this is very
+
+272
+00:10:32,160 --> 00:10:37,240
+very stable just you roll it slowly and
+
+273
+00:10:34,000 --> 00:10:40,040
+keep a hand on it so it doesn't slide
+
+274
+00:10:37,240 --> 00:10:42,839
+off okay so we got the machine out here
+
+275
+00:10:40,040 --> 00:10:44,560
+it's on the platform and we can
+
+276
+00:10:42,839 --> 00:10:46,160
+basically just load it onto here another
+
+277
+00:10:44,560 --> 00:10:48,320
+nice thing not just for loading this on
+
+278
+00:10:46,160 --> 00:10:51,560
+but also for our barista's sake is air
+
+279
+00:10:48,320 --> 00:10:54,440
+suspension and like being able to change
+
+280
+00:10:51,560 --> 00:10:56,760
+the platform's height like super low and
+
+281
+00:10:54,440 --> 00:10:58,880
+like super high means like yeah whatever
+
+282
+00:10:56,760 --> 00:11:00,639
+is most comfortable for the Barista you
+
+283
+00:10:58,880 --> 00:11:02,720
+know you know doing their Puck prep
+
+284
+00:11:00,639 --> 00:11:05,440
+doing their steaming like we can just
+
+285
+00:11:02,720 --> 00:11:06,800
+change it on the fly yeah nice little
+
+286
+00:11:05,440 --> 00:11:08,560
+extra feature that we get with this
+
+287
+00:11:06,800 --> 00:11:10,279
+truck yeah and it also makes uh loading
+
+288
+00:11:08,560 --> 00:11:11,560
+on different machines easier cuz you're
+
+289
+00:11:10,279 --> 00:11:13,399
+going to have different types of heights
+
+290
+00:11:11,560 --> 00:11:16,079
+as well but yeah so let me let me lower
+
+291
+00:11:13,399 --> 00:11:16,079
+this low a
+
+292
+00:11:19,920 --> 00:11:26,519
+little all right so yeah that is lower
+
+293
+00:11:22,680 --> 00:11:30,320
+now it's easier for us to uh load this
+
+294
+00:11:26,519 --> 00:11:31,959
+on it's like right at the same level
+
+295
+00:11:30,320 --> 00:11:34,200
+almost at the same level yeah can't we
+
+296
+00:11:31,959 --> 00:11:36,880
+just slide it in yeah just don't let it
+
+297
+00:11:34,200 --> 00:11:39,279
+drop down until we get it close to the
+
+298
+00:11:36,880 --> 00:11:39,279
+right
+
+299
+00:11:39,320 --> 00:11:45,600
+spot nice fits like a glove there we go
+
+300
+00:11:43,079 --> 00:11:47,279
+wow look at that measure that was once
+
+301
+00:11:45,600 --> 00:11:50,040
+cut twice no that was pretty easy that
+
+302
+00:11:47,279 --> 00:11:50,040
+was super easy
+
+303
+00:11:50,279 --> 00:11:57,120
+yeah all right so it slides at least on
+
+304
+00:11:54,279 --> 00:11:58,440
+this part oh um before we slide it
+
+305
+00:11:57,120 --> 00:12:00,760
+further back I got to tighten these
+
+306
+00:11:58,440 --> 00:12:03,120
+bolts yeah so if if you look at this the
+
+307
+00:12:00,760 --> 00:12:06,040
+cafe racer actually fits the cybertruck
+
+308
+00:12:03,120 --> 00:12:08,519
+aesthetic pretty well the rail is the
+
+309
+00:12:06,040 --> 00:12:10,720
+same angle yeah you got the same angle
+
+310
+00:12:08,519 --> 00:12:12,680
+here uh it's got kind of the sharper
+
+311
+00:12:10,720 --> 00:12:15,000
+lines um and then you know you can just
+
+312
+00:12:12,680 --> 00:12:16,440
+go out here and make the coffee and we
+
+313
+00:12:15,000 --> 00:12:18,040
+can change the height let's see if this
+
+314
+00:12:16,440 --> 00:12:22,839
+slides
+
+315
+00:12:18,040 --> 00:12:25,079
+back this is the dicey part oh look at
+
+316
+00:12:22,839 --> 00:12:27,880
+that nice
+
+317
+00:12:25,079 --> 00:12:30,880
+wow works great let's see if it
+
+318
+00:12:27,880 --> 00:12:30,880
+closes
+
+319
+00:12:33,600 --> 00:12:35,880
+have
+
+320
+00:12:36,320 --> 00:12:42,920
+faith wow so yeah that's no look at that
+
+321
+00:12:41,000 --> 00:12:44,360
+that is that's cool look at that that's
+
+322
+00:12:42,920 --> 00:12:45,959
+quite a shot this will actually look
+
+323
+00:12:44,360 --> 00:12:47,639
+pretty cool at night with the the side
+
+324
+00:12:45,959 --> 00:12:51,560
+lighting so that means your shots will
+
+325
+00:12:47,639 --> 00:12:53,720
+always be level right theoretically
+
+326
+00:12:51,560 --> 00:12:55,639
+theoretically this will go in this
+
+327
+00:12:53,720 --> 00:12:58,000
+bottom
+
+328
+00:12:55,639 --> 00:12:59,720
+compartment built into like a pump thing
+
+329
+00:12:58,000 --> 00:13:01,680
+before
+
+330
+00:12:59,720 --> 00:13:04,959
+just macgyvering it okay so this feeds
+
+331
+00:13:01,680 --> 00:13:08,600
+into the inlet of the
+
+332
+00:13:04,959 --> 00:13:11,240
+pump and then the outlet of this will
+
+333
+00:13:08,600 --> 00:13:14,199
+be
+
+334
+00:13:11,240 --> 00:13:17,600
+here we're just Plumbing in the cafe
+
+335
+00:13:14,199 --> 00:13:20,199
+racer um here we actually have a 240
+
+336
+00:13:17,600 --> 00:13:22,199
+volt Outlet so we can basically 240
+
+337
+00:13:20,199 --> 00:13:25,839
+right into there and then this is where
+
+338
+00:13:22,199 --> 00:13:27,120
+we're running all of the uh plumbing and
+
+339
+00:13:25,839 --> 00:13:29,320
+then we
+
+340
+00:13:27,120 --> 00:13:32,399
+have coffee water
+
+341
+00:13:29,320 --> 00:13:35,000
+so thr thr water there but the kind of
+
+342
+00:13:32,399 --> 00:13:36,279
+idea is that uh you can just have this
+
+343
+00:13:35,000 --> 00:13:38,120
+Plumbing set up here and we can just
+
+344
+00:13:36,279 --> 00:13:39,880
+swap out the water all the time we're
+
+345
+00:13:38,120 --> 00:13:41,760
+going to go and uh set this up and see
+
+346
+00:13:39,880 --> 00:13:43,959
+if it works so far so far things have
+
+347
+00:13:41,760 --> 00:13:45,480
+been going well this is a lot of first
+
+348
+00:13:43,959 --> 00:13:48,639
+right now yeah and I'm actually
+
+349
+00:13:45,480 --> 00:13:52,279
+surprised everything is going
+
+350
+00:13:48,639 --> 00:13:52,279
+okay it's missing a
+
+351
+00:13:52,839 --> 00:13:58,480
+piece boom okay there we go all right so
+
+352
+00:13:56,120 --> 00:13:59,600
+that's all right take that all right so
+
+353
+00:13:58,480 --> 00:14:04,600
+I think I think we have everything
+
+354
+00:13:59,600 --> 00:14:09,279
+plugged in um so the idea is this pump
+
+355
+00:14:04,600 --> 00:14:10,959
+will suck from these two tanks somebody
+
+356
+00:14:09,279 --> 00:14:12,800
+is going to need to go inside the truck
+
+357
+00:14:10,959 --> 00:14:15,560
+to turn on the
+
+358
+00:14:12,800 --> 00:14:18,160
+auxiliary I can do that so there's like
+
+359
+00:14:15,560 --> 00:14:21,160
+controls bottom left and then hit the
+
+360
+00:14:18,160 --> 00:14:22,880
+hit the slider on the left oh got it yep
+
+361
+00:14:21,160 --> 00:14:26,759
+that's good all right so that's pretty
+
+362
+00:14:22,880 --> 00:14:29,639
+cool it shows you the uh Power draw so
+
+363
+00:14:26,759 --> 00:14:32,720
+.1.2 Kow so we're just Runing the pump
+
+364
+00:14:29,639 --> 00:14:34,519
+out there uh which is for the water and
+
+365
+00:14:32,720 --> 00:14:37,560
+then we can come back here and look at
+
+366
+00:14:34,519 --> 00:14:40,920
+what the uh actual numbers say when we
+
+367
+00:14:37,560 --> 00:14:42,959
+turn on the uh sand Remo cyber truck
+
+368
+00:14:40,920 --> 00:14:45,600
+super cool uh I kind of want one now
+
+369
+00:14:42,959 --> 00:14:48,320
+this is really awesome the funny thing
+
+370
+00:14:45,600 --> 00:14:51,639
+too is um in in here the uh there's a
+
+371
+00:14:48,320 --> 00:14:53,040
+manual for the cafe racer just uh yeah
+
+372
+00:14:51,639 --> 00:14:54,759
+you know keep one of these in your truck
+
+373
+00:14:53,040 --> 00:14:57,600
+all the time we're going to plug this in
+
+374
+00:14:54,759 --> 00:15:00,639
+and see if the cafe racer turns off all
+
+375
+00:14:57,600 --> 00:15:02,079
+right ready ready
+
+376
+00:15:00,639 --> 00:15:08,759
+PL this
+
+377
+00:15:02,079 --> 00:15:12,079
+in and then power power button oh
+
+378
+00:15:08,759 --> 00:15:16,279
+sick all right it's booting
+
+379
+00:15:12,079 --> 00:15:16,279
+up oh wow filling the
+
+380
+00:15:16,880 --> 00:15:22,800
+boiler can you flip the switch that's on
+
+381
+00:15:19,800 --> 00:15:25,600
+the uh accumulator there's a little blue
+
+382
+00:15:22,800 --> 00:15:28,959
+tab which way uh there's only one way
+
+383
+00:15:25,600 --> 00:15:31,399
+you can turn it there you go now we're
+
+384
+00:15:28,959 --> 00:15:34,000
+getting the fill that will boost the
+
+385
+00:15:31,399 --> 00:15:34,000
+pump a little
+
+386
+00:15:35,199 --> 00:15:40,880
+bit and let's see what the power dry is
+
+387
+00:15:38,440 --> 00:15:40,880
+out of
+
+388
+00:15:42,199 --> 00:15:49,279
+curiosity so .5 Kow so it has gone up um
+
+389
+00:15:46,519 --> 00:15:51,639
+once things get heated up we can see uh
+
+390
+00:15:49,279 --> 00:15:53,720
+what the power usage is but the really
+
+391
+00:15:51,639 --> 00:15:55,120
+cool thing with the CAF Racers we you
+
+392
+00:15:53,720 --> 00:15:57,440
+you can have so much control on the
+
+393
+00:15:55,120 --> 00:15:59,440
+power end so we can definitely modulate
+
+394
+00:15:57,440 --> 00:16:01,319
+I guess if you're if you're uh charge
+
+395
+00:15:59,440 --> 00:16:04,319
+was low on your truck and you needed to
+
+396
+00:16:01,319 --> 00:16:06,920
+serve coffee you can uh you can turn
+
+397
+00:16:04,319 --> 00:16:09,279
+parts of the machine off yeah actually
+
+398
+00:16:06,920 --> 00:16:12,800
+lower this power draw in the machine
+
+399
+00:16:09,279 --> 00:16:15,959
+yeah it's drawing 6.4 kilow right now on
+
+400
+00:16:12,800 --> 00:16:15,959
+the display
+
+401
+00:16:19,480 --> 00:16:24,480
+yep all
+
+402
+00:16:21,720 --> 00:16:26,880
+right probably start heating those up a
+
+403
+00:16:24,480 --> 00:16:30,519
+box of yeah they sent a box of Porta
+
+404
+00:16:26,880 --> 00:16:30,519
+filters got SP
+
+405
+00:16:31,440 --> 00:16:37,639
+bottomless here let's do the bottomless
+
+406
+00:16:33,360 --> 00:16:37,639
+one a a a ASMR
+
+407
+00:16:37,839 --> 00:16:44,639
+moment oh oh man another another you
+
+408
+00:16:41,600 --> 00:16:46,880
+want to do you got it you got it as
+
+409
+00:16:44,639 --> 00:16:46,880
+second
+
+410
+00:16:48,680 --> 00:16:51,680
+ASMR
+
+411
+00:16:51,759 --> 00:16:56,920
+damn it's got the lights too love the S
+
+412
+00:16:55,120 --> 00:17:01,000
+Sano
+
+413
+00:16:56,920 --> 00:17:01,000
+lights oh yeah know it's there we go
+
+414
+00:17:01,839 --> 00:17:09,760
+10 nice oh nice looks like doesn't have
+
+415
+00:17:05,120 --> 00:17:09,760
+any airr Purge flowing pretty nice
+
+416
+00:17:10,720 --> 00:17:15,720
+actually sweet and then we have 1.3
+
+417
+00:17:16,280 --> 00:17:20,199
+bars I'm turning on the second
+
+418
+00:17:22,000 --> 00:17:28,600
+group five so yeah you can actively see
+
+419
+00:17:26,120 --> 00:17:30,679
+the um power increase it goes up to
+
+420
+00:17:28,600 --> 00:17:32,120
+about uh four or 5 Kow if you run both
+
+421
+00:17:30,679 --> 00:17:34,520
+of the grips at the same
+
+422
+00:17:32,120 --> 00:17:36,799
+time are you going to do your side or my
+
+423
+00:17:34,520 --> 00:17:38,880
+side told you it's slightly better than
+
+424
+00:17:36,799 --> 00:17:41,000
+I
+
+425
+00:17:38,880 --> 00:17:45,320
+Doo
+
+426
+00:17:41,000 --> 00:17:45,320
+video drop drop the dist
+
+427
+00:17:45,919 --> 00:17:51,640
+track damn damn I am I am looking
+
+428
+00:17:49,960 --> 00:17:54,080
+forward to this steam power at the
+
+429
+00:17:51,640 --> 00:17:54,080
+farmers
+
+430
+00:17:54,360 --> 00:17:59,280
+market go you can go any direction as
+
+431
+00:17:56,720 --> 00:18:02,880
+well and I wonder if you can like
+
+432
+00:17:59,280 --> 00:18:05,120
+like modate modulate the power yeah yeah
+
+433
+00:18:02,880 --> 00:18:08,840
+doing like a cortado and you go
+
+434
+00:18:05,120 --> 00:18:10,159
+higher yeah you got a lot of control wow
+
+435
+00:18:08,840 --> 00:18:13,720
+good job
+
+436
+00:18:10,159 --> 00:18:16,000
+Sano hot water tap works too wow is
+
+437
+00:18:13,720 --> 00:18:18,240
+there just one there's one yeah yeah one
+
+438
+00:18:16,000 --> 00:18:20,679
+but um it's fast I mean look how much
+
+439
+00:18:18,240 --> 00:18:23,640
+water this this has you can now host
+
+440
+00:18:20,679 --> 00:18:26,080
+mobile throwdowns mobile coffee events I
+
+441
+00:18:23,640 --> 00:18:27,559
+mean this is this is legit how's this
+
+442
+00:18:26,080 --> 00:18:29,760
+work surface height I feel like this is
+
+443
+00:18:27,559 --> 00:18:32,600
+actually pretty feels fine yeah to dump
+
+444
+00:18:29,760 --> 00:18:34,880
+it into no just just like pull the shot
+
+445
+00:18:32,600 --> 00:18:36,240
+it doesn't need to look good you got to
+
+446
+00:18:34,880 --> 00:18:39,240
+let
+
+447
+00:18:36,240 --> 00:18:39,240
+go
+
+448
+00:18:43,720 --> 00:18:48,280
+oh I feel like that's more than 20 that
+
+449
+00:18:46,840 --> 00:18:50,559
+oh what's the basket size I think the
+
+450
+00:18:48,280 --> 00:18:52,360
+basket this is like an 18 basket 18 G
+
+451
+00:18:50,559 --> 00:18:53,919
+probably you should probably change the
+
+452
+00:18:52,360 --> 00:18:56,280
+just just pull it pull just pull it pull
+
+453
+00:18:53,919 --> 00:18:56,280
+it pull
+
+454
+00:18:57,320 --> 00:19:03,640
+it all right is this the Italian way no
+
+455
+00:19:01,760 --> 00:19:06,000
+no it's like Swedish or
+
+456
+00:19:03,640 --> 00:19:07,720
+something that is I'm going to get an
+
+457
+00:19:06,000 --> 00:19:09,200
+auto comb I feel like just get an auto
+
+458
+00:19:07,720 --> 00:19:10,880
+just get an auto auto just pull
+
+459
+00:19:09,200 --> 00:19:13,559
+something yeah just pull see I will
+
+460
+00:19:10,880 --> 00:19:15,320
+drink it yeah yeah it's just coffee get
+
+461
+00:19:13,559 --> 00:19:18,320
+that
+
+462
+00:19:15,320 --> 00:19:18,320
+distribution
+
+463
+00:19:19,080 --> 00:19:23,559
+no was plenty of
+
+464
+00:19:21,440 --> 00:19:25,240
+room yeah it seems like you got a good
+
+465
+00:19:23,559 --> 00:19:27,240
+amount of prep area that's good I was
+
+466
+00:19:25,240 --> 00:19:30,240
+worried about that how big this grinder
+
+467
+00:19:27,240 --> 00:19:32,200
+is
+
+468
+00:19:30,240 --> 00:19:36,200
+okay it's not a straight
+
+469
+00:19:32,200 --> 00:19:37,799
+end I know why I make press him I just
+
+470
+00:19:36,200 --> 00:19:40,400
+press button and go right the middle
+
+471
+00:19:37,799 --> 00:19:41,960
+button is like do regular on off yeah
+
+472
+00:19:40,400 --> 00:19:44,200
+and then you just push it to turn it off
+
+473
+00:19:41,960 --> 00:19:46,440
+yeah once to turn on once to turn off
+
+474
+00:19:44,200 --> 00:19:50,960
+press it together very first shot ever
+
+475
+00:19:46,440 --> 00:19:50,960
+pulled on a cyber truck two three
+
+476
+00:19:52,480 --> 00:20:00,240
+go oh it's a turbo oh oh it's
+
+477
+00:19:57,240 --> 00:20:00,240
+fast
+
+478
+00:20:01,960 --> 00:20:06,960
+make it into a
+
+479
+00:20:03,480 --> 00:20:09,520
+latte yeah let's let's do
+
+480
+00:20:06,960 --> 00:20:13,240
+it that's a very valuable coffee right
+
+481
+00:20:09,520 --> 00:20:15,240
+there oh this is actually brand
+
+482
+00:20:13,240 --> 00:20:19,720
+new
+
+483
+00:20:15,240 --> 00:20:21,960
+Chan first beverage ever steamed on a uh
+
+484
+00:20:19,720 --> 00:20:25,760
+cyber truck on a cyber truck let's see
+
+485
+00:20:21,960 --> 00:20:25,760
+how this goes there's a lot of steam
+
+486
+00:20:27,159 --> 00:20:30,159
+power
+
+487
+00:20:30,720 --> 00:20:34,919
+that's
+
+488
+00:20:32,880 --> 00:20:37,159
+nice Definitely way more power than I'm
+
+489
+00:20:34,919 --> 00:20:37,159
+used
+
+490
+00:20:39,720 --> 00:20:45,640
+to but it's
+
+491
+00:20:42,000 --> 00:20:47,799
+sustained like oh wow yeah not the not
+
+492
+00:20:45,640 --> 00:20:47,799
+the
+
+493
+00:20:47,880 --> 00:20:52,600
+best just going milk C your truck I need
+
+494
+00:20:50,679 --> 00:20:54,799
+another uh no it's fine we're just going
+
+495
+00:20:52,600 --> 00:20:56,480
+to it's fine we just first one swinged
+
+496
+00:20:54,799 --> 00:20:58,480
+yeah yeah
+
+497
+00:20:56,480 --> 00:21:00,600
+yeah oh this is why we you don't want
+
+498
+00:20:58,480 --> 00:21:03,440
+white cuz all the
+
+499
+00:21:00,600 --> 00:21:07,520
+splatters world's first latte ever made
+
+500
+00:21:03,440 --> 00:21:07,520
+on a uh on a cyber
+
+501
+00:21:08,480 --> 00:21:12,690
+truck oh that's
+
+502
+00:21:11,279 --> 00:21:15,910
+thick oh
+
+503
+00:21:12,690 --> 00:21:15,910
+[Laughter]
+
+504
+00:21:16,159 --> 00:21:24,740
+boy nice nice
+
+505
+00:21:20,640 --> 00:21:24,740
+[Laughter]
+
+506
+00:21:24,919 --> 00:21:30,039
+oh that's
+
+507
+00:21:27,039 --> 00:21:30,039
+cool
+
+508
+00:21:30,760 --> 00:21:36,159
+mhm about it be being on a truck it's
+
+509
+00:21:33,080 --> 00:21:39,919
+just magical even though it was an 11c
+
+510
+00:21:36,159 --> 00:21:42,520
+shot okay
+
+511
+00:21:39,919 --> 00:21:44,520
+so this is the best shot you H this is
+
+512
+00:21:42,520 --> 00:21:47,120
+just the best coffee I've ever had it's
+
+513
+00:21:44,520 --> 00:21:52,480
+all the work you put into it officially
+
+514
+00:21:47,120 --> 00:21:55,039
+world's first ever espresso and Latte
+
+515
+00:21:52,480 --> 00:21:57,799
+made on a cyber truck we we did it as
+
+516
+00:21:55,039 --> 00:22:00,480
+you see we can have a ton of different
+
+517
+00:21:57,799 --> 00:22:02,159
+things things uh in this truck right we
+
+518
+00:22:00,480 --> 00:22:03,760
+can have different Grinders here we can
+
+519
+00:22:02,159 --> 00:22:05,159
+have different Brewers we can have
+
+520
+00:22:03,760 --> 00:22:07,080
+different we still have yeah still have
+
+521
+00:22:05,159 --> 00:22:08,480
+a ton of room you can have all the stuff
+
+522
+00:22:07,080 --> 00:22:10,679
+up there too you could make somebody
+
+523
+00:22:08,480 --> 00:22:13,000
+stand up there if you wanted to full
+
+524
+00:22:10,679 --> 00:22:16,120
+Water full electricity we are running
+
+525
+00:22:13,000 --> 00:22:18,919
+effectively a cafe here right this is
+
+526
+00:22:16,120 --> 00:22:18,919
+literally a cafe
+
+527
+00:22:20,039 --> 00:22:25,520
+setup nice nice very fast very fast what
+
+528
+00:22:24,240 --> 00:22:29,960
+bir sets inside of
+
+529
+00:22:25,520 --> 00:22:29,960
+there what bir sets inside of
+
+530
+00:22:36,200 --> 00:22:42,120
+a little closer better way
+
+531
+00:22:39,480 --> 00:22:44,720
+better is that sh really quiet it's so
+
+532
+00:22:42,120 --> 00:22:46,480
+quiet yeah I think yeah I think all the
+
+533
+00:22:44,720 --> 00:22:49,960
+LMS would actually be pretty loud in
+
+534
+00:22:46,480 --> 00:22:54,600
+terms of that all right so um I just
+
+535
+00:22:49,960 --> 00:22:57,520
+pulled a a shot here open up your this
+
+536
+00:22:54,600 --> 00:22:59,960
+is so funny oh my God that steam power
+
+537
+00:22:57,520 --> 00:22:59,960
+is crazy
+
+538
+00:23:00,159 --> 00:23:03,440
+crazy it's
+
+539
+00:23:04,159 --> 00:23:10,600
+insane I got to go but Bo behave you
+
+540
+00:23:09,360 --> 00:23:14,840
+want to steam
+
+541
+00:23:10,600 --> 00:23:15,919
+one I'm so amazed that this works I mean
+
+542
+00:23:14,840 --> 00:23:18,880
+it's a good thing you're just in your
+
+543
+00:23:15,919 --> 00:23:21,640
+backyard making coffee
+
+544
+00:23:18,880 --> 00:23:26,600
+now two group commercial
+
+545
+00:23:21,640 --> 00:23:29,799
+power so fast where come from you
+
+546
+00:23:26,600 --> 00:23:32,600
+brought it
+
+547
+00:23:29,799 --> 00:23:35,600
+picture that's for the C like you Ste in
+
+548
+00:23:32,600 --> 00:23:39,000
+this and then you put it in a bigger
+
+549
+00:23:35,600 --> 00:23:39,000
+jug oh if you want
+
+550
+00:23:39,400 --> 00:23:43,679
+thex as long as it's caped so I don't
+
+551
+00:23:42,279 --> 00:23:45,960
+remember how to pour it out of handle
+
+552
+00:23:43,679 --> 00:23:48,679
+this it's been a while since I've done
+
+553
+00:23:45,960 --> 00:23:48,679
+handus
+
+554
+00:23:49,039 --> 00:23:52,039
+so
+
+555
+00:23:56,880 --> 00:23:59,880
+no
+
+556
+00:24:05,559 --> 00:24:10,400
+oh no I didn't push this in far enough
+
+557
+00:24:10,520 --> 00:24:14,600
+no
+
+558
+00:24:12,039 --> 00:24:16,880
+no I haven't pulled I haven't done this
+
+559
+00:24:14,600 --> 00:24:19,799
+in so long how's the
+
+560
+00:24:16,880 --> 00:24:21,360
+E8 good is it okay CR weight's really
+
+561
+00:24:19,799 --> 00:24:23,919
+nice it actually I mean this shot's much
+
+562
+00:24:21,360 --> 00:24:26,279
+more dial in and this is tasting pretty
+
+563
+00:24:23,919 --> 00:24:28,320
+good it's 5 Seconds
+
+564
+00:24:26,279 --> 00:24:29,919
+longer all right that is cyber truck
+
+565
+00:24:28,320 --> 00:24:31,279
+coffee setup if you have any questions
+
+566
+00:24:29,919 --> 00:24:32,919
+let us know it is rating so we got to
+
+567
+00:24:31,279 --> 00:24:34,679
+wrap things up but I want to thank Moon
+
+568
+00:24:32,919 --> 00:24:36,559
+coffee roers and Vol coffee Supply we
+
+569
+00:24:34,679 --> 00:24:38,880
+have so many more videos to make uh but
+
+570
+00:24:36,559 --> 00:24:42,840
+this is just the start we got the whole
+
+571
+00:24:38,880 --> 00:24:44,679
+uh Cafe set up on a truck it is so funny
+
+572
+00:24:42,840 --> 00:24:47,880
+first attempt and everything actually
+
+573
+00:24:44,679 --> 00:24:49,559
+worked so lots of Polish needed but um
+
+574
+00:24:47,880 --> 00:24:51,320
+this is super exciting that it just
+
+575
+00:24:49,559 --> 00:24:53,000
+actually worked the first time so yeah
+
+576
+00:24:51,320 --> 00:24:54,960
+and we made a fair bit of coffee with it
+
+577
+00:24:53,000 --> 00:24:57,720
+and it's it's it's it's a mobile Cafe
+
+578
+00:24:54,960 --> 00:24:58,720
+setup it's so fun um but yeah thank
+
+579
+00:24:57,720 --> 00:25:01,159
+thank you guys so much for spending the
+
+580
+00:24:58,720 --> 00:25:03,760
+time to watch this video uh follow both
+
+581
+00:25:01,159 --> 00:25:04,840
+uh me Moon wake and also voltage uh
+
+582
+00:25:03,760 --> 00:25:06,480
+everything will be linked in the
+
+583
+00:25:04,840 --> 00:25:07,600
+description and on the screen here uh
+
+584
+00:25:06,480 --> 00:25:08,760
+but otherwise thank you guys so much for
+
+585
+00:25:07,600 --> 00:25:10,399
+spending the time to watch this video
+
+586
+00:25:08,760 --> 00:25:11,919
+and thank you so much Ming for uh being
+
+587
+00:25:10,399 --> 00:25:13,279
+on camera today and showing off the
+
+588
+00:25:11,919 --> 00:25:14,919
+setup if you want to find the setup in
+
+589
+00:25:13,279 --> 00:25:17,520
+person you can find it in kutino at the
+
+590
+00:25:14,919 --> 00:25:19,080
+deanza farmers market that will also be
+
+591
+00:25:17,520 --> 00:25:20,679
+uh Linked In the description below as
+
+592
+00:25:19,080 --> 00:25:23,000
+well but uh yeah thank you guys so much
+
+593
+00:25:20,679 --> 00:25:25,200
+see you guys later thank
+
+594
+00:25:23,000 --> 00:25:29,120
+you all
+
+595
+00:25:25,200 --> 00:25:30,440
+right and then we can slide it oh
+
+596
+00:25:29,120 --> 00:25:33,320
+uh that
+
+597
+00:25:30,440 --> 00:25:36,360
+just yeah there we go
+
+598
+00:25:33,320 --> 00:25:38,679
+nice we on the follow uh moonwake at
+
+599
+00:25:36,360 --> 00:25:41,200
+moonwake coffe roaster on Instagram go
+
+600
+00:25:38,679 --> 00:25:44,080
+to moonwake coffe roasters.com sign up
+
+601
+00:25:41,200 --> 00:25:46,120
+for the emails and check out voltage
+
+602
+00:25:44,080 --> 00:25:48,039
+check out voltage Coop supply all your
+
+603
+00:25:46,120 --> 00:25:50,880
+equipment needs
+
+604
+00:25:48,039 --> 00:25:52,760
+yeah yeah so that's how easy the setup
+
+605
+00:25:50,880 --> 00:25:55,399
+is it it's pretty modular that's one
+
+606
+00:25:52,760 --> 00:25:58,399
+machine now we can put anything on this
+
+607
+00:25:55,399 --> 00:26:02,159
+which is anything's possible yeah
+
+608
+00:25:58,399 --> 00:26:02,159
+so all right well we'll see you guys
+
+609
+00:26:19,360 --> 00:26:22,360
+later
+

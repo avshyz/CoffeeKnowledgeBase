@@ -1,0 +1,1188 @@
+1
+00:00:00,160 --> 00:00:04,920
+this is my portable coffee setup and
+
+2
+00:00:02,840 --> 00:00:07,640
+it's very specific to my use cases but I
+
+3
+00:00:04,920 --> 00:00:09,120
+wanted to share and just show you guys
+
+4
+00:00:07,640 --> 00:00:12,040
+and give you guys an idea this is kind
+
+5
+00:00:09,120 --> 00:00:15,599
+of a 1.0 version of all of this and uh
+
+6
+00:00:12,040 --> 00:00:17,880
+behind me is my 2024 Lotus Amira and I
+
+7
+00:00:15,599 --> 00:00:20,000
+will go over the exact setup on how I'm
+
+8
+00:00:17,880 --> 00:00:22,560
+powering everything but pretty much the
+
+9
+00:00:20,000 --> 00:00:25,400
+idea was to be able to bring a coffee
+
+10
+00:00:22,560 --> 00:00:27,199
+setup around in this car and this car
+
+11
+00:00:25,400 --> 00:00:28,760
+has some very specific restrictions with
+
+12
+00:00:27,199 --> 00:00:31,560
+what you can put in the trunk because of
+
+13
+00:00:28,760 --> 00:00:34,440
+the size but also the weight and also be
+
+14
+00:00:31,560 --> 00:00:36,920
+able to uh Power a coffee station in
+
+15
+00:00:34,440 --> 00:00:39,120
+this case a pourover station for a fair
+
+16
+00:00:36,920 --> 00:00:41,200
+bit of time so I just wanted to show you
+
+17
+00:00:39,120 --> 00:00:44,280
+guys what that is so there are a variety
+
+18
+00:00:41,200 --> 00:00:45,960
+of ways to power coffee related things
+
+19
+00:00:44,280 --> 00:00:48,440
+you know to run power like you know for
+
+20
+00:00:45,960 --> 00:00:51,480
+camping or RVs and and whatnot and what
+
+21
+00:00:48,440 --> 00:00:54,120
+I opted for is to just go for a very big
+
+22
+00:00:51,480 --> 00:00:56,079
+portable power station the thing is with
+
+23
+00:00:54,120 --> 00:00:58,719
+the Amira for those of you who are Amira
+
+24
+00:00:56,079 --> 00:01:01,160
+owners you will notice that it is a 5050
+
+25
+00:00:58,719 --> 00:01:03,079
+kgam weight limit so the types of
+
+26
+00:01:01,160 --> 00:01:05,600
+batteries you can fit in the back of
+
+27
+00:01:03,079 --> 00:01:07,960
+here you're limited based on space and
+
+28
+00:01:05,600 --> 00:01:11,479
+also weight so the specific battery I
+
+29
+00:01:07,960 --> 00:01:15,479
+went with is uh the Anker solx c1000
+
+30
+00:01:11,479 --> 00:01:19,040
+this is about a,w hour battery that can
+
+31
+00:01:15,479 --> 00:01:21,759
+output up to 2400 watts and for anything
+
+32
+00:01:19,040 --> 00:01:23,759
+in terms of coffee brewing things like
+
+33
+00:01:21,759 --> 00:01:25,720
+kettles even espresso machines maybe
+
+34
+00:01:23,759 --> 00:01:27,320
+we'll do espresso at a later date the
+
+35
+00:01:25,720 --> 00:01:29,600
+maximum you're going to draw is probably
+
+36
+00:01:27,320 --> 00:01:32,079
+around 1,500 watts and there's a
+
+37
+00:01:29,600 --> 00:01:34,680
+specific specific uh port on here that
+
+38
+00:01:32,079 --> 00:01:37,040
+lets you get surge power and you can do
+
+39
+00:01:34,680 --> 00:01:38,600
+2400 Watts now when you look at the
+
+40
+00:01:37,040 --> 00:01:39,399
+battery ratings for all this stuff
+
+41
+00:01:38,600 --> 00:01:41,000
+really what you're doing is you're
+
+42
+00:01:39,399 --> 00:01:42,200
+boiling water and after you start
+
+43
+00:01:41,000 --> 00:01:43,960
+boiling the water and you start getting
+
+44
+00:01:42,200 --> 00:01:45,479
+things going your power usage is
+
+45
+00:01:43,960 --> 00:01:47,040
+actually pretty good so I'm going to go
+
+46
+00:01:45,479 --> 00:01:49,920
+ahead and give you guys an example I
+
+47
+00:01:47,040 --> 00:01:52,360
+have a uh Kettle here and I have the
+
+48
+00:01:49,920 --> 00:01:54,840
+solx over here and I'm running the
+
+49
+00:01:52,360 --> 00:01:56,039
+cables into here I've opted to use a
+
+50
+00:01:54,840 --> 00:01:57,439
+coffee grinder like this but I don't
+
+51
+00:01:56,039 --> 00:01:59,159
+need to use uh you know such a large
+
+52
+00:01:57,439 --> 00:02:00,560
+coffee grinder I could use any other
+
+53
+00:01:59,159 --> 00:02:03,200
+coffee grinder I could use
+
+54
+00:02:00,560 --> 00:02:05,039
+uh a little small hand grinder as well
+
+55
+00:02:03,200 --> 00:02:06,880
+uh and then I've also picked this just a
+
+56
+00:02:05,039 --> 00:02:08,720
+basic camping table I'm not sitting in a
+
+57
+00:02:06,880 --> 00:02:11,200
+camping chair but you get the idea is
+
+58
+00:02:08,720 --> 00:02:14,040
+you can fit a camping uh table all of
+
+59
+00:02:11,200 --> 00:02:15,720
+your equipment the battery and a chair
+
+60
+00:02:14,040 --> 00:02:17,440
+and camping chairs actually depending on
+
+61
+00:02:15,720 --> 00:02:19,680
+what your how big you are I guess you
+
+62
+00:02:17,440 --> 00:02:23,040
+could fit all of that in here and still
+
+63
+00:02:19,680 --> 00:02:24,800
+be under 100 lb uh because the anchor
+
+64
+00:02:23,040 --> 00:02:27,519
+battery in this case and some of these
+
+65
+00:02:24,800 --> 00:02:30,360
+batteries in this thousand uh wat hour
+
+66
+00:02:27,519 --> 00:02:32,720
+world are only around 30ish PB I was
+
+67
+00:02:30,360 --> 00:02:35,959
+doing some research the beefer ones are
+
+68
+00:02:32,720 --> 00:02:37,560
+around 50 to 70 lbs and when you put a
+
+69
+00:02:35,959 --> 00:02:39,239
+bunch of stuff with the chairs and the
+
+70
+00:02:37,560 --> 00:02:40,599
+the coffee equipment and all of that
+
+71
+00:02:39,239 --> 00:02:42,080
+you're you're kind of pushing the weight
+
+72
+00:02:40,599 --> 00:02:44,319
+limit uh or you know we'll just follow
+
+73
+00:02:42,080 --> 00:02:46,840
+whatever Lotus is saying here and on the
+
+74
+00:02:44,319 --> 00:02:50,319
+anchor solx there's actually an app and
+
+75
+00:02:46,840 --> 00:02:52,959
+it will also display um the wat hour
+
+76
+00:02:50,319 --> 00:02:56,480
+usage but the but pretty much you could
+
+77
+00:02:52,959 --> 00:02:59,000
+run this full boiling for about an hour
+
+78
+00:02:56,480 --> 00:03:00,760
+um and that is at Peak power the thing
+
+79
+00:02:59,000 --> 00:03:02,440
+is is in practice when you're actually
+
+80
+00:03:00,760 --> 00:03:04,239
+using this you'll find out that these
+
+81
+00:03:02,440 --> 00:03:06,239
+pourover kettles especially if you're
+
+82
+00:03:04,239 --> 00:03:07,599
+into coffee and you're into brewing
+
+83
+00:03:06,239 --> 00:03:09,080
+coffee your temperature is actually
+
+84
+00:03:07,599 --> 00:03:12,080
+going to end up stabilizing so I have
+
+85
+00:03:09,080 --> 00:03:15,920
+the solx c1000 when it's drawing the
+
+86
+00:03:12,080 --> 00:03:18,400
+full power my usage is around an an hour
+
+87
+00:03:15,920 --> 00:03:21,599
+right now I have a 73% on the battery
+
+88
+00:03:18,400 --> 00:03:23,480
+and the kettle is at full 100 Celsius it
+
+89
+00:03:21,599 --> 00:03:25,319
+is just kind of stabilizing in terms of
+
+90
+00:03:23,480 --> 00:03:27,400
+temperature and that also stabilizes
+
+91
+00:03:25,319 --> 00:03:29,200
+kind of this power draw so I'm able to
+
+92
+00:03:27,400 --> 00:03:31,040
+just run this for 2 and 1 half hours
+
+93
+00:03:29,200 --> 00:03:32,640
+actually now it's going 3 hours where
+
+94
+00:03:31,040 --> 00:03:36,640
+the temperature is just pure stable you
+
+95
+00:03:32,640 --> 00:03:40,560
+know keep a kettle at Boiling um which
+
+96
+00:03:36,640 --> 00:03:42,200
+is very nice and when it heats up
+
+97
+00:03:40,560 --> 00:03:43,680
+depending on what Kettle you're using
+
+98
+00:03:42,200 --> 00:03:45,239
+that's when you're going to get the the
+
+99
+00:03:43,680 --> 00:03:47,480
+power increase and you'll see the
+
+100
+00:03:45,239 --> 00:03:49,040
+numbers always drop and fluctuate but I
+
+101
+00:03:47,480 --> 00:03:51,200
+I haven't really stressed this yet but
+
+102
+00:03:49,040 --> 00:03:54,200
+it seems like I can get about 2 to 3
+
+103
+00:03:51,200 --> 00:03:56,400
+hours of just usage of well boiling
+
+104
+00:03:54,200 --> 00:03:58,599
+water and you're not always constantly
+
+105
+00:03:56,400 --> 00:04:00,319
+constantly heating up water all the time
+
+106
+00:03:58,599 --> 00:04:02,599
+I do have a beefier coffee grinder here
+
+107
+00:04:00,319 --> 00:04:04,439
+with me today and I'll run that but
+
+108
+00:04:02,599 --> 00:04:06,840
+because you have all these uh different
+
+109
+00:04:04,439 --> 00:04:09,480
+ports on here you can you know you can
+
+110
+00:04:06,840 --> 00:04:11,840
+charge your phone you can boil water you
+
+111
+00:04:09,480 --> 00:04:12,840
+can run an espresso machine uh and what
+
+112
+00:04:11,840 --> 00:04:16,759
+we're going to do is we're going to brew
+
+113
+00:04:12,840 --> 00:04:18,519
+a little cup of pourover so the idea as
+
+114
+00:04:16,759 --> 00:04:20,160
+to why I'm doing this is cuz you know if
+
+115
+00:04:18,519 --> 00:04:23,040
+you go to the car meets you you go and
+
+116
+00:04:20,160 --> 00:04:25,880
+do stuff Cars and Coffee right you know
+
+117
+00:04:23,040 --> 00:04:29,080
+we can Elevate cars in coffee that that
+
+118
+00:04:25,880 --> 00:04:31,560
+is uh that is how it is and um you know
+
+119
+00:04:29,080 --> 00:04:34,880
+as a coffee guy it's pretty cool here
+
+120
+00:04:31,560 --> 00:04:38,520
+I'm going to run this coffee
+
+121
+00:04:34,880 --> 00:04:42,919
+grinder pour the beans
+
+122
+00:04:38,520 --> 00:04:45,120
+in and the power usage for this you'll
+
+123
+00:04:42,919 --> 00:04:47,759
+see the real-time power usage when you
+
+124
+00:04:45,120 --> 00:04:49,840
+connect your phone to the uh battery
+
+125
+00:04:47,759 --> 00:04:52,199
+bank I think most of these uh these
+
+126
+00:04:49,840 --> 00:04:53,440
+power stations battery Banks all have uh
+
+127
+00:04:52,199 --> 00:04:57,000
+some sort of Bluetooth and Wi-Fi
+
+128
+00:04:53,440 --> 00:04:57,960
+connection see here it's 120 watts
+
+129
+00:04:57,000 --> 00:05:00,600
+you'll always just see kind of
+
+130
+00:04:57,960 --> 00:05:02,880
+fluctuations for battery Banks but I
+
+131
+00:05:00,600 --> 00:05:04,759
+just don't Envision brewing coffee for
+
+132
+00:05:02,880 --> 00:05:06,800
+more than like 3 hours especially out of
+
+133
+00:05:04,759 --> 00:05:08,520
+the back of a of an Amira you know kind
+
+134
+00:05:06,800 --> 00:05:10,720
+of the idea is to like be able to go
+
+135
+00:05:08,520 --> 00:05:12,960
+around and set up anywhere and just brew
+
+136
+00:05:10,720 --> 00:05:15,280
+coffee out the back of your car and you
+
+137
+00:05:12,960 --> 00:05:19,000
+can do that when uh you're running
+
+138
+00:05:15,280 --> 00:05:21,680
+everything through uh electric setup
+
+139
+00:05:19,000 --> 00:05:23,120
+here is exactly what we're doing I am
+
+140
+00:05:21,680 --> 00:05:26,639
+not up in the mountains I'm just in my
+
+141
+00:05:23,120 --> 00:05:28,759
+garage um this is at 100 Celsius and I'm
+
+142
+00:05:26,639 --> 00:05:30,360
+going to basically just Brew some por
+
+143
+00:05:28,759 --> 00:05:32,560
+over
+
+144
+00:05:30,360 --> 00:05:35,759
+these kettal can draw you know 1,200 to,
+
+145
+00:05:32,560 --> 00:05:38,000
+1400 Watts uh you can power an espresso
+
+146
+00:05:35,759 --> 00:05:39,440
+machine and the same kind of thing is
+
+147
+00:05:38,000 --> 00:05:42,000
+with your espresso machine it's not
+
+148
+00:05:39,440 --> 00:05:44,199
+going to always draw the maximum power
+
+149
+00:05:42,000 --> 00:05:45,759
+all the time I'm just going to let take
+
+150
+00:05:44,199 --> 00:05:47,720
+this off and let this cutle cool down a
+
+151
+00:05:45,759 --> 00:05:49,360
+little and I'll just read out some
+
+152
+00:05:47,720 --> 00:05:51,400
+numbers as to like you know how much
+
+153
+00:05:49,360 --> 00:05:52,720
+it's dra but if I have nothing plugged
+
+154
+00:05:51,400 --> 00:05:54,919
+into here it says I can run this for
+
+155
+00:05:52,720 --> 00:05:56,680
+like an entire day right 17 days the
+
+156
+00:05:54,919 --> 00:05:59,680
+numbers it kind of does this real time
+
+157
+00:05:56,680 --> 00:06:01,479
+calculation which is fun but pretty much
+
+158
+00:05:59,680 --> 00:06:03,960
+all these things can fit inside of the
+
+159
+00:06:01,479 --> 00:06:06,319
+trunk of the Amira and also in the back
+
+160
+00:06:03,960 --> 00:06:08,840
+part behind the seats so I can pretty
+
+161
+00:06:06,319 --> 00:06:11,319
+much take a coffee setup anywhere that I
+
+162
+00:06:08,840 --> 00:06:13,520
+want uh there are espresso machines that
+
+163
+00:06:11,319 --> 00:06:15,080
+can fit in this in the back here like
+
+164
+00:06:13,520 --> 00:06:17,120
+smaller espresso machines and all of
+
+165
+00:06:15,080 --> 00:06:20,280
+that but currently I really like
+
+166
+00:06:17,120 --> 00:06:20,280
+pourover so I'm brewing
+
+167
+00:06:21,720 --> 00:06:25,759
+pourover
+
+168
+00:06:23,240 --> 00:06:27,919
+and again this was kind of very specific
+
+169
+00:06:25,759 --> 00:06:30,440
+to my use case where uh I wanted to be
+
+170
+00:06:27,919 --> 00:06:31,479
+able to brew coffee with my miror and
+
+171
+00:06:30,440 --> 00:06:34,000
+you know go and hang out with all the
+
+172
+00:06:31,479 --> 00:06:36,000
+Lotus guys and all of that with this car
+
+173
+00:06:34,000 --> 00:06:39,560
+um if you're using any other vehicle you
+
+174
+00:06:36,000 --> 00:06:40,599
+totally can get a larger battery and you
+
+175
+00:06:39,560 --> 00:06:43,599
+probably could fit things a little
+
+176
+00:06:40,599 --> 00:06:47,280
+easier but uh this is kind of just
+
+177
+00:06:43,599 --> 00:06:49,680
+specific to my use case as I mentioned
+
+178
+00:06:47,280 --> 00:06:51,120
+before there also is space in the front
+
+179
+00:06:49,680 --> 00:06:54,000
+up there if you want to bring extra
+
+180
+00:06:51,120 --> 00:06:55,759
+water and whatnot um but you know the
+
+181
+00:06:54,000 --> 00:06:56,919
+setup will evolve over time it was
+
+182
+00:06:55,759 --> 00:06:59,960
+playing around with this earlier but I
+
+183
+00:06:56,919 --> 00:07:02,319
+started with about 74% I'm at 71% then
+
+184
+00:06:59,960 --> 00:07:04,960
+draws about 1200 WTS whenever I kind of
+
+185
+00:07:02,319 --> 00:07:08,520
+let the kettle really cool down and then
+
+186
+00:07:04,960 --> 00:07:10,599
+I uh go and reheat it but generally
+
+187
+00:07:08,520 --> 00:07:12,080
+speaking a lot of the poral kettal today
+
+188
+00:07:10,599 --> 00:07:13,199
+and express machines today they do a
+
+189
+00:07:12,080 --> 00:07:15,240
+really great job at maintaining
+
+190
+00:07:13,199 --> 00:07:18,199
+temperature but the nice thing about all
+
+191
+00:07:15,240 --> 00:07:20,199
+of this if you're into this coffee stuff
+
+192
+00:07:18,199 --> 00:07:22,319
+uh you know we're not using any sort of
+
+193
+00:07:20,199 --> 00:07:24,680
+butang we're not using any sort of uh
+
+194
+00:07:22,319 --> 00:07:27,319
+gas setup right these are the things
+
+195
+00:07:24,680 --> 00:07:28,680
+that can if you are a true coffee Conor
+
+196
+00:07:27,319 --> 00:07:31,639
+you care about you know all those
+
+197
+00:07:28,680 --> 00:07:34,080
+aromatics and like how does the coffee
+
+198
+00:07:31,639 --> 00:07:36,039
+smell and and whatnot and uh you can't
+
+199
+00:07:34,080 --> 00:07:39,280
+really experience that if you have a
+
+200
+00:07:36,039 --> 00:07:41,800
+smelly gas setup and I also think this
+
+201
+00:07:39,280 --> 00:07:44,240
+is a lot more efficient a lot easier
+
+202
+00:07:41,800 --> 00:07:46,000
+it's like you know I can power a very
+
+203
+00:07:44,240 --> 00:07:47,879
+premium coffee grinder I can do a lot
+
+204
+00:07:46,000 --> 00:07:50,479
+more stuff there's a lot more
+
+205
+00:07:47,879 --> 00:07:52,440
+flexibility with uh the battery bank
+
+206
+00:07:50,479 --> 00:07:55,000
+here uh so this Kettle you know just
+
+207
+00:07:52,440 --> 00:07:57,520
+heat up the kettles are very smart today
+
+208
+00:07:55,000 --> 00:08:00,840
+um and yeah it's pretty easy
+
+209
+00:07:57,520 --> 00:08:03,120
+but there we go Brew my cup of
+
+210
+00:08:00,840 --> 00:08:05,520
+coffee and uh you know imagine you're
+
+211
+00:08:03,120 --> 00:08:09,520
+outside you're in you have a beautiful
+
+212
+00:08:05,520 --> 00:08:11,919
+view but instead of uh my garage here
+
+213
+00:08:09,520 --> 00:08:13,759
+and uh yeah you can set up and brew
+
+214
+00:08:11,919 --> 00:08:15,560
+coffee for a bunch of friends before you
+
+215
+00:08:13,759 --> 00:08:17,520
+do you know a nice drive or anything
+
+216
+00:08:15,560 --> 00:08:19,000
+like that um you can have a nice cup of
+
+217
+00:08:17,520 --> 00:08:20,520
+coffee or you can drive up to the
+
+218
+00:08:19,000 --> 00:08:22,680
+mountains with your friends do a nice
+
+219
+00:08:20,520 --> 00:08:25,120
+little Mountain Run and you can set up
+
+220
+00:08:22,680 --> 00:08:28,639
+outside and Brew Coffee there so that's
+
+221
+00:08:25,120 --> 00:08:30,639
+kind of the entire idea uh with this and
+
+222
+00:08:28,639 --> 00:08:34,519
+I wanted to to figure out just a setup
+
+223
+00:08:30,639 --> 00:08:34,519
+that I could put specific in the
+
+224
+00:08:35,000 --> 00:08:39,120
+Amira I'm going to throw a clip in here
+
+225
+00:08:37,479 --> 00:08:42,120
+where you'll be able to see how all of
+
+226
+00:08:39,120 --> 00:08:45,320
+this stuff uh fits inside of the Amira
+
+227
+00:08:42,120 --> 00:08:48,000
+so this is how it all looks so I've
+
+228
+00:08:45,320 --> 00:08:50,760
+unlock the trunk and I put everything in
+
+229
+00:08:48,000 --> 00:08:53,519
+here and uh this is just an example
+
+230
+00:08:50,760 --> 00:08:55,800
+obviously you can fit things differently
+
+231
+00:08:53,519 --> 00:08:57,959
+and you don't need to use the crazy
+
+232
+00:08:55,800 --> 00:08:59,959
+equipment I'm using but in here I got
+
+233
+00:08:57,959 --> 00:09:02,760
+the kettle got the carft
+
+234
+00:08:59,959 --> 00:09:06,120
+uh you can use plastic crafts um scale
+
+235
+00:09:02,760 --> 00:09:07,519
+for weighing stuff some coffee um I
+
+236
+00:09:06,120 --> 00:09:09,160
+think what would be fun would be just
+
+237
+00:09:07,519 --> 00:09:12,120
+bringing some of those like plastic
+
+238
+00:09:09,160 --> 00:09:13,680
+tasting cups so you can serve to a bunch
+
+239
+00:09:12,120 --> 00:09:14,800
+of people but that fits in kind of this
+
+240
+00:09:13,680 --> 00:09:19,839
+little tote
+
+241
+00:09:14,800 --> 00:09:22,640
+bag and then in here is the battery Bank
+
+242
+00:09:19,839 --> 00:09:25,800
+um you know I picked this one cuz it
+
+243
+00:09:22,640 --> 00:09:28,000
+fits the weight uh limit here because
+
+244
+00:09:25,800 --> 00:09:31,880
+this says 50 kilograms I don't know how
+
+245
+00:09:28,000 --> 00:09:33,839
+true that is but this is about 35 so
+
+246
+00:09:31,880 --> 00:09:37,800
+that fits under here because with this
+
+247
+00:09:33,839 --> 00:09:41,839
+car has to fit underneath like that um
+
+248
+00:09:37,800 --> 00:09:43,959
+the camping table will fit into here so
+
+249
+00:09:41,839 --> 00:09:46,760
+you see the camping table fits into here
+
+250
+00:09:43,959 --> 00:09:49,720
+you still have room for some foldable
+
+251
+00:09:46,760 --> 00:09:52,279
+seats like camping seats uh this is like
+
+252
+00:09:49,720 --> 00:09:53,079
+a two gallon jug so cuz you obviously
+
+253
+00:09:52,279 --> 00:09:54,920
+need
+
+254
+00:09:53,079 --> 00:09:56,320
+water and then this is actually what
+
+255
+00:09:54,920 --> 00:09:58,120
+takes up a lot of space which is this
+
+256
+00:09:56,320 --> 00:10:00,600
+coffee grinder and you definitely don't
+
+257
+00:09:58,120 --> 00:10:02,320
+need to have uh this is totally Overkill
+
+258
+00:10:00,600 --> 00:10:03,360
+I'd ride it out for fun but you know I
+
+259
+00:10:02,320 --> 00:10:05,399
+still have a bunch of other stuff like
+
+260
+00:10:03,360 --> 00:10:07,680
+the license plate thing in there this is
+
+261
+00:10:05,399 --> 00:10:10,160
+fun those you guys I can't believe they
+
+262
+00:10:07,680 --> 00:10:14,120
+still make these yeah pretty much that's
+
+263
+00:10:10,160 --> 00:10:17,480
+how it all works it all kind of it all
+
+264
+00:10:14,120 --> 00:10:19,680
+kind of just fits into the into the
+
+265
+00:10:17,480 --> 00:10:23,120
+trunk depending on how you want to fold
+
+266
+00:10:19,680 --> 00:10:25,800
+things and I still have uh all the space
+
+267
+00:10:23,120 --> 00:10:27,600
+behind the two seats there as well but
+
+268
+00:10:25,800 --> 00:10:29,360
+um a lot of your volume is definitely
+
+269
+00:10:27,600 --> 00:10:32,600
+taken up with the battery with the water
+
+270
+00:10:29,360 --> 00:10:34,440
+water um but you totally do have space
+
+271
+00:10:32,600 --> 00:10:37,680
+for your you know you could put your
+
+272
+00:10:34,440 --> 00:10:39,240
+your table or your camping seat up there
+
+273
+00:10:37,680 --> 00:10:41,760
+obviously you guys can fit things
+
+274
+00:10:39,240 --> 00:10:44,639
+differently um you don't need to use the
+
+275
+00:10:41,760 --> 00:10:47,440
+level of equipment I'm using but yeah
+
+276
+00:10:44,639 --> 00:10:49,560
+Lotus Amira most practical vehicle of
+
+277
+00:10:47,440 --> 00:10:51,440
+all time look at how much stuff you can
+
+278
+00:10:49,560 --> 00:10:55,720
+fit in the
+
+279
+00:10:51,440 --> 00:10:59,360
+trunk all right that is pretty much how
+
+280
+00:10:55,720 --> 00:11:02,560
+I brew coffee anywhere with my load
+
+281
+00:10:59,360 --> 00:11:04,079
+Samir and uh yeah very fun uh this is
+
+282
+00:11:02,560 --> 00:11:05,560
+version one of this setup I think
+
+283
+00:11:04,079 --> 00:11:08,519
+eventually there'll be like more
+
+284
+00:11:05,560 --> 00:11:10,519
+specific things on how to fit all the
+
+285
+00:11:08,519 --> 00:11:12,600
+different components together um I
+
+286
+00:11:10,519 --> 00:11:14,600
+haven't wanted to look at making any
+
+287
+00:11:12,600 --> 00:11:16,440
+sort of custom inserts or anything like
+
+288
+00:11:14,600 --> 00:11:17,399
+that because uh for those of you guys
+
+289
+00:11:16,440 --> 00:11:18,959
+who know me from the coffee world I
+
+290
+00:11:17,399 --> 00:11:21,320
+rotate through a lot of different pieces
+
+291
+00:11:18,959 --> 00:11:25,320
+of equipment but for now you know this
+
+292
+00:11:21,320 --> 00:11:28,200
+is version 1.0 of this uh coffee setup
+
+293
+00:11:25,320 --> 00:11:29,480
+with my Amira hope that was fun thank
+
+294
+00:11:28,200 --> 00:11:30,440
+you guys so much for spending time to
+
+295
+00:11:29,480 --> 00:11:32,399
+watch this video if you have any
+
+296
+00:11:30,440 --> 00:11:36,519
+questions let me know but otherwise see
+
+297
+00:11:32,399 --> 00:11:36,519
+you guys later thank you
+

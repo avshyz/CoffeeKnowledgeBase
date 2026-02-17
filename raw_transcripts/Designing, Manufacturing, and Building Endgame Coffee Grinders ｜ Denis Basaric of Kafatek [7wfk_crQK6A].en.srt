@@ -1,0 +1,2328 @@
+1
+00:00:00,199 --> 00:00:07,359
+all right we are here in Seattle with
+
+2
+00:00:03,600 --> 00:00:09,360
+Dennis and we are at cfch so today I
+
+3
+00:00:07,359 --> 00:00:11,599
+just wanted to do a little bit of an
+
+4
+00:00:09,360 --> 00:00:13,240
+interview to have you guys get to know
+
+5
+00:00:11,599 --> 00:00:15,400
+Dennis a little you know how how did
+
+6
+00:00:13,240 --> 00:00:16,720
+this all start how did CAF Tech become
+
+7
+00:00:15,400 --> 00:00:18,160
+my thing how did the monolith grinder
+
+8
+00:00:16,720 --> 00:00:21,400
+become a thing and what your background
+
+9
+00:00:18,160 --> 00:00:23,640
+is uh because to me the monolith is my
+
+10
+00:00:21,400 --> 00:00:26,080
+favorite grinder right and I've talked
+
+11
+00:00:23,640 --> 00:00:27,480
+about it extensively in many many videos
+
+12
+00:00:26,080 --> 00:00:30,039
+I love the monolith and I love the
+
+13
+00:00:27,480 --> 00:00:33,040
+shuriken burs and what's been amazing
+
+14
+00:00:30,039 --> 00:00:35,680
+about cafet is that it is based in
+
+15
+00:00:33,040 --> 00:00:38,079
+Seattle it is a place that you can come
+
+16
+00:00:35,680 --> 00:00:39,920
+to you can see the manufacturing happen
+
+17
+00:00:38,079 --> 00:00:44,920
+and it is done here in the United States
+
+18
+00:00:39,920 --> 00:00:48,840
+so it is a very very hard to manufacture
+
+19
+00:00:44,920 --> 00:00:51,039
+in this country uh so you know wanted to
+
+20
+00:00:48,840 --> 00:00:53,480
+come by and talk about it and sit down
+
+21
+00:00:51,039 --> 00:00:56,800
+with Dennis so um I think let's do a
+
+22
+00:00:53,480 --> 00:01:00,160
+little bit of an intro so who are you so
+
+23
+00:00:56,800 --> 00:01:03,160
+my name is Dennis basaric so I'm the you
+
+24
+00:01:00,160 --> 00:01:06,240
+know owner of the cfch I design
+
+25
+00:01:03,160 --> 00:01:10,880
+everything we make everything and
+
+26
+00:01:06,240 --> 00:01:13,880
+everything is made in house so the cafex
+
+27
+00:01:10,880 --> 00:01:16,880
+really started like because lot of
+
+28
+00:01:13,880 --> 00:01:20,920
+people wanted these Grinders and I never
+
+29
+00:01:16,880 --> 00:01:24,040
+intended to make them so back like in
+
+30
+00:01:20,920 --> 00:01:25,799
+2011 I got seriously into the espresso
+
+31
+00:01:24,040 --> 00:01:28,200
+and I tried like all the espresso
+
+32
+00:01:25,799 --> 00:01:31,320
+Grinders and they were good but the
+
+33
+00:01:28,200 --> 00:01:34,880
+problem was those were all Hopper based
+
+34
+00:01:31,320 --> 00:01:38,200
+Grinders and you lose so much coffee
+
+35
+00:01:34,880 --> 00:01:40,159
+dialing in Hopper based Grinder like out
+
+36
+00:01:38,200 --> 00:01:43,159
+of the bag of coffee you make like two
+
+37
+00:01:40,159 --> 00:01:45,520
+three espressos and that's it so it's no
+
+38
+00:01:43,159 --> 00:01:47,840
+good and I was like okay you know maybe
+
+39
+00:01:45,520 --> 00:01:50,079
+I should design my own Grinder like how
+
+40
+00:01:47,840 --> 00:01:52,840
+hard could it be and I'm a software guy
+
+41
+00:01:50,079 --> 00:01:54,600
+but I always like building things and
+
+42
+00:01:52,840 --> 00:01:56,719
+then I designed the first version and
+
+43
+00:01:54,600 --> 00:01:59,719
+that was like if you remember the the
+
+44
+00:01:56,719 --> 00:02:01,439
+the photos with the motor on the top I
+
+45
+00:01:59,719 --> 00:02:05,000
+think think it was there was like a
+
+46
+00:02:01,439 --> 00:02:07,520
+article really old article yeah so I
+
+47
+00:02:05,000 --> 00:02:11,640
+build that one and I was like oh this is
+
+48
+00:02:07,520 --> 00:02:13,720
+great and I used it for a year and I was
+
+49
+00:02:11,640 --> 00:02:15,560
+like okay this is good now I know what I
+
+50
+00:02:13,720 --> 00:02:18,400
+like and what I don't like let me make
+
+51
+00:02:15,560 --> 00:02:20,599
+another version Let Let Me rev it up and
+
+52
+00:02:18,400 --> 00:02:23,640
+I make another one and I was like okay
+
+53
+00:02:20,599 --> 00:02:27,000
+this is now better this is what I'm
+
+54
+00:02:23,640 --> 00:02:30,879
+looking for and I was content I was
+
+55
+00:02:27,000 --> 00:02:33,599
+using it everything was great so at that
+
+56
+00:02:30,879 --> 00:02:35,560
+time to make like all the parts for the
+
+57
+00:02:33,599 --> 00:02:38,840
+grinder I would go to the local machine
+
+58
+00:02:35,560 --> 00:02:40,599
+shop they would make me parts and like
+
+59
+00:02:38,840 --> 00:02:43,080
+if you do any
+
+60
+00:02:40,599 --> 00:02:45,560
+Machining like whether you make one or
+
+61
+00:02:43,080 --> 00:02:47,959
+10 or some of of something it's always
+
+62
+00:02:45,560 --> 00:02:50,440
+the same price because like the all the
+
+63
+00:02:47,959 --> 00:02:52,959
+money is in programming and the setup of
+
+64
+00:02:50,440 --> 00:02:55,280
+the machine and then once all that is
+
+65
+00:02:52,959 --> 00:02:58,440
+done the minor task is actually making
+
+66
+00:02:55,280 --> 00:03:00,959
+the part so I would always order 10 of
+
+67
+00:02:58,440 --> 00:03:02,680
+everything and the friend of mine saw
+
+68
+00:03:00,959 --> 00:03:08,280
+the grinder when we were talking and
+
+69
+00:03:02,680 --> 00:03:11,080
+he's also a big espresso geek so hi Bob
+
+70
+00:03:08,280 --> 00:03:13,319
+he will know and he was like can you
+
+71
+00:03:11,080 --> 00:03:15,799
+make me one like he knows like I have
+
+72
+00:03:13,319 --> 00:03:18,000
+extra parts I was like sure I can make
+
+73
+00:03:15,799 --> 00:03:20,720
+you one why not he's like I'll pay you
+
+74
+00:03:18,000 --> 00:03:23,080
+okay and I make him one and then he
+
+75
+00:03:20,720 --> 00:03:26,080
+likes it he tells it to couple of people
+
+76
+00:03:23,080 --> 00:03:28,599
+and then slowly one by one like I sell
+
+77
+00:03:26,080 --> 00:03:30,920
+those 10 Grinders wow and then people
+
+78
+00:03:28,599 --> 00:03:33,920
+keep contacting can you make me one I
+
+79
+00:03:30,920 --> 00:03:37,480
+was like uh I didn't mean to get into
+
+80
+00:03:33,920 --> 00:03:40,080
+this but you know sure I'll make you one
+
+81
+00:03:37,480 --> 00:03:42,040
+and I'll make a small production run and
+
+82
+00:03:40,080 --> 00:03:43,319
+I started doing like production runs of
+
+83
+00:03:42,040 --> 00:03:47,879
+10
+
+84
+00:03:43,319 --> 00:03:50,680
+20 30 and that kind of started over the
+
+85
+00:03:47,879 --> 00:03:52,920
+years like like a you know Snowball
+
+86
+00:03:50,680 --> 00:03:55,159
+rolling down the hill then I got into
+
+87
+00:03:52,920 --> 00:03:57,720
+the trouble with the you know
+
+88
+00:03:55,159 --> 00:04:01,720
+manufacturing because the tolerances are
+
+89
+00:03:57,720 --> 00:04:05,159
+too tight and then when I request I need
+
+90
+00:04:01,720 --> 00:04:07,879
+100% inspection then the machine shops
+
+91
+00:04:05,159 --> 00:04:10,319
+well why do you need all these high
+
+92
+00:04:07,879 --> 00:04:13,040
+tolerances tight tolerances I would say
+
+93
+00:04:10,319 --> 00:04:15,519
+for a coffee grinder I would say what
+
+94
+00:04:13,040 --> 00:04:17,680
+who needs that for a coffee grinder I
+
+95
+00:04:15,519 --> 00:04:20,799
+was like okay now this doesn't make
+
+96
+00:04:17,680 --> 00:04:24,000
+sense you know maybe I could see you
+
+97
+00:04:20,799 --> 00:04:25,800
+know how do I make these parts myself
+
+98
+00:04:24,000 --> 00:04:27,600
+you know and I start watching YouTube
+
+99
+00:04:25,800 --> 00:04:30,880
+videos I was like you know man maybe I
+
+100
+00:04:27,600 --> 00:04:33,919
+could learn this and I started like
+
+101
+00:04:30,880 --> 00:04:36,080
+learning that I got small CNC machine in
+
+102
+00:04:33,919 --> 00:04:39,479
+the garage and I started learning how to
+
+103
+00:04:36,080 --> 00:04:41,520
+make parts and that took like a year
+
+104
+00:04:39,479 --> 00:04:43,120
+about a year and I was like now I feel
+
+105
+00:04:41,520 --> 00:04:45,720
+comfortable but now I need a better
+
+106
+00:04:43,120 --> 00:04:48,440
+machine and then I buy a better machine
+
+107
+00:04:45,720 --> 00:04:50,560
+I put it in a garage and start making
+
+108
+00:04:48,440 --> 00:04:53,800
+slowly the parts like I didn't make
+
+109
+00:04:50,560 --> 00:04:56,680
+everything I I like I started small like
+
+110
+00:04:53,800 --> 00:04:59,360
+maybe I just make this knob or maybe I
+
+111
+00:04:56,680 --> 00:05:01,680
+just make this funnel you know and then
+
+112
+00:04:59,360 --> 00:05:03,759
+that's how I started little by little
+
+113
+00:05:01,680 --> 00:05:06,520
+and then once I get comfortable with
+
+114
+00:05:03,759 --> 00:05:09,919
+that okay I can make a quality part you
+
+115
+00:05:06,520 --> 00:05:12,120
+know my tolerances are good you know now
+
+116
+00:05:09,919 --> 00:05:14,720
+I can take a little bit more on and then
+
+117
+00:05:12,120 --> 00:05:18,720
+I buy a second CNC machine I put it in a
+
+118
+00:05:14,720 --> 00:05:21,199
+garage and go for like six months like
+
+119
+00:05:18,720 --> 00:05:23,680
+that I was like you know I need one more
+
+120
+00:05:21,199 --> 00:05:26,080
+and I buy a third CNC machine I put it
+
+121
+00:05:23,680 --> 00:05:28,479
+in a garage now garage is full like you
+
+122
+00:05:26,080 --> 00:05:30,240
+can only move sideways in a garage
+
+123
+00:05:28,479 --> 00:05:33,560
+that's it
+
+124
+00:05:30,240 --> 00:05:35,919
+and then I make parts in there and that
+
+125
+00:05:33,560 --> 00:05:38,639
+that's been going on for like year and a
+
+126
+00:05:35,919 --> 00:05:42,520
+half or two years and it was great but
+
+127
+00:05:38,639 --> 00:05:44,680
+then you know you guys keep buying them
+
+128
+00:05:42,520 --> 00:05:46,360
+and I was like okay I can't do it
+
+129
+00:05:44,680 --> 00:05:49,400
+anymore in the garage because it was a
+
+130
+00:05:46,360 --> 00:05:51,639
+mess the garage was full of machines and
+
+131
+00:05:49,400 --> 00:05:54,520
+the house was full of Parts like the
+
+132
+00:05:51,639 --> 00:05:57,919
+motors were stacked up to the ceiling it
+
+133
+00:05:54,520 --> 00:06:00,880
+was a mess I was like I got to move out
+
+134
+00:05:57,919 --> 00:06:03,479
+you know get some help and and we move
+
+135
+00:06:00,880 --> 00:06:06,639
+here into the first Bay and then move
+
+136
+00:06:03,479 --> 00:06:09,319
+everything and then I got one one guy to
+
+137
+00:06:06,639 --> 00:06:11,520
+help me out you know it's it's hard to
+
+138
+00:06:09,319 --> 00:06:13,360
+find a good people you know and the team
+
+139
+00:06:11,520 --> 00:06:16,800
+that I have right now it's really really
+
+140
+00:06:13,360 --> 00:06:18,720
+good it's all great guys they care about
+
+141
+00:06:16,800 --> 00:06:22,560
+the grinder you know they care about
+
+142
+00:06:18,720 --> 00:06:24,120
+what they do and you know we just want
+
+143
+00:06:22,560 --> 00:06:27,479
+to make a good product and it's like
+
+144
+00:06:24,120 --> 00:06:30,240
+what I try to kind of you know teach
+
+145
+00:06:27,479 --> 00:06:32,919
+everyone here that that work for me it's
+
+146
+00:06:30,240 --> 00:06:34,759
+like you know the first thing is we got
+
+147
+00:06:32,919 --> 00:06:36,919
+to make a good product that we are proud
+
+148
+00:06:34,759 --> 00:06:39,360
+of like it doesn't matter how long it
+
+149
+00:06:36,919 --> 00:06:40,919
+takes but we got to make a good product
+
+150
+00:06:39,360 --> 00:06:43,039
+that's the key that's what you know
+
+151
+00:06:40,919 --> 00:06:45,560
+everyone is buying that's what I would
+
+152
+00:06:43,039 --> 00:06:48,160
+want so the reason I made the grinder is
+
+153
+00:06:45,560 --> 00:06:49,560
+like I wanted like if you remember like
+
+154
+00:06:48,160 --> 00:06:51,880
+when you were
+
+155
+00:06:49,560 --> 00:06:54,440
+starting then you get a new piece of
+
+156
+00:06:51,880 --> 00:06:56,479
+gear the grinder and you think well I
+
+157
+00:06:54,440 --> 00:06:59,199
+can't pull a good shot so is it a
+
+158
+00:06:56,479 --> 00:07:01,520
+grinder or is it me or maybe it's
+
+159
+00:06:59,199 --> 00:07:03,599
+something else I don't know what it is
+
+160
+00:07:01,520 --> 00:07:05,360
+and I wanted to make a grinder like when
+
+161
+00:07:03,599 --> 00:07:07,960
+I send you the grinder I want you to
+
+162
+00:07:05,360 --> 00:07:09,879
+know that it's not a grinder like the
+
+163
+00:07:07,960 --> 00:07:11,759
+grinder has been good that's why we test
+
+164
+00:07:09,879 --> 00:07:14,199
+every single one we pull the espresso
+
+165
+00:07:11,759 --> 00:07:16,680
+shots like we measure the extraction
+
+166
+00:07:14,199 --> 00:07:18,919
+yield like that's the that's the reason
+
+167
+00:07:16,680 --> 00:07:22,280
+why because I know when I was buying
+
+168
+00:07:18,919 --> 00:07:25,199
+gear in in past like I get something I
+
+169
+00:07:22,280 --> 00:07:27,840
+don't know is this gear is it Me Maybe
+
+170
+00:07:25,199 --> 00:07:30,240
+is it the grinder is it the Birds I
+
+171
+00:07:27,840 --> 00:07:32,240
+cannot pull a good shot so I wanted to
+
+172
+00:07:30,240 --> 00:07:35,080
+like whoever gets the grinder I want you
+
+173
+00:07:32,240 --> 00:07:36,919
+to know it's not a grinder you know like
+
+174
+00:07:35,080 --> 00:07:39,479
+we really want to make sure it's it's
+
+175
+00:07:36,919 --> 00:07:41,759
+like a good product M and so that's how
+
+176
+00:07:39,479 --> 00:07:43,800
+it you know I started making those parts
+
+177
+00:07:41,759 --> 00:07:46,240
+and then more and more I pull the things
+
+178
+00:07:43,800 --> 00:07:48,639
+in house so I can control those
+
+179
+00:07:46,240 --> 00:07:50,960
+tolerances and it's like I want to
+
+180
+00:07:48,639 --> 00:07:53,520
+inspect all the critical Parts like if
+
+181
+00:07:50,960 --> 00:07:58,720
+it touches the bur I want it to inspect
+
+182
+00:07:53,520 --> 00:08:00,240
+and then like 2019 I think we were using
+
+183
+00:07:58,720 --> 00:08:03,919
+SSP
+
+184
+00:08:00,240 --> 00:08:06,960
+BS uh the max came along because people
+
+185
+00:08:03,919 --> 00:08:08,800
+wanted like 98 mm bur grinder and the
+
+186
+00:08:06,960 --> 00:08:12,280
+reason actually I didn't want to make a
+
+187
+00:08:08,800 --> 00:08:13,960
+9 mil grinder before is because I
+
+188
+00:08:12,280 --> 00:08:16,879
+couldn't Source the
+
+189
+00:08:13,960 --> 00:08:20,599
+birds like nobody would sell you the
+
+190
+00:08:16,879 --> 00:08:23,199
+birds uh before the SSP came online and
+
+191
+00:08:20,599 --> 00:08:25,879
+then when the hansung came online he's
+
+192
+00:08:23,199 --> 00:08:29,000
+like I would love to sell you the verse
+
+193
+00:08:25,879 --> 00:08:31,840
+you know and I was like that's fantastic
+
+194
+00:08:29,000 --> 00:08:34,440
+and we use the SSP birds and I love them
+
+195
+00:08:31,840 --> 00:08:39,080
+you know I love hansung he's got he's a
+
+196
+00:08:34,440 --> 00:08:40,800
+great guy really nice guy and but like
+
+197
+00:08:39,080 --> 00:08:43,039
+you know I was like I got to make this
+
+198
+00:08:40,800 --> 00:08:45,240
+special you know I wanted to make how do
+
+199
+00:08:43,039 --> 00:08:47,080
+I make I got to make it special like for
+
+200
+00:08:45,240 --> 00:08:49,880
+me I want something special that I'm
+
+201
+00:08:47,080 --> 00:08:52,000
+going to use that I'm going to enjoy and
+
+202
+00:08:49,880 --> 00:08:54,160
+I was like I got to get into the bur
+
+203
+00:08:52,000 --> 00:08:57,360
+making
+
+204
+00:08:54,160 --> 00:09:00,399
+and I started researching you know let's
+
+205
+00:08:57,360 --> 00:09:02,440
+see what we've got I like sourced all
+
+206
+00:09:00,399 --> 00:09:04,839
+kinds of the birds I looked like
+
+207
+00:09:02,440 --> 00:09:07,440
+geometry stuff like that but you can't
+
+208
+00:09:04,839 --> 00:09:10,160
+find much about how they are made like
+
+209
+00:09:07,440 --> 00:09:13,120
+you can find old videos I think from Mal
+
+210
+00:09:10,160 --> 00:09:15,920
+con yeah I think it old video like I
+
+211
+00:09:13,120 --> 00:09:18,399
+nazer might have some very old but
+
+212
+00:09:15,920 --> 00:09:20,440
+there's nothing yeah and I was like okay
+
+213
+00:09:18,399 --> 00:09:23,040
+I got to figure out how to make this and
+
+214
+00:09:20,440 --> 00:09:25,920
+I talk like to these to the guys that
+
+215
+00:09:23,040 --> 00:09:27,800
+that first CNC machined these grinders
+
+216
+00:09:25,920 --> 00:09:31,040
+for me they are local shop here
+
+217
+00:09:27,800 --> 00:09:33,040
+Birdville machine and really nice guys
+
+218
+00:09:31,040 --> 00:09:35,839
+and they helped me a lot like anytime if
+
+219
+00:09:33,040 --> 00:09:38,760
+I have a they have like 40 years of the
+
+220
+00:09:35,839 --> 00:09:41,440
+CNC Machining experience combined it's
+
+221
+00:09:38,760 --> 00:09:44,320
+like a father and son operation really
+
+222
+00:09:41,440 --> 00:09:46,120
+great guys and you know I don't know
+
+223
+00:09:44,320 --> 00:09:48,320
+they're like they're de way but they
+
+224
+00:09:46,120 --> 00:09:50,440
+always answered my questions like if I
+
+225
+00:09:48,320 --> 00:09:52,880
+have a trouble making something I ask
+
+226
+00:09:50,440 --> 00:09:55,000
+them hey you know here's what I'm having
+
+227
+00:09:52,880 --> 00:09:55,880
+trouble with what do you think you know
+
+228
+00:09:55,000 --> 00:09:58,839
+and then they would give me
+
+229
+00:09:55,880 --> 00:10:01,399
+recommendations you know but and then I
+
+230
+00:09:58,839 --> 00:10:03,920
+asked them like okay how would you like
+
+231
+00:10:01,399 --> 00:10:07,160
+make this and that and you know I
+
+232
+00:10:03,920 --> 00:10:10,160
+started making burs slowly you know triy
+
+233
+00:10:07,160 --> 00:10:11,880
+the different geometries the the first
+
+234
+00:10:10,160 --> 00:10:15,120
+idea as I said
+
+235
+00:10:11,880 --> 00:10:18,200
+was you know there was this theory in a
+
+236
+00:10:15,120 --> 00:10:22,240
+coffee Community longer grind path equal
+
+237
+00:10:18,200 --> 00:10:24,240
+better coffee so I was like okay I'll
+
+238
+00:10:22,240 --> 00:10:26,120
+take that into consideration how can I
+
+239
+00:10:24,240 --> 00:10:29,040
+make it longer so like you can't make
+
+240
+00:10:26,120 --> 00:10:31,920
+straight line longer you have diameter
+
+241
+00:10:29,040 --> 00:10:34,360
+in inside outside the line is the line
+
+242
+00:10:31,920 --> 00:10:36,839
+you know I'm going to curve it you know
+
+243
+00:10:34,360 --> 00:10:40,160
+let's see what happens and then that's
+
+244
+00:10:36,839 --> 00:10:41,800
+how I started designing that and I made
+
+245
+00:10:40,160 --> 00:10:44,320
+you know first
+
+246
+00:10:41,800 --> 00:10:46,600
+prototypes of the birds and then it was
+
+247
+00:10:44,320 --> 00:10:50,079
+just pretty much trial and error like
+
+248
+00:10:46,600 --> 00:10:52,959
+try this taste not good try something
+
+249
+00:10:50,079 --> 00:10:55,240
+else taste better yeah as we find with
+
+250
+00:10:52,959 --> 00:10:56,760
+bird designs it's a lot of iteration yes
+
+251
+00:10:55,240 --> 00:10:58,680
+it's pretty much that it's a trial and
+
+252
+00:10:56,760 --> 00:11:00,399
+error I mean I'm not going to say I
+
+253
+00:10:58,680 --> 00:11:03,279
+don't know any think about that it's
+
+254
+00:11:00,399 --> 00:11:05,880
+like it's you know I just try to do and
+
+255
+00:11:03,279 --> 00:11:08,279
+make something that tastes good what is
+
+256
+00:11:05,880 --> 00:11:10,480
+your background you immigrated here you
+
+257
+00:11:08,279 --> 00:11:12,720
+know what is that story and then you
+
+258
+00:11:10,480 --> 00:11:15,279
+ended up starting cfch right what what
+
+259
+00:11:12,720 --> 00:11:19,320
+is that what did that look like yeah so
+
+260
+00:11:15,279 --> 00:11:23,680
+pretty much we we are from Bosnia Saro
+
+261
+00:11:19,320 --> 00:11:27,160
+and uh in 99 1990s early there was like
+
+262
+00:11:23,680 --> 00:11:29,839
+a civil war over there so we spent three
+
+263
+00:11:27,160 --> 00:11:32,639
+years in a war zone
+
+264
+00:11:29,839 --> 00:11:36,079
+pretty much and then after that we got
+
+265
+00:11:32,639 --> 00:11:39,160
+out and got here as a refugees in
+
+266
+00:11:36,079 --> 00:11:41,920
+97 so we literally arrive with two
+
+267
+00:11:39,160 --> 00:11:42,760
+backpacks like no check-in luggage on
+
+268
+00:11:41,920 --> 00:11:46,120
+the
+
+269
+00:11:42,760 --> 00:11:48,399
+airplane and you know I was lucky like I
+
+270
+00:11:46,120 --> 00:11:50,959
+always liked computers I was in a
+
+271
+00:11:48,399 --> 00:11:54,200
+software so I started programming when I
+
+272
+00:11:50,959 --> 00:11:56,600
+was 12 so there was a great Computer
+
+273
+00:11:54,200 --> 00:11:57,800
+Club in my city where you could and
+
+274
+00:11:56,600 --> 00:12:01,079
+that's pretty much the only place you
+
+275
+00:11:57,800 --> 00:12:03,079
+could get your hand on a computer and
+
+276
+00:12:01,079 --> 00:12:05,279
+that's where I kind of learned with like
+
+277
+00:12:03,079 --> 00:12:08,720
+you know pretty much all the Geeks were
+
+278
+00:12:05,279 --> 00:12:10,480
+there and you would teach yourself you
+
+279
+00:12:08,720 --> 00:12:12,680
+know you would ask somebody how do you
+
+280
+00:12:10,480 --> 00:12:15,240
+do this how do you do that and I always
+
+281
+00:12:12,680 --> 00:12:18,000
+like that but I was also on a side I was
+
+282
+00:12:15,240 --> 00:12:20,399
+like into the electronics like building
+
+283
+00:12:18,000 --> 00:12:23,279
+radio receivers and stuff like that and
+
+284
+00:12:20,399 --> 00:12:26,920
+I like like working with my hands and
+
+285
+00:12:23,279 --> 00:12:29,199
+then here when I got here you know I
+
+286
+00:12:26,920 --> 00:12:31,560
+got employed in a software business
+
+287
+00:12:29,199 --> 00:12:35,800
+business and was doing that for a long
+
+288
+00:12:31,560 --> 00:12:39,440
+time and how the cfch started is
+
+289
+00:12:35,800 --> 00:12:42,440
+actually you know the origin is all the
+
+290
+00:12:39,440 --> 00:12:44,480
+credit goes to my wife you know we we
+
+291
+00:12:42,440 --> 00:12:47,079
+love coffee like that's that's like
+
+292
+00:12:44,480 --> 00:12:50,519
+traditional drink back in Saro and like
+
+293
+00:12:47,079 --> 00:12:53,720
+the name CFA Tech that's a kafa means
+
+294
+00:12:50,519 --> 00:12:56,680
+coffee in a in a Bosnian and the tech is
+
+295
+00:12:53,720 --> 00:13:00,360
+a play on technology so I like CF Tech
+
+296
+00:12:56,680 --> 00:13:02,880
+CF you know and actually we were
+
+297
+00:13:00,360 --> 00:13:05,000
+spending so much money outside buying
+
+298
+00:13:02,880 --> 00:13:06,600
+coffee that my wife said well you know
+
+299
+00:13:05,000 --> 00:13:08,760
+we spending so much money outside maybe
+
+300
+00:13:06,600 --> 00:13:11,000
+we can make this coffee inside the house
+
+301
+00:13:08,760 --> 00:13:14,040
+I was like sure let let's let's see what
+
+302
+00:13:11,000 --> 00:13:17,680
+I can do and I started doing the
+
+303
+00:13:14,040 --> 00:13:21,160
+research you know and then step up
+
+304
+00:13:17,680 --> 00:13:22,720
+through the equipment M yeah so in order
+
+305
+00:13:21,160 --> 00:13:26,199
+to make your wife happy you just need to
+
+306
+00:13:22,720 --> 00:13:28,399
+start a c grinder company right y yep so
+
+307
+00:13:26,199 --> 00:13:30,880
+that's how it ended up being and and
+
+308
+00:13:28,399 --> 00:13:32,880
+it's like it's it's not the reason like
+
+309
+00:13:30,880 --> 00:13:37,279
+this is where it is is just because of
+
+310
+00:13:32,880 --> 00:13:40,399
+you guys you know it's not you know I I
+
+311
+00:13:37,279 --> 00:13:42,720
+cannot take credit for any of it really
+
+312
+00:13:40,399 --> 00:13:44,160
+because there was no master plan you
+
+313
+00:13:42,720 --> 00:13:46,680
+know it didn't like I didn't like come
+
+314
+00:13:44,160 --> 00:13:49,360
+up with okay I have this business plan
+
+315
+00:13:46,680 --> 00:13:52,639
+this is like my fiveyear plan my 10-year
+
+316
+00:13:49,360 --> 00:13:54,040
+plan this is my budget this is goals
+
+317
+00:13:52,639 --> 00:13:56,240
+this is some I'm goingon to reach my
+
+318
+00:13:54,040 --> 00:13:57,880
+target market the product I'm gonna be
+
+319
+00:13:56,240 --> 00:14:00,480
+there's nothing like that it doesn't
+
+320
+00:13:57,880 --> 00:14:02,720
+like it's not you know it didn't grow
+
+321
+00:14:00,480 --> 00:14:04,360
+like that it was completely organic yeah
+
+322
+00:14:02,720 --> 00:14:08,279
+for me I I learned about CAF Tech over
+
+323
+00:14:04,360 --> 00:14:09,959
+Co really like 2019 2020 era um and for
+
+324
+00:14:08,279 --> 00:14:12,040
+me it was like whoa this is made in the
+
+325
+00:14:09,959 --> 00:14:14,639
+US it's made in Seattle cuz I'm in the
+
+326
+00:14:12,040 --> 00:14:17,880
+Bay Area and it's like oh there's a guy
+
+327
+00:14:14,639 --> 00:14:19,320
+up north who is making these incredibly
+
+328
+00:14:17,880 --> 00:14:21,120
+amazing coffee grinders they're
+
+329
+00:14:19,320 --> 00:14:23,959
+expensive but there's a reason why
+
+330
+00:14:21,120 --> 00:14:26,120
+they're expensive and uh you know have I
+
+331
+00:14:23,959 --> 00:14:28,399
+have to credit my dad for helping take
+
+332
+00:14:26,120 --> 00:14:29,680
+that risk for getting one of these right
+
+333
+00:14:28,399 --> 00:14:32,120
+he so we picked went up and I was like
+
+334
+00:14:29,680 --> 00:14:35,079
+oh I get it right I understand right
+
+335
+00:14:32,120 --> 00:14:38,440
+like why this is expensive why you know
+
+336
+00:14:35,079 --> 00:14:40,759
+this is a the monolith you touch it oh
+
+337
+00:14:38,440 --> 00:14:43,519
+this it all makes sense yeah well the
+
+338
+00:14:40,759 --> 00:14:46,680
+inspiration like for all of that was the
+
+339
+00:14:43,519 --> 00:14:50,920
+Olympia crina that's like one of my
+
+340
+00:14:46,680 --> 00:14:54,720
+favorite lever machines and you know I
+
+341
+00:14:50,920 --> 00:14:58,639
+was like I had I think like a
+
+342
+00:14:54,720 --> 00:15:00,320
+1982 model and it was fantastic and it
+
+343
+00:14:58,639 --> 00:15:04,639
+was like looking at that I was like this
+
+344
+00:15:00,320 --> 00:15:07,639
+machine is over 20 years old and you can
+
+345
+00:15:04,639 --> 00:15:09,680
+find examples like of people having like
+
+346
+00:15:07,639 --> 00:15:12,600
+machines from
+
+347
+00:15:09,680 --> 00:15:15,120
+1960s literally and they still work
+
+348
+00:15:12,600 --> 00:15:17,120
+great they make great espresso I was
+
+349
+00:15:15,120 --> 00:15:19,639
+like this is going to work 50 years from
+
+350
+00:15:17,120 --> 00:15:21,399
+now and you know I was like I would like
+
+351
+00:15:19,639 --> 00:15:24,120
+to make something like that like if I'm
+
+352
+00:15:21,399 --> 00:15:27,000
+designing making something I would like
+
+353
+00:15:24,120 --> 00:15:29,680
+I would like it to last 50 years you
+
+354
+00:15:27,000 --> 00:15:32,399
+know and that's like one of the reasons
+
+355
+00:15:29,680 --> 00:15:34,800
+for the motors that I got these are the
+
+356
+00:15:32,399 --> 00:15:38,240
+Oriental Motors so one of the big things
+
+357
+00:15:34,800 --> 00:15:41,240
+is like even these AC Motors I think
+
+358
+00:15:38,240 --> 00:15:45,240
+they are rated 10,000 hours continuous
+
+359
+00:15:41,240 --> 00:15:47,519
+use so like I was like yes and the DC
+
+360
+00:15:45,240 --> 00:15:50,279
+motors on a Max I think they are rated
+
+361
+00:15:47,519 --> 00:15:52,319
+40,000 hours it's like something
+
+362
+00:15:50,279 --> 00:15:54,240
+crazy like you'll never hit that in your
+
+363
+00:15:52,319 --> 00:15:57,319
+house yeah and I was like okay I want
+
+364
+00:15:54,240 --> 00:16:00,440
+that like that sounds good I did I did a
+
+365
+00:15:57,319 --> 00:16:02,040
+math like okay you make 10 shots of days
+
+366
+00:16:00,440 --> 00:16:05,079
+you know that's going to last you like
+
+367
+00:16:02,040 --> 00:16:07,240
+100 years yeah last yeah you know so
+
+368
+00:16:05,079 --> 00:16:09,560
+that was kind of my thinking you know I
+
+369
+00:16:07,240 --> 00:16:12,360
+just wanted to make something that lasts
+
+370
+00:16:09,560 --> 00:16:14,040
+it's because like why would you buy
+
+371
+00:16:12,360 --> 00:16:17,560
+something and then throw it away it ends
+
+372
+00:16:14,040 --> 00:16:19,680
+up in a trash it's yeah just didn't
+
+373
+00:16:17,560 --> 00:16:21,079
+speak to me yeah so how did you come up
+
+374
+00:16:19,680 --> 00:16:23,759
+with the name monolith why did you call
+
+375
+00:16:21,079 --> 00:16:27,839
+it the monolith ah so the the one the
+
+376
+00:16:23,759 --> 00:16:30,800
+first one the upright one uh it was like
+
+377
+00:16:27,839 --> 00:16:33,959
+so heavy when we made it I was like this
+
+378
+00:16:30,800 --> 00:16:35,480
+is like a monolith like a big Stone and
+
+379
+00:16:33,959 --> 00:16:39,040
+that's how he ended up being called a
+
+380
+00:16:35,480 --> 00:16:44,240
+monolith just so heavy and square it was
+
+381
+00:16:39,040 --> 00:16:46,360
+like you know and like a nod to uh
+
+382
+00:16:44,240 --> 00:16:48,399
+2001 you know when I look at cfch I'm
+
+383
+00:16:46,360 --> 00:16:51,279
+just like this is so rare right doing
+
+384
+00:16:48,399 --> 00:16:52,959
+stuff inh house uh especially you know
+
+385
+00:16:51,279 --> 00:16:54,360
+building everything in house and
+
+386
+00:16:52,959 --> 00:16:57,160
+Manufacturing you know we we have a lot
+
+387
+00:16:54,360 --> 00:16:59,480
+of companies who assemble in the US but
+
+388
+00:16:57,160 --> 00:17:01,600
+going out and getting the machines
+
+389
+00:16:59,480 --> 00:17:04,720
+and programming everything getting the
+
+390
+00:17:01,600 --> 00:17:06,640
+raw material and and building it is is
+
+391
+00:17:04,720 --> 00:17:09,240
+incredible and I think this is really
+
+392
+00:17:06,640 --> 00:17:11,039
+something that I admire of cfch and of
+
+393
+00:17:09,240 --> 00:17:14,079
+you it's like this this was not easy to
+
+394
+00:17:11,039 --> 00:17:15,280
+make this is part of the story right
+
+395
+00:17:14,079 --> 00:17:17,720
+because when you when you look at it
+
+396
+00:17:15,280 --> 00:17:19,640
+it's like you can spec sheet compare
+
+397
+00:17:17,720 --> 00:17:22,240
+every single grinder in the world right
+
+398
+00:17:19,640 --> 00:17:24,079
+you can say you can spec sheet compare
+
+399
+00:17:22,240 --> 00:17:26,079
+the flat Max with anything else out
+
+400
+00:17:24,079 --> 00:17:27,480
+there or any of them right but there's
+
+401
+00:17:26,079 --> 00:17:29,280
+something else to it right this stuff
+
+402
+00:17:27,480 --> 00:17:31,880
+behind the scenes right you know it's
+
+403
+00:17:29,280 --> 00:17:34,080
+made in the states there's a lot of care
+
+404
+00:17:31,880 --> 00:17:36,080
+that goes into it a lot of hands touch
+
+405
+00:17:34,080 --> 00:17:37,440
+the grinder too and and these are things
+
+406
+00:17:36,080 --> 00:17:39,720
+that it's like you can't communicate
+
+407
+00:17:37,440 --> 00:17:41,840
+that through a spec sheet right and it's
+
+408
+00:17:39,720 --> 00:17:43,360
+also something that you you don't really
+
+409
+00:17:41,840 --> 00:17:44,799
+it doesn't really fully click until you
+
+410
+00:17:43,360 --> 00:17:47,720
+get one in your house and you start to
+
+411
+00:17:44,799 --> 00:17:49,120
+use it you're like oh I I get it right
+
+412
+00:17:47,720 --> 00:17:50,240
+and and I think that that to me was
+
+413
+00:17:49,120 --> 00:17:53,240
+really something that I started to
+
+414
+00:17:50,240 --> 00:17:55,240
+appreciate uh over the the ownership of
+
+415
+00:17:53,240 --> 00:17:57,520
+of both of the monoliths that I have was
+
+416
+00:17:55,240 --> 00:17:59,080
+like this is something that you know I
+
+417
+00:17:57,520 --> 00:18:00,679
+understand why you design it the way
+
+418
+00:17:59,080 --> 00:18:02,120
+it's designed because you look at the
+
+419
+00:18:00,679 --> 00:18:04,039
+the monolith and you're like this is
+
+420
+00:18:02,120 --> 00:18:06,640
+actually insanely simple it's super
+
+421
+00:18:04,039 --> 00:18:09,039
+simple it's like there it's like I'm
+
+422
+00:18:06,640 --> 00:18:12,280
+actually paying more for less but it
+
+423
+00:18:09,039 --> 00:18:14,480
+makes sense and you have no problems
+
+424
+00:18:12,280 --> 00:18:16,600
+yeah the because that was like one of my
+
+425
+00:18:14,480 --> 00:18:19,120
+design goals it's you know I was looking
+
+426
+00:18:16,600 --> 00:18:20,679
+at the Olympia cremia and then if you
+
+427
+00:18:19,120 --> 00:18:23,159
+look at it it's a simple machine there
+
+428
+00:18:20,679 --> 00:18:24,919
+is nothing in it you have a boiler you
+
+429
+00:18:23,159 --> 00:18:27,480
+have a group head you have couple of
+
+430
+00:18:24,919 --> 00:18:29,760
+seals you have a lever on top you have a
+
+431
+00:18:27,480 --> 00:18:31,799
+pressure stat and you have a hearing
+
+432
+00:18:29,760 --> 00:18:34,840
+element and a shell around it and that's
+
+433
+00:18:31,799 --> 00:18:36,840
+it m and I was like okay you know if you
+
+434
+00:18:34,840 --> 00:18:39,679
+really want to make something that last
+
+435
+00:18:36,840 --> 00:18:42,120
+it cannot be complicated it's got to be
+
+436
+00:18:39,679 --> 00:18:44,520
+simple you know it's got to be simple
+
+437
+00:18:42,120 --> 00:18:47,039
+yet do what you want it to do so you
+
+438
+00:18:44,520 --> 00:18:49,360
+know the more you can simplify remove
+
+439
+00:18:47,039 --> 00:18:52,000
+the unnecessary stuff just remove remove
+
+440
+00:18:49,360 --> 00:18:53,480
+remove and make it as simple as possible
+
+441
+00:18:52,000 --> 00:18:55,960
+on the other hand too it's like while
+
+442
+00:18:53,480 --> 00:18:59,080
+you do have a very simple design grinder
+
+443
+00:18:55,960 --> 00:19:01,280
+you are keeping up with the times you
+
+444
+00:18:59,080 --> 00:19:04,039
+have you you have the Grinders that have
+
+445
+00:19:01,280 --> 00:19:06,679
+you know RPM control they have uh
+
+446
+00:19:04,039 --> 00:19:09,200
+basically no retention and you have
+
+447
+00:19:06,679 --> 00:19:11,360
+blind BS now right you you've really
+
+448
+00:19:09,200 --> 00:19:14,760
+kept up with the the competitors right
+
+449
+00:19:11,360 --> 00:19:17,679
+in this space but still keeping that uh
+
+450
+00:19:14,760 --> 00:19:19,200
+citech philosophy right simple and you
+
+451
+00:19:17,679 --> 00:19:20,760
+because you're doing it in your own way
+
+452
+00:19:19,200 --> 00:19:24,159
+and and I think that's what's amazing is
+
+453
+00:19:20,760 --> 00:19:26,080
+like and also as a customer all of this
+
+454
+00:19:24,159 --> 00:19:27,840
+is like you know I I can upgrade my
+
+455
+00:19:26,080 --> 00:19:30,840
+grinder right you know certain pieces
+
+456
+00:19:27,840 --> 00:19:32,960
+are retrofir fitable right like as much
+
+457
+00:19:30,840 --> 00:19:35,880
+as there's a new you know when they when
+
+458
+00:19:32,960 --> 00:19:38,039
+you release a new one your old one isn't
+
+459
+00:19:35,880 --> 00:19:39,799
+obsolete I mean the thing is you know
+
+460
+00:19:38,039 --> 00:19:42,640
+with with the upgrades and stuff like
+
+461
+00:19:39,799 --> 00:19:46,679
+that it's like I'm not doing that as
+
+462
+00:19:42,640 --> 00:19:48,480
+a you know as like I just want to do it
+
+463
+00:19:46,679 --> 00:19:50,840
+you know be but I'm doing it based on
+
+464
+00:19:48,480 --> 00:19:52,440
+the feedback that I get from from people
+
+465
+00:19:50,840 --> 00:19:54,640
+that buy the Grinders you know they
+
+466
+00:19:52,440 --> 00:19:56,960
+would say I don't like this or I wish
+
+467
+00:19:54,640 --> 00:19:59,240
+this was better or you know with a blind
+
+468
+00:19:56,960 --> 00:20:02,240
+birst they people said
+
+469
+00:19:59,240 --> 00:20:04,760
+you know we would like the blind Birds
+
+470
+00:20:02,240 --> 00:20:07,000
+you know and I say you know fine I'll do
+
+471
+00:20:04,760 --> 00:20:10,240
+that no problem you know because at the
+
+472
+00:20:07,000 --> 00:20:13,320
+end like we serve you you know I have a
+
+473
+00:20:10,240 --> 00:20:16,679
+grinder that I made I love it mine is
+
+474
+00:20:13,320 --> 00:20:19,640
+set in stone you know I'm fine with it
+
+475
+00:20:16,679 --> 00:20:22,120
+it's great but like now we are making
+
+476
+00:20:19,640 --> 00:20:24,799
+grinders for you guys and like you guys
+
+477
+00:20:22,120 --> 00:20:26,840
+say I want blind Birds you know we'll do
+
+478
+00:20:24,799 --> 00:20:28,919
+the blind Birds you know we'll try to do
+
+479
+00:20:26,840 --> 00:20:30,679
+the best draw possible there you know
+
+480
+00:20:28,919 --> 00:20:32,720
+because like I think that makes to me
+
+481
+00:20:30,679 --> 00:20:34,600
+that makes sense to me like even with
+
+482
+00:20:32,720 --> 00:20:37,000
+the with the software like when you
+
+483
+00:20:34,600 --> 00:20:39,679
+write the software first you want to fix
+
+484
+00:20:37,000 --> 00:20:42,679
+the bugs you want to you know improve
+
+485
+00:20:39,679 --> 00:20:46,000
+the product and polish it over time it's
+
+486
+00:20:42,679 --> 00:20:48,600
+like you know like the cars a Porche 911
+
+487
+00:20:46,000 --> 00:20:53,640
+like it's iconic car because it's been
+
+488
+00:20:48,600 --> 00:20:56,600
+improved for last 60 70 years and the
+
+489
+00:20:53,640 --> 00:20:59,559
+shape is something you recognize right
+
+490
+00:20:56,600 --> 00:21:02,240
+now any of them mhm the shape is the
+
+491
+00:20:59,559 --> 00:21:04,559
+same basic shape but they kept polishing
+
+492
+00:21:02,240 --> 00:21:06,320
+polishing polishing yeah and then you
+
+493
+00:21:04,559 --> 00:21:09,600
+know even well even you look at the 911
+
+494
+00:21:06,320 --> 00:21:12,000
+example right it's like your older 911s
+
+495
+00:21:09,600 --> 00:21:14,000
+aren't just suddenly outdated right like
+
+496
+00:21:12,000 --> 00:21:15,400
+same thing with the Moni like oh there
+
+497
+00:21:14,000 --> 00:21:17,760
+are plenty of people I know who own the
+
+498
+00:21:15,400 --> 00:21:19,360
+flat Max one and they own the flat Max 2
+
+499
+00:21:17,760 --> 00:21:21,440
+right and it's like it doesn't mean that
+
+500
+00:21:19,360 --> 00:21:22,799
+this is now not worth anything right in
+
+501
+00:21:21,440 --> 00:21:25,039
+fact some people even want the older
+
+502
+00:21:22,799 --> 00:21:27,640
+model which is like how it is yeah like
+
+503
+00:21:25,039 --> 00:21:30,000
+these uh first generation Chronicles
+
+504
+00:21:27,640 --> 00:21:31,679
+like most of them are still running yeah
+
+505
+00:21:30,000 --> 00:21:32,919
+like that I know of that most of them
+
+506
+00:21:31,679 --> 00:21:35,400
+are still running there's nothing wrong
+
+507
+00:21:32,919 --> 00:21:37,120
+with them it's a great grinder you know
+
+508
+00:21:35,400 --> 00:21:39,279
+and most of the people I know a lot of
+
+509
+00:21:37,120 --> 00:21:41,840
+people that you know just bought it and
+
+510
+00:21:39,279 --> 00:21:43,559
+they keep it and they use it still and
+
+511
+00:21:41,840 --> 00:21:45,200
+they are perfectly happy with it like
+
+512
+00:21:43,559 --> 00:21:48,240
+they want to want to upgrade to anything
+
+513
+00:21:45,200 --> 00:21:51,520
+they're like I'm all set this is great
+
+514
+00:21:48,240 --> 00:21:53,799
+yeah but you know the thing that I have
+
+515
+00:21:51,520 --> 00:21:56,880
+always liked about about CAF Tech is
+
+516
+00:21:53,799 --> 00:21:58,960
+still accessibility so it's like I could
+
+517
+00:21:56,880 --> 00:22:01,080
+post on the forums and you know get
+
+518
+00:21:58,960 --> 00:22:03,200
+access to you you can go in and talk
+
+519
+00:22:01,080 --> 00:22:05,360
+about your experience with the grinder
+
+520
+00:22:03,200 --> 00:22:07,320
+and it's just is a community around the
+
+521
+00:22:05,360 --> 00:22:10,039
+monolith and this is something that you
+
+522
+00:22:07,320 --> 00:22:11,440
+know when I talk to talk about well what
+
+523
+00:22:10,039 --> 00:22:12,880
+grinder should you buy right if you were
+
+524
+00:22:11,440 --> 00:22:14,159
+to spec you compare yeah of course spec
+
+525
+00:22:12,880 --> 00:22:15,440
+she compare everybody got the same specs
+
+526
+00:22:14,159 --> 00:22:17,159
+right let's just say that but there's
+
+527
+00:22:15,440 --> 00:22:19,640
+still some stuff that you can't buy on a
+
+528
+00:22:17,159 --> 00:22:21,960
+specy right it's the relationships right
+
+529
+00:22:19,640 --> 00:22:24,240
+the fact that I can first of all come
+
+530
+00:22:21,960 --> 00:22:26,919
+here is huge second of all you know you
+
+531
+00:22:24,240 --> 00:22:28,640
+as a customer you can just email Dennis
+
+532
+00:22:26,919 --> 00:22:30,640
+he'll respond to you A lot of people
+
+533
+00:22:28,640 --> 00:22:33,240
+pick up locally to grind them you and we
+
+534
+00:22:30,640 --> 00:22:35,159
+give them a shop tour and you know
+
+535
+00:22:33,240 --> 00:22:37,799
+people often people are surprised that
+
+536
+00:22:35,159 --> 00:22:39,200
+we actually make everything right here
+
+537
+00:22:37,799 --> 00:22:41,159
+you know like I didn't know you are
+
+538
+00:22:39,200 --> 00:22:42,400
+making everything here yeah so it's just
+
+539
+00:22:41,159 --> 00:22:44,159
+like that that's the type of stuff that
+
+540
+00:22:42,400 --> 00:22:45,840
+I really wanted to just you know show
+
+541
+00:22:44,159 --> 00:22:47,760
+you guys and and talk about because it's
+
+542
+00:22:45,840 --> 00:22:50,520
+just again so rare to have have this
+
+543
+00:22:47,760 --> 00:22:53,080
+type of stuff but um yeah you know uh
+
+544
+00:22:50,520 --> 00:22:55,360
+there are always new things coming out
+
+545
+00:22:53,080 --> 00:22:57,240
+with CAF Tech and that's all based on
+
+546
+00:22:55,360 --> 00:23:00,520
+requests you know like Community
+
+547
+00:22:57,240 --> 00:23:03,039
+feedback yes like ask me I'm willing to
+
+548
+00:23:00,520 --> 00:23:05,279
+try anything you know let's try it out
+
+549
+00:23:03,039 --> 00:23:07,159
+and let's see how it comes out maybe it
+
+550
+00:23:05,279 --> 00:23:08,760
+makes it better maybe it doesn't you
+
+551
+00:23:07,159 --> 00:23:11,640
+know and most of the things don't pan
+
+552
+00:23:08,760 --> 00:23:14,760
+out trying it you know you because you
+
+553
+00:23:11,640 --> 00:23:17,039
+never know like some idea might turn out
+
+554
+00:23:14,760 --> 00:23:20,159
+to be great you know and then everybody
+
+555
+00:23:17,039 --> 00:23:23,480
+benefits yeah but um yeah I think we'll
+
+556
+00:23:20,159 --> 00:23:25,799
+wrap up now but stay tuned for a lot of
+
+557
+00:23:23,480 --> 00:23:27,760
+the new apch stuff there there there are
+
+558
+00:23:25,799 --> 00:23:29,279
+some really really amazing things that
+
+559
+00:23:27,760 --> 00:23:31,159
+are going to come out
+
+560
+00:23:29,279 --> 00:23:32,919
+hopefully in the near future hopefully
+
+561
+00:23:31,159 --> 00:23:34,880
+by the end of the year maybe I don't
+
+562
+00:23:32,919 --> 00:23:39,320
+know we'll see maybe the return of the
+
+563
+00:23:34,880 --> 00:23:41,640
+Lev Tamp yes or those catch cups those
+
+564
+00:23:39,320 --> 00:23:43,240
+CS there's a one over there yeah but um
+
+565
+00:23:41,640 --> 00:23:44,880
+yeah those are those are rare now those
+
+566
+00:23:43,240 --> 00:23:46,440
+are so rare we make them burds you can
+
+567
+00:23:44,880 --> 00:23:49,760
+be making casat cuffs right I don't know
+
+568
+00:23:46,440 --> 00:23:51,200
+make the burs but um yeah there going to
+
+569
+00:23:49,760 --> 00:23:52,480
+be some new stuff that we'll eventually
+
+570
+00:23:51,200 --> 00:23:54,840
+show off you know we're definitely going
+
+571
+00:23:52,480 --> 00:23:57,039
+to come back in town uh um it's very
+
+572
+00:23:54,840 --> 00:23:59,799
+easy to get here and very accessible and
+
+573
+00:23:57,039 --> 00:24:01,200
+you know I just love showing off uh
+
+574
+00:23:59,799 --> 00:24:03,480
+places like this right businesses like
+
+575
+00:24:01,200 --> 00:24:05,200
+this people like Dennis is just like
+
+576
+00:24:03,480 --> 00:24:06,520
+it's so hard to do what you do so I
+
+577
+00:24:05,200 --> 00:24:08,559
+really want to thank you guys for
+
+578
+00:24:06,520 --> 00:24:10,080
+listening and watching the video and
+
+579
+00:24:08,559 --> 00:24:11,720
+listening to Dennis as well and I want
+
+580
+00:24:10,080 --> 00:24:13,960
+to thank Dennis for letting us be here
+
+581
+00:24:11,720 --> 00:24:18,960
+and filming a video with us so thank you
+
+582
+00:24:13,960 --> 00:24:18,960
+so much thank you okay goodbye so this
+

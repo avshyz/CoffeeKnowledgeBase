@@ -1,0 +1,3696 @@
+1
+00:00:00,380 --> 00:00:33,640
+[Music]
+
+2
+00:00:31,240 --> 00:00:36,600
+okay we are doing a new video series
+
+3
+00:00:33,640 --> 00:00:38,520
+where we've have the Cyber Tru and a
+
+4
+00:00:36,600 --> 00:00:40,320
+coffee machine as you see here this is
+
+5
+00:00:38,520 --> 00:00:42,600
+the sand Mo Cafe Racer and this is a
+
+6
+00:00:40,320 --> 00:00:44,399
+joint video project between uh myself
+
+7
+00:00:42,600 --> 00:00:47,480
+voltage C Supply and moonway cof
+
+8
+00:00:44,399 --> 00:00:49,920
+Roasters and uh what we want to do is we
+
+9
+00:00:47,480 --> 00:00:51,520
+want to show you guys uh how these
+
+10
+00:00:49,920 --> 00:00:54,320
+pieces of commercial equipment operate
+
+11
+00:00:51,520 --> 00:00:56,440
+in the real world if you were to start a
+
+12
+00:00:54,320 --> 00:00:58,079
+cafe or you were potentially looking at
+
+13
+00:00:56,440 --> 00:01:00,680
+picking up any of these pieces of
+
+14
+00:00:58,079 --> 00:01:03,120
+equipment we can basically provide you a
+
+15
+00:01:00,680 --> 00:01:04,920
+really cool Real World review of it and
+
+16
+00:01:03,120 --> 00:01:07,119
+kind of test a lot of those things that
+
+17
+00:01:04,920 --> 00:01:09,080
+if you were a potential Cafe owner what
+
+18
+00:01:07,119 --> 00:01:11,040
+would it be like to actually own one of
+
+19
+00:01:09,080 --> 00:01:12,200
+these and use it for your shop and uh
+
+20
+00:01:11,040 --> 00:01:14,640
+this is something that we' we've been
+
+21
+00:01:12,200 --> 00:01:16,799
+able to pull off uh with voltage coffee
+
+22
+00:01:14,640 --> 00:01:19,320
+Supply because they're provided us with
+
+23
+00:01:16,799 --> 00:01:20,880
+this Cafe Racer the e80 here and we can
+
+24
+00:01:19,320 --> 00:01:23,240
+kind of swap these machines out
+
+25
+00:01:20,880 --> 00:01:25,400
+especially with the cybertruck so uh
+
+26
+00:01:23,240 --> 00:01:27,560
+that's kind of what we're trying to do
+
+27
+00:01:25,400 --> 00:01:30,000
+with this series of videos so this is
+
+28
+00:01:27,560 --> 00:01:31,640
+our first one so we hope you enjoy and
+
+29
+00:01:30,000 --> 00:01:32,720
+we really want to shout out vage coffee
+
+30
+00:01:31,640 --> 00:01:34,520
+Supply you know if you're looking to
+
+31
+00:01:32,720 --> 00:01:36,840
+start a cafe you're looking to pick up
+
+32
+00:01:34,520 --> 00:01:38,799
+an Espress machine you're looking to uh
+
+33
+00:01:36,840 --> 00:01:41,000
+get into the that commercial equipment
+
+34
+00:01:38,799 --> 00:01:43,479
+World check out vage coffee Supply now
+
+35
+00:01:41,000 --> 00:01:46,240
+I'm going to go behind the camera hi my
+
+36
+00:01:43,479 --> 00:01:48,079
+name is Ming I'm the co-owner of moon
+
+37
+00:01:46,240 --> 00:01:49,799
+white coffee roasters um we've been
+
+38
+00:01:48,079 --> 00:01:52,719
+using this machine for a while now on
+
+39
+00:01:49,799 --> 00:01:55,360
+our cyber Tru uh this is Harry our
+
+40
+00:01:52,719 --> 00:01:58,360
+Innovation director and many of your
+
+41
+00:01:55,360 --> 00:02:00,640
+other titles but but I've been here um
+
+42
+00:01:58,360 --> 00:02:03,000
+almost on a weekly basis
+
+43
+00:02:00,640 --> 00:02:06,240
+one of the you know main drivers of this
+
+44
+00:02:03,000 --> 00:02:08,119
+machine uh I like using doing like
+
+45
+00:02:06,240 --> 00:02:10,520
+pulling a bunch of spr on it it I think
+
+46
+00:02:08,119 --> 00:02:12,239
+that's the most fun from working here
+
+47
+00:02:10,520 --> 00:02:14,280
+and that's where I get like a lot of my
+
+48
+00:02:12,239 --> 00:02:15,720
+experience with this machine is because
+
+49
+00:02:14,280 --> 00:02:17,680
+I'm in front of it the most when I'm
+
+50
+00:02:15,720 --> 00:02:19,200
+here yeah so we've put a lot of Baristas
+
+51
+00:02:17,680 --> 00:02:20,680
+through this machine over the last
+
+52
+00:02:19,200 --> 00:02:22,760
+couple of weeks as you know if you're
+
+53
+00:02:20,680 --> 00:02:24,319
+starting a cafe in the future or you're
+
+54
+00:02:22,760 --> 00:02:26,760
+at all interested this is definitely
+
+55
+00:02:24,319 --> 00:02:28,800
+your main money maker and it is their
+
+56
+00:02:26,760 --> 00:02:30,680
+make a break at your Cafe so it's an
+
+57
+00:02:28,800 --> 00:02:33,800
+important thing to get right um we want
+
+58
+00:02:30,680 --> 00:02:36,239
+to give like a a hard objective review
+
+59
+00:02:33,800 --> 00:02:38,280
+both the pros and the cons and you know
+
+60
+00:02:36,239 --> 00:02:40,200
+who this machine is really made for and
+
+61
+00:02:38,280 --> 00:02:42,080
+hopefully that will help in the future
+
+62
+00:02:40,200 --> 00:02:43,640
+um make the right decision for your Cafe
+
+63
+00:02:42,080 --> 00:02:46,720
+so like we chose this machine first
+
+64
+00:02:43,640 --> 00:02:48,319
+because Brian let lent us the U the San
+
+65
+00:02:46,720 --> 00:02:50,120
+Remo U I thought that was a pretty good
+
+66
+00:02:48,319 --> 00:02:52,040
+machine to use but it just simply did
+
+67
+00:02:50,120 --> 00:02:55,040
+not have enough power and then we got
+
+68
+00:02:52,040 --> 00:02:57,599
+the Cyber truck so hey let's try to use
+
+69
+00:02:55,040 --> 00:03:00,560
+something similar the cafe eraser very
+
+70
+00:02:57,599 --> 00:03:02,360
+similar user experience design language
+
+71
+00:03:00,560 --> 00:03:05,200
+you know it also just fit our design
+
+72
+00:03:02,360 --> 00:03:07,480
+language but like familiarity for me A
+
+73
+00:03:05,200 --> 00:03:09,560
+lot of it was just like the steaming the
+
+74
+00:03:07,480 --> 00:03:12,640
+touch points it all felt very much like
+
+75
+00:03:09,560 --> 00:03:15,640
+the Sano U yeah Sano has a a great
+
+76
+00:03:12,640 --> 00:03:18,440
+lineage behind them uh this machine was
+
+77
+00:03:15,640 --> 00:03:20,040
+first introduced I think um around like
+
+78
+00:03:18,440 --> 00:03:23,200
+WBC
+
+79
+00:03:20,040 --> 00:03:25,720
+2016 um it's also the official sponsor I
+
+80
+00:03:23,200 --> 00:03:28,840
+think for Canada 2022 so it's definitely
+
+81
+00:03:25,720 --> 00:03:30,360
+a very high-end machine very performant
+
+82
+00:03:28,840 --> 00:03:32,400
+um it's meant to CR
+
+83
+00:03:30,360 --> 00:03:33,799
+you know through a ton of volume and
+
+84
+00:03:32,400 --> 00:03:37,040
+that's the problem we were struggling
+
+85
+00:03:33,799 --> 00:03:38,879
+with was just the U the Sano U and our
+
+86
+00:03:37,040 --> 00:03:41,120
+previous machines just couldn't keep up
+
+87
+00:03:38,879 --> 00:03:42,840
+so this was the kind of The Logical
+
+88
+00:03:41,120 --> 00:03:45,360
+choice and kind of one of the top-of-the
+
+89
+00:03:42,840 --> 00:03:47,480
+line Sano machines to to really try to
+
+90
+00:03:45,360 --> 00:03:50,640
+solve that problem um so we picked it
+
+91
+00:03:47,480 --> 00:03:52,280
+for that reason and it's also uh a
+
+92
+00:03:50,640 --> 00:03:54,000
+choice many Cafe owners have taken
+
+93
+00:03:52,280 --> 00:03:55,599
+around the world for that reason as well
+
+94
+00:03:54,000 --> 00:03:57,040
+all right so we got a great schedule for
+
+95
+00:03:55,599 --> 00:03:58,959
+you today there's a lot of things to
+
+96
+00:03:57,040 --> 00:04:01,120
+cover with this machine um so the
+
+97
+00:03:58,959 --> 00:04:02,760
+different parts are going to dive into
+
+98
+00:04:01,120 --> 00:04:04,879
+uh we're going to go into the looks and
+
+99
+00:04:02,760 --> 00:04:06,560
+the Aesthetics um that's a huge part of
+
+100
+00:04:04,879 --> 00:04:08,439
+you know why machines are important
+
+101
+00:04:06,560 --> 00:04:11,000
+we're going to go into the all important
+
+102
+00:04:08,439 --> 00:04:12,280
+espresso both the technical capabilities
+
+103
+00:04:11,000 --> 00:04:14,360
+we'll provide some data that we've
+
+104
+00:04:12,280 --> 00:04:16,519
+collected there as well as the workflow
+
+105
+00:04:14,360 --> 00:04:19,160
+and how that works um in a high volume
+
+106
+00:04:16,519 --> 00:04:21,079
+setting um then we'll cover the steam um
+
+107
+00:04:19,160 --> 00:04:24,080
+which is super important for you know
+
+108
+00:04:21,079 --> 00:04:27,280
+turning out those lattes um after that
+
+109
+00:04:24,080 --> 00:04:29,199
+we'll cover a bit more of the uh other
+
+110
+00:04:27,280 --> 00:04:31,720
+features that are maybe more hidden that
+
+111
+00:04:29,199 --> 00:04:33,120
+other machines don't have uh and then
+
+112
+00:04:31,720 --> 00:04:35,600
+yeah we'll wrap it up after that with
+
+113
+00:04:33,120 --> 00:04:37,320
+our kind of like conclusion overall you
+
+114
+00:04:35,600 --> 00:04:40,000
+know is this a good machine is it a bad
+
+115
+00:04:37,320 --> 00:04:41,400
+machine who is it really for and um
+
+116
+00:04:40,000 --> 00:04:43,320
+should you go out and get it for your
+
+117
+00:04:41,400 --> 00:04:45,199
+Cafe all right so maybe the first thing
+
+118
+00:04:43,320 --> 00:04:46,800
+we can cover is the looks that is
+
+119
+00:04:45,199 --> 00:04:48,680
+definitely the first thing anybody will
+
+120
+00:04:46,800 --> 00:04:50,960
+notice with this machine it's quite a
+
+121
+00:04:48,680 --> 00:04:52,919
+standout Sano does a lot of different
+
+122
+00:04:50,960 --> 00:04:55,360
+designs for all their machines that are
+
+123
+00:04:52,919 --> 00:04:57,240
+very unique and you know with us even on
+
+124
+00:04:55,360 --> 00:04:59,120
+a cyber truck which is already a huge
+
+125
+00:04:57,240 --> 00:05:00,720
+eye-catcher this machine still stands
+
+126
+00:04:59,120 --> 00:05:02,960
+out quite a bit especially with the
+
+127
+00:05:00,720 --> 00:05:05,800
+white and the wood accents especially in
+
+128
+00:05:02,960 --> 00:05:08,880
+the US I feel like this is quite a rare
+
+129
+00:05:05,800 --> 00:05:11,400
+machine to see um you see a lot of Lokos
+
+130
+00:05:08,880 --> 00:05:13,919
+you see a lot of other machines in this
+
+131
+00:05:11,400 --> 00:05:16,000
+area Sano cafe racers you'll see quite a
+
+132
+00:05:13,919 --> 00:05:18,440
+bit in Australia and Southeast Asia but
+
+133
+00:05:16,000 --> 00:05:20,720
+it's actually not as common here which
+
+134
+00:05:18,440 --> 00:05:22,240
+you know if you have this in a shop it's
+
+135
+00:05:20,720 --> 00:05:24,039
+immediately eye-catching it's a very
+
+136
+00:05:22,240 --> 00:05:26,000
+different shape a lot of the design is
+
+137
+00:05:24,039 --> 00:05:28,360
+inspired obviously by motorcycles and
+
+138
+00:05:26,000 --> 00:05:30,720
+the cafe racer style of motorcycle so
+
+139
+00:05:28,360 --> 00:05:32,360
+you get just a lot of interest like you
+
+140
+00:05:30,720 --> 00:05:35,120
+know steel tubing wrapped around the
+
+141
+00:05:32,360 --> 00:05:37,280
+side a lot of dial gauges there's a lot
+
+142
+00:05:35,120 --> 00:05:39,520
+that is presented to the user and the
+
+143
+00:05:37,280 --> 00:05:41,560
+customer um compared to other machines
+
+144
+00:05:39,520 --> 00:05:44,160
+which don't have that um so from a
+
+145
+00:05:41,560 --> 00:05:46,520
+immediate visual it's already uh going
+
+146
+00:05:44,160 --> 00:05:48,800
+to be a centerpiece for your shop and
+
+147
+00:05:46,520 --> 00:05:50,400
+and we love this wood and white accent
+
+148
+00:05:48,800 --> 00:05:52,319
+it really pops against darker
+
+149
+00:05:50,400 --> 00:05:55,120
+backgrounds um but they have all sorts
+
+150
+00:05:52,319 --> 00:05:56,919
+of customization and color schemes it's
+
+151
+00:05:55,120 --> 00:05:58,800
+really one of the more versatile ones
+
+152
+00:05:56,919 --> 00:06:00,720
+that I've seen out there in terms of how
+
+153
+00:05:58,800 --> 00:06:02,960
+you can make it look it's been an eye
+
+154
+00:06:00,720 --> 00:06:04,800
+catcher at this farmers market cuz it's
+
+155
+00:06:02,960 --> 00:06:07,000
+a different color right it's like white
+
+156
+00:06:04,800 --> 00:06:08,680
+and the wood accents it creates some
+
+157
+00:06:07,000 --> 00:06:10,840
+contrast because we got the white and
+
+158
+00:06:08,680 --> 00:06:13,840
+wood like someone from our down the
+
+159
+00:06:10,840 --> 00:06:15,240
+aisle will it will catch someone's eye
+
+160
+00:06:13,840 --> 00:06:17,520
+from the farmers market they they've
+
+161
+00:06:15,240 --> 00:06:19,199
+actually came by because of see because
+
+162
+00:06:17,520 --> 00:06:20,639
+of they saw the machine but then there's
+
+163
+00:06:19,199 --> 00:06:22,440
+like the Cyber truck so it's like really
+
+164
+00:06:20,639 --> 00:06:24,240
+cool when someone comes by and there's
+
+165
+00:06:22,440 --> 00:06:26,639
+like oh there's actually an espresso
+
+166
+00:06:24,240 --> 00:06:27,919
+machine being powered by the Cyber Truck
+
+167
+00:06:26,639 --> 00:06:29,960
+Yeah and we've even had a couple of
+
+168
+00:06:27,919 --> 00:06:32,120
+people mention like first seeing the
+
+169
+00:06:29,960 --> 00:06:34,720
+machine and not even the Cyber Tru so I
+
+170
+00:06:32,120 --> 00:06:36,479
+think if you're you know in the US in in
+
+171
+00:06:34,720 --> 00:06:38,240
+a place where you see less of these this
+
+172
+00:06:36,479 --> 00:06:40,319
+is definitely a differentiator from a
+
+173
+00:06:38,240 --> 00:06:42,039
+looks perspective that you could have
+
+174
+00:06:40,319 --> 00:06:44,280
+and we've had people actually comment on
+
+175
+00:06:42,039 --> 00:06:46,199
+that so it's really exciting setting up
+
+176
+00:06:44,280 --> 00:06:47,840
+this machine too uh we got really
+
+177
+00:06:46,199 --> 00:06:50,919
+fortunate that we started with this
+
+178
+00:06:47,840 --> 00:06:53,840
+because it was super super simple one
+
+179
+00:06:50,919 --> 00:06:55,160
+the pump is built into the machine so if
+
+180
+00:06:53,840 --> 00:06:57,400
+you're in a cafe where there's not much
+
+181
+00:06:55,160 --> 00:06:58,960
+space underneath You' actually have to
+
+182
+00:06:57,400 --> 00:07:01,160
+be a little bit concerned about where to
+
+183
+00:06:58,960 --> 00:07:03,240
+put that EXT external pump and motor
+
+184
+00:07:01,160 --> 00:07:05,400
+which is pretty big with a lot of wires
+
+185
+00:07:03,240 --> 00:07:07,560
+running in between um but this just has
+
+186
+00:07:05,400 --> 00:07:09,960
+it all built in so you really only have
+
+187
+00:07:07,560 --> 00:07:12,400
+a few things coming to it there's just
+
+188
+00:07:09,960 --> 00:07:14,080
+one drain line so all the the drip tray
+
+189
+00:07:12,400 --> 00:07:15,919
+as well as like the internals all drain
+
+190
+00:07:14,080 --> 00:07:18,080
+into one line so there's one drip line
+
+191
+00:07:15,919 --> 00:07:19,879
+is really easy and then there's just one
+
+192
+00:07:18,080 --> 00:07:21,960
+input line so you don't have like one
+
+193
+00:07:19,879 --> 00:07:24,240
+for cold and one coming from an external
+
+194
+00:07:21,960 --> 00:07:28,000
+pump you just have one braided hose like
+
+195
+00:07:24,240 --> 00:07:29,840
+this one here um and you can hook that
+
+196
+00:07:28,000 --> 00:07:31,680
+up easily cuz there's so much space
+
+197
+00:07:29,840 --> 00:07:34,199
+underneath and that's all there really
+
+198
+00:07:31,680 --> 00:07:36,400
+is to it so you have your one drain line
+
+199
+00:07:34,199 --> 00:07:38,800
+your one braided hose coming in with
+
+200
+00:07:36,400 --> 00:07:41,879
+your water line and then your uh
+
+201
+00:07:38,800 --> 00:07:43,879
+electrical cord so setup was a breeze
+
+202
+00:07:41,879 --> 00:07:47,319
+for us but it'll also be super easy to
+
+203
+00:07:43,879 --> 00:07:48,840
+put this on a on a cafe uh counter with
+
+204
+00:07:47,319 --> 00:07:50,360
+if you have any space constraints
+
+205
+00:07:48,840 --> 00:07:51,840
+especially underneath this will take
+
+206
+00:07:50,360 --> 00:07:54,039
+care of that yeah so there's definitely
+
+207
+00:07:51,840 --> 00:07:55,879
+a lot of great things and I think from
+
+208
+00:07:54,039 --> 00:07:58,199
+uh AAR you know you'll definitely
+
+209
+00:07:55,879 --> 00:08:00,000
+appreciate the quality up close it has a
+
+210
+00:07:58,199 --> 00:08:01,919
+lot of those that quality as well this
+
+211
+00:08:00,000 --> 00:08:05,039
+is definitely all like very high grade
+
+212
+00:08:01,919 --> 00:08:07,120
+stainless steel the paint is um you know
+
+213
+00:08:05,039 --> 00:08:10,680
+very well done power coated uh very
+
+214
+00:08:07,120 --> 00:08:12,960
+thick um but that said it's not all
+
+215
+00:08:10,680 --> 00:08:14,680
+perfect either so there are a few things
+
+216
+00:08:12,960 --> 00:08:16,840
+that you know once you get up and close
+
+217
+00:08:14,680 --> 00:08:19,080
+as especially as a brista you'll begin
+
+218
+00:08:16,840 --> 00:08:21,840
+to notice so I wanted to get closer to
+
+219
+00:08:19,080 --> 00:08:24,080
+show you my complaints about the the
+
+220
+00:08:21,840 --> 00:08:27,120
+user interface here it
+
+221
+00:08:24,080 --> 00:08:29,960
+like if I push on this you can kind of
+
+222
+00:08:27,120 --> 00:08:32,360
+see the like just the LCD that's kind of
+
+223
+00:08:29,960 --> 00:08:36,240
+standard you know it's an LCD screen but
+
+224
+00:08:32,360 --> 00:08:39,959
+like this has a bit of play in where
+
+225
+00:08:36,240 --> 00:08:41,919
+like the the top protective layer that's
+
+226
+00:08:39,959 --> 00:08:44,000
+kind of weird um and I'm afraid that
+
+227
+00:08:41,919 --> 00:08:45,959
+it's like not going to be weather sealed
+
+228
+00:08:44,000 --> 00:08:49,800
+though um a funny thing is I noticed
+
+229
+00:08:45,959 --> 00:08:52,480
+that like yeah this is um insulated so
+
+230
+00:08:49,800 --> 00:08:53,800
+if I just hold on to this it's not
+
+231
+00:08:52,480 --> 00:08:57,360
+burning my
+
+232
+00:08:53,800 --> 00:09:00,000
+hand up to this is
+
+233
+00:08:57,360 --> 00:09:01,200
+warm so um in you know sometimes this
+
+234
+00:09:00,000 --> 00:09:04,320
+actually gets in the way when we're
+
+235
+00:09:01,200 --> 00:09:07,120
+trying to get like a really shallow fill
+
+236
+00:09:04,320 --> 00:09:09,200
+in a jug um but to me it's kind of weird
+
+237
+00:09:07,120 --> 00:09:10,920
+that you're this is insulated but you
+
+238
+00:09:09,200 --> 00:09:13,000
+showing off that you should hold it here
+
+239
+00:09:10,920 --> 00:09:14,880
+even though you know it's it's all
+
+240
+00:09:13,000 --> 00:09:17,120
+insulated yeah same same with this left
+
+241
+00:09:14,880 --> 00:09:18,800
+wand but then you're like okay the hot
+
+242
+00:09:17,120 --> 00:09:21,160
+water spout should be double should be
+
+243
+00:09:18,800 --> 00:09:23,880
+insulated no this is hot right
+
+244
+00:09:21,160 --> 00:09:25,880
+here and then it's hot throughout you
+
+245
+00:09:23,880 --> 00:09:28,079
+know like it's just not as intuitive as
+
+246
+00:09:25,880 --> 00:09:29,920
+I would want it to be but you know at
+
+247
+00:09:28,079 --> 00:09:31,800
+least it has cool touch so this is very
+
+248
+00:09:29,920 --> 00:09:34,680
+important you know there's some things
+
+249
+00:09:31,800 --> 00:09:38,120
+where it doesn't feel as
+
+250
+00:09:34,680 --> 00:09:39,760
+tightly designed into it like I won't
+
+251
+00:09:38,120 --> 00:09:41,600
+say it's like terrible or anything but
+
+252
+00:09:39,760 --> 00:09:43,680
+it's like until you actually try and
+
+253
+00:09:41,600 --> 00:09:46,079
+look for these problems you you will
+
+254
+00:09:43,680 --> 00:09:47,920
+find something like that yeah yeah I
+
+255
+00:09:46,079 --> 00:09:50,079
+don't think it's been a functional issue
+
+256
+00:09:47,920 --> 00:09:52,120
+for us at all it's just a small thing
+
+257
+00:09:50,079 --> 00:09:53,839
+that once you you know come up close and
+
+258
+00:09:52,120 --> 00:09:55,800
+you start interacting with the machine
+
+259
+00:09:53,839 --> 00:09:57,880
+you might notice that there's you know
+
+260
+00:09:55,800 --> 00:10:00,160
+sometimes the LCD isn't maybe updating
+
+261
+00:09:57,880 --> 00:10:02,480
+as fast as you would want with as much
+
+262
+00:10:00,160 --> 00:10:05,200
+quality um some of the button
+
+263
+00:10:02,480 --> 00:10:07,600
+interactions are also very functional
+
+264
+00:10:05,200 --> 00:10:09,279
+but maybe not the highest quality or the
+
+265
+00:10:07,600 --> 00:10:11,200
+nicest click that you can get out there
+
+266
+00:10:09,279 --> 00:10:13,440
+like but you know I haven't actually had
+
+267
+00:10:11,200 --> 00:10:17,640
+an issue on with it on bar why don't we
+
+268
+00:10:13,440 --> 00:10:19,320
+get into more of the espresso and the um
+
+269
+00:10:17,640 --> 00:10:20,760
+capabilities that it has as well as the
+
+270
+00:10:19,320 --> 00:10:22,920
+workflow that's definitely what this
+
+271
+00:10:20,760 --> 00:10:24,839
+machine was made for this is a pretty
+
+272
+00:10:22,920 --> 00:10:26,839
+unique machine in that it's not just
+
+273
+00:10:24,839 --> 00:10:29,360
+single boiler per group head but it
+
+274
+00:10:26,839 --> 00:10:31,560
+actually has two boilers per group head
+
+275
+00:10:29,360 --> 00:10:34,079
+just for espresso it has a interesting
+
+276
+00:10:31,560 --> 00:10:35,519
+pre- boiler uh that is heated up to
+
+277
+00:10:34,079 --> 00:10:37,000
+roughly the right temperature and then
+
+278
+00:10:35,519 --> 00:10:39,360
+you have actually like a group head
+
+279
+00:10:37,000 --> 00:10:41,440
+boiler right above the Porta filter you
+
+280
+00:10:39,360 --> 00:10:43,399
+can kind of tell with like the stainless
+
+281
+00:10:41,440 --> 00:10:45,839
+this big stainless piece this is just a
+
+282
+00:10:43,399 --> 00:10:48,279
+cover yeah and don't want to touch that
+
+283
+00:10:45,839 --> 00:10:50,240
+during operation but what those two give
+
+284
+00:10:48,279 --> 00:10:52,000
+you is that for any type of shot and
+
+285
+00:10:50,240 --> 00:10:55,240
+especially like back to back to back to
+
+286
+00:10:52,000 --> 00:10:56,880
+back shots temperature stability is uh
+
+287
+00:10:55,240 --> 00:10:58,720
+incredible with this machine I would say
+
+288
+00:10:56,880 --> 00:11:00,800
+it's probably one of its best features
+
+289
+00:10:58,720 --> 00:11:03,519
+right I've seen it drop maybe 1°
+
+290
+00:11:00,800 --> 00:11:05,760
+Fahrenheit 1° Fahrenheit it's not a
+
+291
+00:11:03,519 --> 00:11:08,560
+Celsius yeah which is which is almost is
+
+292
+00:11:05,760 --> 00:11:12,399
+practically nothing uh and we've done at
+
+293
+00:11:08,560 --> 00:11:14,720
+at our Peak um uh I think around 120
+
+294
+00:11:12,399 --> 00:11:16,200
+drinks in an hour and a half we're
+
+295
+00:11:14,720 --> 00:11:19,920
+pumping out drinks and they were all
+
+296
+00:11:16,200 --> 00:11:21,440
+lattes so non-stop Steam and no
+
+297
+00:11:19,920 --> 00:11:23,680
+temperature fluctuation on the group
+
+298
+00:11:21,440 --> 00:11:25,760
+head at all even Max the setting on this
+
+299
+00:11:23,680 --> 00:11:27,320
+yeah and we're and we'll cover the the
+
+300
+00:11:25,760 --> 00:11:29,519
+power independent power settings that
+
+301
+00:11:27,320 --> 00:11:30,880
+you can do later but even though we're
+
+302
+00:11:29,519 --> 00:11:34,279
+not at the max I think we're just under
+
+303
+00:11:30,880 --> 00:11:35,839
+30 amps 6,500 WTS absolutely perfect
+
+304
+00:11:34,279 --> 00:11:38,440
+temperature and I think you know if you
+
+305
+00:11:35,839 --> 00:11:40,200
+value quality of your espresso and
+
+306
+00:11:38,440 --> 00:11:42,399
+consistency that is definitely one of
+
+307
+00:11:40,200 --> 00:11:44,399
+the strong features of this machine so
+
+308
+00:11:42,399 --> 00:11:46,000
+besides really amazing temperature
+
+309
+00:11:44,399 --> 00:11:47,920
+stability there's a lot of other
+
+310
+00:11:46,000 --> 00:11:50,800
+features that make this sort of like a a
+
+311
+00:11:47,920 --> 00:11:52,680
+volume Workhorse and a very you know uh
+
+312
+00:11:50,800 --> 00:11:54,639
+flexible machine to your coffee I'm
+
+313
+00:11:52,680 --> 00:11:57,160
+going to come in here with my my nerd
+
+314
+00:11:54,639 --> 00:11:59,279
+coffee nerd mindset is like of course
+
+315
+00:11:57,160 --> 00:12:01,480
+can I go to nine bars yes in fact you
+
+316
+00:11:59,279 --> 00:12:04,200
+can even go lower if you wanted to cuz
+
+317
+00:12:01,480 --> 00:12:06,160
+the there's a set there's like a a knob
+
+318
+00:12:04,200 --> 00:12:09,000
+in the back that you can set the pump
+
+319
+00:12:06,160 --> 00:12:11,839
+and you can adjust how much adjust the
+
+320
+00:12:09,000 --> 00:12:14,360
+pressure setting on the uh on the pump
+
+321
+00:12:11,839 --> 00:12:16,959
+so on ours we have it set at around 8 8
+
+322
+00:12:14,360 --> 00:12:18,440
+and a half and then of course there's
+
+323
+00:12:16,959 --> 00:12:20,120
+they does have the capability to do
+
+324
+00:12:18,440 --> 00:12:22,560
+pre-infusion the pre-infusion is based
+
+325
+00:12:20,120 --> 00:12:24,920
+off the line pressure so for us we have
+
+326
+00:12:22,560 --> 00:12:26,720
+you can adjust the pre-infusion as low
+
+327
+00:12:24,920 --> 00:12:28,639
+as 1 second of pre-infusion based off
+
+328
+00:12:26,720 --> 00:12:30,440
+the line pressure or even go up to 25
+
+329
+00:12:28,639 --> 00:12:31,839
+seconds the volumetrics are very
+
+330
+00:12:30,440 --> 00:12:33,920
+accurate on this we actually have
+
+331
+00:12:31,839 --> 00:12:37,240
+collected data for this which we'll show
+
+332
+00:12:33,920 --> 00:12:39,440
+here um but we've uh we've taken the
+
+333
+00:12:37,240 --> 00:12:41,720
+weight from you know having a very solid
+
+334
+00:12:39,440 --> 00:12:44,120
+profile and the same bean and everything
+
+335
+00:12:41,720 --> 00:12:47,959
+else controlled and we're getting a
+
+336
+00:12:44,120 --> 00:12:50,720
+standard deviation about 1.3 G um so
+
+337
+00:12:47,959 --> 00:12:52,440
+it's very accurate and accurate more
+
+338
+00:12:50,720 --> 00:12:54,079
+accurate than most Baristas would be if
+
+339
+00:12:52,440 --> 00:12:56,600
+they were doing this manually every
+
+340
+00:12:54,079 --> 00:12:58,480
+single time um and that's across both
+
+341
+00:12:56,600 --> 00:13:00,839
+group heads so it's definitely been a a
+
+342
+00:12:58,480 --> 00:13:02,920
+fantastic time saer for that reason
+
+343
+00:13:00,839 --> 00:13:05,160
+other things that I you know have to
+
+344
+00:13:02,920 --> 00:13:07,279
+touch every day here is like the portal
+
+345
+00:13:05,160 --> 00:13:10,120
+filter here feels really good it's like
+
+346
+00:13:07,279 --> 00:13:14,279
+a good weight it's a double spout from
+
+347
+00:13:10,120 --> 00:13:16,240
+Sano um you know the wood looks great
+
+348
+00:13:14,279 --> 00:13:19,120
+but then there are some touch points
+
+349
+00:13:16,240 --> 00:13:21,839
+that I am a little afraid of when I'm on
+
+350
+00:13:19,120 --> 00:13:24,480
+bar sometimes this drip tray doesn't
+
+351
+00:13:21,839 --> 00:13:27,600
+quite drain it's not that it doesn't
+
+352
+00:13:24,480 --> 00:13:29,680
+drain or things spill out but um I wish
+
+353
+00:13:27,600 --> 00:13:32,639
+it would had a better incline
+
+354
+00:13:29,680 --> 00:13:34,519
+where the the water can drain out and
+
+355
+00:13:32,639 --> 00:13:37,399
+more kind of more dangerously is that
+
+356
+00:13:34,519 --> 00:13:39,440
+this isn't fully insulated so I have
+
+357
+00:13:37,399 --> 00:13:40,959
+times where if I don't think about it
+
+358
+00:13:39,440 --> 00:13:42,600
+and I kind of want to hold the machine
+
+359
+00:13:40,959 --> 00:13:44,279
+or just there's other workflows where
+
+360
+00:13:42,600 --> 00:13:45,959
+you kind of have to hold the group head
+
+361
+00:13:44,279 --> 00:13:48,600
+while you're blocking your Porta filter
+
+362
+00:13:45,959 --> 00:13:51,600
+you might actually touch this and it
+
+363
+00:13:48,600 --> 00:13:54,120
+it's pretty hot 202° yeah Bree the
+
+364
+00:13:51,600 --> 00:13:55,519
+safety is definitely uh top of our minds
+
+365
+00:13:54,120 --> 00:13:57,279
+always you know Luckily everything else
+
+366
+00:13:55,519 --> 00:13:59,720
+is pretty well insulated you know you
+
+367
+00:13:57,279 --> 00:14:01,560
+have your cool touch steam wands um the
+
+368
+00:13:59,720 --> 00:14:04,440
+rest of the group head is well insulated
+
+369
+00:14:01,560 --> 00:14:07,079
+but yeah just like Harry said it's just
+
+370
+00:14:04,440 --> 00:14:09,800
+that part you know that one part being
+
+371
+00:14:07,079 --> 00:14:12,720
+not insulated is kind of unexpected for
+
+372
+00:14:09,800 --> 00:14:14,959
+most Baristas which it's just something
+
+373
+00:14:12,720 --> 00:14:16,399
+get used to it and then avoid it I was
+
+374
+00:14:14,959 --> 00:14:18,759
+the one that Pro programmed all the
+
+375
+00:14:16,399 --> 00:14:20,519
+profiles on this so all of these I Pro
+
+376
+00:14:18,759 --> 00:14:22,560
+programmed you know the first one is U
+
+377
+00:14:20,519 --> 00:14:24,560
+normal espresso uh this is the second
+
+378
+00:14:22,560 --> 00:14:26,440
+profile we don't have one right now but
+
+379
+00:14:24,560 --> 00:14:28,480
+the second Center one is a you can set I
+
+380
+00:14:26,440 --> 00:14:31,360
+set it as a purge but you can set these
+
+381
+00:14:28,480 --> 00:14:33,639
+with two Pro profiles each um you know
+
+382
+00:14:31,360 --> 00:14:35,839
+one they call this is the one on the
+
+383
+00:14:33,639 --> 00:14:37,639
+left one all the way to the right is two
+
+384
+00:14:35,839 --> 00:14:39,600
+in the center is three and then times
+
+385
+00:14:37,639 --> 00:14:41,560
+two that's four five six yeah so
+
+386
+00:14:39,600 --> 00:14:43,759
+capability wise it's definitely amazing
+
+387
+00:14:41,560 --> 00:14:45,880
+we have like a 10sec pretty long
+
+388
+00:14:43,759 --> 00:14:48,079
+pre-infusion with our eight bar shot and
+
+389
+00:14:45,880 --> 00:14:49,959
+it's been like Rock Solid but that kind
+
+390
+00:14:48,079 --> 00:14:52,360
+of leads me into the other aspect of
+
+391
+00:14:49,959 --> 00:14:54,800
+that which is the the workflow like how
+
+392
+00:14:52,360 --> 00:14:57,360
+do you actually go about setting that
+
+393
+00:14:54,800 --> 00:15:00,360
+profile like adjusting that and I think
+
+394
+00:14:57,360 --> 00:15:02,800
+that's when some of the work flow type
+
+395
+00:15:00,360 --> 00:15:04,360
+cons come in for this machine the way
+
+396
+00:15:02,800 --> 00:15:05,880
+that you can do basic volumetrics is
+
+397
+00:15:04,360 --> 00:15:09,160
+pretty straightforward you can kind of
+
+398
+00:15:05,880 --> 00:15:11,000
+like set it and then uh click it to end
+
+399
+00:15:09,160 --> 00:15:13,360
+and then it'll copy that over to both
+
+400
+00:15:11,000 --> 00:15:16,519
+group heads but once you want to get
+
+401
+00:15:13,360 --> 00:15:18,759
+into more complicated uh recipes like
+
+402
+00:15:16,519 --> 00:15:20,240
+our pre-infusion you kind of have to go
+
+403
+00:15:18,759 --> 00:15:22,440
+through a menu system where you're
+
+404
+00:15:20,240 --> 00:15:26,040
+holding this two buttons down and then
+
+405
+00:15:22,440 --> 00:15:29,639
+you're cycling through a menu to then um
+
+406
+00:15:26,040 --> 00:15:32,240
+essentially adjust a number uh manually
+
+407
+00:15:29,639 --> 00:15:35,720
+and that process is a bit slow all right
+
+408
+00:15:32,240 --> 00:15:39,600
+I got to show this part off so if I
+
+409
+00:15:35,720 --> 00:15:42,800
+go Poopers if I show if I get into the
+
+410
+00:15:39,600 --> 00:15:46,519
+settings and I'm trying to change say
+
+411
+00:15:42,800 --> 00:15:49,279
+this 25 seconds to go down to 10 seconds
+
+412
+00:15:46,519 --> 00:15:51,199
+and I'm mashing the button it's not
+
+413
+00:15:49,279 --> 00:15:54,440
+going down the 0.1 increment every time
+
+414
+00:15:51,199 --> 00:15:57,639
+I'm mashing it you know it's a nitpick
+
+415
+00:15:54,440 --> 00:16:00,279
+and also who needs 0.1 increment in
+
+416
+00:15:57,639 --> 00:16:02,120
+second changing the buttons work for the
+
+417
+00:16:00,279 --> 00:16:04,319
+most part but it's just because some of
+
+418
+00:16:02,120 --> 00:16:06,360
+it's like a membrane keyboard and with
+
+419
+00:16:04,319 --> 00:16:08,959
+like a large space bar it kind of has
+
+420
+00:16:06,360 --> 00:16:10,759
+that like play to it that like you have
+
+421
+00:16:08,959 --> 00:16:13,839
+to hit it right on the center for it to
+
+422
+00:16:10,759 --> 00:16:16,560
+actually register but um you know I I
+
+423
+00:16:13,839 --> 00:16:18,880
+don't have an actual complaint when I've
+
+424
+00:16:16,560 --> 00:16:20,920
+have to pull 100 something shots now how
+
+425
+00:16:18,880 --> 00:16:22,880
+do you how you change the profiles is
+
+426
+00:16:20,920 --> 00:16:24,480
+you access your menu by first holding
+
+427
+00:16:22,880 --> 00:16:26,800
+this button and you press the water
+
+428
+00:16:24,480 --> 00:16:28,480
+spout sometimes I get I forget and I
+
+429
+00:16:26,800 --> 00:16:31,240
+press the water spout first so I'm going
+
+430
+00:16:28,480 --> 00:16:31,240
+to get off of
+
+431
+00:16:31,839 --> 00:16:37,240
+this if I press the water spout first oh
+
+432
+00:16:35,720 --> 00:16:39,360
+the water's going to go
+
+433
+00:16:37,240 --> 00:16:42,199
+off that that's just more surprising
+
+434
+00:16:39,360 --> 00:16:44,120
+than any uh than like an actual problem
+
+435
+00:16:42,199 --> 00:16:47,440
+um you know you have the temperature
+
+436
+00:16:44,120 --> 00:16:49,920
+setting this is eco mode um but if I
+
+437
+00:16:47,440 --> 00:16:52,279
+wanted to you know I'm going to I'm
+
+438
+00:16:49,920 --> 00:16:53,839
+going to be here changing my dial in oh
+
+439
+00:16:52,279 --> 00:16:56,800
+I need to make an adjustment for you
+
+440
+00:16:53,839 --> 00:16:58,319
+know my my regular button which is one
+
+441
+00:16:56,800 --> 00:16:59,839
+uh right now it's 85 oh I want to make
+
+442
+00:16:58,319 --> 00:17:03,560
+it 86
+
+443
+00:16:59,839 --> 00:17:05,319
+I would set it okay guess what else I'll
+
+444
+00:17:03,560 --> 00:17:07,319
+have to do again I have to go to this
+
+445
+00:17:05,319 --> 00:17:09,600
+one and set
+
+446
+00:17:07,319 --> 00:17:11,679
+this
+
+447
+00:17:09,600 --> 00:17:13,959
+individually it can be a good thing or a
+
+448
+00:17:11,679 --> 00:17:17,360
+bad thing but for me I wish it would
+
+449
+00:17:13,959 --> 00:17:18,120
+just copy that 86 over here now this
+
+450
+00:17:17,360 --> 00:17:21,760
+shows
+
+451
+00:17:18,120 --> 00:17:23,000
+85 you know like why why doesn't it copy
+
+452
+00:17:21,760 --> 00:17:24,640
+over that'll make it so much easier for
+
+453
+00:17:23,000 --> 00:17:26,319
+me yeah if you want to go to Max you
+
+454
+00:17:24,640 --> 00:17:29,360
+have to you know press it at a certain
+
+455
+00:17:26,319 --> 00:17:31,280
+speed to get it to 25 the quickest
+
+456
+00:17:29,360 --> 00:17:33,000
+or I just found out that you can go
+
+457
+00:17:31,280 --> 00:17:35,520
+backwards from zero and it go it'll go
+
+458
+00:17:33,000 --> 00:17:37,240
+to Max well that will help as well but I
+
+459
+00:17:35,520 --> 00:17:39,080
+think we're smacked da in the middle of
+
+460
+00:17:37,240 --> 00:17:41,000
+the range right so that makes it a
+
+461
+00:17:39,080 --> 00:17:43,160
+little bit more difficult and it's just
+
+462
+00:17:41,000 --> 00:17:44,720
+a a little bit of a Time sync like if
+
+463
+00:17:43,160 --> 00:17:47,280
+you're in a big rush right and you need
+
+464
+00:17:44,720 --> 00:17:48,480
+to then adjust your settings either your
+
+465
+00:17:47,280 --> 00:17:50,600
+your volumetric especially the
+
+466
+00:17:48,480 --> 00:17:52,120
+volumetric cuz you're like oh I need to
+
+467
+00:17:50,600 --> 00:17:55,240
+change it by 20 milliliters you're
+
+468
+00:17:52,120 --> 00:17:57,520
+pressing that thing 20 20 times at like
+
+469
+00:17:55,240 --> 00:17:59,880
+a certain speed because you can't just
+
+470
+00:17:57,520 --> 00:18:02,360
+repeatedly slam the number the button
+
+471
+00:17:59,880 --> 00:18:03,919
+yeah and then you know that part like uh
+
+472
+00:18:02,360 --> 00:18:05,320
+usually you're dialing the SPL on the
+
+473
+00:18:03,919 --> 00:18:07,919
+right because the left is like pretty
+
+474
+00:18:05,320 --> 00:18:09,760
+taken up by you know person steaming and
+
+475
+00:18:07,919 --> 00:18:12,480
+you know that profile doesn't copy over
+
+476
+00:18:09,760 --> 00:18:14,880
+so now Harry is having to do like the
+
+477
+00:18:12,480 --> 00:18:18,200
+double the work right profile it's great
+
+478
+00:18:14,880 --> 00:18:20,679
+that you can set you know six profiles
+
+479
+00:18:18,200 --> 00:18:21,919
+on here and six profiles on here but
+
+480
+00:18:20,679 --> 00:18:23,640
+that doesn't make sense you should it
+
+481
+00:18:21,919 --> 00:18:25,720
+should be able to just copy over after
+
+482
+00:18:23,640 --> 00:18:27,600
+you set there's definitely some software
+
+483
+00:18:25,720 --> 00:18:30,400
+features I think that could you know
+
+484
+00:18:27,600 --> 00:18:32,320
+take this and make it even better easier
+
+485
+00:18:30,400 --> 00:18:33,960
+easier even easier you know for the most
+
+486
+00:18:32,320 --> 00:18:35,559
+part I think most cafes you would dial
+
+487
+00:18:33,960 --> 00:18:37,480
+in your coffee in the morning you'd have
+
+488
+00:18:35,559 --> 00:18:39,159
+it all set up and you know the Minor
+
+489
+00:18:37,480 --> 00:18:41,240
+Adjustments usually wouldn't be that
+
+490
+00:18:39,159 --> 00:18:42,760
+much of a problem hasn't been for us um
+
+491
+00:18:41,240 --> 00:18:44,760
+but definitely something to take note of
+
+492
+00:18:42,760 --> 00:18:46,679
+is you know some of the workflows to
+
+493
+00:18:44,760 --> 00:18:48,760
+changing these settings can be a little
+
+494
+00:18:46,679 --> 00:18:51,440
+bit cumbersome at times yeah so another
+
+495
+00:18:48,760 --> 00:18:53,559
+interesting thing about this machine um
+
+496
+00:18:51,440 --> 00:18:55,240
+is kind of like the volume of
+
+497
+00:18:53,559 --> 00:18:56,520
+information they throw at you uh
+
+498
+00:18:55,240 --> 00:18:58,480
+compared to other machines out there
+
+499
+00:18:56,520 --> 00:19:00,559
+which have like almost no screens this
+
+500
+00:18:58,480 --> 00:19:02,720
+has like a double-edged sword right it
+
+501
+00:19:00,559 --> 00:19:04,760
+has three screens one for each group
+
+502
+00:19:02,720 --> 00:19:07,080
+head and the central one which tells you
+
+503
+00:19:04,760 --> 00:19:11,039
+kind of your steam condition um also
+
+504
+00:19:07,080 --> 00:19:13,480
+just tells you like your your pump your
+
+505
+00:19:11,039 --> 00:19:15,520
+pump pressure that information can be
+
+506
+00:19:13,480 --> 00:19:17,240
+sort of good and bad uh you can see they
+
+507
+00:19:15,520 --> 00:19:19,360
+went for sort of like the tachometer
+
+508
+00:19:17,240 --> 00:19:21,360
+feel like on a motorcycle gauge that's
+
+509
+00:19:19,360 --> 00:19:23,000
+pretty cool cuz it's it's thematic yeah
+
+510
+00:19:21,360 --> 00:19:24,240
+it's thematic it makes sense and
+
+511
+00:19:23,000 --> 00:19:26,039
+Visually I think it's like very
+
+512
+00:19:24,240 --> 00:19:28,760
+appealing especially if a customer would
+
+513
+00:19:26,039 --> 00:19:31,159
+ever see it practicality wise you know
+
+514
+00:19:28,760 --> 00:19:32,400
+might not be as useful sometimes if you
+
+515
+00:19:31,159 --> 00:19:35,960
+want to know when it's going from
+
+516
+00:19:32,400 --> 00:19:37,640
+pre-infusion to regular infusion um you
+
+517
+00:19:35,960 --> 00:19:39,760
+kind of have to just eyeball it on this
+
+518
+00:19:37,640 --> 00:19:42,880
+gauge so it's cool that we have like
+
+519
+00:19:39,760 --> 00:19:46,720
+this Cafe Racer theme uh here it shows a
+
+520
+00:19:42,880 --> 00:19:48,400
+indicator of like one through 12 so you
+
+521
+00:19:46,720 --> 00:19:51,600
+know this means this machine can go to
+
+522
+00:19:48,400 --> 00:19:53,080
+12 bars but um so right now it's sitting
+
+523
+00:19:51,600 --> 00:19:54,360
+out three cuz that's our line pressure
+
+524
+00:19:53,080 --> 00:19:56,880
+and that's what's the pressure being
+
+525
+00:19:54,360 --> 00:19:59,240
+used for uh pre-infusion and when I
+
+526
+00:19:56,880 --> 00:20:02,000
+press uh go
+
+527
+00:19:59,240 --> 00:20:03,679
+you can see as it ramps up to you know
+
+528
+00:20:02,000 --> 00:20:06,080
+where we have the pump pressure set to
+
+529
+00:20:03,679 --> 00:20:08,440
+which is8 and a half also shown here
+
+530
+00:20:06,080 --> 00:20:12,720
+which this is you know the more a
+
+531
+00:20:08,440 --> 00:20:15,080
+numerical value rather than just this
+
+532
+00:20:12,720 --> 00:20:16,720
+thing um and then if I do it with
+
+533
+00:20:15,080 --> 00:20:18,600
+pre-infusion you can see it that you
+
+534
+00:20:16,720 --> 00:20:21,320
+know right now I have 10c pre-infusion
+
+535
+00:20:18,600 --> 00:20:23,440
+it's pre- infusing right now and then
+
+536
+00:20:21,320 --> 00:20:25,760
+it's going to go
+
+537
+00:20:23,440 --> 00:20:28,200
+down it's going to ramp up the pressure
+
+538
+00:20:25,760 --> 00:20:30,200
+after 10 seconds and it's it's blinking
+
+539
+00:20:28,200 --> 00:20:32,360
+right now cuz this is this is a blind
+
+540
+00:20:30,200 --> 00:20:33,640
+port a blind blind basket and we're just
+
+541
+00:20:32,360 --> 00:20:36,159
+I'm just making it Purge a couple more
+
+542
+00:20:33,640 --> 00:20:37,559
+times but overall having the information
+
+543
+00:20:36,159 --> 00:20:39,200
+is definitely better than not having the
+
+544
+00:20:37,559 --> 00:20:41,080
+information you know I would certainly
+
+545
+00:20:39,200 --> 00:20:42,799
+want to prioritize things differently if
+
+546
+00:20:41,080 --> 00:20:45,000
+I could since it has such good
+
+547
+00:20:42,799 --> 00:20:46,840
+temperature stability I probably don't
+
+548
+00:20:45,000 --> 00:20:48,840
+need that to be the biggest number since
+
+549
+00:20:46,840 --> 00:20:50,520
+it never changes um but shot times and
+
+550
+00:20:48,840 --> 00:20:52,960
+volumes you know I would want to track
+
+551
+00:20:50,520 --> 00:20:55,200
+more closely so small things a funny
+
+552
+00:20:52,960 --> 00:20:59,200
+thing I we I noticed is that there's
+
+553
+00:20:55,200 --> 00:21:03,640
+leading zeros for for when you only have
+
+554
+00:20:59,200 --> 00:21:05,840
+like to show 1.2 seconds it shows 0 1.2
+
+555
+00:21:03,640 --> 00:21:07,840
+seconds it kind of throws me off when
+
+556
+00:21:05,840 --> 00:21:10,480
+I'm trying to look at that quickly but I
+
+557
+00:21:07,840 --> 00:21:12,880
+I mean that's just like me trying to get
+
+558
+00:21:10,480 --> 00:21:14,440
+some data like when I'm like trying to
+
+559
+00:21:12,880 --> 00:21:17,200
+um dial in shots I'm like I think it's
+
+560
+00:21:14,440 --> 00:21:19,159
+like a stylistic choice almost and it it
+
+561
+00:21:17,200 --> 00:21:21,760
+kind of speaks to the whole UI design
+
+562
+00:21:19,159 --> 00:21:23,679
+which is like a little bit more style
+
+563
+00:21:21,760 --> 00:21:25,600
+focused right everything is like kind of
+
+564
+00:21:23,679 --> 00:21:27,200
+like more form than function but yeah a
+
+565
+00:21:25,600 --> 00:21:29,400
+little bit more just focused on like
+
+566
+00:21:27,200 --> 00:21:31,600
+what thematically makes the most verus
+
+567
+00:21:29,400 --> 00:21:33,760
+practicality all right so next let's
+
+568
+00:21:31,600 --> 00:21:35,720
+jump into the steam category definitely
+
+569
+00:21:33,760 --> 00:21:38,240
+one of the most critical ones like can
+
+570
+00:21:35,720 --> 00:21:41,840
+this make incredible latte art can keep
+
+571
+00:21:38,240 --> 00:21:44,440
+up with the rush short answer yes but um
+
+572
+00:21:41,840 --> 00:21:46,799
+you know just from what the default
+
+573
+00:21:44,440 --> 00:21:51,559
+settings we've been using at it's 1.3
+
+574
+00:21:46,799 --> 00:21:54,000
+bars right now it's 257 de F four hole
+
+575
+00:21:51,559 --> 00:21:56,679
+tip cool Touch of course we said we
+
+576
+00:21:54,000 --> 00:22:00,039
+mentioned earlier very unique uh
+
+577
+00:21:56,679 --> 00:22:02,799
+activation lever it's like a joystick or
+
+578
+00:22:00,039 --> 00:22:06,320
+omnidirectional toggle so you know being
+
+579
+00:22:02,799 --> 00:22:08,520
+able to turn it on up down in any way um
+
+580
+00:22:06,320 --> 00:22:11,039
+definitely like a a unique way to
+
+581
+00:22:08,520 --> 00:22:13,880
+interact with it um also very easy on
+
+582
+00:22:11,039 --> 00:22:15,640
+the wrists yeah it's actually um uh
+
+583
+00:22:13,880 --> 00:22:17,520
+intuitively you know where the lock
+
+584
+00:22:15,640 --> 00:22:20,559
+point is like um you want to you want to
+
+585
+00:22:17,520 --> 00:22:22,400
+be able in a rush just pull it know
+
+586
+00:22:20,559 --> 00:22:24,159
+where it stops where to where to pull it
+
+587
+00:22:22,400 --> 00:22:26,799
+back into the center for it to to start
+
+588
+00:22:24,159 --> 00:22:28,720
+or stop really wanted to play with it
+
+589
+00:22:26,799 --> 00:22:30,880
+you can modulate how much pressure comes
+
+590
+00:22:28,720 --> 00:22:32,919
+out so you can have something a little
+
+591
+00:22:30,880 --> 00:22:34,360
+slower if you wanted to but that's I
+
+592
+00:22:32,919 --> 00:22:35,520
+wouldn't recommend that during a rush
+
+593
+00:22:34,360 --> 00:22:38,919
+that's more for when you're playing
+
+594
+00:22:35,520 --> 00:22:40,559
+around with this on the side yeah I mean
+
+595
+00:22:38,919 --> 00:22:42,159
+that gets into some of the usability
+
+596
+00:22:40,559 --> 00:22:45,840
+aspects of it I think if you're going
+
+597
+00:22:42,159 --> 00:22:48,840
+for like a onoff type of workf flow um
+
+598
+00:22:45,840 --> 00:22:51,080
+very responsive super easy to use if you
+
+599
+00:22:48,840 --> 00:22:53,120
+are somebody who wants to make a lot of
+
+600
+00:22:51,080 --> 00:22:55,240
+drinks of varying sizes and and care
+
+601
+00:22:53,120 --> 00:22:58,000
+more about you know turning up and down
+
+602
+00:22:55,240 --> 00:23:00,080
+the pressure I think you know it has the
+
+603
+00:22:58,000 --> 00:23:03,159
+capability which is already better than
+
+604
+00:23:00,080 --> 00:23:05,159
+most machines out there but having to
+
+605
+00:23:03,159 --> 00:23:08,000
+kind of hold one hand up there while
+
+606
+00:23:05,159 --> 00:23:09,240
+steaming with the other is is you know
+
+607
+00:23:08,000 --> 00:23:11,600
+pretty difficult I
+
+608
+00:23:09,240 --> 00:23:13,520
+would but it's like it's getting a
+
+609
+00:23:11,600 --> 00:23:15,799
+little slow I want to try like take
+
+610
+00:23:13,520 --> 00:23:18,000
+extra care for my C yeah you can do that
+
+611
+00:23:15,799 --> 00:23:20,440
+yeah so you can get it done uh it just
+
+612
+00:23:18,000 --> 00:23:21,840
+wouldn't be if that's a primary feature
+
+613
+00:23:20,440 --> 00:23:24,600
+that you're going to want to care about
+
+614
+00:23:21,840 --> 00:23:26,360
+then this one isn't the best or well
+
+615
+00:23:24,600 --> 00:23:30,440
+optimized for that but I think this is
+
+616
+00:23:26,360 --> 00:23:30,440
+like mainly a high volume machine right
+
+617
+00:23:36,559 --> 00:23:40,360
+the latte art that we've ended up
+
+618
+00:23:38,200 --> 00:23:43,039
+producing speaks for itself yeah maybe
+
+619
+00:23:40,360 --> 00:23:45,559
+not for myself me neither some of some
+
+620
+00:23:43,039 --> 00:23:47,520
+of the guys on the cruise very talented
+
+621
+00:23:45,559 --> 00:23:50,240
+my take on the quality of the steam is
+
+622
+00:23:47,520 --> 00:23:52,559
+that like it has a strong like sweet
+
+623
+00:23:50,240 --> 00:23:54,000
+spot for you um when I first tried using
+
+624
+00:23:52,559 --> 00:23:55,799
+the machine you know like every time you
+
+625
+00:23:54,000 --> 00:23:57,720
+use a different machine uh the different
+
+626
+00:23:55,799 --> 00:23:58,919
+ways you steam it kind of I felt that
+
+627
+00:23:57,720 --> 00:24:01,960
+this was actually kind of different from
+
+628
+00:23:58,919 --> 00:24:04,159
+my experience where like however I aate
+
+629
+00:24:01,960 --> 00:24:06,480
+like maybe have aate a little too little
+
+630
+00:24:04,159 --> 00:24:09,559
+too less a little too much or actually
+
+631
+00:24:06,480 --> 00:24:11,960
+even forced like another 4 seconds of
+
+632
+00:24:09,559 --> 00:24:14,159
+ation I felt like the flow was still
+
+633
+00:24:11,960 --> 00:24:17,279
+really good like from those from the art
+
+634
+00:24:14,159 --> 00:24:19,080
+so the pore the pore didn't feel stiff
+
+635
+00:24:17,279 --> 00:24:21,240
+like as I would expect from an extra
+
+636
+00:24:19,080 --> 00:24:23,360
+five or seconds five or six seconds of
+
+637
+00:24:21,240 --> 00:24:25,320
+Iration and like a latte or cappuccino
+
+638
+00:24:23,360 --> 00:24:26,960
+it's been very consistent right now if I
+
+639
+00:24:25,320 --> 00:24:29,760
+just pull
+
+640
+00:24:26,960 --> 00:24:31,720
+this point two bar drop and then it
+
+641
+00:24:29,760 --> 00:24:34,440
+recovers in like a second part of that
+
+642
+00:24:31,720 --> 00:24:36,840
+forgiv ability may be a kind of a a
+
+643
+00:24:34,440 --> 00:24:38,760
+slightly slower ramp to Max Pressure
+
+644
+00:24:36,840 --> 00:24:40,559
+which yeah works great if you don't have
+
+645
+00:24:38,760 --> 00:24:42,080
+the best positioning right off the bat
+
+646
+00:24:40,559 --> 00:24:44,760
+we did a lot of measurements today
+
+647
+00:24:42,080 --> 00:24:46,399
+actually on like steam times at least at
+
+648
+00:24:44,760 --> 00:24:48,440
+our current pressure setting and it's
+
+649
+00:24:46,399 --> 00:24:50,559
+been pretty much 18 seconds on the dot
+
+650
+00:24:48,440 --> 00:24:52,600
+every single time even through Peak rush
+
+651
+00:24:50,559 --> 00:24:54,799
+so volume wise it can definitely keep up
+
+652
+00:24:52,600 --> 00:24:56,919
+exture wise it's definitely more than
+
+653
+00:24:54,799 --> 00:24:58,760
+enough for producing like the best
+
+654
+00:24:56,919 --> 00:25:00,880
+microphone that you would need to do all
+
+655
+00:24:58,760 --> 00:25:02,960
+sorts of intricate art I think the
+
+656
+00:25:00,880 --> 00:25:05,159
+pressure curve is interesting and maybe
+
+657
+00:25:02,960 --> 00:25:06,440
+we'll try to measure that soon as well
+
+658
+00:25:05,159 --> 00:25:09,320
+and see if we can give you more
+
+659
+00:25:06,440 --> 00:25:10,600
+objective facts um but we the results
+
+660
+00:25:09,320 --> 00:25:12,840
+definitely speak for itself yeah but
+
+661
+00:25:10,600 --> 00:25:15,159
+like know if there's any other data you
+
+662
+00:25:12,840 --> 00:25:17,279
+guys want us to see especially in like
+
+663
+00:25:15,159 --> 00:25:19,279
+how we can objective objectively
+
+664
+00:25:17,279 --> 00:25:21,159
+quantify anything about the steaming
+
+665
+00:25:19,279 --> 00:25:22,960
+that'd be really cool for us to F figure
+
+666
+00:25:21,159 --> 00:25:24,720
+out cuz we're we've been wrecking our
+
+667
+00:25:22,960 --> 00:25:26,640
+brains on this and all we can really
+
+668
+00:25:24,720 --> 00:25:29,480
+think of is like what's the pressure
+
+669
+00:25:26,640 --> 00:25:31,000
+like what's the steam time if anyone ask
+
+670
+00:25:29,480 --> 00:25:33,080
+suggestions uh we'll check it out in the
+
+671
+00:25:31,000 --> 00:25:34,840
+comments leave it in the comments we
+
+672
+00:25:33,080 --> 00:25:36,200
+we'll try to include that yeah
+
+673
+00:25:34,840 --> 00:25:38,039
+definitely looking for feedback I think
+
+674
+00:25:36,200 --> 00:25:39,480
+like dryness of this theme might be
+
+675
+00:25:38,039 --> 00:25:41,159
+something we test so we'll try to
+
+676
+00:25:39,480 --> 00:25:42,679
+include that data below if we get it
+
+677
+00:25:41,159 --> 00:25:44,399
+before this video comes out but any
+
+678
+00:25:42,679 --> 00:25:46,240
+other ideas we want to create like a
+
+679
+00:25:44,399 --> 00:25:48,919
+very objective table that you can look
+
+680
+00:25:46,240 --> 00:25:50,399
+up in the future to compare machines one
+
+681
+00:25:48,919 --> 00:25:53,480
+thing about the Steam on is we did
+
+682
+00:25:50,399 --> 00:25:55,279
+notice because of its particular shape
+
+683
+00:25:53,480 --> 00:25:57,120
+it does cake tend to cake on a little
+
+684
+00:25:55,279 --> 00:25:58,840
+more than other steam tips we've used in
+
+685
+00:25:57,120 --> 00:26:01,279
+the past and that's
+
+686
+00:25:58,840 --> 00:26:04,039
+I guess my only gripe about the the Ste
+
+687
+00:26:01,279 --> 00:26:06,399
+the Steam on nothing else the Four Hole
+
+688
+00:26:04,039 --> 00:26:08,760
+everything else is pretty capable yeah I
+
+689
+00:26:06,399 --> 00:26:11,080
+think if you're if you've tried the U
+
+690
+00:26:08,760 --> 00:26:12,679
+before the Sano U it's a very similar
+
+691
+00:26:11,080 --> 00:26:14,679
+shape definitely a preference sort of
+
+692
+00:26:12,679 --> 00:26:18,640
+thing um it can definitely be really
+
+693
+00:26:14,679 --> 00:26:20,480
+good and well targeted uh Jets but yeah
+
+694
+00:26:18,640 --> 00:26:21,919
+we'll need to do a little bit extra in
+
+695
+00:26:20,480 --> 00:26:23,720
+terms of making sure it's clean at the
+
+696
+00:26:21,919 --> 00:26:26,000
+end of the day and and in between cuz
+
+697
+00:26:23,720 --> 00:26:27,600
+you'll want to wipe kind of underneath
+
+698
+00:26:26,000 --> 00:26:29,080
+as well yeah there's like a crevice
+
+699
+00:26:27,600 --> 00:26:31,520
+there's a couple of other unique stuff
+
+700
+00:26:29,080 --> 00:26:33,600
+that's worth mentioning um so like the
+
+701
+00:26:31,520 --> 00:26:36,640
+the drip tray right can be adjusted up
+
+702
+00:26:33,600 --> 00:26:39,279
+and down you know people who are uh
+
+703
+00:26:36,640 --> 00:26:41,200
+using different types of recepticles for
+
+704
+00:26:39,279 --> 00:26:43,159
+their espresso you can adjust to that
+
+705
+00:26:41,200 --> 00:26:45,080
+very quickly and easily but there's
+
+706
+00:26:43,159 --> 00:26:47,399
+still all this clearance on the bottom
+
+707
+00:26:45,080 --> 00:26:50,320
+the clearance is amazing because uh even
+
+708
+00:26:47,399 --> 00:26:51,880
+under the whole machine which is uh
+
+709
+00:26:50,320 --> 00:26:53,640
+really nice especially for us like we
+
+710
+00:26:51,880 --> 00:26:55,480
+can clean that whole surface like
+
+711
+00:26:53,640 --> 00:26:58,440
+there's no build up it's all raised it's
+
+712
+00:26:55,480 --> 00:27:00,760
+all raised these legs are very strong
+
+713
+00:26:58,440 --> 00:27:03,080
+but they're also very like um thin and
+
+714
+00:27:00,760 --> 00:27:05,520
+they kind of like go outwards it also
+
+715
+00:27:03,080 --> 00:27:07,000
+has a really nice cleaning cycle feature
+
+716
+00:27:05,520 --> 00:27:08,960
+that you can activate with two buttons
+
+717
+00:27:07,000 --> 00:27:11,440
+as well so go through like an automated
+
+718
+00:27:08,960 --> 00:27:13,279
+back flush routine um which is really
+
+719
+00:27:11,440 --> 00:27:16,159
+cool really handy for when we were
+
+720
+00:27:13,279 --> 00:27:19,240
+trying to wrap up um but yeah in general
+
+721
+00:27:16,159 --> 00:27:22,200
+it's it's also just um really resistant
+
+722
+00:27:19,240 --> 00:27:24,279
+to coffee so just a wipe down after your
+
+723
+00:27:22,200 --> 00:27:25,880
+day's use is enough yeah so another
+
+724
+00:27:24,279 --> 00:27:27,960
+really unique thing about this machine
+
+725
+00:27:25,880 --> 00:27:30,600
+which is maybe more for us at a farmers
+
+726
+00:27:27,960 --> 00:27:32,880
+market Market is the power adjustability
+
+727
+00:27:30,600 --> 00:27:34,440
+so I think this is true for pretty much
+
+728
+00:27:32,880 --> 00:27:36,640
+all of their commercial espresso
+
+729
+00:27:34,440 --> 00:27:39,159
+machines but you can change how much
+
+730
+00:27:36,640 --> 00:27:40,320
+maximum power the machine draws for us
+
+731
+00:27:39,159 --> 00:27:42,799
+uh we might want to change that
+
+732
+00:27:40,320 --> 00:27:44,360
+depending on how much battery we have or
+
+733
+00:27:42,799 --> 00:27:46,480
+or making sure we don't like you know
+
+734
+00:27:44,360 --> 00:27:48,240
+reach the maximum threshold but it's
+
+735
+00:27:46,480 --> 00:27:50,240
+also really nice if you're in a cafe and
+
+736
+00:27:48,240 --> 00:27:52,200
+you maybe only have a 30 amp breaker you
+
+737
+00:27:50,240 --> 00:27:54,720
+may want to adjust it so it's slightly
+
+738
+00:27:52,200 --> 00:27:56,480
+below that so you don't trip and even at
+
+739
+00:27:54,720 --> 00:27:59,200
+our current setting right below 30 amps
+
+740
+00:27:56,480 --> 00:28:01,799
+it's been you know more than we need and
+
+741
+00:27:59,200 --> 00:28:04,519
+so another aspect of like power control
+
+742
+00:28:01,799 --> 00:28:07,000
+that we really love is like cup warmers
+
+743
+00:28:04,519 --> 00:28:09,399
+um you can turn them on and off and for
+
+744
+00:28:07,000 --> 00:28:11,679
+us like and for you know some Modern
+
+745
+00:28:09,399 --> 00:28:13,559
+cafes too like you might not need to put
+
+746
+00:28:11,679 --> 00:28:15,840
+all your cups up there and need to waste
+
+747
+00:28:13,559 --> 00:28:17,960
+all that energy um so it's just like
+
+748
+00:28:15,840 --> 00:28:20,279
+really nice flexibility we can turn it
+
+749
+00:28:17,960 --> 00:28:22,399
+off to save some energy you can choose
+
+750
+00:28:20,279 --> 00:28:25,080
+to turn it on and off and then yeah
+
+751
+00:28:22,399 --> 00:28:26,919
+adjusting all the power settings for
+
+752
+00:28:25,080 --> 00:28:29,640
+like how much total power it uses is
+
+753
+00:28:26,919 --> 00:28:31,080
+just a really super convenient feature
+
+754
+00:28:29,640 --> 00:28:33,200
+to have that I don't think we've really
+
+755
+00:28:31,080 --> 00:28:35,840
+seen elsewhere yeah so we have a little
+
+756
+00:28:33,200 --> 00:28:37,519
+extra info to give you on power usage um
+
+757
+00:28:35,840 --> 00:28:39,519
+since we're hooked up to the Cyber Tru
+
+758
+00:28:37,519 --> 00:28:41,880
+and we can look at the data live over
+
+759
+00:28:39,519 --> 00:28:45,039
+the course of 4 hours of pretty hard
+
+760
+00:28:41,880 --> 00:28:47,600
+usage we saw about 5.6 kilowatt hours
+
+761
+00:28:45,039 --> 00:28:49,000
+used so you know scale that up to how
+
+762
+00:28:47,600 --> 00:28:50,679
+how often you would operate in your shop
+
+763
+00:28:49,000 --> 00:28:52,679
+to know how much electricity you might
+
+764
+00:28:50,679 --> 00:28:57,039
+spend but also you know we've configured
+
+765
+00:28:52,679 --> 00:28:58,480
+this machine to run at a Max of 6.5 Kow
+
+766
+00:28:57,039 --> 00:29:00,039
+uh and the truck was able to confirmed
+
+767
+00:28:58,480 --> 00:29:01,720
+that for us so we saw that you know it
+
+768
+00:29:00,039 --> 00:29:03,320
+had some Peaks when we were pulling
+
+769
+00:29:01,720 --> 00:29:05,480
+multiple shots and steaming at the same
+
+770
+00:29:03,320 --> 00:29:08,600
+time that it hit 6.5 but it never went
+
+771
+00:29:05,480 --> 00:29:12,559
+above and we looked at uh what it did on
+
+772
+00:29:08,600 --> 00:29:15,399
+average and it was about 1.4 Kow so that
+
+773
+00:29:12,559 --> 00:29:17,720
+is actually pretty efficient and um you
+
+774
+00:29:15,399 --> 00:29:19,240
+know the the spec matches up with what
+
+775
+00:29:17,720 --> 00:29:21,240
+we're seeing on the truck side which is
+
+776
+00:29:19,240 --> 00:29:22,960
+really cool yeah so we spent a lot of
+
+777
+00:29:21,240 --> 00:29:24,760
+time dialing in especially when we first
+
+778
+00:29:22,960 --> 00:29:27,320
+got the machine um right now we're
+
+779
+00:29:24,760 --> 00:29:30,720
+Brewing pretty much a a single spro
+
+780
+00:29:27,320 --> 00:29:33,720
+option on it it's uh from the farm Cru
+
+781
+00:29:30,720 --> 00:29:36,360
+Loma uh it
+
+782
+00:29:33,720 --> 00:29:37,960
+is not this one but this one is also
+
+783
+00:29:36,360 --> 00:29:41,840
+really
+
+784
+00:29:37,960 --> 00:29:45,679
+good um but yeah Cruz Loma in Ecuador
+
+785
+00:29:41,840 --> 00:29:48,760
+incredible Farm um won many uh Coes in
+
+786
+00:29:45,679 --> 00:29:51,120
+the past but they have a honey uh bbone
+
+787
+00:29:48,760 --> 00:29:54,399
+coffee that we've been roasting for kind
+
+788
+00:29:51,120 --> 00:29:55,840
+of like a caramel apple and um chocolate
+
+789
+00:29:54,399 --> 00:29:58,399
+sort of flavor and that's what we kind
+
+790
+00:29:55,840 --> 00:30:00,840
+of prefer for our spro um we we spent
+
+791
+00:29:58,399 --> 00:30:02,760
+probably an hour and a half 2 hours
+
+792
+00:30:00,840 --> 00:30:05,240
+diying it in trying all sorts of
+
+793
+00:30:02,760 --> 00:30:08,000
+different profiles and I would say you
+
+794
+00:30:05,240 --> 00:30:09,679
+know there are some definitely good
+
+795
+00:30:08,000 --> 00:30:11,240
+parts about it especially now after
+
+796
+00:30:09,679 --> 00:30:13,120
+we've played around with pre-infusion a
+
+797
+00:30:11,240 --> 00:30:15,399
+ton and lowered the pressure like we're
+
+798
+00:30:13,120 --> 00:30:16,840
+getting a lot of that caramel sweetness
+
+799
+00:30:15,399 --> 00:30:20,159
+and it can definitely produce like
+
+800
+00:30:16,840 --> 00:30:22,559
+really solid uh espresso for on its own
+
+801
+00:30:20,159 --> 00:30:25,080
+as well as for all of our uh mixed
+
+802
+00:30:22,559 --> 00:30:27,559
+drinks yeah I remember when we were like
+
+803
+00:30:25,080 --> 00:30:29,799
+when I nailed the doll it was just like
+
+804
+00:30:27,559 --> 00:30:32,640
+so whole sweet it was just like an
+
+805
+00:30:29,799 --> 00:30:34,960
+eating an apple pie kind of sweetness
+
+806
+00:30:32,640 --> 00:30:37,039
+with a bit of that like apple tartness
+
+807
+00:30:34,960 --> 00:30:38,720
+to it yeah and I think that tartness was
+
+808
+00:30:37,039 --> 00:30:40,600
+very similar to what we got in like the
+
+809
+00:30:38,720 --> 00:30:42,320
+the U um and you can definitely play
+
+810
+00:30:40,600 --> 00:30:44,720
+with it in terms of the sweetness but
+
+811
+00:30:42,320 --> 00:30:47,679
+it's it's been working pretty well yeah
+
+812
+00:30:44,720 --> 00:30:50,039
+so overall it makes really good
+
+813
+00:30:47,679 --> 00:30:52,679
+coffee yeah one other quick thing to add
+
+814
+00:30:50,039 --> 00:30:54,600
+in here maybe the sound maybe not just
+
+815
+00:30:52,679 --> 00:30:56,600
+unique to us because we're at a farmers
+
+816
+00:30:54,600 --> 00:30:58,960
+market with a you know dead quiet
+
+817
+00:30:56,600 --> 00:31:00,720
+electric truck but this thing has been
+
+818
+00:30:58,960 --> 00:31:03,480
+really quiet oh yeah sometimes I don't
+
+819
+00:31:00,720 --> 00:31:05,440
+even notice I pressed the button already
+
+820
+00:31:03,480 --> 00:31:08,519
+and and it it's pre- infusing so it's
+
+821
+00:31:05,440 --> 00:31:11,200
+like there's absolutely no sound and I
+
+822
+00:31:08,519 --> 00:31:13,399
+almost take the cup away because I
+
+823
+00:31:11,200 --> 00:31:15,279
+didn't realize it was on and then even
+
+824
+00:31:13,399 --> 00:31:17,279
+sometimes I I can only tell when it's
+
+825
+00:31:15,279 --> 00:31:20,000
+visually on the pump is built in on this
+
+826
+00:31:17,279 --> 00:31:21,639
+one and it's very well insulated so you
+
+827
+00:31:20,000 --> 00:31:23,039
+can't even tell it's running sometimes
+
+828
+00:31:21,639 --> 00:31:25,120
+it might also just be because it's in
+
+829
+00:31:23,039 --> 00:31:27,600
+the back of the machine mm that we can't
+
+830
+00:31:25,120 --> 00:31:29,600
+hear it so it's further away from us
+
+831
+00:31:27,600 --> 00:31:31,360
+quiet better than our other machines and
+
+832
+00:31:29,600 --> 00:31:33,039
+so I think if you're in a cafe where you
+
+833
+00:31:31,360 --> 00:31:35,480
+want like something that's like Pleasant
+
+834
+00:31:33,039 --> 00:31:36,799
+and you have more of a quiet Ambiance
+
+835
+00:31:35,480 --> 00:31:40,080
+like this would be a great choice for
+
+836
+00:31:36,799 --> 00:31:42,760
+that reason as well so this is a
+
+837
+00:31:40,080 --> 00:31:46,600
+pre-infusion right now pretty much dead
+
+838
+00:31:42,760 --> 00:31:49,159
+silent um you'll hear it ramp up at the
+
+839
+00:31:46,600 --> 00:31:49,159
+10sec
+
+840
+00:31:49,320 --> 00:31:54,279
+Mark that's it the pump is running the
+
+841
+00:31:52,519 --> 00:31:55,519
+motor is running that yeah it didn't
+
+842
+00:31:54,279 --> 00:31:59,039
+even sound any different when it went
+
+843
+00:31:55,519 --> 00:32:01,480
+from pre-infusion to um infusion yeah so
+
+844
+00:31:59,039 --> 00:32:03,320
+very very quiet all right and let's wrap
+
+845
+00:32:01,480 --> 00:32:07,080
+it up with a conclusion about how we
+
+846
+00:32:03,320 --> 00:32:09,840
+feel about it um I will say in terms of
+
+847
+00:32:07,080 --> 00:32:12,960
+you know my personal opinion uh we've
+
+848
+00:32:09,840 --> 00:32:14,919
+been really pushing this thing hard uh
+
+849
+00:32:12,960 --> 00:32:17,240
+all sorts of places on inclines we've
+
+850
+00:32:14,919 --> 00:32:19,320
+been driving it everywhere and it is
+
+851
+00:32:17,240 --> 00:32:21,080
+definitely a Workhorse so from that
+
+852
+00:32:19,320 --> 00:32:24,240
+perspective I love it you know the steam
+
+853
+00:32:21,080 --> 00:32:26,120
+has been really consistent um the
+
+854
+00:32:24,240 --> 00:32:28,480
+temperatures especially for espresso and
+
+855
+00:32:26,120 --> 00:32:31,559
+we very much care about that consistency
+
+856
+00:32:28,480 --> 00:32:33,279
+has been really rock solid yeah so the
+
+857
+00:32:31,559 --> 00:32:35,240
+other big things that I you know really
+
+858
+00:32:33,279 --> 00:32:37,360
+love is the flexibility like with that
+
+859
+00:32:35,240 --> 00:32:39,880
+much preinfusion control and like
+
+860
+00:32:37,360 --> 00:32:41,360
+adjusting the pump pressure super easily
+
+861
+00:32:39,880 --> 00:32:43,559
+um we can pretty much dial in you know
+
+862
+00:32:41,360 --> 00:32:46,279
+all of our offerings and the types of
+
+863
+00:32:43,559 --> 00:32:48,880
+espressos that we want to serve um and
+
+864
+00:32:46,279 --> 00:32:50,880
+then yeah the last big thing is styling
+
+865
+00:32:48,880 --> 00:32:52,960
+I think this is like quite a standout in
+
+866
+00:32:50,880 --> 00:32:55,240
+terms of its style if you care at all
+
+867
+00:32:52,960 --> 00:32:57,120
+about kind of attracting customers and
+
+868
+00:32:55,240 --> 00:32:59,880
+showing that you care about quality
+
+869
+00:32:57,120 --> 00:33:02,120
+coffee quality and and Specialty um I
+
+870
+00:32:59,880 --> 00:33:03,360
+think this is a great symbol of that
+
+871
+00:33:02,120 --> 00:33:06,279
+yeah and then the last thing I would say
+
+872
+00:33:03,360 --> 00:33:07,760
+is you know uh voltage coffee Supply if
+
+873
+00:33:06,279 --> 00:33:10,000
+you're going through them and purchasing
+
+874
+00:33:07,760 --> 00:33:11,440
+this machine they have great support and
+
+875
+00:33:10,000 --> 00:33:13,159
+these machines have been out for long
+
+876
+00:33:11,440 --> 00:33:15,039
+enough that they're very reliable in the
+
+877
+00:33:13,159 --> 00:33:16,720
+community um and if you go through
+
+878
+00:33:15,039 --> 00:33:18,600
+voltage yeah they got your back so
+
+879
+00:33:16,720 --> 00:33:21,120
+there's no concerns from us at all from
+
+880
+00:33:18,600 --> 00:33:23,960
+a reliability and Longevity standpoint
+
+881
+00:33:21,120 --> 00:33:27,320
+so I think it's a great choice if you're
+
+882
+00:33:23,960 --> 00:33:29,000
+going in that high specialty volume Cafe
+
+883
+00:33:27,320 --> 00:33:32,519
+so that's much what we think about the
+
+884
+00:33:29,000 --> 00:33:34,200
+cafe racer it's pretty great but if
+
+885
+00:33:32,519 --> 00:33:36,760
+there's anything else you guys want to
+
+886
+00:33:34,200 --> 00:33:38,880
+hear about in our future videos we're
+
+887
+00:33:36,760 --> 00:33:41,559
+definitely be going to be reviewing more
+
+888
+00:33:38,880 --> 00:33:42,880
+these cool commercial uh machines this
+
+889
+00:33:41,559 --> 00:33:44,279
+is really cool for me cuz I'm an
+
+890
+00:33:42,880 --> 00:33:46,399
+Enthusiast getting to play with these
+
+891
+00:33:44,279 --> 00:33:48,080
+you know leave leave a comment I know
+
+892
+00:33:46,399 --> 00:33:50,679
+there will be very good suggestions from
+
+893
+00:33:48,080 --> 00:33:53,080
+you guys yeah and let us know if you've
+
+894
+00:33:50,679 --> 00:33:55,039
+used the cafe racer before too um we've
+
+895
+00:33:53,080 --> 00:33:56,440
+definitely used it heavily in the past
+
+896
+00:33:55,039 --> 00:33:58,120
+few weeks but some of you guys might
+
+897
+00:33:56,440 --> 00:33:59,960
+have used it for years so we would love
+
+898
+00:33:58,120 --> 00:34:02,159
+to hear your experience what you've
+
+899
+00:33:59,960 --> 00:34:03,639
+ended up liking over you know a much
+
+900
+00:34:02,159 --> 00:34:04,919
+longer duration and I'm sure the
+
+901
+00:34:03,639 --> 00:34:07,240
+community would love to hear that as
+
+902
+00:34:04,919 --> 00:34:10,200
+well so uh does it make good
+
+903
+00:34:07,240 --> 00:34:13,159
+coffee we didn't cover that yes it makes
+
+904
+00:34:10,200 --> 00:34:14,879
+good coffee I've I've definitely doubt
+
+905
+00:34:13,159 --> 00:34:17,639
+some God shots I would think in my
+
+906
+00:34:14,879 --> 00:34:19,800
+opinion all you know this this is able
+
+907
+00:34:17,639 --> 00:34:22,200
+to do the pre-infusion um you know all
+
+908
+00:34:19,800 --> 00:34:24,800
+the nerd stuff that I can do I was able
+
+909
+00:34:22,200 --> 00:34:26,320
+to nail some shots got some customers
+
+910
+00:34:24,800 --> 00:34:28,159
+with like that were really impressed
+
+911
+00:34:26,320 --> 00:34:30,720
+with the shots and that made me really
+
+912
+00:34:28,159 --> 00:34:32,720
+happy and come out and try it yourself
+
+913
+00:34:30,720 --> 00:34:34,760
+if you're in the area copertino Farmer
+
+914
+00:34:32,720 --> 00:34:37,280
+Market um we'd love to serve it to you
+
+915
+00:34:34,760 --> 00:34:39,320
+and give you that experience you know
+
+916
+00:34:37,280 --> 00:34:41,919
+personally and of course check out our
+
+917
+00:34:39,320 --> 00:34:44,040
+coffee at moonwick Cofer roasters.com
+
+918
+00:34:41,919 --> 00:34:45,879
+and then make sure you go through
+
+919
+00:34:44,040 --> 00:34:48,040
+voltage coffee supply for all your
+
+920
+00:34:45,879 --> 00:34:51,079
+espresso equipment needs especially the
+
+921
+00:34:48,040 --> 00:34:52,560
+cafe racer um they'll give you uh
+
+922
+00:34:51,079 --> 00:34:54,280
+everything you need to get set up and
+
+923
+00:34:52,560 --> 00:34:59,640
+succeeding
+
+924
+00:34:54,280 --> 00:34:59,640
+quickly see you guys bye-bye
+

@@ -1,0 +1,684 @@
+1
+00:00:00,199 --> 00:00:05,839
+okay today I want to formally announce
+
+2
+00:00:03,120 --> 00:00:06,839
+to you guys the Asia roasting project so
+
+3
+00:00:05,839 --> 00:00:08,480
+this is something that I've been working
+
+4
+00:00:06,839 --> 00:00:10,440
+on for the past few months you guys have
+
+5
+00:00:08,480 --> 00:00:12,080
+totally seen some videos on it and I
+
+6
+00:00:10,440 --> 00:00:14,400
+just want to tell you guys about what it
+
+7
+00:00:12,080 --> 00:00:18,920
+is how did it happen and and you know
+
+8
+00:00:14,400 --> 00:00:20,760
+why why did I decide to do this so I
+
+9
+00:00:18,920 --> 00:00:23,080
+want to start off by talking a bit about
+
+10
+00:00:20,760 --> 00:00:25,359
+what the Asia roasting project is I'm
+
+11
+00:00:23,080 --> 00:00:27,519
+going to give you that tldr of it
+
+12
+00:00:25,359 --> 00:00:30,080
+basically what I want to do is see if
+
+13
+00:00:27,519 --> 00:00:33,280
+it's possible to take a roasting profile
+
+14
+00:00:30,080 --> 00:00:36,239
+found in Asia and recreated here most
+
+15
+00:00:33,280 --> 00:00:38,960
+simply put I think coffee is one of the
+
+16
+00:00:36,239 --> 00:00:40,719
+most unique mediums to communicate
+
+17
+00:00:38,960 --> 00:00:43,719
+culture you might be wondering what do I
+
+18
+00:00:40,719 --> 00:00:46,239
+mean by communication of culture well
+
+19
+00:00:43,719 --> 00:00:48,640
+the way people Brew Coffee the way they
+
+20
+00:00:46,239 --> 00:00:51,199
+taste coffees the types of beverages
+
+21
+00:00:48,640 --> 00:00:53,520
+they create with coffee are greatly
+
+22
+00:00:51,199 --> 00:00:57,160
+influenced by their culture and I think
+
+23
+00:00:53,520 --> 00:00:58,920
+the way that people approach coffee is
+
+24
+00:00:57,160 --> 00:01:01,039
+quite different depending on where they
+
+25
+00:00:58,920 --> 00:01:03,399
+grew up how they their culture
+
+26
+00:01:01,039 --> 00:01:05,119
+influenced their perspective of coffee
+
+27
+00:01:03,399 --> 00:01:08,520
+is something that I'm just greatly
+
+28
+00:01:05,119 --> 00:01:11,960
+interested in and I think this can be
+
+29
+00:01:08,520 --> 00:01:15,560
+found in something like roasted coffee
+
+30
+00:01:11,960 --> 00:01:19,400
+how a coffee roaster approaches roasting
+
+31
+00:01:15,560 --> 00:01:22,079
+coffee the way they create flavor is
+
+32
+00:01:19,400 --> 00:01:23,880
+greatly influenced by their culture and
+
+33
+00:01:22,079 --> 00:01:26,960
+I think this is something that you can
+
+34
+00:01:23,880 --> 00:01:29,479
+find when you taste coffees roasted in
+
+35
+00:01:26,960 --> 00:01:32,119
+Asia versus roasted in the west you can
+
+36
+00:01:29,479 --> 00:01:34,920
+even taste the same coffees roasted by
+
+37
+00:01:32,119 --> 00:01:38,360
+various roters and you can see how
+
+38
+00:01:34,920 --> 00:01:41,320
+people's commentary and perspectives of
+
+39
+00:01:38,360 --> 00:01:43,439
+coffee shift depending on where they're
+
+40
+00:01:41,320 --> 00:01:46,799
+from and these are things that I really
+
+41
+00:01:43,439 --> 00:01:48,960
+wanted to tap into is can we well one
+
+42
+00:01:46,799 --> 00:01:53,040
+recreate these flavors and bring those
+
+43
+00:01:48,960 --> 00:01:55,640
+flavors here but also try to capture
+
+44
+00:01:53,040 --> 00:01:58,600
+people's perspectives of coffee what
+
+45
+00:01:55,640 --> 00:02:01,759
+their viewpoints are and more so what
+
+46
+00:01:58,600 --> 00:02:03,399
+their culture is is through the medium
+
+47
+00:02:01,759 --> 00:02:05,000
+of coffee so far we've partnered with a
+
+48
+00:02:03,399 --> 00:02:07,439
+few roosters we have four right now we
+
+49
+00:02:05,000 --> 00:02:09,679
+have four coffees so check them out but
+
+50
+00:02:07,439 --> 00:02:12,120
+really the reason why this exists is to
+
+51
+00:02:09,679 --> 00:02:14,200
+also solve a problem that I have yes
+
+52
+00:02:12,120 --> 00:02:17,319
+it's a communication and presentation of
+
+53
+00:02:14,200 --> 00:02:18,720
+culture and flavor but buying coffee
+
+54
+00:02:17,319 --> 00:02:21,360
+from Asian
+
+55
+00:02:18,720 --> 00:02:23,280
+countries is uh pretty difficult if you
+
+56
+00:02:21,360 --> 00:02:27,000
+try to buy coffee from for example
+
+57
+00:02:23,280 --> 00:02:28,080
+Taiwan it's pretty difficult you can of
+
+58
+00:02:27,000 --> 00:02:30,400
+course go through something like
+
+59
+00:02:28,080 --> 00:02:32,560
+forwarding and it takes a while and your
+
+60
+00:02:30,400 --> 00:02:34,000
+coffee becomes stale or you can get a
+
+61
+00:02:32,560 --> 00:02:35,840
+friend to go to Taiwan and buy the
+
+62
+00:02:34,000 --> 00:02:37,560
+coffee and bring it back for you those
+
+63
+00:02:35,840 --> 00:02:39,560
+are kind of the easiest methods I would
+
+64
+00:02:37,560 --> 00:02:41,280
+say so I wanted to just see it's like
+
+65
+00:02:39,560 --> 00:02:43,480
+okay you know what if I can't buy these
+
+66
+00:02:41,280 --> 00:02:46,239
+coffees and I like the flavors that I've
+
+67
+00:02:43,480 --> 00:02:49,200
+I've experienced can't I just recreate
+
+68
+00:02:46,239 --> 00:02:51,159
+it here and that is the gist of it as
+
+69
+00:02:49,200 --> 00:02:53,200
+well is I want to take that flavor
+
+70
+00:02:51,159 --> 00:02:56,800
+profile that I've really enjoyed I found
+
+71
+00:02:53,200 --> 00:02:58,760
+in Asian coffees but try to bring it
+
+72
+00:02:56,800 --> 00:03:02,159
+here in some sort of way and a big
+
+73
+00:02:58,760 --> 00:03:04,760
+reason why I'm focusing on Asia is
+
+74
+00:03:02,159 --> 00:03:07,120
+because I have really learned about
+
+75
+00:03:04,760 --> 00:03:09,560
+coffee through a western lens the way I
+
+76
+00:03:07,120 --> 00:03:11,840
+taste coffee the way I brew coffee the
+
+77
+00:03:09,560 --> 00:03:16,120
+flavor profiles and styles of coffee I
+
+78
+00:03:11,840 --> 00:03:18,720
+enjoy are all very Western perspectives
+
+79
+00:03:16,120 --> 00:03:21,360
+okay I love something like vibrancy and
+
+80
+00:03:18,720 --> 00:03:24,680
+acidity and brightness in coffee and I
+
+81
+00:03:21,360 --> 00:03:26,920
+feel like these things are not so
+
+82
+00:03:24,680 --> 00:03:28,840
+apparent with the Asian roasting style
+
+83
+00:03:26,920 --> 00:03:30,720
+I'll touch upon you know the differences
+
+84
+00:03:28,840 --> 00:03:32,640
+between the two styles but it's more of
+
+85
+00:03:30,720 --> 00:03:34,920
+like I just want to try something
+
+86
+00:03:32,640 --> 00:03:37,000
+completely different I've tasted Asian
+
+87
+00:03:34,920 --> 00:03:39,319
+coffees and I think they are just very
+
+88
+00:03:37,000 --> 00:03:42,599
+very different and that is what I am
+
+89
+00:03:39,319 --> 00:03:44,799
+fascinated about is how did they come to
+
+90
+00:03:42,599 --> 00:03:45,959
+the conclusion that this was the profile
+
+91
+00:03:44,799 --> 00:03:47,879
+that they want and what I'm finding out
+
+92
+00:03:45,959 --> 00:03:49,760
+is like well yeah the reason why the
+
+93
+00:03:47,879 --> 00:03:51,920
+people roast the coffee the way they do
+
+94
+00:03:49,760 --> 00:03:54,200
+is because of their background their
+
+95
+00:03:51,920 --> 00:03:57,040
+cultural influence and I think that is
+
+96
+00:03:54,200 --> 00:03:58,640
+what is really interesting to explore I
+
+97
+00:03:57,040 --> 00:04:00,920
+don't want to jump through a million
+
+98
+00:03:58,640 --> 00:04:02,760
+Hoops to to buy the coffee why don't I
+
+99
+00:04:00,920 --> 00:04:04,079
+try recreating it here so now you might
+
+100
+00:04:02,760 --> 00:04:06,120
+be wondering well what is the difference
+
+101
+00:04:04,079 --> 00:04:08,519
+between Asia roasting profiles and
+
+102
+00:04:06,120 --> 00:04:10,159
+Western roasting profiles I think again
+
+103
+00:04:08,519 --> 00:04:12,079
+this is very influenced by what people
+
+104
+00:04:10,159 --> 00:04:14,200
+grew up with and what people have tasted
+
+105
+00:04:12,079 --> 00:04:16,160
+but the gist is is I feel like a lot of
+
+106
+00:04:14,200 --> 00:04:19,320
+Western roasting Styles focus on
+
+107
+00:04:16,160 --> 00:04:22,759
+transparency vibrancy and bringing
+
+108
+00:04:19,320 --> 00:04:24,639
+flavors in inherently found in coffee up
+
+109
+00:04:22,759 --> 00:04:26,360
+front so when you taste a western
+
+110
+00:04:24,639 --> 00:04:28,880
+roasting style like at least a light
+
+111
+00:04:26,360 --> 00:04:30,840
+roast a transparent roasting profile
+
+112
+00:04:28,880 --> 00:04:33,840
+you'll find that the flavors of the
+
+113
+00:04:30,840 --> 00:04:35,440
+coffee are very upfront and vibrant I
+
+114
+00:04:33,840 --> 00:04:38,759
+would really say vibrancy is something
+
+115
+00:04:35,440 --> 00:04:41,840
+that defines Western roasting style
+
+116
+00:04:38,759 --> 00:04:45,400
+whereas Asia Roasters specifically East
+
+117
+00:04:41,840 --> 00:04:48,400
+Asian roters seem to focus a lot more on
+
+118
+00:04:45,400 --> 00:04:51,240
+sweetness on taking acidity and blending
+
+119
+00:04:48,400 --> 00:04:53,240
+it into the cup to maximize Sweetness in
+
+120
+00:04:51,240 --> 00:04:56,479
+some sort of way integrating acidity
+
+121
+00:04:53,240 --> 00:04:59,160
+controlling the acidity to increase
+
+122
+00:04:56,479 --> 00:05:01,600
+sweetness in the cup and I think that is
+
+123
+00:04:59,160 --> 00:05:03,960
+just a complete opposite approach
+
+124
+00:05:01,600 --> 00:05:05,360
+complete different approach to the
+
+125
+00:05:03,960 --> 00:05:06,680
+Western roasting style and I think
+
+126
+00:05:05,360 --> 00:05:08,280
+that's what's fun now let me tell you
+
+127
+00:05:06,680 --> 00:05:10,919
+about how this works basically we
+
+128
+00:05:08,280 --> 00:05:12,600
+partner with a lot of Roasters in Asia
+
+129
+00:05:10,919 --> 00:05:15,240
+currently we have four we'll have a few
+
+130
+00:05:12,600 --> 00:05:17,400
+more in the coming months we take green
+
+131
+00:05:15,240 --> 00:05:20,039
+coffee we send it to our roasting
+
+132
+00:05:17,400 --> 00:05:22,360
+Partners in Asia they roast the coffee
+
+133
+00:05:20,039 --> 00:05:25,360
+and send the roasting profile and the
+
+134
+00:05:22,360 --> 00:05:28,199
+roasted coffee back to us we then QC it
+
+135
+00:05:25,360 --> 00:05:30,080
+we cup it we Brew it we taste it and
+
+136
+00:05:28,199 --> 00:05:33,520
+then we roast
+
+137
+00:05:30,080 --> 00:05:35,759
+the coffee to that profile then Q it and
+
+138
+00:05:33,520 --> 00:05:38,440
+send it back for them to check on it we
+
+139
+00:05:35,759 --> 00:05:40,840
+rinse and repeat these processes until
+
+140
+00:05:38,440 --> 00:05:43,240
+the coffee is tasting to the way the
+
+141
+00:05:40,840 --> 00:05:45,520
+roaster Asia wants the coffee to taste
+
+142
+00:05:43,240 --> 00:05:47,680
+CU ultimately this is an attempt at
+
+143
+00:05:45,520 --> 00:05:50,600
+Bridging the Gap and more so bringing
+
+144
+00:05:47,680 --> 00:05:53,880
+these flavor profiles here to the US and
+
+145
+00:05:50,600 --> 00:05:56,360
+elsewhere and I wanted it to be as
+
+146
+00:05:53,880 --> 00:05:57,639
+accurate as possible so it's a lot of QC
+
+147
+00:05:56,360 --> 00:05:59,840
+it's a lot of shipping it's a lot of
+
+148
+00:05:57,639 --> 00:06:01,800
+making sure these flavor profiles taste
+
+149
+00:05:59,840 --> 00:06:05,360
+correct and are true to what the
+
+150
+00:06:01,800 --> 00:06:07,960
+roasters want to taste so that is what
+
+151
+00:06:05,360 --> 00:06:09,759
+the Asia roasting project is and I
+
+152
+00:06:07,960 --> 00:06:11,720
+really really want to thank everyone who
+
+153
+00:06:09,759 --> 00:06:13,240
+bought the first few runs of the coffee
+
+154
+00:06:11,720 --> 00:06:14,599
+we have more coffees to come and I'm
+
+155
+00:06:13,240 --> 00:06:17,160
+going to give you guys a discount for
+
+156
+00:06:14,599 --> 00:06:20,240
+spending the time to watch the video and
+
+157
+00:06:17,160 --> 00:06:22,960
+listening to what this is It's been uh
+
+158
+00:06:20,240 --> 00:06:25,560
+project in the working and I'm so happy
+
+159
+00:06:22,960 --> 00:06:27,280
+to uh finally get it out there so use
+
+160
+00:06:25,560 --> 00:06:29,720
+the code it'll be on the screen here
+
+161
+00:06:27,280 --> 00:06:31,479
+it's a quick little 10% off but I want
+
+162
+00:06:29,720 --> 00:06:33,240
+to get the coffees out there to you guys
+
+163
+00:06:31,479 --> 00:06:35,440
+and I want you guys to try these coffees
+
+164
+00:06:33,240 --> 00:06:36,880
+out you might find out they taste
+
+165
+00:06:35,440 --> 00:06:39,120
+drastically different than what you're
+
+166
+00:06:36,880 --> 00:06:40,960
+used to I'm just really curious about
+
+167
+00:06:39,120 --> 00:06:43,080
+what you guys think about the coffees I
+
+168
+00:06:40,960 --> 00:06:45,039
+hope you guys pick them up thank you so
+
+169
+00:06:43,080 --> 00:06:46,599
+much for spending the time to watch this
+
+170
+00:06:45,039 --> 00:06:51,080
+video and thank you so much for
+
+171
+00:06:46,599 --> 00:06:51,080
+supporting me I'll see you guys around
+

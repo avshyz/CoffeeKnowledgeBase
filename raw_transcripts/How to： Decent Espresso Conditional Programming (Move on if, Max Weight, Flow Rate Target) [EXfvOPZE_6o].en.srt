@@ -1,0 +1,1400 @@
+1
+00:00:00,000 --> 00:00:02,960
+hey there today i wanted to show you
+
+2
+00:00:01,040 --> 00:00:05,279
+guys how to take full advantage of
+
+3
+00:00:02,960 --> 00:00:07,040
+conditional programming on your decent
+
+4
+00:00:05,279 --> 00:00:09,040
+and this is really to ensure that when
+
+5
+00:00:07,040 --> 00:00:11,360
+you're dialing in a coffee you waste
+
+6
+00:00:09,040 --> 00:00:12,960
+less coffee even if your grind sizes are
+
+7
+00:00:11,360 --> 00:00:15,599
+off so the two settings i want to show
+
+8
+00:00:12,960 --> 00:00:17,440
+off are maximum weight limits in each
+
+9
+00:00:15,599 --> 00:00:19,600
+step especially in an advanced profile
+
+10
+00:00:17,440 --> 00:00:21,199
+and then i want to show off a flow rate
+
+11
+00:00:19,600 --> 00:00:23,199
+goal towards the end of your shot which
+
+12
+00:00:21,199 --> 00:00:24,720
+also utilizes conditional programming
+
+13
+00:00:23,199 --> 00:00:26,160
+and that's actually already built into
+
+14
+00:00:24,720 --> 00:00:27,680
+the londinium profile and maybe i'll
+
+15
+00:00:26,160 --> 00:00:29,920
+talk about that in the future so you can
+
+16
+00:00:27,680 --> 00:00:32,399
+apply weight limits and maximum flow
+
+17
+00:00:29,920 --> 00:00:34,320
+rate targets uh in a variety of places
+
+18
+00:00:32,399 --> 00:00:35,840
+but what's been working for me is uh
+
+19
+00:00:34,320 --> 00:00:37,920
+really when my grandson is a little bit
+
+20
+00:00:35,840 --> 00:00:40,719
+too coarse is how do we ensure the flow
+
+21
+00:00:37,920 --> 00:00:42,079
+rates don't go too crazy so we have a
+
+22
+00:00:40,719 --> 00:00:44,160
+drinkable result even though it might
+
+23
+00:00:42,079 --> 00:00:45,840
+not be super ideal of course and you
+
+24
+00:00:44,160 --> 00:00:47,840
+should totally adjust your grind size
+
+25
+00:00:45,840 --> 00:00:50,079
+instead you can definitely save some of
+
+26
+00:00:47,840 --> 00:00:52,160
+your shots by just having a lower flow
+
+27
+00:00:50,079 --> 00:00:53,600
+rate overall so let's take a look at
+
+28
+00:00:52,160 --> 00:00:56,320
+these two different settings i'll be
+
+29
+00:00:53,600 --> 00:00:58,079
+using damien's lrv2 as an example seems
+
+30
+00:00:56,320 --> 00:00:59,600
+like everybody uses this profile anyway
+
+31
+00:00:58,079 --> 00:01:02,320
+so of course you have to have a
+
+32
+00:00:59,600 --> 00:01:04,879
+bluetooth scale if you want to utilize a
+
+33
+00:01:02,320 --> 00:01:06,400
+weight limit during a step here now you
+
+34
+00:01:04,879 --> 00:01:08,320
+can kind of ignore how this specific
+
+35
+00:01:06,400 --> 00:01:10,320
+tablet looks here uh the graphics are
+
+36
+00:01:08,320 --> 00:01:13,280
+loaded off because this is a new fancy
+
+37
+00:01:10,320 --> 00:01:15,439
+tablet but basically in the first two
+
+38
+00:01:13,280 --> 00:01:17,360
+steps of this specific profile really
+
+39
+00:01:15,439 --> 00:01:20,400
+many of these profiles is when you are
+
+40
+00:01:17,360 --> 00:01:22,720
+introducing water into the space between
+
+41
+00:01:20,400 --> 00:01:24,240
+your puck and your group head
+
+42
+00:01:22,720 --> 00:01:26,640
+oftentimes especially if you're doing a
+
+43
+00:01:24,240 --> 00:01:29,119
+lever profile it utilizes an incredibly
+
+44
+00:01:26,640 --> 00:01:31,280
+high flow rate which is a super fast
+
+45
+00:01:29,119 --> 00:01:32,720
+fill what ends up happening and this is
+
+46
+00:01:31,280 --> 00:01:34,400
+a great example if your grind size is
+
+47
+00:01:32,720 --> 00:01:37,200
+too coarse you'll probably already get
+
+48
+00:01:34,400 --> 00:01:40,000
+like 10 to 15 grams in cup before the
+
+49
+00:01:37,200 --> 00:01:42,000
+machine recognizes to actually start
+
+50
+00:01:40,000 --> 00:01:43,759
+ramping up an x and targeting a certain
+
+51
+00:01:42,000 --> 00:01:46,079
+pressure this is a great example of
+
+52
+00:01:43,759 --> 00:01:48,880
+where your grind size is just a little
+
+53
+00:01:46,079 --> 00:01:50,799
+bit too coarse but just fine enough so
+
+54
+00:01:48,880 --> 00:01:52,960
+that the machine is able to actually
+
+55
+00:01:50,799 --> 00:01:54,880
+reach a certain pressure and target that
+
+56
+00:01:52,960 --> 00:01:56,399
+so uh so often times when you're pulling
+
+57
+00:01:54,880 --> 00:01:59,119
+a shot that's just slightly too coarse
+
+58
+00:01:56,399 --> 00:02:01,360
+with the profile like this uh when it's
+
+59
+00:01:59,119 --> 00:02:03,920
+pre-infusing in these first two steps
+
+60
+00:02:01,360 --> 00:02:05,920
+you're reaching like 10 15 grams in cup
+
+61
+00:02:03,920 --> 00:02:08,640
+and then when it actually recognizes
+
+62
+00:02:05,920 --> 00:02:11,360
+like hey let's ramp up to uh let's ramp
+
+63
+00:02:08,640 --> 00:02:13,760
+up to six or nine bars it's actually
+
+64
+00:02:11,360 --> 00:02:16,160
+able to reach maybe six or six to nine
+
+65
+00:02:13,760 --> 00:02:17,520
+bars because your profile your grind
+
+66
+00:02:16,160 --> 00:02:19,520
+size is just a little is just fine
+
+67
+00:02:17,520 --> 00:02:22,080
+enough but your result isn't going to be
+
+68
+00:02:19,520 --> 00:02:24,319
+ideal because of all of that flow rate
+
+69
+00:02:22,080 --> 00:02:27,360
+at the beginning it's just too much so
+
+70
+00:02:24,319 --> 00:02:29,599
+how do we fix that well we add in a
+
+71
+00:02:27,360 --> 00:02:31,599
+weight limit here which is in this step
+
+72
+00:02:29,599 --> 00:02:34,400
+three here which is a maximum weight so
+
+73
+00:02:31,599 --> 00:02:36,720
+essentially we force the machine to go
+
+74
+00:02:34,400 --> 00:02:39,280
+on to the next step in the profile very
+
+75
+00:02:36,720 --> 00:02:41,120
+much like a real lever if you lift up on
+
+76
+00:02:39,280 --> 00:02:42,480
+your lever and you see a ton of flow out
+
+77
+00:02:41,120 --> 00:02:44,640
+what you should do is you should just
+
+78
+00:02:42,480 --> 00:02:46,319
+push down on the lever to start wrapping
+
+79
+00:02:44,640 --> 00:02:48,959
+up pressure and you can save your shot
+
+80
+00:02:46,319 --> 00:02:50,879
+this is very similar to that so in step
+
+81
+00:02:48,959 --> 00:02:53,920
+one and step two here in the fill and
+
+82
+00:02:50,879 --> 00:02:56,640
+infuse stage all i'm going to do is i'm
+
+83
+00:02:53,920 --> 00:02:59,440
+going to add in a weight limit
+
+84
+00:02:56,640 --> 00:03:01,360
+of two grams so what ends up happening
+
+85
+00:02:59,440 --> 00:03:03,360
+is if the machine connected to the
+
+86
+00:03:01,360 --> 00:03:06,800
+bluetooth scale recognizes that your
+
+87
+00:03:03,360 --> 00:03:08,720
+result in cup is above 2 grams go on to
+
+88
+00:03:06,800 --> 00:03:11,040
+the next step start trying to build
+
+89
+00:03:08,720 --> 00:03:13,120
+pressure this will ensure that your shot
+
+90
+00:03:11,040 --> 00:03:15,519
+is actually saved here even if your
+
+91
+00:03:13,120 --> 00:03:17,519
+grind size is too coarse i'll show you
+
+92
+00:03:15,519 --> 00:03:19,120
+the shot that doesn't have this weight
+
+93
+00:03:17,519 --> 00:03:20,959
+limit here and then i'll show you a shot
+
+94
+00:03:19,120 --> 00:03:23,280
+that has the weight limit all right so
+
+95
+00:03:20,959 --> 00:03:24,959
+this here is damien's lrv2 the only
+
+96
+00:03:23,280 --> 00:03:26,720
+adjustment i've done is i've just made
+
+97
+00:03:24,959 --> 00:03:28,799
+it go to six bars instead of nine would
+
+98
+00:03:26,720 --> 00:03:30,879
+highly recommend you all try this out
+
+99
+00:03:28,799 --> 00:03:33,040
+but basically this is an example of
+
+100
+00:03:30,879 --> 00:03:35,120
+where your grind size is just a little
+
+101
+00:03:33,040 --> 00:03:38,239
+bit too coarse so for a majority of the
+
+102
+00:03:35,120 --> 00:03:40,720
+shot say about up until like 25 to 30
+
+103
+00:03:38,239 --> 00:03:44,799
+grams what you're actually getting in
+
+104
+00:03:40,720 --> 00:03:46,720
+cup is all from fill and infuse so in
+
+105
+00:03:44,799 --> 00:03:48,720
+this specific example where you're
+
+106
+00:03:46,720 --> 00:03:50,720
+pre-infusing you introduce all this flow
+
+107
+00:03:48,720 --> 00:03:53,599
+and then the machine is targeting a
+
+108
+00:03:50,720 --> 00:03:55,840
+three-bar uh pre-infusion pressure which
+
+109
+00:03:53,599 --> 00:03:58,640
+is what the london profile does and this
+
+110
+00:03:55,840 --> 00:04:02,000
+entire section is you're getting coffee
+
+111
+00:03:58,640 --> 00:04:04,159
+in cup but it's at a weird pressure
+
+112
+00:04:02,000 --> 00:04:06,400
+right it's at such a low pressure but
+
+113
+00:04:04,159 --> 00:04:08,560
+it's still fine enough where the machine
+
+114
+00:04:06,400 --> 00:04:11,360
+is actually able to at least towards the
+
+115
+00:04:08,560 --> 00:04:14,000
+end of the shot uh able to actually ramp
+
+116
+00:04:11,360 --> 00:04:16,000
+up pressure and target say six bars here
+
+117
+00:04:14,000 --> 00:04:18,720
+so that most of the time is probably not
+
+118
+00:04:16,000 --> 00:04:20,160
+going to be so tasty but how can we fix
+
+119
+00:04:18,720 --> 00:04:21,919
+that what we can do is we can actually
+
+120
+00:04:20,160 --> 00:04:23,520
+introduce a weight limit here and i'll
+
+121
+00:04:21,919 --> 00:04:25,759
+show that to you after i pull this shot
+
+122
+00:04:23,520 --> 00:04:28,000
+but first but basically the thought
+
+123
+00:04:25,759 --> 00:04:29,919
+process behind adding that weight limit
+
+124
+00:04:28,000 --> 00:04:32,880
+is hey if your grind size is a little
+
+125
+00:04:29,919 --> 00:04:34,560
+bit too coarse just skip all of this
+
+126
+00:04:32,880 --> 00:04:37,440
+and go directly
+
+127
+00:04:34,560 --> 00:04:39,440
+into building pressure and this will
+
+128
+00:04:37,440 --> 00:04:42,160
+result if you're grinding just slightly
+
+129
+00:04:39,440 --> 00:04:43,759
+too coarse in my opinion you get a much
+
+130
+00:04:42,160 --> 00:04:45,360
+more drinkable shot at least in my
+
+131
+00:04:43,759 --> 00:04:47,919
+testing but again depends on what coffee
+
+132
+00:04:45,360 --> 00:04:49,840
+you're using and again depends on what
+
+133
+00:04:47,919 --> 00:04:52,160
+grinder you have but anyway let me pull
+
+134
+00:04:49,840 --> 00:04:53,280
+a shot here just
+
+135
+00:04:52,160 --> 00:04:55,680
+stock
+
+136
+00:04:53,280 --> 00:04:58,240
+no weight limiter at all no weight
+
+137
+00:04:55,680 --> 00:04:58,240
+maximums
+
+138
+00:04:58,800 --> 00:05:03,039
+and pay attention to beverage weight
+
+139
+00:05:00,800 --> 00:05:03,039
+here
+
+140
+00:05:08,479 --> 00:05:12,400
+so we're getting a ton of
+
+141
+00:05:11,199 --> 00:05:14,400
+coffee and cup right now we're getting
+
+142
+00:05:12,400 --> 00:05:16,479
+like 20 something grams
+
+143
+00:05:14,400 --> 00:05:17,600
+and this is all from our pre-infusion
+
+144
+00:05:16,479 --> 00:05:19,840
+pressure
+
+145
+00:05:17,600 --> 00:05:22,479
+but you'll notice here the machine was
+
+146
+00:05:19,840 --> 00:05:25,280
+still able to sort of target
+
+147
+00:05:22,479 --> 00:05:27,280
+that higher pressure of about six bars
+
+148
+00:05:25,280 --> 00:05:29,680
+and it's so coarse that we're getting
+
+149
+00:05:27,280 --> 00:05:31,440
+more than 36 grams in cup but as you
+
+150
+00:05:29,680 --> 00:05:33,840
+notice here
+
+151
+00:05:31,440 --> 00:05:37,600
+all of this this whole entire section
+
+152
+00:05:33,840 --> 00:05:39,120
+here is all i would say bad stuff uh
+
+153
+00:05:37,600 --> 00:05:40,160
+although again depends on what type of
+
+154
+00:05:39,120 --> 00:05:42,160
+equipment you're using what coffee
+
+155
+00:05:40,160 --> 00:05:44,240
+you're using but it is still fine enough
+
+156
+00:05:42,160 --> 00:05:46,720
+where we're able to actually build a
+
+157
+00:05:44,240 --> 00:05:49,600
+little bit of pressure still was able to
+
+158
+00:05:46,720 --> 00:05:52,880
+target that six bars in step three of
+
+159
+00:05:49,600 --> 00:05:55,919
+this profile but what if we just instead
+
+160
+00:05:52,880 --> 00:05:58,080
+skip all of this pre-infusion stuff this
+
+161
+00:05:55,919 --> 00:05:59,440
+three-bar pre-infusion stuff because
+
+162
+00:05:58,080 --> 00:06:01,759
+that is not going to taste good because
+
+163
+00:05:59,440 --> 00:06:03,360
+our grind size is so coarse but instead
+
+164
+00:06:01,759 --> 00:06:04,639
+let's take all that water that we're
+
+165
+00:06:03,360 --> 00:06:06,319
+going to use there
+
+166
+00:06:04,639 --> 00:06:09,039
+and let's put it towards building
+
+167
+00:06:06,319 --> 00:06:11,120
+pressure and that's exactly what these
+
+168
+00:06:09,039 --> 00:06:13,759
+uh weight limiters are going to allow us
+
+169
+00:06:11,120 --> 00:06:15,440
+to do so instead of this pre-infusing
+
+170
+00:06:13,759 --> 00:06:17,919
+for such a long time what we're going to
+
+171
+00:06:15,440 --> 00:06:20,639
+see is we're going to see this initial
+
+172
+00:06:17,919 --> 00:06:21,759
+fill at the beginning then an immediate
+
+173
+00:06:20,639 --> 00:06:24,960
+ramp up
+
+174
+00:06:21,759 --> 00:06:27,440
+in pressure because of the beverage
+
+175
+00:06:24,960 --> 00:06:29,520
+weight or really the weight in each step
+
+176
+00:06:27,440 --> 00:06:31,600
+like on a real lever if we see the grind
+
+177
+00:06:29,520 --> 00:06:33,919
+size is too coarse we can just pull down
+
+178
+00:06:31,600 --> 00:06:36,400
+lever harder you can just skip this
+
+179
+00:06:33,919 --> 00:06:37,840
+three bar pre-infusion step so how do we
+
+180
+00:06:36,400 --> 00:06:39,039
+do that well let's go back in the
+
+181
+00:06:37,840 --> 00:06:40,479
+profile
+
+182
+00:06:39,039 --> 00:06:43,440
+and what i'm going to do is i'm just
+
+183
+00:06:40,479 --> 00:06:45,759
+going to go pretty aggressive and add in
+
+184
+00:06:43,440 --> 00:06:47,680
+a 2 gram
+
+185
+00:06:45,759 --> 00:06:50,000
+weight maxim at the fill stage so if
+
+186
+00:06:47,680 --> 00:06:52,880
+during that initial eight mils per
+
+187
+00:06:50,000 --> 00:06:54,720
+second fill we go above two grams let's
+
+188
+00:06:52,880 --> 00:06:57,360
+go to the second step
+
+189
+00:06:54,720 --> 00:07:00,720
+if during this three bar pre-infusion
+
+190
+00:06:57,360 --> 00:07:02,319
+target if we go above two grams
+
+191
+00:07:00,720 --> 00:07:04,720
+let's start building pressure if we get
+
+192
+00:07:02,319 --> 00:07:06,400
+above four grams of coffee
+
+193
+00:07:04,720 --> 00:07:08,560
+we should be actually building the rest
+
+194
+00:07:06,400 --> 00:07:09,599
+of the shot at around six bars so let's
+
+195
+00:07:08,560 --> 00:07:13,880
+go ahead
+
+196
+00:07:09,599 --> 00:07:13,880
+and take a look at what that does
+
+197
+00:07:17,080 --> 00:07:20,740
+[Music]
+
+198
+00:07:23,919 --> 00:07:30,360
+you'll notice how the machine is skipped
+
+199
+00:07:26,639 --> 00:07:30,360
+into building pressure
+
+200
+00:07:32,800 --> 00:07:37,120
+there you go so
+
+201
+00:07:34,800 --> 00:07:39,039
+this was even able to go into the
+
+202
+00:07:37,120 --> 00:07:41,199
+pressure decline in the londinium step
+
+203
+00:07:39,039 --> 00:07:43,599
+so we were able to get all the way into
+
+204
+00:07:41,199 --> 00:07:44,800
+step five and six actually of this
+
+205
+00:07:43,599 --> 00:07:46,240
+profile
+
+206
+00:07:44,800 --> 00:07:49,039
+so this
+
+207
+00:07:46,240 --> 00:07:50,879
+is a much more drinkable result than the
+
+208
+00:07:49,039 --> 00:07:52,400
+first shot because
+
+209
+00:07:50,879 --> 00:07:55,199
+we are actually able to build pressure
+
+210
+00:07:52,400 --> 00:07:57,919
+and you can x course of course please
+
+211
+00:07:55,199 --> 00:08:00,879
+experiment and this is not a solve i
+
+212
+00:07:57,919 --> 00:08:03,120
+repeat this is not a solve for actually
+
+213
+00:08:00,879 --> 00:08:05,360
+just fixing your grind size as you can
+
+214
+00:08:03,120 --> 00:08:07,280
+see there the machine just advances onto
+
+215
+00:08:05,360 --> 00:08:09,360
+the next step then the resulting
+
+216
+00:08:07,280 --> 00:08:10,720
+pressure and flow graphs are a bit
+
+217
+00:08:09,360 --> 00:08:13,039
+different and because we have that
+
+218
+00:08:10,720 --> 00:08:14,800
+weight limit and we force the machine to
+
+219
+00:08:13,039 --> 00:08:17,039
+basically start building pressures we
+
+220
+00:08:14,800 --> 00:08:18,800
+get a much more drinkable result now of
+
+221
+00:08:17,039 --> 00:08:20,720
+course this is going to depend on coffee
+
+222
+00:08:18,800 --> 00:08:22,720
+depend on what you're aiming for because
+
+223
+00:08:20,720 --> 00:08:24,080
+sometimes you can have a really weird
+
+224
+00:08:22,720 --> 00:08:27,039
+looking graph things can taste
+
+225
+00:08:24,080 --> 00:08:29,520
+completely okay but this is to ensure
+
+226
+00:08:27,039 --> 00:08:31,759
+that your initial stages of your shot
+
+227
+00:08:29,520 --> 00:08:33,680
+don't go too crazy that's pretty cool
+
+228
+00:08:31,759 --> 00:08:35,200
+where the machine actually just says you
+
+229
+00:08:33,680 --> 00:08:36,640
+know what the flow rate's way too high
+
+230
+00:08:35,200 --> 00:08:38,959
+because you ground too coarse because
+
+231
+00:08:36,640 --> 00:08:41,440
+the weight in the cup is too high let's
+
+232
+00:08:38,959 --> 00:08:43,839
+skip all of that and begin using step
+
+233
+00:08:41,440 --> 00:08:46,080
+three four five and six in this specific
+
+234
+00:08:43,839 --> 00:08:47,519
+profile let's start actually targeting
+
+235
+00:08:46,080 --> 00:08:50,480
+that pressure goal that you see up there
+
+236
+00:08:47,519 --> 00:08:52,560
+which is nine bars and this ensures that
+
+237
+00:08:50,480 --> 00:08:54,160
+your shot if you grind two course at the
+
+238
+00:08:52,560 --> 00:08:56,000
+beginning if you're using a fast filling
+
+239
+00:08:54,160 --> 00:08:58,399
+profile like londinium here that your
+
+240
+00:08:56,000 --> 00:09:00,240
+shot is much more drinkable than if you
+
+241
+00:08:58,399 --> 00:09:02,800
+didn't use the weight limit to kind of
+
+242
+00:09:00,240 --> 00:09:05,040
+showcase the second part of this is what
+
+243
+00:09:02,800 --> 00:09:07,120
+if you're grinding just fine enough
+
+244
+00:09:05,040 --> 00:09:09,279
+where the first part of the profile is
+
+245
+00:09:07,120 --> 00:09:11,760
+okay where your pre-infusion is looking
+
+246
+00:09:09,279 --> 00:09:13,680
+all all right but the second part where
+
+247
+00:09:11,760 --> 00:09:15,440
+when your machine starts to ramp up
+
+248
+00:09:13,680 --> 00:09:17,600
+pressure and target a certain pressure
+
+249
+00:09:15,440 --> 00:09:19,519
+your flow rate goes too high and things
+
+250
+00:09:17,600 --> 00:09:21,600
+don't taste very good i'll show you an
+
+251
+00:09:19,519 --> 00:09:25,600
+example here on the visualizer of a
+
+252
+00:09:21,600 --> 00:09:25,600
+cremina profile and a londinium profile
+
+253
+00:09:32,640 --> 00:09:36,399
+so this is really what is showcasing the
+
+254
+00:09:34,320 --> 00:09:38,160
+londinium profiles forgiveness is i feel
+
+255
+00:09:36,399 --> 00:09:40,000
+like a lot of new owners they try the
+
+256
+00:09:38,160 --> 00:09:42,160
+londonian profile and they're like oh so
+
+257
+00:09:40,000 --> 00:09:43,519
+good then they switch over to the
+
+258
+00:09:42,160 --> 00:09:45,120
+cremina profile and they're like how
+
+259
+00:09:43,519 --> 00:09:46,640
+come things go crazy like premiere
+
+260
+00:09:45,120 --> 00:09:48,080
+profile doesn't taste good even though
+
+261
+00:09:46,640 --> 00:09:49,440
+the grind size is the same because you
+
+262
+00:09:48,080 --> 00:09:52,080
+know all of our profiles are the same
+
+263
+00:09:49,440 --> 00:09:54,160
+right well here is what differentiates
+
+264
+00:09:52,080 --> 00:09:56,399
+the londanium profile to the chromina
+
+265
+00:09:54,160 --> 00:09:58,480
+profile and that's really in step four
+
+266
+00:09:56,399 --> 00:10:00,880
+five and six here which is an
+
+267
+00:09:58,480 --> 00:10:02,399
+application of move on for those of you
+
+268
+00:10:00,880 --> 00:10:03,920
+who do not know how a lever machine
+
+269
+00:10:02,399 --> 00:10:05,839
+works and i kind of find it funny here
+
+270
+00:10:03,920 --> 00:10:08,000
+because londinium is a spring lever
+
+271
+00:10:05,839 --> 00:10:09,760
+machine but this really reminds me of my
+
+272
+00:10:08,000 --> 00:10:12,160
+experiences with a direct manual lever
+
+273
+00:10:09,760 --> 00:10:13,600
+machine where i can visually see if my
+
+274
+00:10:12,160 --> 00:10:16,399
+grind size is too coarse and i can
+
+275
+00:10:13,600 --> 00:10:18,560
+compensate based on how hard i pull down
+
+276
+00:10:16,399 --> 00:10:21,040
+on the lever so an example of this is in
+
+277
+00:10:18,560 --> 00:10:22,720
+the step three to six area where when
+
+278
+00:10:21,040 --> 00:10:24,720
+i'm pushing down the lever to ramp up
+
+279
+00:10:22,720 --> 00:10:26,399
+the pressure to nine bars
+
+280
+00:10:24,720 --> 00:10:28,240
+after i hit that nine bar area i'm
+
+281
+00:10:26,399 --> 00:10:30,640
+trying to decline which is step four
+
+282
+00:10:28,240 --> 00:10:32,640
+five and six if my grind size is too
+
+283
+00:10:30,640 --> 00:10:34,720
+coarse all i have to do to compensate is
+
+284
+00:10:32,640 --> 00:10:36,720
+just not push down on the lever so hard
+
+285
+00:10:34,720 --> 00:10:39,440
+so my flow rate doesn't go too crazy
+
+286
+00:10:36,720 --> 00:10:41,519
+that's exactly what the london profile
+
+287
+00:10:39,440 --> 00:10:43,200
+is doing in step four five and six if
+
+288
+00:10:41,519 --> 00:10:46,480
+you notice in the bottom here there's
+
+289
+00:10:43,200 --> 00:10:48,720
+this move on if section which says move
+
+290
+00:10:46,480 --> 00:10:51,040
+on to the next step if your flow is over
+
+291
+00:10:48,720 --> 00:10:52,720
+2.8 milliliters per second and as you
+
+292
+00:10:51,040 --> 00:10:54,720
+notice here the pressure goal is also
+
+293
+00:10:52,720 --> 00:10:56,160
+three bars so what ends up happening is
+
+294
+00:10:54,720 --> 00:10:57,839
+your pressure is going to be gradually
+
+295
+00:10:56,160 --> 00:10:59,680
+declining here and it's going to be and
+
+296
+00:10:57,839 --> 00:11:01,279
+you'll notice your flow rate here as
+
+297
+00:10:59,680 --> 00:11:02,399
+it's simulating you pushing down on the
+
+298
+00:11:01,279 --> 00:11:04,880
+lever here
+
+299
+00:11:02,399 --> 00:11:06,720
+the flow rate is gradually increasing
+
+300
+00:11:04,880 --> 00:11:09,680
+but as you see here
+
+301
+00:11:06,720 --> 00:11:11,920
+magic step number six which says flow
+
+302
+00:11:09,680 --> 00:11:13,440
+limit at 2.5 milliliters per second so
+
+303
+00:11:11,920 --> 00:11:15,839
+what the machine will target here and
+
+304
+00:11:13,440 --> 00:11:17,519
+flow rate goal is 2.5 milliliters per
+
+305
+00:11:15,839 --> 00:11:19,360
+second so if you take a look at these
+
+306
+00:11:17,519 --> 00:11:21,360
+two griffin graphs here we take a look
+
+307
+00:11:19,360 --> 00:11:23,760
+at the cremina lever machine
+
+308
+00:11:21,360 --> 00:11:26,000
+the cremina profile is very similar as
+
+309
+00:11:23,760 --> 00:11:28,399
+well but it doesn't have this move on if
+
+310
+00:11:26,000 --> 00:11:30,399
+section and it doesn't have a move on if
+
+311
+00:11:28,399 --> 00:11:32,079
+to a final flowrate goal like the
+
+312
+00:11:30,399 --> 00:11:33,680
+londinium profile does so this is what's
+
+313
+00:11:32,079 --> 00:11:35,360
+really cool here it says hey wait a
+
+314
+00:11:33,680 --> 00:11:37,680
+second your grind size is too coarse
+
+315
+00:11:35,360 --> 00:11:39,360
+because your flow rate is above 2.8
+
+316
+00:11:37,680 --> 00:11:41,040
+milliliters per second let's go from
+
+317
+00:11:39,360 --> 00:11:42,480
+step four to step five the same exact
+
+318
+00:11:41,040 --> 00:11:44,320
+conditions there says hey wait your flow
+
+319
+00:11:42,480 --> 00:11:47,200
+rate is too high it's over 2.0 mills per
+
+320
+00:11:44,320 --> 00:11:50,399
+second let's skip all of that and let's
+
+321
+00:11:47,200 --> 00:11:51,760
+go and target that flow rate goal of 2.5
+
+322
+00:11:50,399 --> 00:11:53,279
+milliliters per second so what you'll
+
+323
+00:11:51,760 --> 00:11:56,560
+find out is that you'll see your flow
+
+324
+00:11:53,279 --> 00:11:58,320
+rate go up and then it'll stabilize this
+
+325
+00:11:56,560 --> 00:12:00,560
+is much different than the crimina
+
+326
+00:11:58,320 --> 00:12:02,480
+profile which doesn't have these
+
+327
+00:12:00,560 --> 00:12:04,160
+conditions here that essentially says
+
+328
+00:12:02,480 --> 00:12:06,160
+wait a second your grind size is too
+
+329
+00:12:04,160 --> 00:12:08,079
+coarse let's lower the flow rate very
+
+330
+00:12:06,160 --> 00:12:10,000
+much like if you're doing a real lever
+
+331
+00:12:08,079 --> 00:12:12,320
+so i hope this was really interesting is
+
+332
+00:12:10,000 --> 00:12:13,600
+well having these two safety conditions
+
+333
+00:12:12,320 --> 00:12:16,079
+i'll call them
+
+334
+00:12:13,600 --> 00:12:18,399
+allows you to waste less coffee as and
+
+335
+00:12:16,079 --> 00:12:20,880
+also have more drinkable shots even if
+
+336
+00:12:18,399 --> 00:12:23,279
+your grind size is vastly off but this
+
+337
+00:12:20,880 --> 00:12:25,279
+is not a solve for actually making your
+
+338
+00:12:23,279 --> 00:12:27,680
+grind size correct but this is a great
+
+339
+00:12:25,279 --> 00:12:30,000
+way to ensure that if you're just close
+
+340
+00:12:27,680 --> 00:12:31,440
+enough you'll get a drinkable result but
+
+341
+00:12:30,000 --> 00:12:33,120
+i hope this was helpful please let me
+
+342
+00:12:31,440 --> 00:12:34,800
+know if you have any questions and i'll
+
+343
+00:12:33,120 --> 00:12:37,040
+be showing off a bunch of other cool
+
+344
+00:12:34,800 --> 00:12:38,639
+decent stuff but i've been utilizing
+
+345
+00:12:37,040 --> 00:12:40,320
+these two features and i've had a lot
+
+346
+00:12:38,639 --> 00:12:42,079
+more drinkable coffee even if my grind
+
+347
+00:12:40,320 --> 00:12:43,040
+size is off so that's all i wanted to
+
+348
+00:12:42,079 --> 00:12:44,160
+show you guys today thank you for
+
+349
+00:12:43,040 --> 00:12:47,120
+spending this time watch your video i'll
+
+350
+00:12:44,160 --> 00:12:47,120
+see you around
+

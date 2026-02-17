@@ -1,0 +1,484 @@
+1
+00:00:00,160 --> 00:00:04,359
+you have to put Onyx on oh we're gonna
+
+2
+00:00:02,240 --> 00:00:06,839
+plug Onyx okay well what are we doing
+
+3
+00:00:04,359 --> 00:00:09,719
+right now plugging
+
+4
+00:00:06,839 --> 00:00:12,519
+Onyx well okay we're
+
+5
+00:00:09,719 --> 00:00:13,880
+gonna we're going to pull some espresso
+
+6
+00:00:12,519 --> 00:00:18,560
+we're going to attempt to pull espresso
+
+7
+00:00:13,880 --> 00:00:20,439
+so uh this is the m98 V we'll have some
+
+8
+00:00:18,560 --> 00:00:23,599
+videos of opening it up and talking
+
+9
+00:00:20,439 --> 00:00:25,439
+about design and all of that but uh we
+
+10
+00:00:23,599 --> 00:00:30,199
+might as well just see what happens
+
+11
+00:00:25,439 --> 00:00:35,120
+right um these are the shuriken CR
+
+12
+00:00:30,199 --> 00:00:37,079
+course version 3 um and of course if you
+
+13
+00:00:35,120 --> 00:00:39,719
+watch the stream this is set up very
+
+14
+00:00:37,079 --> 00:00:42,079
+differently than many of the other
+
+15
+00:00:39,719 --> 00:00:44,360
+monoliths um but we're going to try
+
+16
+00:00:42,079 --> 00:00:49,239
+pulling a shot to see what happens we
+
+17
+00:00:44,360 --> 00:00:51,239
+have some Onyx tropical weather and
+
+18
+00:00:49,239 --> 00:00:53,320
+right now or I guess have you tested
+
+19
+00:00:51,239 --> 00:00:55,640
+this before you you you can pull maybe
+
+20
+00:00:53,320 --> 00:00:57,120
+turbos yeah I think maybe turbo will
+
+21
+00:00:55,640 --> 00:00:58,719
+work but also you know we could also up
+
+22
+00:00:57,120 --> 00:01:00,680
+the RPM and do all these other things
+
+23
+00:00:58,719 --> 00:01:03,960
+that could generate more fine
+
+24
+00:01:00,680 --> 00:01:03,960
+but we'll see what
+
+25
+00:01:06,320 --> 00:01:10,960
+happens and this is what grind setting
+
+26
+00:01:09,479 --> 00:01:15,040
+is this or where is this it's close to
+
+27
+00:01:10,960 --> 00:01:15,040
+the bird touch very close to the touch
+
+28
+00:01:15,400 --> 00:01:21,360
+okay and you know you just dump the
+
+29
+00:01:17,400 --> 00:01:23,960
+coffee in there yep uh no rdt maybe you
+
+30
+00:01:21,360 --> 00:01:27,840
+you do increase the purge uh you hit the
+
+31
+00:01:23,960 --> 00:01:31,400
+little Purge button on the side there so
+
+32
+00:01:27,840 --> 00:01:34,520
+there you go this is fine
+
+33
+00:01:31,400 --> 00:01:35,399
+so tropical weather yeah oh that that
+
+34
+00:01:34,520 --> 00:01:39,360
+looks like it's going to work for
+
+35
+00:01:35,399 --> 00:01:41,280
+espresso so inde maybe you can get this
+
+36
+00:01:39,360 --> 00:01:44,680
+oh
+
+37
+00:01:41,280 --> 00:01:44,680
+shakeing okay
+
+38
+00:01:45,280 --> 00:01:51,320
+okay smells nice yeah it smells great
+
+39
+00:01:48,960 --> 00:01:54,240
+all right
+
+40
+00:01:51,320 --> 00:01:57,000
+so we're going to do the full the whole
+
+41
+00:01:54,240 --> 00:01:59,960
+thing right yeah you got to you you have
+
+42
+00:01:57,000 --> 00:02:02,439
+to show people your espresso prep people
+
+43
+00:01:59,960 --> 00:02:05,119
+will judge you on the internet for that
+
+44
+00:02:02,439 --> 00:02:08,119
+yes indeed if the shot doesn't look
+
+45
+00:02:05,119 --> 00:02:11,479
+beautiful it's no good right we only
+
+46
+00:02:08,119 --> 00:02:11,479
+judge Things based on
+
+47
+00:02:11,680 --> 00:02:19,040
+looks okay so there you
+
+48
+00:02:16,680 --> 00:02:21,760
+go oh there you go
+
+49
+00:02:19,040 --> 00:02:25,200
+okay he got all the
+
+50
+00:02:21,760 --> 00:02:28,360
+tools there you go just
+
+51
+00:02:25,200 --> 00:02:30,400
+scores well let's see what happens we
+
+52
+00:02:28,360 --> 00:02:33,080
+can redo the video if it doesn't build
+
+53
+00:02:30,400 --> 00:02:35,920
+pressure then we go even find her
+
+54
+00:02:33,080 --> 00:02:37,239
+right do you want to taste it yeah sure
+
+55
+00:02:35,920 --> 00:02:40,879
+why
+
+56
+00:02:37,239 --> 00:02:42,280
+not your birds taste really good at fast
+
+57
+00:02:40,879 --> 00:02:46,200
+super fast
+
+58
+00:02:42,280 --> 00:02:52,599
+flow like I'm pulling 15sec long shots
+
+59
+00:02:46,200 --> 00:02:52,599
+on the LM at home all right let's
+
+60
+00:02:54,360 --> 00:02:58,480
+go whoa oh no that that's actually fine
+
+61
+00:02:57,599 --> 00:03:01,440
+yeah
+
+62
+00:02:58,480 --> 00:03:04,159
+what look at that
+
+63
+00:03:01,440 --> 00:03:07,799
+nice oh this is a real espresso shot
+
+64
+00:03:04,159 --> 00:03:07,799
+yeah this is a real espresso right
+
+65
+00:03:09,599 --> 00:03:16,080
+there there you go you get the you get
+
+66
+00:03:12,040 --> 00:03:19,080
+the nice looking stream you know no
+
+67
+00:03:16,080 --> 00:03:20,040
+scales here no measuring dial by do do
+
+68
+00:03:19,080 --> 00:03:22,440
+by
+
+69
+00:03:20,040 --> 00:03:25,120
+feel and and this is uh set to full
+
+70
+00:03:22,440 --> 00:03:27,200
+pressure on the linear MRA yeah well
+
+71
+00:03:25,120 --> 00:03:30,280
+that helps
+
+72
+00:03:27,200 --> 00:03:33,280
+yeah look at that that that is
+
+73
+00:03:30,280 --> 00:03:33,280
+espresso
+
+74
+00:03:33,760 --> 00:03:38,439
+oo no it's
+
+75
+00:03:36,200 --> 00:03:41,319
+[Laughter]
+
+76
+00:03:38,439 --> 00:03:43,760
+surprising is all
+
+77
+00:03:41,319 --> 00:03:46,120
+calculated yeah we have we have cr we
+
+78
+00:03:43,760 --> 00:03:48,640
+have full pressure and you're not even
+
+79
+00:03:46,120 --> 00:03:50,720
+at touch although you know there are
+
+80
+00:03:48,640 --> 00:03:53,000
+going to be people pulling mega ultra
+
+81
+00:03:50,720 --> 00:03:54,480
+light grass right and then maybe it'll
+
+82
+00:03:53,000 --> 00:03:57,040
+it'll look
+
+83
+00:03:54,480 --> 00:04:00,400
+different all let's okay let's let's
+
+84
+00:03:57,040 --> 00:04:00,400
+let's try some
+
+85
+00:04:02,519 --> 00:04:08,079
+that is yeah that is indeed
+
+86
+00:04:04,840 --> 00:04:08,079
+espresso no
+
+87
+00:04:09,319 --> 00:04:12,319
+joke
+
+88
+00:04:14,200 --> 00:04:18,600
+scary all right you are adventures all
+
+89
+00:04:16,600 --> 00:04:23,520
+right well we I'll try some tropical
+
+90
+00:04:18,600 --> 00:04:25,680
+weather fruity blend from Onyx is it yes
+
+91
+00:04:23,520 --> 00:04:29,960
+is this is the fruity
+
+92
+00:04:25,680 --> 00:04:29,960
+blend all right
+
+93
+00:04:31,479 --> 00:04:36,080
+yeah okay what do you think Cheers
+
+94
+00:04:37,960 --> 00:04:44,680
+Cheers ooh those taste like that tastes
+
+95
+00:04:41,240 --> 00:04:48,720
+like shurikens to me that it's acidity
+
+96
+00:04:44,680 --> 00:04:52,080
+acidity forward clean silky finish so
+
+97
+00:04:48,720 --> 00:04:54,759
+much sweetness this is not bad this is
+
+98
+00:04:52,080 --> 00:04:57,039
+really good yeah are you kidding this is
+
+99
+00:04:54,759 --> 00:04:57,039
+really
+
+100
+00:04:58,199 --> 00:05:02,759
+good wow there's uh there's a lot of
+
+101
+00:05:00,919 --> 00:05:04,720
+nice acidity and Sweetness in tropical
+
+102
+00:05:02,759 --> 00:05:09,960
+weather that is totally coming out here
+
+103
+00:05:04,720 --> 00:05:09,960
+this is actually better as espresso than
+
+104
+00:05:10,000 --> 00:05:16,400
+pood okay same coffee yeah for the same
+
+105
+00:05:13,759 --> 00:05:19,240
+coffee like if you pull this as a PO
+
+106
+00:05:16,400 --> 00:05:21,800
+over it's not going to be this fru yeah
+
+107
+00:05:19,240 --> 00:05:24,720
+this coffee is really good uh like the
+
+108
+00:05:21,800 --> 00:05:27,960
+the tropical Blends pretty good on
+
+109
+00:05:24,720 --> 00:05:31,639
+espresso wow yeah well okay so let me
+
+110
+00:05:27,960 --> 00:05:31,639
+let this cool down some more taste it
+
+111
+00:05:31,759 --> 00:05:38,639
+fruit very fruit forward
+
+112
+00:05:35,560 --> 00:05:41,400
+yep so you you didn't need to make this
+
+113
+00:05:38,639 --> 00:05:41,400
+or did you need
+
+114
+00:05:41,919 --> 00:05:49,479
+to okay well uh apparently you can make
+
+115
+00:05:45,000 --> 00:05:51,440
+espresso on the m98 v as we have
+
+116
+00:05:49,479 --> 00:05:52,520
+demonstrated and we're not even at touch
+
+117
+00:05:51,440 --> 00:05:56,720
+like we still have we still have some
+
+118
+00:05:52,520 --> 00:05:56,720
+more room little we can go there
+
+119
+00:05:57,560 --> 00:06:03,319
+but really good yeah
+
+120
+00:06:00,160 --> 00:06:07,680
+wow one of thank you for watching
+
+121
+00:06:03,319 --> 00:06:07,680
+goodbye we'll have more videos
+

@@ -1,0 +1,1032 @@
+1
+00:00:01,199 --> 00:00:04,560
+you know pressure and flow profiling are
+
+2
+00:00:03,520 --> 00:00:06,480
+really cool things
+
+3
+00:00:04,560 --> 00:00:09,200
+it's awesome to be able to have a visual
+
+4
+00:00:06,480 --> 00:00:11,200
+representation of your data and look at
+
+5
+00:00:09,200 --> 00:00:13,120
+what you can do to improve your shot and
+
+6
+00:00:11,200 --> 00:00:14,799
+that's very apparent in a machine like
+
+7
+00:00:13,120 --> 00:00:17,680
+the decent de one
+
+8
+00:00:14,799 --> 00:00:19,600
+but in my opinion i think this is the
+
+9
+00:00:17,680 --> 00:00:22,080
+greatest feature of the de one
+
+10
+00:00:19,600 --> 00:00:23,439
+and today i'll be showing you why so for
+
+11
+00:00:22,080 --> 00:00:26,960
+those of you who don't know
+
+12
+00:00:23,439 --> 00:00:28,480
+when you buy a de1 you get a suitcase
+
+13
+00:00:26,960 --> 00:00:31,119
+this is what the machine ships and it
+
+14
+00:00:28,480 --> 00:00:33,280
+ships in this suitcase here
+
+15
+00:00:31,119 --> 00:00:36,000
+that has a cutout for everything and
+
+16
+00:00:33,280 --> 00:00:38,719
+this has crazy major implications
+
+17
+00:00:36,000 --> 00:00:39,760
+for businesses as well as enthusiasts
+
+18
+00:00:38,719 --> 00:00:41,600
+and i'll show you
+
+19
+00:00:39,760 --> 00:00:43,200
+i'll be talking about why i have two
+
+20
+00:00:41,600 --> 00:00:45,920
+reasons why i like this
+
+21
+00:00:43,200 --> 00:00:46,320
+so much the first reason is the fact
+
+22
+00:00:45,920 --> 00:00:49,760
+that
+
+23
+00:00:46,320 --> 00:00:53,440
+this entire setup here with the machine
+
+24
+00:00:49,760 --> 00:00:55,039
+is around 30 35 pounds it's insane to be
+
+25
+00:00:53,440 --> 00:00:57,920
+able to fit all of this stuff
+
+26
+00:00:55,039 --> 00:00:58,480
+in such a compact package all you have
+
+27
+00:00:57,920 --> 00:01:01,039
+to do
+
+28
+00:00:58,480 --> 00:01:03,280
+is you toss a grinder in your backpack
+
+29
+00:01:01,039 --> 00:01:05,439
+toss a scale in your backpack toss
+
+30
+00:01:03,280 --> 00:01:06,640
+tampers whatever you need in the
+
+31
+00:01:05,439 --> 00:01:09,920
+backpack and
+
+32
+00:01:06,640 --> 00:01:13,360
+you now have a sub 45 pound
+
+33
+00:01:09,920 --> 00:01:16,720
+setup you can bring anywhere everywhere
+
+34
+00:01:13,360 --> 00:01:19,040
+here is my backpack and
+
+35
+00:01:16,720 --> 00:01:19,920
+in the my backpack i have every single
+
+36
+00:01:19,040 --> 00:01:22,880
+thing that i need
+
+37
+00:01:19,920 --> 00:01:24,240
+for my espresso setup i have my niche
+
+38
+00:01:22,880 --> 00:01:28,080
+zero dosing cup
+
+39
+00:01:24,240 --> 00:01:28,880
+wpm picture niche zero a grinder our
+
+40
+00:01:28,080 --> 00:01:34,320
+grinder
+
+41
+00:01:28,880 --> 00:01:34,320
+right on this side i have my tamper
+
+42
+00:01:34,479 --> 00:01:41,680
+in here i have the little
+
+43
+00:01:38,880 --> 00:01:42,960
+wooden stand and then i also have my
+
+44
+00:01:41,680 --> 00:01:47,520
+acai lunar
+
+45
+00:01:42,960 --> 00:01:49,520
+so look at that in this
+
+46
+00:01:47,520 --> 00:01:50,799
+tiny backpack i'm able to fit everything
+
+47
+00:01:49,520 --> 00:01:54,000
+that i need to make
+
+48
+00:01:50,799 --> 00:01:57,040
+coffee combine it with
+
+49
+00:01:54,000 --> 00:02:00,719
+the suitcase and now
+
+50
+00:01:57,040 --> 00:02:04,320
+you have a portable setup that's around
+
+51
+00:02:00,719 --> 00:02:06,320
+45 pounds in two containers
+
+52
+00:02:04,320 --> 00:02:07,360
+first of all let's talk about setting
+
+53
+00:02:06,320 --> 00:02:09,360
+all of this up
+
+54
+00:02:07,360 --> 00:02:11,440
+my setup time for me i've gotten pretty
+
+55
+00:02:09,360 --> 00:02:13,520
+good at it it takes me about a minute
+
+56
+00:02:11,440 --> 00:02:15,280
+and a half to two minutes to actually
+
+57
+00:02:13,520 --> 00:02:16,959
+set up the machine entirely
+
+58
+00:02:15,280 --> 00:02:18,640
+starting up the machine until it's
+
+59
+00:02:16,959 --> 00:02:19,360
+heated up takes about i want to say
+
+60
+00:02:18,640 --> 00:02:22,400
+about four
+
+61
+00:02:19,360 --> 00:02:23,599
+ish minutes so you are you have
+
+62
+00:02:22,400 --> 00:02:25,360
+everything set up you can have
+
+63
+00:02:23,599 --> 00:02:26,480
+everything set up in about five minutes
+
+64
+00:02:25,360 --> 00:02:28,879
+in total
+
+65
+00:02:26,480 --> 00:02:30,000
+okay so let's briefly talk about the
+
+66
+00:02:28,879 --> 00:02:32,480
+suitcase
+
+67
+00:02:30,000 --> 00:02:33,120
+so this suitcase as i said is what comes
+
+68
+00:02:32,480 --> 00:02:35,280
+with it
+
+69
+00:02:33,120 --> 00:02:37,200
+um it's made of this interesting
+
+70
+00:02:35,280 --> 00:02:38,959
+textured material here and you have
+
+71
+00:02:37,200 --> 00:02:41,519
+swiveling wheels everywhere
+
+72
+00:02:38,959 --> 00:02:42,319
+you get the decent espresso logo as you
+
+73
+00:02:41,519 --> 00:02:44,400
+see there
+
+74
+00:02:42,319 --> 00:02:47,040
+it's also a nice cute touch that they
+
+75
+00:02:44,400 --> 00:02:48,959
+added the decent logo on the zippers
+
+76
+00:02:47,040 --> 00:02:50,080
+if i were to make a few complaints about
+
+77
+00:02:48,959 --> 00:02:53,440
+this backpack i
+
+78
+00:02:50,080 --> 00:02:55,120
+do wish that it wasn't so slippery
+
+79
+00:02:53,440 --> 00:02:57,599
+and really that could kind of be
+
+80
+00:02:55,120 --> 00:03:00,400
+mitigated if there was another handle
+
+81
+00:02:57,599 --> 00:03:01,920
+here on this side so carrying it i could
+
+82
+00:03:00,400 --> 00:03:03,519
+just carry it like this
+
+83
+00:03:01,920 --> 00:03:06,000
+right now i kind of have to carry it all
+
+84
+00:03:03,519 --> 00:03:08,000
+by one hand luckily this machine is not
+
+85
+00:03:06,000 --> 00:03:10,480
+that heavy you know 30-ish pounds
+
+86
+00:03:08,000 --> 00:03:12,159
+so it's pretty manageable for me at
+
+87
+00:03:10,480 --> 00:03:14,959
+least but i do wish
+
+88
+00:03:12,159 --> 00:03:16,159
+if maybe this material wasn't so
+
+89
+00:03:14,959 --> 00:03:18,159
+slippery or
+
+90
+00:03:16,159 --> 00:03:20,640
+this part had a handle we would be able
+
+91
+00:03:18,159 --> 00:03:22,080
+to carry the machine around a lot so
+
+92
+00:03:20,640 --> 00:03:24,000
+if you're catering you know you don't
+
+93
+00:03:22,080 --> 00:03:27,040
+run the risk of accidentally dropping
+
+94
+00:03:24,000 --> 00:03:29,519
+your machine other things to note
+
+95
+00:03:27,040 --> 00:03:33,519
+i've been taking the plastic off of here
+
+96
+00:03:29,519 --> 00:03:36,959
+this handle is really good it locks in
+
+97
+00:03:33,519 --> 00:03:39,120
+also really nice touch about how there
+
+98
+00:03:36,959 --> 00:03:40,720
+are individually cut out slots in terms
+
+99
+00:03:39,120 --> 00:03:43,519
+of foam in terms of
+
+100
+00:03:40,720 --> 00:03:46,319
+uh there's like this other i think nylon
+
+101
+00:03:43,519 --> 00:03:50,159
+type of material in here that
+
+102
+00:03:46,319 --> 00:03:53,120
+uh that houses the foam
+
+103
+00:03:50,159 --> 00:03:55,360
+so foam here and then there's a cutout
+
+104
+00:03:53,120 --> 00:03:55,360
+here
+
+105
+00:03:55,840 --> 00:03:59,200
+this is really sturdy so just make sure
+
+106
+00:03:57,680 --> 00:04:00,400
+when they probably ship the machine to
+
+107
+00:03:59,200 --> 00:04:02,480
+you that it
+
+108
+00:04:00,400 --> 00:04:04,159
+is nice and sturdy but it's really cool
+
+109
+00:04:02,480 --> 00:04:05,040
+that everything comes in these pre-cut
+
+110
+00:04:04,159 --> 00:04:08,080
+out slots
+
+111
+00:04:05,040 --> 00:04:10,159
+so items such as your portafilter drip
+
+112
+00:04:08,080 --> 00:04:12,159
+tray all of that fit in snugly
+
+113
+00:04:10,159 --> 00:04:13,519
+and you can feel confident about moving
+
+114
+00:04:12,159 --> 00:04:16,239
+your machine around
+
+115
+00:04:13,519 --> 00:04:16,959
+okay real quick size comparison between
+
+116
+00:04:16,239 --> 00:04:19,680
+something like
+
+117
+00:04:16,959 --> 00:04:21,840
+a gadget classic pro or ranchelio silvia
+
+118
+00:04:19,680 --> 00:04:25,040
+which is about the same size of this
+
+119
+00:04:21,840 --> 00:04:25,759
+to the de1 as you see this is slightly
+
+120
+00:04:25,040 --> 00:04:27,280
+taller
+
+121
+00:04:25,759 --> 00:04:30,000
+it's also a little bit lighter as well
+
+122
+00:04:27,280 --> 00:04:32,560
+but almost similar footprints
+
+123
+00:04:30,000 --> 00:04:33,280
+but we're talking a lot more performance
+
+124
+00:04:32,560 --> 00:04:35,600
+out of this guy
+
+125
+00:04:33,280 --> 00:04:36,479
+especially when it comes to steaming and
+
+126
+00:04:35,600 --> 00:04:39,120
+repeating
+
+127
+00:04:36,479 --> 00:04:40,960
+shots and doing back-to-back shots so if
+
+128
+00:04:39,120 --> 00:04:42,320
+you're looking at that compact setup to
+
+129
+00:04:40,960 --> 00:04:45,199
+bring to
+
+130
+00:04:42,320 --> 00:04:45,919
+a party or whatever this is honestly
+
+131
+00:04:45,199 --> 00:04:47,199
+amazing
+
+132
+00:04:45,919 --> 00:04:48,960
+we're talking a machine that's about
+
+133
+00:04:47,199 --> 00:04:52,479
+half the size half the way as
+
+134
+00:04:48,960 --> 00:04:56,160
+a linea mini and bianca we're talking
+
+135
+00:04:52,479 --> 00:04:58,639
+i can fit the backpack and the suitcase
+
+136
+00:04:56,160 --> 00:04:59,759
+in basically the same amount of weight
+
+137
+00:04:58,639 --> 00:05:01,520
+and footprint
+
+138
+00:04:59,759 --> 00:05:03,680
+as it would be just to take one of those
+
+139
+00:05:01,520 --> 00:05:05,039
+machines alone if i wanted to serve a
+
+140
+00:05:03,680 --> 00:05:06,960
+pop-up or something of course it's not a
+
+141
+00:05:05,039 --> 00:05:07,199
+double boiler and honestly i think this
+
+142
+00:05:06,960 --> 00:05:10,080
+is
+
+143
+00:05:07,199 --> 00:05:11,120
+fast enough for dinner parties maybe if
+
+144
+00:05:10,080 --> 00:05:12,880
+you had a line of people
+
+145
+00:05:11,120 --> 00:05:14,560
+who you were catering for you would need
+
+146
+00:05:12,880 --> 00:05:16,800
+something like a double boiler
+
+147
+00:05:14,560 --> 00:05:18,240
+but in the purposes of for the purposes
+
+148
+00:05:16,800 --> 00:05:19,440
+of this what really is actually taking
+
+149
+00:05:18,240 --> 00:05:22,080
+the longest amount of time
+
+150
+00:05:19,440 --> 00:05:22,960
+in your drink preparation is mainly the
+
+151
+00:05:22,080 --> 00:05:24,320
+fact that
+
+152
+00:05:22,960 --> 00:05:26,160
+you can use these super long
+
+153
+00:05:24,320 --> 00:05:27,440
+pre-infusion profiles and that's what
+
+154
+00:05:26,160 --> 00:05:29,199
+takes the longest time like
+
+155
+00:05:27,440 --> 00:05:30,720
+if i use profiles that i prefer that
+
+156
+00:05:29,199 --> 00:05:33,280
+actually is taking longer
+
+157
+00:05:30,720 --> 00:05:33,759
+to pull the shot than to actually steam
+
+158
+00:05:33,280 --> 00:05:36,080
+the milk
+
+159
+00:05:33,759 --> 00:05:37,759
+so you might be asking why is it
+
+160
+00:05:36,080 --> 00:05:38,720
+important that we can actually bring a
+
+161
+00:05:37,759 --> 00:05:41,840
+machine like this
+
+162
+00:05:38,720 --> 00:05:44,160
+around well two things one is if you are
+
+163
+00:05:41,840 --> 00:05:44,960
+a business such as a small cafe or
+
+164
+00:05:44,160 --> 00:05:46,880
+roaster
+
+165
+00:05:44,960 --> 00:05:48,479
+you now have the ability to have a
+
+166
+00:05:46,880 --> 00:05:50,240
+machine that you can bring between your
+
+167
+00:05:48,479 --> 00:05:53,360
+roaster and your cafe
+
+168
+00:05:50,240 --> 00:05:54,160
+you can then basically diagnose what
+
+169
+00:05:53,360 --> 00:05:56,080
+your beans
+
+170
+00:05:54,160 --> 00:05:58,160
+should taste like and then you can take
+
+171
+00:05:56,080 --> 00:05:59,360
+that exact profile you build out and
+
+172
+00:05:58,160 --> 00:06:02,000
+maybe apply that to
+
+173
+00:05:59,360 --> 00:06:03,120
+a slayer or lar marzocco machine or even
+
+174
+00:06:02,000 --> 00:06:05,840
+vice versa
+
+175
+00:06:03,120 --> 00:06:06,639
+this will really let you have that lower
+
+176
+00:06:05,840 --> 00:06:08,639
+commitment
+
+177
+00:06:06,639 --> 00:06:10,160
+in terms of financial commitment but
+
+178
+00:06:08,639 --> 00:06:12,960
+also have the precision
+
+179
+00:06:10,160 --> 00:06:13,919
+uh to test your product if you're like
+
+180
+00:06:12,960 --> 00:06:15,600
+me who was thinking
+
+181
+00:06:13,919 --> 00:06:17,199
+i was thinking about doing a small
+
+182
+00:06:15,600 --> 00:06:19,600
+little fun coffee brand
+
+183
+00:06:17,199 --> 00:06:20,240
+i now have a machine i can bring to a
+
+184
+00:06:19,600 --> 00:06:22,800
+roaster
+
+185
+00:06:20,240 --> 00:06:24,800
+to go and test out the products and
+
+186
+00:06:22,800 --> 00:06:25,840
+basically emulate a ton of machines i
+
+187
+00:06:24,800 --> 00:06:28,000
+can emulate
+
+188
+00:06:25,840 --> 00:06:29,759
+an e61 i can emulate a lever i can
+
+189
+00:06:28,000 --> 00:06:32,400
+emulate a slayer and i can see
+
+190
+00:06:29,759 --> 00:06:33,759
+the beans that i roast what does it
+
+191
+00:06:32,400 --> 00:06:34,880
+taste like under all those different
+
+192
+00:06:33,759 --> 00:06:37,039
+types of profiles
+
+193
+00:06:34,880 --> 00:06:38,080
+my favorite favorite part about being
+
+194
+00:06:37,039 --> 00:06:40,000
+able to do this
+
+195
+00:06:38,080 --> 00:06:41,120
+is the fact that if you're trying to
+
+196
+00:06:40,000 --> 00:06:42,800
+teach your friends
+
+197
+00:06:41,120 --> 00:06:44,960
+if you're an enthusiast you want to
+
+198
+00:06:42,800 --> 00:06:47,280
+teach your friends all about espresso
+
+199
+00:06:44,960 --> 00:06:49,599
+this is an incredibly great teaching
+
+200
+00:06:47,280 --> 00:06:50,000
+tool to be able to just visually show
+
+201
+00:06:49,599 --> 00:06:53,520
+them
+
+202
+00:06:50,000 --> 00:06:55,360
+on a graph what is going on in a shot
+
+203
+00:06:53,520 --> 00:06:57,520
+and that'll just basically tell them hey
+
+204
+00:06:55,360 --> 00:06:59,360
+did you grind too coarse grind you fine
+
+205
+00:06:57,520 --> 00:07:00,960
+and then show them what is that
+
+206
+00:06:59,360 --> 00:07:02,639
+influence in terms of taste
+
+207
+00:07:00,960 --> 00:07:04,000
+that's really cool too additionally
+
+208
+00:07:02,639 --> 00:07:05,840
+speaking maybe your friends weren't if
+
+209
+00:07:04,000 --> 00:07:06,960
+your friends weren't so into espresso or
+
+210
+00:07:05,840 --> 00:07:09,199
+something like that
+
+211
+00:07:06,960 --> 00:07:10,240
+they i feel like most people really like
+
+212
+00:07:09,199 --> 00:07:11,840
+latte art
+
+213
+00:07:10,240 --> 00:07:13,919
+i don't really think there's another
+
+214
+00:07:11,840 --> 00:07:16,080
+package that's this compact
+
+215
+00:07:13,919 --> 00:07:17,680
+that has this amount of steaming power
+
+216
+00:07:16,080 --> 00:07:20,319
+or really the quality
+
+217
+00:07:17,680 --> 00:07:21,520
+of steam for someone to learn latte art
+
+218
+00:07:20,319 --> 00:07:23,759
+or for you to really
+
+219
+00:07:21,520 --> 00:07:24,800
+be able to just show them hey i have a
+
+220
+00:07:23,759 --> 00:07:26,720
+portable system
+
+221
+00:07:24,800 --> 00:07:28,639
+i'll show you how to make some latte art
+
+222
+00:07:26,720 --> 00:07:32,000
+and it's super fun to be able to do that
+
+223
+00:07:28,639 --> 00:07:33,680
+so for me it's both looking at it from
+
+224
+00:07:32,000 --> 00:07:35,440
+maybe a more practical business
+
+225
+00:07:33,680 --> 00:07:37,120
+perspective which i feel is very obvious
+
+226
+00:07:35,440 --> 00:07:39,199
+but personally speaking
+
+227
+00:07:37,120 --> 00:07:40,639
+it's so much fun to just lug this guy
+
+228
+00:07:39,199 --> 00:07:42,639
+around it's not even lugging it's just
+
+229
+00:07:40,639 --> 00:07:45,199
+you toss it in the suitcase
+
+230
+00:07:42,639 --> 00:07:46,319
+put it in your trunk and you have a
+
+231
+00:07:45,199 --> 00:07:48,160
+really great setup
+
+232
+00:07:46,319 --> 00:07:49,759
+especially if you have a smaller grinder
+
+233
+00:07:48,160 --> 00:07:51,199
+like the niche zero and you have all
+
+234
+00:07:49,759 --> 00:07:53,440
+these great high quality
+
+235
+00:07:51,199 --> 00:07:54,960
+uh accessories like a wpm picture the
+
+236
+00:07:53,440 --> 00:07:56,639
+decent tamper the lunar
+
+237
+00:07:54,960 --> 00:07:58,080
+it all fits in your backpack you now
+
+238
+00:07:56,639 --> 00:08:01,840
+have a setup that's about
+
+239
+00:07:58,080 --> 00:08:03,759
+45 pounds max but really in two
+
+240
+00:08:01,840 --> 00:08:05,440
+containers your backpack and your
+
+241
+00:08:03,759 --> 00:08:08,639
+suitcase that you can now bring
+
+242
+00:08:05,440 --> 00:08:10,400
+everywhere so for me that's the funnest
+
+243
+00:08:08,639 --> 00:08:13,280
+that's the most fun part about this
+
+244
+00:08:10,400 --> 00:08:14,720
+all and i love the fact that i can do
+
+245
+00:08:13,280 --> 00:08:16,800
+that with this machine
+
+246
+00:08:14,720 --> 00:08:18,720
+i really hope maybe in the future people
+
+247
+00:08:16,800 --> 00:08:19,680
+start making more modular designs where
+
+248
+00:08:18,720 --> 00:08:21,360
+they can move
+
+249
+00:08:19,680 --> 00:08:23,360
+you can remove different pieces stick
+
+250
+00:08:21,360 --> 00:08:23,919
+them in slots and that would be awesome
+
+251
+00:08:23,360 --> 00:08:26,400
+to see
+
+252
+00:08:23,919 --> 00:08:28,080
+uh trickle down to other machines but
+
+253
+00:08:26,400 --> 00:08:28,800
+this is so far the only machine on the
+
+254
+00:08:28,080 --> 00:08:30,960
+market
+
+255
+00:08:28,800 --> 00:08:31,840
+that you can really do that in you can
+
+256
+00:08:30,960 --> 00:08:34,479
+disassemble it
+
+257
+00:08:31,840 --> 00:08:37,279
+toss in a suitcase and bring a cafe with
+
+258
+00:08:34,479 --> 00:08:37,279
+you
+

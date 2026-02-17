@@ -1,0 +1,568 @@
+1
+00:00:00,120 --> 00:00:04,680
+all right what are we looking at this is
+
+2
+00:00:02,879 --> 00:00:05,700
+the latest unreleased version of the
+
+3
+00:00:04,680 --> 00:00:09,660
+umiko
+
+4
+00:00:05,700 --> 00:00:12,000
+it's a 58 millimeter automatic wtt tool
+
+5
+00:00:09,660 --> 00:00:14,219
+this latest version has a stationary
+
+6
+00:00:12,000 --> 00:00:16,260
+needle to get you better distribution
+
+7
+00:00:14,219 --> 00:00:18,600
+around the edges of the basket and this
+
+8
+00:00:16,260 --> 00:00:21,300
+has a really wide 58.5 millimeter needle
+
+9
+00:00:18,600 --> 00:00:22,380
+spread so you get the whole basket fully
+
+10
+00:00:21,300 --> 00:00:24,779
+integrated
+
+11
+00:00:22,380 --> 00:00:27,539
+the latest version also has free people
+
+12
+00:00:24,779 --> 00:00:28,800
+that want to spin got the collar but
+
+13
+00:00:27,539 --> 00:00:31,099
+also got the nice little ergonomic
+
+14
+00:00:28,800 --> 00:00:31,099
+handle
+
+15
+00:00:31,140 --> 00:00:36,000
+fully 3D printed except for the screws
+
+16
+00:00:33,360 --> 00:00:38,100
+and needles and yeah then you just you
+
+17
+00:00:36,000 --> 00:00:40,020
+print out whatever base you need for the
+
+18
+00:00:38,100 --> 00:00:41,760
+depth of basket that you have yeah yeah
+
+19
+00:00:40,020 --> 00:00:43,260
+this is the latest one people have been
+
+20
+00:00:41,760 --> 00:00:45,300
+making suggestions for how to get it
+
+21
+00:00:43,260 --> 00:00:47,640
+smoother or get the distribution more
+
+22
+00:00:45,300 --> 00:00:49,680
+even and so trying to just get those
+
+23
+00:00:47,640 --> 00:00:52,079
+last little improvements in we're just
+
+24
+00:00:49,680 --> 00:00:54,260
+going to do a quick demo so you I'm a
+
+25
+00:00:52,079 --> 00:00:56,760
+real person yeah
+
+26
+00:00:54,260 --> 00:01:00,300
+this is your design yeah design do me
+
+27
+00:00:56,760 --> 00:01:02,280
+cooked uh yes which is like a community
+
+28
+00:01:00,300 --> 00:01:04,379
+thing people ought to have an affordable
+
+29
+00:01:02,280 --> 00:01:05,540
+way to do something like the other
+
+30
+00:01:04,379 --> 00:01:08,820
+product
+
+31
+00:01:05,540 --> 00:01:11,180
+okay yeah but yeah we'll do a quick
+
+32
+00:01:08,820 --> 00:01:13,380
+little demo
+
+33
+00:01:11,180 --> 00:01:15,360
+grinding it I'll put all the everything
+
+34
+00:01:13,380 --> 00:01:17,159
+in the link in the description so you
+
+35
+00:01:15,360 --> 00:01:19,979
+guys can check it out but
+
+36
+00:01:17,159 --> 00:01:22,740
+probably take you like a day to 3D print
+
+37
+00:01:19,979 --> 00:01:24,060
+hair printing all of that gotta make
+
+38
+00:01:22,740 --> 00:01:26,180
+sure your printer is really well dialed
+
+39
+00:01:24,060 --> 00:01:26,180
+in
+
+40
+00:01:27,119 --> 00:01:31,020
+100 things so usually what I would do is
+
+41
+00:01:28,740 --> 00:01:33,060
+I would take my nine prong wdt like that
+
+42
+00:01:31,020 --> 00:01:34,500
+and manually do it but you know there is
+
+43
+00:01:33,060 --> 00:01:36,240
+some skill involved but you got to
+
+44
+00:01:34,500 --> 00:01:37,860
+figure out how to break and the patterns
+
+45
+00:01:36,240 --> 00:01:39,780
+and everything The Depths but yeah maybe
+
+46
+00:01:37,860 --> 00:01:41,880
+you're sleepy in the morning you just
+
+47
+00:01:39,780 --> 00:01:44,100
+want your coffee right
+
+48
+00:01:41,880 --> 00:01:45,659
+there so instead what you can do is so
+
+49
+00:01:44,100 --> 00:01:47,880
+let's like look look at that that is not
+
+50
+00:01:45,659 --> 00:01:50,420
+nice looking so you take one of these
+
+51
+00:01:47,880 --> 00:01:50,420
+well
+
+52
+00:01:50,479 --> 00:01:57,500
+is it on there
+
+53
+00:01:53,460 --> 00:01:57,500
+give it a bunch of turns at least eight
+
+54
+00:01:57,560 --> 00:02:02,640
+and you're getting uh deep and you're
+
+55
+00:02:01,020 --> 00:02:03,960
+getting different depths right yeah I
+
+56
+00:02:02,640 --> 00:02:05,280
+got two needle lengths so you're getting
+
+57
+00:02:03,960 --> 00:02:08,000
+deep and a little bit of the top
+
+58
+00:02:05,280 --> 00:02:08,000
+breaking as well
+
+59
+00:02:09,440 --> 00:02:14,520
+give it there now it's all fixed level
+
+60
+00:02:12,420 --> 00:02:16,200
+we'll give it like a little tap
+
+61
+00:02:14,520 --> 00:02:17,760
+looking pretty good
+
+62
+00:02:16,200 --> 00:02:19,040
+you just give it a tap and pull your
+
+63
+00:02:17,760 --> 00:02:22,680
+shot
+
+64
+00:02:19,040 --> 00:02:24,959
+so this is bringing you know at least
+
+65
+00:02:22,680 --> 00:02:27,360
+much more consistent repeatability
+
+66
+00:02:24,959 --> 00:02:30,660
+because you just need to stick it on and
+
+67
+00:02:27,360 --> 00:02:33,540
+turn it a bunch of times yes when you're
+
+68
+00:02:30,660 --> 00:02:36,120
+doing a WDC your hand like you literally
+
+69
+00:02:33,540 --> 00:02:37,680
+are not gonna be as consistent as this
+
+70
+00:02:36,120 --> 00:02:40,620
+is so
+
+71
+00:02:37,680 --> 00:02:42,480
+this is giving you a consistency that
+
+72
+00:02:40,620 --> 00:02:44,160
+you know we don't we don't have you know
+
+73
+00:02:42,480 --> 00:02:45,540
+yeah it might be hard to learn you can
+
+74
+00:02:44,160 --> 00:02:47,099
+totally get really consistent
+
+75
+00:02:45,540 --> 00:02:48,239
+traditional stuff
+
+76
+00:02:47,099 --> 00:02:50,160
+um but yeah you have to be really
+
+77
+00:02:48,239 --> 00:02:51,360
+focused and know what you're doing
+
+78
+00:02:50,160 --> 00:02:52,920
+um whereas this it's like Mindless just
+
+79
+00:02:51,360 --> 00:02:54,959
+give it a bunch of turns and it may not
+
+80
+00:02:52,920 --> 00:02:56,040
+you can probably do better with a manual
+
+81
+00:02:54,959 --> 00:02:57,540
+tool
+
+82
+00:02:56,040 --> 00:02:59,400
+um but you can get the same result every
+
+83
+00:02:57,540 --> 00:03:00,900
+time yeah so that's the advantage of
+
+84
+00:02:59,400 --> 00:03:03,840
+this and also
+
+85
+00:03:00,900 --> 00:03:05,280
+um I think it's really fun like this is
+
+86
+00:03:03,840 --> 00:03:06,720
+actually really like it feels good to
+
+87
+00:03:05,280 --> 00:03:08,900
+use like I mean it's a fidget toy too
+
+88
+00:03:06,720 --> 00:03:08,900
+yeah
+
+89
+00:03:09,660 --> 00:03:13,140
+and also you know
+
+90
+00:03:11,819 --> 00:03:14,220
+you can possible or get some cooler
+
+91
+00:03:13,140 --> 00:03:15,840
+colors when you print it out yeah
+
+92
+00:03:14,220 --> 00:03:17,940
+whatever colors you want mattress setup
+
+93
+00:03:15,840 --> 00:03:19,620
+wait you know how many times how much
+
+94
+00:03:17,940 --> 00:03:22,200
+how much time did it take you to make
+
+95
+00:03:19,620 --> 00:03:24,300
+this or like iterate I mean this I'm
+
+96
+00:03:22,200 --> 00:03:25,920
+calling this V2 but this is
+
+97
+00:03:24,300 --> 00:03:28,739
+realistically probably like 10
+
+98
+00:03:25,920 --> 00:03:31,140
+iterations okay something like that
+
+99
+00:03:28,739 --> 00:03:33,239
+um yeah you know easily like
+
+100
+00:03:31,140 --> 00:03:37,099
+a couple months of like development time
+
+101
+00:03:33,239 --> 00:03:37,099
+getting it to where it is now yeah but
+
+102
+00:03:47,659 --> 00:03:52,819
+show me all the mix on printables it's
+
+103
+00:03:49,860 --> 00:03:52,819
+been super fun interactions
+
+104
+00:03:54,560 --> 00:03:57,689
+[Music]
+
+105
+00:03:58,099 --> 00:04:02,700
+you're protect the needles with these
+
+106
+00:04:00,239 --> 00:04:05,400
+longer lugs here yeah because like for
+
+107
+00:04:02,700 --> 00:04:07,080
+that one it's kind of hard to aim
+
+108
+00:04:05,400 --> 00:04:10,099
+yourself if you miss a little then boom
+
+109
+00:04:07,080 --> 00:04:10,099
+you just screwed a needle yeah
+
+110
+00:04:13,400 --> 00:04:17,400
+once you get some better material for
+
+111
+00:04:15,540 --> 00:04:19,620
+this it'll feel so good though oh
+
+112
+00:04:17,400 --> 00:04:21,180
+definitely because even though it feels
+
+113
+00:04:19,620 --> 00:04:22,979
+pretty good as it is yeah but but you
+
+114
+00:04:21,180 --> 00:04:26,419
+know put something something a little
+
+115
+00:04:22,979 --> 00:04:26,419
+bit more self-lubricating yeah
+
+116
+00:04:27,120 --> 00:04:30,540
+I also like that you know it's not
+
+117
+00:04:29,100 --> 00:04:34,139
+putting out the cool colors I want one
+
+118
+00:04:30,540 --> 00:04:35,880
+like purple or pink pink and blue
+
+119
+00:04:34,139 --> 00:04:37,979
+and I designed the small knob just
+
+120
+00:04:35,880 --> 00:04:39,900
+because I don't but with the the moon
+
+121
+00:04:37,979 --> 00:04:41,820
+maker the ergonomics of twisting your
+
+122
+00:04:39,900 --> 00:04:43,259
+wrist like kind of flicking it yeah yeah
+
+123
+00:04:41,820 --> 00:04:46,080
+because you don't know much because
+
+124
+00:04:43,259 --> 00:04:47,340
+because you lose a stroke yeah yeah
+
+125
+00:04:46,080 --> 00:04:48,780
+you're only getting like maybe half a
+
+126
+00:04:47,340 --> 00:04:51,300
+turn each time you do that you can just
+
+127
+00:04:48,780 --> 00:04:52,440
+do like and this yeah you know it's a
+
+128
+00:04:51,300 --> 00:04:54,479
+small little handle you get this like
+
+129
+00:04:52,440 --> 00:04:56,040
+delicate little stirring motion I kind
+
+130
+00:04:54,479 --> 00:04:58,740
+of wanted to
+
+131
+00:04:56,040 --> 00:04:59,820
+I wanted to be inspired by like you know
+
+132
+00:04:58,740 --> 00:05:01,979
+the motion that you have when you're
+
+133
+00:04:59,820 --> 00:05:04,860
+doing traditional wdt with these little
+
+134
+00:05:01,979 --> 00:05:06,180
+tools it's this delicate little Fiona I
+
+135
+00:05:04,860 --> 00:05:07,680
+kind of wanted to emulate that with the
+
+136
+00:05:06,180 --> 00:05:10,199
+oh that's all you yeah that's why you
+
+137
+00:05:07,680 --> 00:05:11,960
+made this so small yeah
+
+138
+00:05:10,199 --> 00:05:17,290
+foreign
+
+139
+00:05:11,960 --> 00:05:17,290
+[Laughter]
+
+140
+00:05:22,280 --> 00:05:27,419
+like where can I find a file if you go
+
+141
+00:05:25,139 --> 00:05:30,680
+to printables.com yeah and you search
+
+142
+00:05:27,419 --> 00:05:30,680
+the Umi code um
+

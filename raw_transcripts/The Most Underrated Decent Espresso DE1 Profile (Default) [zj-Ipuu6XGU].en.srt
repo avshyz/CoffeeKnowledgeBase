@@ -1,0 +1,1488 @@
+1
+00:00:00,080 --> 00:00:03,840
+hey everyone brian here i'm gonna be
+
+2
+00:00:01,920 --> 00:00:06,080
+making a series of videos covering a lot
+
+3
+00:00:03,840 --> 00:00:08,320
+of the profiles that i really like on
+
+4
+00:00:06,080 --> 00:00:10,080
+the decent espresso de one so we'll be
+
+5
+00:00:08,320 --> 00:00:11,840
+going over what those profiles are what
+
+6
+00:00:10,080 --> 00:00:12,799
+the steps are what are the parameters in
+
+7
+00:00:11,840 --> 00:00:14,960
+those profiles
+
+8
+00:00:12,799 --> 00:00:17,039
+and of course what is my experience in
+
+9
+00:00:14,960 --> 00:00:19,439
+using them and i think a
+
+10
+00:00:17,039 --> 00:00:20,240
+great way to kick all of this off is to
+
+11
+00:00:19,439 --> 00:00:24,000
+just talk
+
+12
+00:00:20,240 --> 00:00:26,000
+about the default profile on the de1
+
+13
+00:00:24,000 --> 00:00:27,680
+we'll just be going through well why do
+
+14
+00:00:26,000 --> 00:00:30,000
+i think default is so underrated
+
+15
+00:00:27,680 --> 00:00:31,760
+going over what is going on in the
+
+16
+00:00:30,000 --> 00:00:33,040
+default profile then we'll compare to
+
+17
+00:00:31,760 --> 00:00:35,520
+something really popular
+
+18
+00:00:33,040 --> 00:00:37,920
+like the londinium profile and also
+
+19
+00:00:35,520 --> 00:00:38,960
+another beginner or basic profile which
+
+20
+00:00:37,920 --> 00:00:41,440
+is gentle and
+
+21
+00:00:38,960 --> 00:00:43,600
+sweet default in my opinion often gets
+
+22
+00:00:41,440 --> 00:00:44,320
+overshadowed by those other more popular
+
+23
+00:00:43,600 --> 00:00:46,879
+profiles
+
+24
+00:00:44,320 --> 00:00:49,360
+because well of its description this
+
+25
+00:00:46,879 --> 00:00:51,520
+profile is gentle on the coffee puck and
+
+26
+00:00:49,360 --> 00:00:52,399
+not too demanding on the barista
+
+27
+00:00:51,520 --> 00:00:54,399
+produces a
+
+28
+00:00:52,399 --> 00:00:56,320
+very acceptable espresso in a wide
+
+29
+00:00:54,399 --> 00:00:56,879
+variety of settings so i think what's
+
+30
+00:00:56,320 --> 00:00:58,879
+happening
+
+31
+00:00:56,879 --> 00:01:00,079
+is a lot of people who obviously are
+
+32
+00:00:58,879 --> 00:01:01,840
+picking up something like this
+
+33
+00:01:00,079 --> 00:01:03,120
+is you're not a beginner right you don't
+
+34
+00:01:01,840 --> 00:01:05,040
+want to use why use something like
+
+35
+00:01:03,120 --> 00:01:08,240
+default when you use something fancy
+
+36
+00:01:05,040 --> 00:01:10,960
+or an advanced profile like blooming or
+
+37
+00:01:08,240 --> 00:01:12,720
+londinium or cremina and that actually
+
+38
+00:01:10,960 --> 00:01:14,080
+happened to me is i didn't really touch
+
+39
+00:01:12,720 --> 00:01:15,520
+default until
+
+40
+00:01:14,080 --> 00:01:18,400
+many months into ownership of the
+
+41
+00:01:15,520 --> 00:01:19,119
+machine and i am going to tell you that
+
+42
+00:01:18,400 --> 00:01:21,840
+it is a
+
+43
+00:01:19,119 --> 00:01:23,680
+very very competent profile try and just
+
+44
+00:01:21,840 --> 00:01:25,600
+go back to default and see what
+
+45
+00:01:23,680 --> 00:01:27,680
+happens okay so this is what's going on
+
+46
+00:01:25,600 --> 00:01:28,960
+in the default profile so as you see
+
+47
+00:01:27,680 --> 00:01:32,159
+here this is a pressure
+
+48
+00:01:28,960 --> 00:01:34,000
+profile and basically this line here is
+
+49
+00:01:32,159 --> 00:01:36,320
+going to be how the pressure ramps
+
+50
+00:01:34,000 --> 00:01:37,040
+in the machine so the very first thing
+
+51
+00:01:36,320 --> 00:01:38,960
+that you'll see
+
+52
+00:01:37,040 --> 00:01:40,640
+here is that you're going to run at 4
+
+53
+00:01:38,960 --> 00:01:44,000
+milliliters per second
+
+54
+00:01:40,640 --> 00:01:44,960
+then it's going to ramp up to 8.6 bars
+
+55
+00:01:44,000 --> 00:01:46,720
+once your pressure
+
+56
+00:01:44,960 --> 00:01:48,320
+exceeds four bars you're gonna see your
+
+57
+00:01:46,720 --> 00:01:51,200
+flow rate drop a little
+
+58
+00:01:48,320 --> 00:01:51,920
+and then it's going to decline towards
+
+59
+00:01:51,200 --> 00:01:54,960
+six bars
+
+60
+00:01:51,920 --> 00:01:57,520
+that is basically the default profile
+
+61
+00:01:54,960 --> 00:01:58,000
+it's very very straightforward so this
+
+62
+00:01:57,520 --> 00:02:00,079
+is why
+
+63
+00:01:58,000 --> 00:02:01,680
+i like default so much in my experience
+
+64
+00:02:00,079 --> 00:02:04,640
+of using default it is one of the most
+
+65
+00:02:01,680 --> 00:02:06,560
+versatile profiles regardless of what
+
+66
+00:02:04,640 --> 00:02:07,520
+grinder you have regardless of what
+
+67
+00:02:06,560 --> 00:02:09,119
+drink you are
+
+68
+00:02:07,520 --> 00:02:10,720
+making you are always going to get
+
+69
+00:02:09,119 --> 00:02:12,400
+something that is very very
+
+70
+00:02:10,720 --> 00:02:14,160
+competent of course depends on what
+
+71
+00:02:12,400 --> 00:02:15,840
+coffee you're using default just
+
+72
+00:02:14,160 --> 00:02:17,200
+gives you a good baseline in
+
+73
+00:02:15,840 --> 00:02:19,120
+understanding what a coffee
+
+74
+00:02:17,200 --> 00:02:21,200
+should taste like then you can kind of
+
+75
+00:02:19,120 --> 00:02:23,360
+decide okay do i need to run
+
+76
+00:02:21,200 --> 00:02:25,599
+something that requires more extraction
+
+77
+00:02:23,360 --> 00:02:28,080
+or do i want to bring more sweetness in
+
+78
+00:02:25,599 --> 00:02:29,120
+and you kind of go from there so for me
+
+79
+00:02:28,080 --> 00:02:31,360
+i'd like to dial in
+
+80
+00:02:29,120 --> 00:02:32,720
+now starting with default just to see
+
+81
+00:02:31,360 --> 00:02:33,040
+what the heck does this coffee taste
+
+82
+00:02:32,720 --> 00:02:34,959
+like
+
+83
+00:02:33,040 --> 00:02:36,959
+and then i fine tune to my own
+
+84
+00:02:34,959 --> 00:02:39,599
+preferences so i've prepped a puck here
+
+85
+00:02:36,959 --> 00:02:40,720
+i'm using gmc from cafe lusso very very
+
+86
+00:02:39,599 --> 00:02:43,760
+forgiving blend i'm
+
+87
+00:02:40,720 --> 00:02:45,440
+really a huge fan of it and here is just
+
+88
+00:02:43,760 --> 00:02:46,640
+the default profile as you can see here
+
+89
+00:02:45,440 --> 00:02:48,400
+i'm going to pull a shot
+
+90
+00:02:46,640 --> 00:02:49,680
+and i'm not even sure if i'm dialed in
+
+91
+00:02:48,400 --> 00:02:51,599
+but default
+
+92
+00:02:49,680 --> 00:02:53,680
+if i'm grinding fine enough will take
+
+93
+00:02:51,599 --> 00:02:56,560
+care of a lot of things for me so
+
+94
+00:02:53,680 --> 00:02:57,599
+let's go i'm pulling shot here so now we
+
+95
+00:02:56,560 --> 00:03:00,319
+are
+
+96
+00:02:57,599 --> 00:03:01,360
+just going at that flat four mils per
+
+97
+00:03:00,319 --> 00:03:04,560
+second
+
+98
+00:03:01,360 --> 00:03:05,440
+then where once we reach above four bars
+
+99
+00:03:04,560 --> 00:03:09,599
+of pressure
+
+100
+00:03:05,440 --> 00:03:12,400
+it's going to then ramp up to 8.6 bars
+
+101
+00:03:09,599 --> 00:03:12,959
+so now it is ramping up and we're gonna
+
+102
+00:03:12,400 --> 00:03:16,720
+see some
+
+103
+00:03:12,959 --> 00:03:19,120
+coffee out here the flow rate drops as
+
+104
+00:03:16,720 --> 00:03:20,560
+the pressure will then just uh start
+
+105
+00:03:19,120 --> 00:03:23,599
+declining here
+
+106
+00:03:20,560 --> 00:03:24,080
+so uh and we should be getting 36 grams
+
+107
+00:03:23,599 --> 00:03:26,159
+out
+
+108
+00:03:24,080 --> 00:03:28,879
+visually speaking this is looking really
+
+109
+00:03:26,159 --> 00:03:30,560
+nice and the data here looks pretty good
+
+110
+00:03:28,879 --> 00:03:33,280
+where we get that nice
+
+111
+00:03:30,560 --> 00:03:36,959
+buildup and now it's starting to decline
+
+112
+00:03:33,280 --> 00:03:40,000
+massive amounts of crema here
+
+113
+00:03:36,959 --> 00:03:42,319
+that's really good i am getting those
+
+114
+00:03:40,000 --> 00:03:43,040
+really nice notes in here but also
+
+115
+00:03:42,319 --> 00:03:45,519
+massive
+
+116
+00:03:43,040 --> 00:03:47,680
+amounts of body which makes sense
+
+117
+00:03:45,519 --> 00:03:50,400
+because we're using a more standard
+
+118
+00:03:47,680 --> 00:03:51,120
+espresso blend here so that was a pretty
+
+119
+00:03:50,400 --> 00:03:53,120
+good shot
+
+120
+00:03:51,120 --> 00:03:54,319
+out of default as long as your data
+
+121
+00:03:53,120 --> 00:03:56,959
+sorta looks like that
+
+122
+00:03:54,319 --> 00:03:58,560
+and please fine tune based on what
+
+123
+00:03:56,959 --> 00:03:59,599
+you're looking for and what types of
+
+124
+00:03:58,560 --> 00:04:00,799
+coffees you're running
+
+125
+00:03:59,599 --> 00:04:02,640
+you're probably going to get something
+
+126
+00:04:00,799 --> 00:04:05,040
+pretty good regardless of
+
+127
+00:04:02,640 --> 00:04:05,920
+what sort of grinder you're running and
+
+128
+00:04:05,040 --> 00:04:07,680
+to an extent
+
+129
+00:04:05,920 --> 00:04:08,879
+what types of coffee you're running of
+
+130
+00:04:07,680 --> 00:04:10,319
+course if you're running something
+
+131
+00:04:08,879 --> 00:04:12,480
+really light i would
+
+132
+00:04:10,319 --> 00:04:13,760
+probably veer towards something like a
+
+133
+00:04:12,480 --> 00:04:17,280
+blooming type of
+
+134
+00:04:13,760 --> 00:04:18,239
+profile but for most traditional styles
+
+135
+00:04:17,280 --> 00:04:20,720
+of roasts more
+
+136
+00:04:18,239 --> 00:04:22,880
+media medium dark roasts default just
+
+137
+00:04:20,720 --> 00:04:24,080
+does a really great job regardless of
+
+138
+00:04:22,880 --> 00:04:26,000
+what grinder you run
+
+139
+00:04:24,080 --> 00:04:27,199
+so i thought it would be fun to also do
+
+140
+00:04:26,000 --> 00:04:30,000
+another just
+
+141
+00:04:27,199 --> 00:04:31,040
+shot example with this coffee which is
+
+142
+00:04:30,000 --> 00:04:33,520
+definitely
+
+143
+00:04:31,040 --> 00:04:34,320
+not the most forgiving like gmc from
+
+144
+00:04:33,520 --> 00:04:37,040
+cafe lusso
+
+145
+00:04:34,320 --> 00:04:38,560
+this is a coffee from jbc it's
+
+146
+00:04:37,040 --> 00:04:41,040
+definitely got those
+
+147
+00:04:38,560 --> 00:04:42,720
+fun acidic notes it literally has lemon
+
+148
+00:04:41,040 --> 00:04:44,720
+as a flavor note so i've prepped a puck
+
+149
+00:04:42,720 --> 00:04:46,400
+of the jbc coffee and
+
+150
+00:04:44,720 --> 00:04:48,400
+as you can see here is the tablet i'm
+
+151
+00:04:46,400 --> 00:04:50,320
+just going to start pulling a shot here
+
+152
+00:04:48,400 --> 00:04:51,919
+and uh we're hopefully we're going to
+
+153
+00:04:50,320 --> 00:04:53,919
+see the same exact result where we're
+
+154
+00:04:51,919 --> 00:04:55,199
+able to flow at 4 mils per second then
+
+155
+00:04:53,919 --> 00:04:56,080
+we're going to build the pressure then
+
+156
+00:04:55,199 --> 00:04:58,320
+we're going to start
+
+157
+00:04:56,080 --> 00:04:59,680
+declining so with a coffee that is a
+
+158
+00:04:58,320 --> 00:05:02,160
+little bit lighter roasted
+
+159
+00:04:59,680 --> 00:05:10,000
+than the gmc we just used let's kind of
+
+160
+00:05:02,160 --> 00:05:14,479
+see how default performs there
+
+161
+00:05:10,000 --> 00:05:16,639
+so basically we are now pre-infusing
+
+162
+00:05:14,479 --> 00:05:18,560
+and uh all right so we're getting that
+
+163
+00:05:16,639 --> 00:05:20,880
+build up in pressure
+
+164
+00:05:18,560 --> 00:05:22,560
+and now we're gonna get that pressure
+
+165
+00:05:20,880 --> 00:05:24,320
+decline as our flow rate drops it's kind
+
+166
+00:05:22,560 --> 00:05:27,360
+of like pushing down on a lever
+
+167
+00:05:24,320 --> 00:05:29,600
+and we're going from that 8.6 bars
+
+168
+00:05:27,360 --> 00:05:30,880
+all the way down to six bars we're in
+
+169
+00:05:29,600 --> 00:05:33,840
+the decline step
+
+170
+00:05:30,880 --> 00:05:35,600
+and um visually speaking this is looking
+
+171
+00:05:33,840 --> 00:05:37,600
+pretty good
+
+172
+00:05:35,600 --> 00:05:39,440
+i am running a niche so that's also a
+
+173
+00:05:37,600 --> 00:05:43,000
+relatively forgiving grinder
+
+174
+00:05:39,440 --> 00:05:45,600
+but here we go all right so stopped at
+
+175
+00:05:43,000 --> 00:05:48,880
+35.8 grams so this
+
+176
+00:05:45,600 --> 00:05:51,280
+is also uh definitely
+
+177
+00:05:48,880 --> 00:05:52,000
+on the finer end of grinding so our
+
+178
+00:05:51,280 --> 00:05:54,960
+shots are in that
+
+179
+00:05:52,000 --> 00:05:56,720
+38 okay so a bit of striping there
+
+180
+00:05:54,960 --> 00:05:59,600
+because of the finer grinds
+
+181
+00:05:56,720 --> 00:06:00,160
+but still massive amounts of crema
+
+182
+00:05:59,600 --> 00:06:02,479
+because
+
+183
+00:06:00,160 --> 00:06:07,360
+of the default profile i would say this
+
+184
+00:06:02,479 --> 00:06:09,680
+is a much harder coffee to pull than gmc
+
+185
+00:06:07,360 --> 00:06:11,600
+okay so this is a great example as to
+
+186
+00:06:09,680 --> 00:06:14,639
+why default is really good so
+
+187
+00:06:11,600 --> 00:06:16,240
+this does taste really good as is but i
+
+188
+00:06:14,639 --> 00:06:17,759
+am getting a good representation of what
+
+189
+00:06:16,240 --> 00:06:19,440
+the coffee should taste like under
+
+190
+00:06:17,759 --> 00:06:20,960
+high pressure under something that
+
+191
+00:06:19,440 --> 00:06:22,319
+allows me to get a lot of clarity and
+
+192
+00:06:20,960 --> 00:06:23,440
+under something that gives allows me to
+
+193
+00:06:22,319 --> 00:06:26,080
+get a lot of
+
+194
+00:06:23,440 --> 00:06:28,400
+body so now i can determine which
+
+195
+00:06:26,080 --> 00:06:29,919
+variable i want to tweak a bit more in
+
+196
+00:06:28,400 --> 00:06:32,560
+this example i think a
+
+197
+00:06:29,919 --> 00:06:33,440
+blooming or londinium style shot will
+
+198
+00:06:32,560 --> 00:06:35,199
+actually be a
+
+199
+00:06:33,440 --> 00:06:36,560
+bit better to go in that direction to
+
+200
+00:06:35,199 --> 00:06:39,680
+get more extraction
+
+201
+00:06:36,560 --> 00:06:41,280
+and just pull out more notes so
+
+202
+00:06:39,680 --> 00:06:43,600
+that kind of is what i've been doing
+
+203
+00:06:41,280 --> 00:06:45,759
+with all of my default shots is that
+
+204
+00:06:43,600 --> 00:06:46,639
+okay what is a really great
+
+205
+00:06:45,759 --> 00:06:49,680
+representation
+
+206
+00:06:46,639 --> 00:06:51,680
+of the coffee as is and checks all
+
+207
+00:06:49,680 --> 00:06:52,960
+enough of the boxes where i can figure
+
+208
+00:06:51,680 --> 00:06:55,039
+out which direction
+
+209
+00:06:52,960 --> 00:06:56,639
+to kind of fine tune in now i'm going to
+
+210
+00:06:55,039 --> 00:06:59,120
+go over default versus
+
+211
+00:06:56,639 --> 00:06:59,840
+lawn dinium one of the most popular
+
+212
+00:06:59,120 --> 00:07:02,639
+profiles
+
+213
+00:06:59,840 --> 00:07:04,720
+on the decent so if we take a look at
+
+214
+00:07:02,639 --> 00:07:07,280
+londinium here you'll kind of notice
+
+215
+00:07:04,720 --> 00:07:08,080
+a few things here i'll look at lrv2 for
+
+216
+00:07:07,280 --> 00:07:11,039
+example
+
+217
+00:07:08,080 --> 00:07:12,319
+so the difference in lrv2 versus default
+
+218
+00:07:11,039 --> 00:07:14,560
+simply put
+
+219
+00:07:12,319 --> 00:07:15,440
+at least from a profile standpoint is
+
+220
+00:07:14,560 --> 00:07:18,560
+there is
+
+221
+00:07:15,440 --> 00:07:21,039
+a much longer pre-infusion step here
+
+222
+00:07:18,560 --> 00:07:22,639
+compared to default so what does that
+
+223
+00:07:21,039 --> 00:07:23,440
+actually mean well that means you have
+
+224
+00:07:22,639 --> 00:07:26,080
+to grind
+
+225
+00:07:23,440 --> 00:07:27,759
+finer so to make things really simple
+
+226
+00:07:26,080 --> 00:07:29,919
+this is kind of down to what grinder
+
+227
+00:07:27,759 --> 00:07:31,360
+you're running so if you are running a
+
+228
+00:07:29,919 --> 00:07:33,840
+conical burr grinder or
+
+229
+00:07:31,360 --> 00:07:34,639
+slower flowing grinder like the niche
+
+230
+00:07:33,840 --> 00:07:37,360
+here
+
+231
+00:07:34,639 --> 00:07:38,000
+what is going to happen on londinium is
+
+232
+00:07:37,360 --> 00:07:40,400
+basically
+
+233
+00:07:38,000 --> 00:07:42,479
+because you can grind a little bit finer
+
+234
+00:07:40,400 --> 00:07:44,000
+to for that pre-infusion step
+
+235
+00:07:42,479 --> 00:07:46,479
+you're going to be able to get more
+
+236
+00:07:44,000 --> 00:07:46,960
+extraction out of whatever coffee you're
+
+237
+00:07:46,479 --> 00:07:48,479
+running
+
+238
+00:07:46,960 --> 00:07:50,240
+this means that generally speaking if
+
+239
+00:07:48,479 --> 00:07:50,800
+you're using a more traditional espresso
+
+240
+00:07:50,240 --> 00:07:52,879
+roast
+
+241
+00:07:50,800 --> 00:07:53,919
+you will get massive amounts of
+
+242
+00:07:52,879 --> 00:07:57,199
+chocolate with
+
+243
+00:07:53,919 --> 00:07:58,000
+okay-ish clarity in the notes now if you
+
+244
+00:07:57,199 --> 00:08:00,400
+run something like
+
+245
+00:07:58,000 --> 00:08:01,280
+default with a slow flowing grinder
+
+246
+00:08:00,400 --> 00:08:03,440
+you're going to get
+
+247
+00:08:01,280 --> 00:08:04,639
+more clarity and in my opinion more
+
+248
+00:08:03,440 --> 00:08:06,879
+fruitiness than
+
+249
+00:08:04,639 --> 00:08:07,680
+londinium because you don't have to
+
+250
+00:08:06,879 --> 00:08:09,599
+grind finer
+
+251
+00:08:07,680 --> 00:08:11,199
+and you don't have to extract more out
+
+252
+00:08:09,599 --> 00:08:12,879
+of the puck like you
+
+253
+00:08:11,199 --> 00:08:14,560
+do with landanium with that longer
+
+254
+00:08:12,879 --> 00:08:17,120
+pre-infusion step now
+
+255
+00:08:14,560 --> 00:08:19,120
+the difference between a slow-flowing
+
+256
+00:08:17,120 --> 00:08:21,280
+grinder and now say you have a flat burr
+
+257
+00:08:19,120 --> 00:08:22,400
+grinder a big flat bur grinder which is
+
+258
+00:08:21,280 --> 00:08:24,879
+faster flowing
+
+259
+00:08:22,400 --> 00:08:26,960
+that's really where londinium may not
+
+260
+00:08:24,879 --> 00:08:29,199
+actually be the best choice to run
+
+261
+00:08:26,960 --> 00:08:30,400
+because londinium has the longer
+
+262
+00:08:29,199 --> 00:08:32,080
+pre-infusion step
+
+263
+00:08:30,400 --> 00:08:33,680
+that means that you actually are
+
+264
+00:08:32,080 --> 00:08:35,919
+extracting more
+
+265
+00:08:33,680 --> 00:08:37,680
+in that stage and what ends up happening
+
+266
+00:08:35,919 --> 00:08:38,880
+at least of you running some more medium
+
+267
+00:08:37,680 --> 00:08:40,959
+traditional roasts
+
+268
+00:08:38,880 --> 00:08:41,919
+is that those chocolate notes can end up
+
+269
+00:08:40,959 --> 00:08:43,599
+kind of becoming
+
+270
+00:08:41,919 --> 00:08:45,200
+bitter and that's kind of because you
+
+271
+00:08:43,599 --> 00:08:46,800
+are actually over extracting a little
+
+272
+00:08:45,200 --> 00:08:49,200
+bit like you don't have to have
+
+273
+00:08:46,800 --> 00:08:50,720
+that crazy amount of pre-infusion that
+
+274
+00:08:49,200 --> 00:08:51,120
+londinium may offer and that's really
+
+275
+00:08:50,720 --> 00:08:53,200
+where
+
+276
+00:08:51,120 --> 00:08:55,360
+default comes in with because default
+
+277
+00:08:53,200 --> 00:08:57,040
+has a shorter pre-infusion stage with
+
+278
+00:08:55,360 --> 00:08:59,120
+default you're going to extract
+
+279
+00:08:57,040 --> 00:09:00,399
+just enough out of that shorter
+
+280
+00:08:59,120 --> 00:09:01,839
+pre-infusion stage and you don't need
+
+281
+00:09:00,399 --> 00:09:02,640
+the longer pre-infusion stage of
+
+282
+00:09:01,839 --> 00:09:04,560
+londinium
+
+283
+00:09:02,640 --> 00:09:05,920
+so the difference is that with londinium
+
+284
+00:09:04,560 --> 00:09:07,920
+your shots could become
+
+285
+00:09:05,920 --> 00:09:09,920
+a little bit more bitter whereas with
+
+286
+00:09:07,920 --> 00:09:11,519
+default it's going to still retain all
+
+287
+00:09:09,920 --> 00:09:13,360
+that nice chocolatiness
+
+288
+00:09:11,519 --> 00:09:14,880
+so of course this depends on personal
+
+289
+00:09:13,360 --> 00:09:17,040
+preference and depends on what coffee is
+
+290
+00:09:14,880 --> 00:09:20,240
+running but that is my understanding
+
+291
+00:09:17,040 --> 00:09:22,560
+of londinium versus default of course
+
+292
+00:09:20,240 --> 00:09:23,839
+try it all out see what you like the
+
+293
+00:09:22,560 --> 00:09:26,800
+best okay
+
+294
+00:09:23,839 --> 00:09:28,000
+now let's talk about default versus
+
+295
+00:09:26,800 --> 00:09:30,240
+gentle and sweet
+
+296
+00:09:28,000 --> 00:09:31,839
+so you now you probably have heard of
+
+297
+00:09:30,240 --> 00:09:34,399
+gentle and sweet because uh that
+
+298
+00:09:31,839 --> 00:09:34,959
+is what john recommends you start out
+
+299
+00:09:34,399 --> 00:09:36,800
+with
+
+300
+00:09:34,959 --> 00:09:38,320
+basically the difference between gentle
+
+301
+00:09:36,800 --> 00:09:41,120
+and sweet and default
+
+302
+00:09:38,320 --> 00:09:42,000
+is gentle and sweet goes up to six bars
+
+303
+00:09:41,120 --> 00:09:44,720
+whereas
+
+304
+00:09:42,000 --> 00:09:45,360
+default goes up to eight point six nine
+
+305
+00:09:44,720 --> 00:09:48,320
+bars
+
+306
+00:09:45,360 --> 00:09:49,760
+so that is simply the difference between
+
+307
+00:09:48,320 --> 00:09:51,279
+default and gentle and sweet my
+
+308
+00:09:49,760 --> 00:09:52,399
+experience of using default versus
+
+309
+00:09:51,279 --> 00:09:54,080
+gentle and sweet is that
+
+310
+00:09:52,399 --> 00:09:56,800
+gentle and sweet because it only goes up
+
+311
+00:09:54,080 --> 00:10:00,000
+to six bars your shots are going to be
+
+312
+00:09:56,800 --> 00:10:01,519
+much sweeter compared to the 9 bars or
+
+313
+00:10:00,000 --> 00:10:03,120
+8.6 bars that
+
+314
+00:10:01,519 --> 00:10:04,800
+default lets you get to and that's super
+
+315
+00:10:03,120 --> 00:10:06,880
+fun to try out just to see like on this
+
+316
+00:10:04,800 --> 00:10:08,000
+at the same grind setting what does it
+
+317
+00:10:06,880 --> 00:10:10,959
+taste like at
+
+318
+00:10:08,000 --> 00:10:12,560
+nine bars versus six bars i think that's
+
+319
+00:10:10,959 --> 00:10:14,640
+a really fun experiment to do and it's
+
+320
+00:10:12,560 --> 00:10:16,560
+really easy to just swap between
+
+321
+00:10:14,640 --> 00:10:18,240
+default and gentle and sweet so i
+
+322
+00:10:16,560 --> 00:10:19,680
+recommend you try that out the other
+
+323
+00:10:18,240 --> 00:10:21,040
+thing to note with gentle and sweet and
+
+324
+00:10:19,680 --> 00:10:21,600
+we'll probably talk about this in the
+
+325
+00:10:21,040 --> 00:10:24,560
+future
+
+326
+00:10:21,600 --> 00:10:25,920
+is that on a larger fast flowing flat
+
+327
+00:10:24,560 --> 00:10:28,959
+bird grinders
+
+328
+00:10:25,920 --> 00:10:29,440
+you can do some really fun turbo bloom
+
+329
+00:10:28,959 --> 00:10:31,680
+stuff
+
+330
+00:10:29,440 --> 00:10:33,760
+we'll get into it in the future but for
+
+331
+00:10:31,680 --> 00:10:35,920
+now that is the simple difference
+
+332
+00:10:33,760 --> 00:10:37,680
+is just kind of intensity and sweetness
+
+333
+00:10:35,920 --> 00:10:40,320
+between gentle sweet and
+
+334
+00:10:37,680 --> 00:10:42,160
+default the versatility properties of
+
+335
+00:10:40,320 --> 00:10:43,680
+those profiles are are the same
+
+336
+00:10:42,160 --> 00:10:44,800
+is that you can use it under a variety
+
+337
+00:10:43,680 --> 00:10:45,360
+of conditions and it's going to be
+
+338
+00:10:44,800 --> 00:10:47,760
+pretty good
+
+339
+00:10:45,360 --> 00:10:48,560
+so again i like default because it is an
+
+340
+00:10:47,760 --> 00:10:50,640
+incredibly
+
+341
+00:10:48,560 --> 00:10:51,600
+versatile profile it allows me to just
+
+342
+00:10:50,640 --> 00:10:53,600
+get a great
+
+343
+00:10:51,600 --> 00:10:54,560
+understanding of what the coffee should
+
+344
+00:10:53,600 --> 00:10:56,399
+taste like it gives me a good
+
+345
+00:10:54,560 --> 00:10:58,240
+representation of all the properties i'm
+
+346
+00:10:56,399 --> 00:11:00,480
+looking for at least in an espresso
+
+347
+00:10:58,240 --> 00:11:01,760
+and i then can figure out which
+
+348
+00:11:00,480 --> 00:11:04,160
+direction to head in
+
+349
+00:11:01,760 --> 00:11:05,200
+so i hope you enjoyed that type of video
+
+350
+00:11:04,160 --> 00:11:07,279
+this is just
+
+351
+00:11:05,200 --> 00:11:09,360
+me talking about profiles i really like
+
+352
+00:11:07,279 --> 00:11:10,880
+so i show you things on the tablet i
+
+353
+00:11:09,360 --> 00:11:13,440
+show you pulling some shots
+
+354
+00:11:10,880 --> 00:11:14,959
+it's nothing too too crazy nothing's uh
+
+355
+00:11:13,440 --> 00:11:15,279
+you know not a lot of actions going on
+
+356
+00:11:14,959 --> 00:11:16,560
+here
+
+357
+00:11:15,279 --> 00:11:18,720
+let me know if you have any questions or
+
+358
+00:11:16,560 --> 00:11:21,120
+suggestions on this type of format
+
+359
+00:11:18,720 --> 00:11:22,480
+i really enjoy just talking about these
+
+360
+00:11:21,120 --> 00:11:24,480
+profiles that i've been using a lot
+
+361
+00:11:22,480 --> 00:11:25,200
+especially to kick things off i thought
+
+362
+00:11:24,480 --> 00:11:27,920
+default
+
+363
+00:11:25,200 --> 00:11:28,399
+was just a really great profile to talk
+
+364
+00:11:27,920 --> 00:11:29,680
+about
+
+365
+00:11:28,399 --> 00:11:31,920
+so thanks again for spending the time to
+
+366
+00:11:29,680 --> 00:11:32,480
+watch video let me know if you have any
+
+367
+00:11:31,920 --> 00:11:34,320
+questions
+
+368
+00:11:32,480 --> 00:11:36,320
+feel free to subscribe follow me on
+
+369
+00:11:34,320 --> 00:11:38,720
+instagram all of that good stuff
+
+370
+00:11:36,320 --> 00:11:40,160
+and again you can always message me if
+
+371
+00:11:38,720 --> 00:11:43,839
+you have any sort of questions
+
+372
+00:11:40,160 --> 00:11:43,839
+thank you again for watching the video
+

@@ -1,0 +1,3440 @@
+1
+00:00:00,040 --> 00:00:04,200
+all right we're in Rhode Island I'm with
+
+2
+00:00:02,120 --> 00:00:08,040
+Riley and what we're going to go over
+
+3
+00:00:04,200 --> 00:00:11,240
+today is we're going to go over the G
+
+4
+00:00:08,040 --> 00:00:14,280
+goo I'll leave that in there the Gino
+
+5
+00:00:11,240 --> 00:00:16,199
+gajo gajo Gino however you pronounce it
+
+6
+00:00:14,280 --> 00:00:18,240
+this is a very interesting project and
+
+7
+00:00:16,199 --> 00:00:20,279
+Riley spent the time effort and money to
+
+8
+00:00:18,240 --> 00:00:22,240
+actually build one so I just kind of
+
+9
+00:00:20,279 --> 00:00:24,560
+want to show off you know what is a real
+
+10
+00:00:22,240 --> 00:00:26,240
+world user experience uh of owning one
+
+11
+00:00:24,560 --> 00:00:28,000
+of these and you know upkeeping it and
+
+12
+00:00:26,240 --> 00:00:30,679
+and all of that so we're going to go
+
+13
+00:00:28,000 --> 00:00:33,600
+ahead and just have Riley
+
+14
+00:00:30,679 --> 00:00:36,680
+talk about talk about the good
+
+15
+00:00:33,600 --> 00:00:39,800
+goodoo here you go all right so this is
+
+16
+00:00:36,680 --> 00:00:41,160
+myh 2017 uh Goa classic Pro that I
+
+17
+00:00:39,800 --> 00:00:43,200
+bought as a scratch and dent unit from
+
+18
+00:00:41,160 --> 00:00:45,120
+Whole latte love with the specific
+
+19
+00:00:43,200 --> 00:00:47,079
+intention of turning it into a project
+
+20
+00:00:45,120 --> 00:00:49,879
+which I want to emphasize here this is a
+
+21
+00:00:47,079 --> 00:00:51,440
+project it is not uh a commercial sort
+
+22
+00:00:49,879 --> 00:00:52,800
+of thing uh you have to put the time
+
+23
+00:00:51,440 --> 00:00:55,039
+into this that is like the only way you
+
+24
+00:00:52,800 --> 00:00:58,359
+can do this for the the Curious this is
+
+25
+00:00:55,039 --> 00:00:59,519
+a stm32 black Bill Lego build so
+
+26
+00:00:58,359 --> 00:01:01,199
+basically the history of the project was
+
+27
+00:00:59,519 --> 00:01:03,719
+that it started Ed out on Arduino hence
+
+28
+00:01:01,199 --> 00:01:05,640
+the name sake um and then the devs sort
+
+29
+00:01:03,719 --> 00:01:06,680
+of realized that Arduino didn't have the
+
+30
+00:01:05,640 --> 00:01:08,320
+development head room for all the
+
+31
+00:01:06,680 --> 00:01:11,640
+features they wanted to add so they
+
+32
+00:01:08,320 --> 00:01:13,439
+moved over to the stm32 controller uh
+
+33
+00:01:11,640 --> 00:01:15,960
+and the fact that it's a Lego build
+
+34
+00:01:13,439 --> 00:01:18,479
+means that the you just have a sort of
+
+35
+00:01:15,960 --> 00:01:20,840
+pro micro size like kind of yay big
+
+36
+00:01:18,479 --> 00:01:22,799
+controller that you hand wire a whole
+
+37
+00:01:20,840 --> 00:01:26,040
+bunch of uh power distribution and other
+
+38
+00:01:22,799 --> 00:01:28,920
+components to um later the the
+
+39
+00:01:26,040 --> 00:01:30,560
+developers released a uh PCB that has
+
+40
+00:01:28,920 --> 00:01:32,360
+all those components PR it on you just
+
+41
+00:01:30,560 --> 00:01:34,200
+drop it in there throw uh wire it up and
+
+42
+00:01:32,360 --> 00:01:36,280
+it's a little bit simpler uh but what
+
+43
+00:01:34,200 --> 00:01:38,880
+this project has is uh primarily a
+
+44
+00:01:36,280 --> 00:01:42,200
+pressure and temperature control so you
+
+45
+00:01:38,880 --> 00:01:44,960
+can imitate uh other types of machines
+
+46
+00:01:42,200 --> 00:01:46,880
+similar to a decent so if you come over
+
+47
+00:01:44,960 --> 00:01:48,159
+here you see there are a whole bunch of
+
+48
+00:01:46,880 --> 00:01:50,600
+different profiles that come pre-loaded
+
+49
+00:01:48,159 --> 00:01:52,200
+these are all the stock profiles um you
+
+50
+00:01:50,600 --> 00:01:54,320
+see have one that imitates londinium
+
+51
+00:01:52,200 --> 00:01:55,960
+similar to the decent spring L profile
+
+52
+00:01:54,320 --> 00:01:58,880
+that's like my personal favorite but
+
+53
+00:01:55,960 --> 00:02:01,399
+that's a hotly contested thing um this
+
+54
+00:01:58,880 --> 00:02:03,360
+particular unit also has Hardware skills
+
+55
+00:02:01,399 --> 00:02:05,079
+it's an optional feature so I put load
+
+56
+00:02:03,360 --> 00:02:08,319
+cells into the drip tray so it can weigh
+
+57
+00:02:05,079 --> 00:02:11,879
+your shots as you pull them uh the
+
+58
+00:02:08,319 --> 00:02:14,680
+project also features support for a um
+
+59
+00:02:11,879 --> 00:02:16,280
+predictive scale as they call it which
+
+60
+00:02:14,680 --> 00:02:18,160
+uh guesses how much your shot weighs
+
+61
+00:02:16,280 --> 00:02:19,959
+based on Flow and honestly it's in my
+
+62
+00:02:18,160 --> 00:02:21,720
+experience a little bit more accurate
+
+63
+00:02:19,959 --> 00:02:24,599
+than the hardware skills which we'll get
+
+64
+00:02:21,720 --> 00:02:26,200
+to um you also just have the option to
+
+65
+00:02:24,599 --> 00:02:28,160
+brew manually so you can just take the
+
+66
+00:02:26,200 --> 00:02:31,040
+slider here and use it like the flow
+
+67
+00:02:28,160 --> 00:02:32,519
+profiling slider on top of an e 61 and
+
+68
+00:02:31,040 --> 00:02:34,160
+you can just go through and slide it
+
+69
+00:02:32,519 --> 00:02:36,640
+back and forth change your flow
+
+70
+00:02:34,160 --> 00:02:38,200
+rate um but yeah it'll give you feedback
+
+71
+00:02:36,640 --> 00:02:40,040
+in real time about the shots you're
+
+72
+00:02:38,200 --> 00:02:41,800
+pulling temperature pressure flow rate
+
+73
+00:02:40,040 --> 00:02:44,040
+all in the line graph which is really
+
+74
+00:02:41,800 --> 00:02:47,239
+neat it also uses the pump to assist the
+
+75
+00:02:44,040 --> 00:02:49,560
+Steam on the machine yeah you got a
+
+76
+00:02:47,239 --> 00:02:52,480
+custom steam wand on this guy yes this
+
+77
+00:02:49,560 --> 00:02:54,000
+is the steam wand off of an escato dream
+
+78
+00:02:52,480 --> 00:02:56,080
+it's a cool such steam wand I got it off
+
+79
+00:02:54,000 --> 00:02:59,560
+of Ferrari espresso.com Ferrari
+
+80
+00:02:56,080 --> 00:03:00,920
+espresso.com it's a pre-made kit um just
+
+81
+00:02:59,560 --> 00:03:03,720
+it gives you a whole lot more Mobility
+
+82
+00:03:00,920 --> 00:03:05,640
+than the stock uh wand 10 out of 10
+
+83
+00:03:03,720 --> 00:03:07,720
+recommendation uh if you're building one
+
+84
+00:03:05,640 --> 00:03:09,640
+of these definitely don't skimp on that
+
+85
+00:03:07,720 --> 00:03:11,200
+yeah so what was kind of your uh
+
+86
+00:03:09,640 --> 00:03:13,519
+reasoning for building one of these or
+
+87
+00:03:11,200 --> 00:03:15,480
+like what was that process like uh
+
+88
+00:03:13,519 --> 00:03:17,159
+frankly I wanted a project to do uh I
+
+89
+00:03:15,480 --> 00:03:18,840
+was uh taking some time off of work and
+
+90
+00:03:17,159 --> 00:03:20,400
+I needed something to keep me sane uh I
+
+91
+00:03:18,840 --> 00:03:21,640
+had a benino before this uh like
+
+92
+00:03:20,400 --> 00:03:23,720
+everyone else getting to the Hobby these
+
+93
+00:03:21,640 --> 00:03:25,799
+days and I really didn't like the shots
+
+94
+00:03:23,720 --> 00:03:27,080
+that it uh pulled it something that a
+
+95
+00:03:25,799 --> 00:03:28,319
+lot of reviewers really don't mention is
+
+96
+00:03:27,080 --> 00:03:29,239
+that you get very astringent shots on
+
+97
+00:03:28,319 --> 00:03:31,040
+light roast out of it cuz the
+
+98
+00:03:29,239 --> 00:03:32,799
+temperature control isn't very good so I
+
+99
+00:03:31,040 --> 00:03:34,400
+went down this Rabbit Hole of how can I
+
+100
+00:03:32,799 --> 00:03:37,000
+achieve better temperature and pressure
+
+101
+00:03:34,400 --> 00:03:39,000
+control than the Bambino around a
+
+102
+00:03:37,000 --> 00:03:41,159
+similarish kind of price point this was
+
+103
+00:03:39,000 --> 00:03:44,560
+before the profit Tech go came out and I
+
+104
+00:03:41,159 --> 00:03:46,680
+said okay let me take this gaja and just
+
+105
+00:03:44,560 --> 00:03:51,040
+build the most swo entry level single
+
+106
+00:03:46,680 --> 00:03:53,120
+boiler machine that I can um so I added
+
+107
+00:03:51,040 --> 00:03:56,280
+uh temperature and pressure control by
+
+108
+00:03:53,120 --> 00:03:58,720
+the gadu mod to this machine here and
+
+109
+00:03:56,280 --> 00:04:01,400
+I'm very happy with the results MH uh it
+
+110
+00:03:58,720 --> 00:04:03,400
+took me uh I I didn't work on it
+
+111
+00:04:01,400 --> 00:04:05,400
+continuously but it took me about like
+
+112
+00:04:03,400 --> 00:04:06,680
+three long nights of work plus like two
+
+113
+00:04:05,400 --> 00:04:09,000
+weeks of just working on it very
+
+114
+00:04:06,680 --> 00:04:10,599
+sparingly on and off uh if you just sit
+
+115
+00:04:09,000 --> 00:04:12,159
+down you can easily do it in two days if
+
+116
+00:04:10,599 --> 00:04:13,640
+you know what you're doing it also
+
+117
+00:04:12,159 --> 00:04:15,439
+depends how many optional features you
+
+118
+00:04:13,640 --> 00:04:16,759
+plan to add uh there the one optional
+
+119
+00:04:15,439 --> 00:04:20,479
+feature that this machine doesn't have
+
+120
+00:04:16,759 --> 00:04:21,280
+is the uh TN LED board I'm not exactly
+
+121
+00:04:20,479 --> 00:04:22,639
+sure if that's how you're supposed to
+
+122
+00:04:21,280 --> 00:04:25,360
+say it but essentially what it does is
+
+123
+00:04:22,639 --> 00:04:28,520
+it adds drip TR lights which I added
+
+124
+00:04:25,360 --> 00:04:30,280
+separately anyway and it also adds a
+
+125
+00:04:28,520 --> 00:04:31,320
+water level sensor
+
+126
+00:04:30,280 --> 00:04:32,479
+so you can actually see how much water
+
+127
+00:04:31,320 --> 00:04:33,960
+is in the tank without bending down a
+
+128
+00:04:32,479 --> 00:04:36,360
+little bit oh yeah but you can see it
+
+129
+00:04:33,960 --> 00:04:37,160
+it's it's pretty visible on a go classic
+
+130
+00:04:36,360 --> 00:04:38,600
+especially when you have the lights in
+
+131
+00:04:37,160 --> 00:04:41,840
+there you have a straw in there like I
+
+132
+00:04:38,600 --> 00:04:43,960
+do the straw float works yeah so uh how
+
+133
+00:04:41,840 --> 00:04:46,160
+much how much is it to do the mod and
+
+134
+00:04:43,960 --> 00:04:47,919
+how much you know do you have to Source
+
+135
+00:04:46,160 --> 00:04:48,919
+all the parts or can you buy them or
+
+136
+00:04:47,919 --> 00:04:51,240
+what what does it kind of look like
+
+137
+00:04:48,919 --> 00:04:53,280
+nowadays uh it's changed a lot in recent
+
+138
+00:04:51,240 --> 00:04:54,680
+years so it started out as just a bill
+
+139
+00:04:53,280 --> 00:04:56,320
+of materials from AliExpress and you
+
+140
+00:04:54,680 --> 00:04:58,400
+just have to go through and order all
+
+141
+00:04:56,320 --> 00:05:00,919
+the parts separately and that's still an
+
+142
+00:04:58,400 --> 00:05:03,680
+option you can go and it is is probably
+
+143
+00:05:00,919 --> 00:05:06,800
+the fastest route if I had to guess um
+
+144
+00:05:03,680 --> 00:05:09,440
+in the early days of the PCB era uh you
+
+145
+00:05:06,800 --> 00:05:11,840
+could join a group Buy on the Discord
+
+146
+00:05:09,440 --> 00:05:14,039
+where they would run it at zero uh zero
+
+147
+00:05:11,840 --> 00:05:15,199
+or at Cost uh zero profits made off of
+
+148
+00:05:14,039 --> 00:05:16,240
+it this is again a non-commercial
+
+149
+00:05:15,199 --> 00:05:19,120
+project they're not making any money off
+
+150
+00:05:16,240 --> 00:05:20,319
+of this and they would just build pcbs
+
+151
+00:05:19,120 --> 00:05:22,680
+for you and then you'd receive them
+
+152
+00:05:20,319 --> 00:05:23,800
+three months later uh and I just didn't
+
+153
+00:05:22,680 --> 00:05:25,440
+like that I had to wait three months for
+
+154
+00:05:23,800 --> 00:05:28,960
+a PCB so I just elected to do the Lego
+
+155
+00:05:25,440 --> 00:05:31,319
+Mod instead uh nowadays there is one as
+
+156
+00:05:28,960 --> 00:05:33,000
+far as I know one authorized retailer
+
+157
+00:05:31,319 --> 00:05:34,720
+there have been several CopyCats in the
+
+158
+00:05:33,000 --> 00:05:38,720
+past don't support them they are not
+
+159
+00:05:34,720 --> 00:05:39,840
+licensed uh that sell uh gadino PCB kits
+
+160
+00:05:38,720 --> 00:05:41,000
+I believe the lead time on those these
+
+161
+00:05:39,840 --> 00:05:42,520
+days is about two weeks if you really
+
+162
+00:05:41,000 --> 00:05:45,440
+want them that's not all the components
+
+163
+00:05:42,520 --> 00:05:47,840
+you need but it is everything that STS
+
+164
+00:05:45,440 --> 00:05:49,120
+within the controller box housing
+
+165
+00:05:47,840 --> 00:05:50,360
+essentially so you still need to SAR
+
+166
+00:05:49,120 --> 00:05:52,360
+your own pressure transducer and
+
+167
+00:05:50,360 --> 00:05:54,639
+thermocouple and all those other things
+
+168
+00:05:52,360 --> 00:05:57,840
+but uh that streamlines the whole
+
+169
+00:05:54,639 --> 00:05:59,800
+process quite a bit overall uh including
+
+170
+00:05:57,840 --> 00:06:01,759
+all the other 58 mm accessories I bought
+
+171
+00:05:59,800 --> 00:06:03,440
+for this thing and the steam wand and
+
+172
+00:06:01,759 --> 00:06:04,520
+the low profile drip tray and all that
+
+173
+00:06:03,440 --> 00:06:06,759
+uh in addition to the Gad reading
+
+174
+00:06:04,520 --> 00:06:08,960
+components I have about $1,000 invested
+
+175
+00:06:06,759 --> 00:06:10,639
+into this wow yeah it's it's a lot for a
+
+176
+00:06:08,960 --> 00:06:13,319
+single boiler quite frankly uh which is
+
+177
+00:06:10,639 --> 00:06:15,160
+about what profet goes for profet go
+
+178
+00:06:13,319 --> 00:06:17,280
+goes for these days anyway and it's in
+
+179
+00:06:15,160 --> 00:06:18,280
+my opinion a better machine but you know
+
+180
+00:06:17,280 --> 00:06:20,120
+the question is how much you value your
+
+181
+00:06:18,280 --> 00:06:22,400
+time at that point right yeah even at
+
+182
+00:06:20,120 --> 00:06:23,680
+minimum wage this is easily could have
+
+183
+00:06:22,400 --> 00:06:26,160
+been decent
+
+184
+00:06:23,680 --> 00:06:28,120
+money if you are just doing the Bare
+
+185
+00:06:26,160 --> 00:06:29,520
+Bones Gino mod uh no optional features
+
+186
+00:06:28,120 --> 00:06:32,120
+or anything you could spend less than
+
+187
+00:06:29,520 --> 00:06:34,039
+100 bucks all in uh and have yourself a
+
+188
+00:06:32,120 --> 00:06:36,080
+machine with uh digital pressure
+
+189
+00:06:34,039 --> 00:06:37,800
+profiling which I think is frankly huge
+
+190
+00:06:36,080 --> 00:06:39,880
+I mean the really cool thing about this
+
+191
+00:06:37,800 --> 00:06:41,960
+machine and really the reason why I
+
+192
+00:06:39,880 --> 00:06:44,919
+think this mod is very important to
+
+193
+00:06:41,960 --> 00:06:47,599
+exist is it does solve this huge pain
+
+194
+00:06:44,919 --> 00:06:50,880
+point with the the Goa classic and Goa
+
+195
+00:06:47,599 --> 00:06:53,280
+classic Pro uh which is just honestly
+
+196
+00:06:50,880 --> 00:06:56,120
+consistency um I think consistency with
+
+197
+00:06:53,280 --> 00:06:58,919
+the gaja classic out of the box is is
+
+198
+00:06:56,120 --> 00:07:02,080
+terrible um the the fact that it's like
+
+199
+00:06:58,919 --> 00:07:04,000
+a high pressure uh opv and the
+
+200
+00:07:02,080 --> 00:07:05,960
+temperature swings are crazy like you
+
+201
+00:07:04,000 --> 00:07:08,639
+can spend all this time and effort to
+
+202
+00:07:05,960 --> 00:07:11,479
+master temp profile or temp surfing and
+
+203
+00:07:08,639 --> 00:07:12,879
+all of that um or you know you could in
+
+204
+00:07:11,479 --> 00:07:13,840
+maybe in my opinion nowadays it's like
+
+205
+00:07:12,879 --> 00:07:15,759
+you might as well spend that time and
+
+206
+00:07:13,840 --> 00:07:18,319
+effort and just turn your machine into
+
+207
+00:07:15,759 --> 00:07:20,080
+something that's actually temperature uh
+
+208
+00:07:18,319 --> 00:07:21,560
+much easier to manage on the temperature
+
+209
+00:07:20,080 --> 00:07:24,000
+but you know at the end of the day this
+
+210
+00:07:21,560 --> 00:07:25,879
+is a gaja classic right so you know
+
+211
+00:07:24,000 --> 00:07:27,680
+you're still dealing with Goda classic
+
+212
+00:07:25,879 --> 00:07:30,919
+build you're still dealing with kind of
+
+213
+00:07:27,680 --> 00:07:33,000
+all the the UI you know user experience
+
+214
+00:07:30,919 --> 00:07:35,080
+of this machine which which for some
+
+215
+00:07:33,000 --> 00:07:36,960
+it's perfectly fine um for others you
+
+216
+00:07:35,080 --> 00:07:39,080
+know like a lot of people do like to
+
+217
+00:07:36,960 --> 00:07:41,720
+switch over to you know fancier machines
+
+218
+00:07:39,080 --> 00:07:44,080
+but um if your purpose is to pull the
+
+219
+00:07:41,720 --> 00:07:46,159
+highest quality shot possible for the
+
+220
+00:07:44,080 --> 00:07:47,599
+money uh and you you know you don't want
+
+221
+00:07:46,159 --> 00:07:50,520
+to deal with levers or anything like
+
+222
+00:07:47,599 --> 00:07:52,199
+that this is a very very appealing um
+
+223
+00:07:50,520 --> 00:07:54,000
+setup so let's kind of show off some
+
+224
+00:07:52,199 --> 00:07:56,000
+other stuff and then we'll go and and
+
+225
+00:07:54,000 --> 00:07:57,440
+pull some shots sure I guess the other
+
+226
+00:07:56,000 --> 00:07:59,000
+thing that's worth mentioning that I
+
+227
+00:07:57,440 --> 00:08:00,879
+might have forgotten already is that it
+
+228
+00:07:59,000 --> 00:08:02,479
+uses the pump to increase the stream
+
+229
+00:08:00,879 --> 00:08:04,159
+pressure uh they call that feature dream
+
+230
+00:08:02,479 --> 00:08:06,879
+steam that's unique to the newer build
+
+231
+00:08:04,159 --> 00:08:08,599
+so you get more steam capacity um over
+
+232
+00:08:06,879 --> 00:08:10,039
+if you come around the back here you can
+
+233
+00:08:08,599 --> 00:08:13,759
+see how you flash the firmware onto this
+
+234
+00:08:10,039 --> 00:08:15,919
+thing um you have this uh stlink
+
+235
+00:08:13,759 --> 00:08:17,080
+programmer that I just keep taped onto
+
+236
+00:08:15,919 --> 00:08:20,199
+the back of the machine and it has this
+
+237
+00:08:17,080 --> 00:08:22,919
+little USB cover if I can pop that off
+
+238
+00:08:20,199 --> 00:08:25,240
+wow and you just hook it up yeah and
+
+239
+00:08:22,919 --> 00:08:27,440
+then um you can Flash the firmware you
+
+240
+00:08:25,240 --> 00:08:29,720
+can get all the profiles and stuff so no
+
+241
+00:08:27,440 --> 00:08:31,720
+is any of this Bluetooth or Wi-Fi at all
+
+242
+00:08:29,720 --> 00:08:33,479
+or it's in the works it's teased by the
+
+243
+00:08:31,720 --> 00:08:36,320
+Creator right now but right now it is
+
+244
+00:08:33,479 --> 00:08:37,680
+all on the machine only um it's also
+
+245
+00:08:36,320 --> 00:08:38,800
+worth noting that you can change
+
+246
+00:08:37,680 --> 00:08:40,560
+whatever you want about this because
+
+247
+00:08:38,800 --> 00:08:42,599
+it's open source you can s load profiles
+
+248
+00:08:40,560 --> 00:08:43,919
+if you really want to people have
+
+249
+00:08:42,599 --> 00:08:46,279
+upgraded the screens they made them
+
+250
+00:08:43,919 --> 00:08:49,080
+bigger for example uh the programmer
+
+251
+00:08:46,279 --> 00:08:51,200
+even put one a display on his wife's
+
+252
+00:08:49,080 --> 00:08:53,399
+iPad oh yeah very very cool to see
+
+253
+00:08:51,200 --> 00:08:55,839
+that's really cool yeah cuz right now
+
+254
+00:08:53,399 --> 00:08:57,600
+you know this is still integrated or
+
+255
+00:08:55,839 --> 00:09:00,200
+like I I guess this is what they just
+
+256
+00:08:57,600 --> 00:09:01,720
+give you to 3D print and just cover it
+
+257
+00:09:00,200 --> 00:09:04,440
+up with this and you stick your little
+
+258
+00:09:01,720 --> 00:09:06,920
+display in there and you know it it does
+
+259
+00:09:04,440 --> 00:09:09,120
+work uh works completely fine but you
+
+260
+00:09:06,920 --> 00:09:11,279
+know you can definitely go and and
+
+261
+00:09:09,120 --> 00:09:12,760
+modify this so so very similar to to you
+
+262
+00:09:11,279 --> 00:09:15,240
+know what I'm most familiar with which
+
+263
+00:09:12,760 --> 00:09:17,279
+is the decent um which you know right
+
+264
+00:09:15,240 --> 00:09:19,079
+now has this huge Community behind it uh
+
+265
+00:09:17,279 --> 00:09:21,279
+it's got all this development and you
+
+266
+00:09:19,079 --> 00:09:22,839
+know all open and and that's really cool
+
+267
+00:09:21,279 --> 00:09:25,399
+that people are taking a lot of those
+
+268
+00:09:22,839 --> 00:09:28,399
+same cues in applying it to to the gaja
+
+269
+00:09:25,399 --> 00:09:31,720
+do you have to be mechanically capable
+
+270
+00:09:28,399 --> 00:09:35,519
+to build this machine um I mean yes and
+
+271
+00:09:31,720 --> 00:09:37,040
+no the developers are very very good
+
+272
+00:09:35,519 --> 00:09:38,480
+about documenting this so if you are
+
+273
+00:09:37,040 --> 00:09:39,720
+willing to put the time into
+
+274
+00:09:38,480 --> 00:09:42,120
+understanding you don't have to have any
+
+275
+00:09:39,720 --> 00:09:43,279
+formal education to do this m um they
+
+276
+00:09:42,120 --> 00:09:45,800
+will teach you how to solder in the
+
+277
+00:09:43,279 --> 00:09:47,040
+documentation oh wow yeah they they
+
+278
+00:09:45,800 --> 00:09:50,279
+really hold your hand from Square zero
+
+279
+00:09:47,040 --> 00:09:52,000
+if you're willing to put the time in um
+
+280
+00:09:50,279 --> 00:09:53,519
+I my background is in mechanical
+
+281
+00:09:52,000 --> 00:09:55,760
+engineering and I also have some
+
+282
+00:09:53,519 --> 00:10:01,120
+experience tutoring uh very very basic
+
+283
+00:09:55,760 --> 00:10:03,880
+ined eded stuff on uino so that helps
+
+284
+00:10:01,120 --> 00:10:05,760
+um the gadino server exists so you can
+
+285
+00:10:03,880 --> 00:10:07,920
+ask questions and the developers will
+
+286
+00:10:05,760 --> 00:10:09,839
+help you they very help they're very
+
+287
+00:10:07,920 --> 00:10:12,399
+patient they're very helpful uh as long
+
+288
+00:10:09,839 --> 00:10:14,680
+as you listen to them and give them the
+
+289
+00:10:12,399 --> 00:10:18,920
+time that they're giving you uh basic
+
+290
+00:10:14,680 --> 00:10:21,800
+respect yeah so definitely you know do
+
+291
+00:10:18,920 --> 00:10:24,240
+your research before you dive into
+
+292
+00:10:21,800 --> 00:10:26,200
+building one of these like th% yeah that
+
+293
+00:10:24,240 --> 00:10:27,480
+that definitely seems that way I mean uh
+
+294
+00:10:26,200 --> 00:10:30,040
+you you need to solder you need to be
+
+295
+00:10:27,480 --> 00:10:32,120
+able to solder you need to be able to
+
+296
+00:10:30,040 --> 00:10:34,959
+screw things in and you know do do all
+
+297
+00:10:32,120 --> 00:10:36,760
+the basic uh mechanical work to to
+
+298
+00:10:34,959 --> 00:10:38,639
+obviously modify a machine like this so
+
+299
+00:10:36,760 --> 00:10:40,800
+so this is the disclaimer that I wanted
+
+300
+00:10:38,639 --> 00:10:43,200
+to add in there other disclaimer that
+
+301
+00:10:40,800 --> 00:10:45,959
+you're still working with 120 or 200 uh
+
+302
+00:10:43,200 --> 00:10:47,639
+or 240 volts uh on the machine that is
+
+303
+00:10:45,959 --> 00:10:49,240
+potentially dangerous don't attempt this
+
+304
+00:10:47,639 --> 00:10:50,320
+if you're not comfortable messing with a
+
+305
+00:10:49,240 --> 00:10:52,800
+machine like that that goes for any
+
+306
+00:10:50,320 --> 00:10:53,880
+machine mod but yeah um uh my background
+
+307
+00:10:52,800 --> 00:10:55,880
+certainly helped I didn't have any
+
+308
+00:10:53,880 --> 00:10:58,000
+questions when I was building mine but
+
+309
+00:10:55,880 --> 00:10:59,680
+if you have questions that's okay ask
+
+310
+00:10:58,000 --> 00:11:01,800
+them that's what the help so that's
+
+311
+00:10:59,680 --> 00:11:03,560
+awesome to that that they actually are
+
+312
+00:11:01,800 --> 00:11:06,200
+willing to you know help you out and
+
+313
+00:11:03,560 --> 00:11:07,639
+there's a community there huge shout out
+
+314
+00:11:06,200 --> 00:11:09,040
+to Lugal by the way one of the
+
+315
+00:11:07,639 --> 00:11:11,480
+developers who helped me troubleshoot my
+
+316
+00:11:09,040 --> 00:11:13,200
+scales and uh was very patient with me
+
+317
+00:11:11,480 --> 00:11:15,200
+when I did not have the most recent
+
+318
+00:11:13,200 --> 00:11:18,079
+version of the downloaded on that's cool
+
+319
+00:11:15,200 --> 00:11:21,839
+yeah I I I feel like I have seen people
+
+320
+00:11:18,079 --> 00:11:23,800
+uh you can buy pre-modded Ginos nowadays
+
+321
+00:11:21,839 --> 00:11:25,240
+right I I feel like I did see some guy
+
+322
+00:11:23,800 --> 00:11:27,279
+sell these like you could just straight
+
+323
+00:11:25,240 --> 00:11:29,440
+up buy them I I don't know that guy was
+
+324
+00:11:27,279 --> 00:11:31,680
+not authorized to do that oh okay
+
+325
+00:11:29,440 --> 00:11:33,959
+however if you buy someone else's old
+
+326
+00:11:31,680 --> 00:11:36,320
+project uh that's fine that's that's
+
+327
+00:11:33,959 --> 00:11:39,720
+totally cool people sell them on uh the
+
+328
+00:11:36,320 --> 00:11:42,240
+subet coffee swap or espresso Auto got
+
+329
+00:11:39,720 --> 00:11:43,560
+it okay yeah cuz I was like I I swear
+
+330
+00:11:42,240 --> 00:11:44,839
+some guy was selling it for like three
+
+331
+00:11:43,560 --> 00:11:47,360
+grand I was like whoa you could just buy
+
+332
+00:11:44,839 --> 00:11:49,440
+a decent for three grand and I don't
+
+333
+00:11:47,360 --> 00:11:51,040
+know yeah I think I would just I I mean
+
+334
+00:11:49,440 --> 00:11:52,880
+if I was spending three grand I would
+
+335
+00:11:51,040 --> 00:11:56,160
+just straight up buy a better machine
+
+336
+00:11:52,880 --> 00:11:57,800
+but uh you know uh that that is a thing
+
+337
+00:11:56,160 --> 00:12:00,320
+so you know be on the be on the lookout
+
+338
+00:11:57,800 --> 00:12:02,200
+for that um use your best Judgment of
+
+339
+00:12:00,320 --> 00:12:03,399
+course with when you're building one of
+
+340
+00:12:02,200 --> 00:12:06,519
+these okay we're gonna make some coffee
+
+341
+00:12:03,399 --> 00:12:08,959
+now right now we get that live readout
+
+342
+00:12:06,519 --> 00:12:11,600
+of the temperature so is is this boiler
+
+343
+00:12:08,959 --> 00:12:13,360
+or group head temperature uh it's boiler
+
+344
+00:12:11,600 --> 00:12:15,160
+boiler okay there's a at least I believe
+
+345
+00:12:13,360 --> 00:12:16,920
+so there's a thermo couple Runnings of
+
+346
+00:12:15,160 --> 00:12:19,000
+the boiler that you have to wire in so
+
+347
+00:12:16,920 --> 00:12:21,959
+still you know it's still a Goa classic
+
+348
+00:12:19,000 --> 00:12:23,279
+made of steel and aluminum and Brass so
+
+349
+00:12:21,959 --> 00:12:25,320
+it's not going to be super super stable
+
+350
+00:12:23,279 --> 00:12:26,920
+but yeah so so I guess like you know if
+
+351
+00:12:25,320 --> 00:12:28,000
+you're pulling really really long shots
+
+352
+00:12:26,920 --> 00:12:30,000
+that's when you're still you're still
+
+353
+00:12:28,000 --> 00:12:31,600
+going to see the the you know potential
+
+354
+00:12:30,000 --> 00:12:33,680
+literally running out of steam right
+
+355
+00:12:31,600 --> 00:12:35,560
+maybe I don't know I I've never used one
+
+356
+00:12:33,680 --> 00:12:37,160
+of these yeah it automatically Cuts you
+
+357
+00:12:35,560 --> 00:12:39,079
+off after a minute actually oh got it
+
+358
+00:12:37,160 --> 00:12:40,519
+okay I see so for some very interesting
+
+359
+00:12:39,079 --> 00:12:42,120
+styles of shots you you know you might
+
+360
+00:12:40,519 --> 00:12:44,440
+not be able to do that on this thinking
+
+361
+00:12:42,120 --> 00:12:48,839
+um I found 20 G of this basket let's do
+
+362
+00:12:44,440 --> 00:12:49,880
+it maybe like a 20 to 60 or something so
+
+363
+00:12:48,839 --> 00:12:51,160
+I'm just really curious you know we're
+
+364
+00:12:49,880 --> 00:12:53,560
+going to use some light roast coffee
+
+365
+00:12:51,160 --> 00:12:56,320
+here this is uh from our friend uh mood
+
+366
+00:12:53,560 --> 00:12:58,360
+trap coffee from Singapore um because
+
+367
+00:12:56,320 --> 00:13:00,160
+this was my biggest pain point with the
+
+368
+00:12:58,360 --> 00:13:03,240
+Goa CL classic was pulling some of these
+
+369
+00:13:00,160 --> 00:13:05,000
+lighter uh lighter more delicate coffees
+
+370
+00:13:03,240 --> 00:13:08,800
+is you just didn't have you know any
+
+371
+00:13:05,000 --> 00:13:12,519
+control and the the the stock pressure
+
+372
+00:13:08,800 --> 00:13:14,920
+was crazy so uh hopefully you know if
+
+373
+00:13:12,519 --> 00:13:16,519
+this if we can just solve that problem
+
+374
+00:13:14,920 --> 00:13:18,639
+by doing this modification and pulling
+
+375
+00:13:16,519 --> 00:13:21,720
+these this style of shot then then I
+
+376
+00:13:18,639 --> 00:13:24,480
+think this is this is great and we're
+
+377
+00:13:21,720 --> 00:13:27,920
+just using a DF 64p here that's uh
+
+378
+00:13:24,480 --> 00:13:30,279
+definitely been modified yes um we're
+
+379
+00:13:27,920 --> 00:13:32,199
+going to Dial Dial this coffee in graphs
+
+380
+00:13:30,279 --> 00:13:33,440
+might not look the best or whatever but
+
+381
+00:13:32,199 --> 00:13:34,839
+we just want to show off kind of that
+
+382
+00:13:33,440 --> 00:13:36,920
+user experience and then we're going to
+
+383
+00:13:34,839 --> 00:13:41,120
+pull some little nicer coffee like this
+
+384
+00:13:36,920 --> 00:13:44,120
+Alita natural so um cool so uh what I've
+
+385
+00:13:41,120 --> 00:13:46,800
+gone in here and done is set my dose and
+
+386
+00:13:44,120 --> 00:13:48,040
+my ratio that I want and if the scales
+
+387
+00:13:46,800 --> 00:13:50,480
+are actually reading properly they'll
+
+388
+00:13:48,040 --> 00:13:51,959
+stop it on the weight for me it's been
+
+389
+00:13:50,480 --> 00:13:53,120
+kind of finicky for me but it is a
+
+390
+00:13:51,959 --> 00:13:54,680
+feature that's really nice if you can
+
+391
+00:13:53,120 --> 00:13:56,160
+get it work working properly you can
+
+392
+00:13:54,680 --> 00:13:59,399
+also do that using the predictive scales
+
+393
+00:13:56,160 --> 00:14:02,160
+as well so we set to 1 to three 20 G
+
+394
+00:13:59,399 --> 00:14:04,000
+dose all right let's see p the F
+
+395
+00:14:02,160 --> 00:14:06,240
+throughout and are we going to pull
+
+396
+00:14:04,000 --> 00:14:08,120
+blooming or linium or let's go for
+
+397
+00:14:06,240 --> 00:14:09,800
+Blooming okay we're going to go blooming
+
+398
+00:14:08,120 --> 00:14:11,920
+so I'm really curious what that's going
+
+399
+00:14:09,800 --> 00:14:14,079
+to look like or honestly sound like on a
+
+400
+00:14:11,920 --> 00:14:15,880
+on a machine like this oh it it'll sound
+
+401
+00:14:14,079 --> 00:14:19,199
+like the machine's broken that's a fun
+
+402
+00:14:15,880 --> 00:14:21,720
+of the the the the Gino the vibe pump
+
+403
+00:14:19,199 --> 00:14:24,279
+I'm having a hard time without a funnel
+
+404
+00:14:21,720 --> 00:14:26,959
+in this basket that's fine it's clean up
+
+405
+00:14:24,279 --> 00:14:29,399
+later yeah so how come this light is
+
+406
+00:14:26,959 --> 00:14:31,360
+flashing or or has this modif chain
+
+407
+00:14:29,399 --> 00:14:32,839
+stuff with the the lights at all or yes
+
+408
+00:14:31,360 --> 00:14:34,519
+it has and I don't quite understand it
+
+409
+00:14:32,839 --> 00:14:35,639
+to be honest but all the information
+
+410
+00:14:34,519 --> 00:14:37,959
+that you need is on the screen so I
+
+411
+00:14:35,639 --> 00:14:39,320
+don't uh you know look at the lights
+
+412
+00:14:37,959 --> 00:14:41,519
+uhhuh
+
+413
+00:14:39,320 --> 00:14:42,480
+yeah but I know there's a whole lot of
+
+414
+00:14:41,519 --> 00:14:44,480
+paying attention to the lights you have
+
+415
+00:14:42,480 --> 00:14:46,800
+to do when you temp surf yeah don't
+
+416
+00:14:44,480 --> 00:14:49,720
+anymore just real
+
+417
+00:14:46,800 --> 00:14:52,040
+nice all right right so here's our Puck
+
+418
+00:14:49,720 --> 00:14:55,199
+cool so let's and we're just going to
+
+419
+00:14:52,040 --> 00:14:56,240
+use the built-in scale right or how are
+
+420
+00:14:55,199 --> 00:14:57,560
+we going to do this I'm going to put my
+
+421
+00:14:56,240 --> 00:14:59,040
+Black Mirror underneath it just so we
+
+422
+00:14:57,560 --> 00:15:01,720
+can have a comparison to the the
+
+423
+00:14:59,040 --> 00:15:02,920
+built-in scale yeah so you know it's
+
+424
+00:15:01,720 --> 00:15:04,959
+pretty clear there're still they're
+
+425
+00:15:02,920 --> 00:15:08,720
+still nailing out some of the quirks
+
+426
+00:15:04,959 --> 00:15:10,320
+here and there but tear this and so do
+
+427
+00:15:08,720 --> 00:15:12,120
+do you can you start the shot from the
+
+428
+00:15:10,320 --> 00:15:14,560
+screen or do you you have to use the
+
+429
+00:15:12,120 --> 00:15:17,680
+actual use the physical button okay so
+
+430
+00:15:14,560 --> 00:15:19,839
+I'm going to let's go ahead yeah here we
+
+431
+00:15:17,680 --> 00:15:20,959
+go so you see this grapple come up as
+
+432
+00:15:19,839 --> 00:15:23,720
+soon as you hit
+
+433
+00:15:20,959 --> 00:15:25,120
+Brew I'm just going to show you pressure
+
+434
+00:15:23,720 --> 00:15:27,399
+your weight and your temperature all in
+
+435
+00:15:25,120 --> 00:15:27,399
+real
+
+436
+00:15:27,600 --> 00:15:30,600
+time
+
+437
+00:15:36,639 --> 00:15:42,600
+does sound like it's broken this doesn't
+
+438
+00:15:38,959 --> 00:15:45,240
+even sound that bad to me oh
+
+439
+00:15:42,600 --> 00:15:48,399
+wow this pressure goes stopped on the
+
+440
+00:15:45,240 --> 00:15:53,560
+right weight boom I did it anyway but
+
+441
+00:15:48,399 --> 00:15:55,160
+yeah so 59 out fif yeah or or maybe
+
+442
+00:15:53,560 --> 00:15:56,680
+that's our scale being inaccurate but
+
+443
+00:15:55,160 --> 00:15:59,000
+the top there was pretty accurate what
+
+444
+00:15:56,680 --> 00:16:01,600
+57 out oh so that's that's definitely
+
+445
+00:15:59,000 --> 00:16:03,759
+boiler temp right cuz it's 100 or goes
+
+446
+00:16:01,600 --> 00:16:07,079
+up oh jeez wow yeah that went up quite a
+
+447
+00:16:03,759 --> 00:16:09,680
+bit um okay rroll this a little bit but
+
+448
+00:16:07,079 --> 00:16:11,759
+uh yeah I mean looking at that graph
+
+449
+00:16:09,680 --> 00:16:13,759
+definitely saw the the pressure uh
+
+450
+00:16:11,759 --> 00:16:16,120
+modulate
+
+451
+00:16:13,759 --> 00:16:18,440
+there oh and it what is it doing now so
+
+452
+00:16:16,120 --> 00:16:21,240
+it it releases the pressure it does it
+
+453
+00:16:18,440 --> 00:16:22,240
+every so often okay I'm not exactly sure
+
+454
+00:16:21,240 --> 00:16:24,000
+why it does that to be honest but even
+
+455
+00:16:22,240 --> 00:16:26,160
+when you don't have a have that right
+
+456
+00:16:24,000 --> 00:16:27,160
+after a shot do that um it also does
+
+457
+00:16:26,160 --> 00:16:29,040
+keep track of how many shots you've
+
+458
+00:16:27,160 --> 00:16:31,399
+pulled and it'll remind you to clean so
+
+459
+00:16:29,040 --> 00:16:33,199
+that's kind of oh yeah yeah but um
+
+460
+00:16:31,399 --> 00:16:34,440
+Regular gaja doesn't do that oh yeah
+
+461
+00:16:33,199 --> 00:16:36,279
+yeah I mean this does a lot more than
+
+462
+00:16:34,440 --> 00:16:38,040
+the regular gaja but you can have all
+
+463
+00:16:36,279 --> 00:16:41,680
+your profiles up there so we just pulled
+
+464
+00:16:38,040 --> 00:16:43,000
+a standard blooming espresso shot um so
+
+465
+00:16:41,680 --> 00:16:44,279
+are are any of these variables
+
+466
+00:16:43,000 --> 00:16:45,639
+adjustable from the screen or do you
+
+467
+00:16:44,279 --> 00:16:49,120
+have to go and like program it on a
+
+468
+00:16:45,639 --> 00:16:50,440
+computer yeah um you can let's see uh if
+
+469
+00:16:49,120 --> 00:16:51,560
+you just hit this button you can you can
+
+470
+00:16:50,440 --> 00:16:52,880
+adjust your temperature somehow I'm
+
+471
+00:16:51,560 --> 00:16:54,959
+trying remember yes right so you can you
+
+472
+00:16:52,880 --> 00:16:57,279
+can adjust all of this okay wow so look
+
+473
+00:16:54,959 --> 00:17:00,319
+at that you can adjust uh infusions your
+
+474
+00:16:57,279 --> 00:17:04,160
+so C Act all of that
+
+475
+00:17:00,319 --> 00:17:06,199
+um so you definitely can go through and
+
+476
+00:17:04,160 --> 00:17:08,720
+uh adjust all of
+
+477
+00:17:06,199 --> 00:17:10,880
+this and there's a manual mode I I I
+
+478
+00:17:08,720 --> 00:17:12,799
+think this is such a cool manual mode
+
+479
+00:17:10,880 --> 00:17:15,799
+you just swipe it across but yeah it's
+
+480
+00:17:12,799 --> 00:17:17,679
+just like the e61 paddle mhm but yeah so
+
+481
+00:17:15,799 --> 00:17:19,199
+you know this is already a level of
+
+482
+00:17:17,679 --> 00:17:21,600
+control that you cannot get with the
+
+483
+00:17:19,199 --> 00:17:23,319
+normal gaja classic uh I mean you can
+
+484
+00:17:21,600 --> 00:17:25,480
+stick you can do like the dimmer mod and
+
+485
+00:17:23,319 --> 00:17:28,160
+whatever but it's not giving you this
+
+486
+00:17:25,480 --> 00:17:30,240
+level of of consistency like the what
+
+487
+00:17:28,160 --> 00:17:32,200
+I'm really after with this modification
+
+488
+00:17:30,240 --> 00:17:33,520
+is consistency and I think we're really
+
+489
+00:17:32,200 --> 00:17:35,440
+getting so so let's try let's try the
+
+490
+00:17:33,520 --> 00:17:39,120
+shot out I'm really curious but you know
+
+491
+00:17:35,440 --> 00:17:39,120
+light roasts on a Goa very
+
+492
+00:17:40,000 --> 00:17:43,559
+scary it's a little stringent I think I
+
+493
+00:17:41,960 --> 00:17:46,880
+ground a little too Co oh my goodness
+
+494
+00:17:43,559 --> 00:17:50,280
+that's so tasty yeah give that a
+
+495
+00:17:46,880 --> 00:17:52,919
+shot that tastes great I mean the the
+
+496
+00:17:50,280 --> 00:17:54,559
+thing is is this is the style of shot
+
+497
+00:17:52,919 --> 00:17:55,919
+that is really difficult to pull like
+
+498
+00:17:54,559 --> 00:17:57,840
+you cannot pull this sty of shot with
+
+499
+00:17:55,919 --> 00:18:00,480
+the stock goger Classic this is that
+
+500
+00:17:57,840 --> 00:18:03,039
+blooming of espresso style of shot um I
+
+501
+00:18:00,480 --> 00:18:05,559
+mean the fact that we were seeing that
+
+502
+00:18:03,039 --> 00:18:07,919
+flow and pressure modulate as the shot
+
+503
+00:18:05,559 --> 00:18:10,480
+pulled is is why this is tasting really
+
+504
+00:18:07,919 --> 00:18:12,240
+good I mean it it's yeah you cannot do
+
+505
+00:18:10,480 --> 00:18:15,600
+this out of normal Goda so so this is
+
+506
+00:18:12,240 --> 00:18:18,280
+instantly instantly a much better
+
+507
+00:18:15,600 --> 00:18:19,320
+quality of shot from a machine like this
+
+508
+00:18:18,280 --> 00:18:21,640
+which which is quite amazing like this
+
+509
+00:18:19,320 --> 00:18:23,960
+is amazing so you know let's keep let's
+
+510
+00:18:21,640 --> 00:18:25,880
+keep going has the steaming improved at
+
+511
+00:18:23,960 --> 00:18:28,720
+all as well yes oh my goodness I'm
+
+512
+00:18:25,880 --> 00:18:31,159
+curious about that let's do we have a
+
+513
+00:18:28,720 --> 00:18:32,840
+here does that change at all like is
+
+514
+00:18:31,159 --> 00:18:35,960
+this heat up time for the steam or
+
+515
+00:18:32,840 --> 00:18:37,640
+switching any faster or I don't think so
+
+516
+00:18:35,960 --> 00:18:40,679
+I'm not entire I don't know why it would
+
+517
+00:18:37,640 --> 00:18:42,440
+be um but yeah the uh the real big
+
+518
+00:18:40,679 --> 00:18:44,039
+change is just with the pump constantly
+
+519
+00:18:42,440 --> 00:18:46,159
+feeding the steam pressure so you get a
+
+520
+00:18:44,039 --> 00:18:47,640
+lot less drop off over time yeah okay
+
+521
+00:18:46,159 --> 00:18:48,919
+well I'm going to try steaming it's been
+
+522
+00:18:47,640 --> 00:18:51,400
+a while since I've steamed on a GG
+
+523
+00:18:48,919 --> 00:18:55,080
+classic but I'm I'm going to try it this
+
+524
+00:18:51,400 --> 00:18:58,520
+is really cool here um obviously a much
+
+525
+00:18:55,080 --> 00:19:01,799
+better steam wand with the uh escaso uh
+
+526
+00:18:58,520 --> 00:19:03,360
+Steam on cool touch as well but uh I
+
+527
+00:19:01,799 --> 00:19:04,640
+guess I'll we'll just and that's not
+
+528
+00:19:03,360 --> 00:19:06,880
+part of the mod that's it own thing yeah
+
+529
+00:19:04,640 --> 00:19:09,080
+that's its own thing but uh I'm curious
+
+530
+00:19:06,880 --> 00:19:10,240
+about what the the pressure is going to
+
+531
+00:19:09,080 --> 00:19:12,559
+be like because with with the normal
+
+532
+00:19:10,240 --> 00:19:15,640
+gaja classic at least with mine um
+
+533
+00:19:12,559 --> 00:19:17,280
+you'll see the the steam kind of pulsate
+
+534
+00:19:15,640 --> 00:19:19,120
+um and I'm curious if that's removed
+
+535
+00:19:17,280 --> 00:19:20,919
+here also curious about dryness but
+
+536
+00:19:19,120 --> 00:19:22,919
+really mainly about the strength and and
+
+537
+00:19:20,919 --> 00:19:25,120
+how long it goes for of course I'm not a
+
+538
+00:19:22,919 --> 00:19:26,240
+world latte artist or anything but I'm
+
+539
+00:19:25,120 --> 00:19:27,799
+just curious so I'm just going to kind
+
+540
+00:19:26,240 --> 00:19:29,440
+of run some steam into an empty picture
+
+541
+00:19:27,799 --> 00:19:30,880
+and watch Ste some milk and you know we
+
+542
+00:19:29,440 --> 00:19:31,880
+we'll pour it into that shot we we just
+
+543
+00:19:30,880 --> 00:19:35,600
+pulled even though that was a light
+
+544
+00:19:31,880 --> 00:19:35,600
+roast but we'll see where we go
+
+545
+00:19:35,760 --> 00:19:40,159
+so okay I don't need to see anymore that
+
+546
+00:19:38,280 --> 00:19:42,080
+is already a lot better I just also
+
+547
+00:19:40,159 --> 00:19:43,799
+sprayed myself so the wetness is still
+
+548
+00:19:42,080 --> 00:19:46,960
+about the same there this is definitely
+
+549
+00:19:43,799 --> 00:19:49,360
+wet steam uh but the amount of power
+
+550
+00:19:46,960 --> 00:19:51,039
+there is already significantly more and
+
+551
+00:19:49,360 --> 00:19:52,679
+and also with with these you can
+
+552
+00:19:51,039 --> 00:19:56,360
+actually kind of bleed out some of that
+
+553
+00:19:52,679 --> 00:19:59,200
+like wetness uh
+
+554
+00:19:56,360 --> 00:20:02,440
+but so I'm curious if I let it run for a
+
+555
+00:19:59,200 --> 00:20:02,440
+little bit longer what's going to
+
+556
+00:20:04,640 --> 00:20:09,520
+happen usually on the normal one it'll
+
+557
+00:20:07,320 --> 00:20:11,520
+probably start dying about now so the
+
+558
+00:20:09,520 --> 00:20:14,000
+fact that it's still going is really
+
+559
+00:20:11,520 --> 00:20:16,000
+really great so all right this is this
+
+560
+00:20:14,000 --> 00:20:18,280
+is really oh and it was telling me ready
+
+561
+00:20:16,000 --> 00:20:21,559
+to steam it was giving me a bit of
+
+562
+00:20:18,280 --> 00:20:25,080
+feedback on the screen there as well so
+
+563
+00:20:21,559 --> 00:20:28,480
+um yeah well it is it is telling us that
+
+564
+00:20:25,080 --> 00:20:31,520
+so uh yeah this is already uh much
+
+565
+00:20:28,480 --> 00:20:32,960
+better than the the normal gaja classic
+
+566
+00:20:31,520 --> 00:20:34,840
+right and and I'm just saying you know I
+
+567
+00:20:32,960 --> 00:20:37,679
+I've never used this machine like a
+
+568
+00:20:34,840 --> 00:20:41,120
+modded gaja like this before so uh this
+
+569
+00:20:37,679 --> 00:20:43,679
+is already solves other big problem of
+
+570
+00:20:41,120 --> 00:20:45,320
+the gaja classic it's also been a very
+
+571
+00:20:43,679 --> 00:20:49,120
+long time since I have steamed any milk
+
+572
+00:20:45,320 --> 00:20:49,120
+at all so wish me the best of
+
+573
+00:20:56,400 --> 00:21:01,159
+luck oh wow and I I got modulation of
+
+574
+00:20:59,080 --> 00:21:04,200
+power too like I I had this valve not
+
+575
+00:21:01,159 --> 00:21:05,559
+even open that much so and this is also
+
+576
+00:21:04,200 --> 00:21:08,799
+a cool touch Steam on too so I'm
+
+577
+00:21:05,559 --> 00:21:08,799
+touching the steam one feels
+
+578
+00:21:15,200 --> 00:21:19,679
+good I got to get a little
+
+579
+00:21:17,960 --> 00:21:23,240
+uh
+
+580
+00:21:19,679 --> 00:21:24,919
+this well we'll wipe it off later but
+
+581
+00:21:23,240 --> 00:21:28,679
+all right let's see if it's cool touch F
+
+582
+00:21:24,919 --> 00:21:31,240
+it's fine it's cool tou yeah but quality
+
+583
+00:21:28,679 --> 00:21:33,080
+of foam seems to be okay I mean it's
+
+584
+00:21:31,240 --> 00:21:35,840
+been a very long time since I've steamed
+
+585
+00:21:33,080 --> 00:21:37,799
+so you know I'm going to just uh uh make
+
+586
+00:21:35,840 --> 00:21:40,200
+excuses but let's see if I remember how
+
+587
+00:21:37,799 --> 00:21:40,200
+to do
+
+588
+00:21:44,279 --> 00:21:49,880
+this this is a light roast as well all
+
+589
+00:21:47,159 --> 00:21:51,240
+right not the best and worst but uh yeah
+
+590
+00:21:49,880 --> 00:21:55,640
+you know we're getting clear definition
+
+591
+00:21:51,240 --> 00:21:57,640
+of lines there um I was not held back at
+
+592
+00:21:55,640 --> 00:21:59,640
+all by the actual steam power of course
+
+593
+00:21:57,640 --> 00:22:01,919
+I I I have actually not steamed in
+
+594
+00:21:59,640 --> 00:22:04,760
+months now because I gave away my S
+
+595
+00:22:01,919 --> 00:22:05,919
+remote U to uh local rter so I haven't
+
+596
+00:22:04,760 --> 00:22:07,880
+really used an expressing machine in a
+
+597
+00:22:05,919 --> 00:22:10,000
+while but the the really nice thing
+
+598
+00:22:07,880 --> 00:22:12,240
+about you know texture of milk is good
+
+599
+00:22:10,000 --> 00:22:14,559
+um and and and I just remember when I
+
+600
+00:22:12,240 --> 00:22:17,440
+was using my classic when you steaming
+
+601
+00:22:14,559 --> 00:22:19,559
+uh you had to always be aware of when
+
+602
+00:22:17,440 --> 00:22:21,640
+the steam temperature was was at like
+
+603
+00:22:19,559 --> 00:22:23,159
+the peak before you started to steam
+
+604
+00:22:21,640 --> 00:22:24,120
+there was a timing on it that you you
+
+605
+00:22:23,159 --> 00:22:26,360
+know you just had to make sure it was
+
+606
+00:22:24,120 --> 00:22:27,640
+the most optimal so you would basically
+
+607
+00:22:26,360 --> 00:22:29,279
+kind of trick the machine and this
+
+608
+00:22:27,640 --> 00:22:30,440
+happened when try to pull shots is like
+
+609
+00:22:29,279 --> 00:22:32,520
+you needed to make sure the temperature
+
+610
+00:22:30,440 --> 00:22:33,559
+is at the peak temperature to maximize
+
+611
+00:22:32,520 --> 00:22:35,480
+the amount of time that you could
+
+612
+00:22:33,559 --> 00:22:37,120
+incorporate and and all that that's been
+
+613
+00:22:35,480 --> 00:22:39,320
+completely solve this so this is
+
+614
+00:22:37,120 --> 00:22:40,919
+fantastic for steaming really really
+
+615
+00:22:39,320 --> 00:22:42,760
+solve a big problem for this and then
+
+616
+00:22:40,919 --> 00:22:45,840
+you know when you're done you just just
+
+617
+00:22:42,760 --> 00:22:47,080
+we'll turn that seam off um but yeah
+
+618
+00:22:45,840 --> 00:22:50,080
+let's keep pulling some CHS on this so
+
+619
+00:22:47,080 --> 00:22:52,200
+far very impressed roast you can taste
+
+620
+00:22:50,080 --> 00:22:54,440
+it light roast light roast I mean it
+
+621
+00:22:52,200 --> 00:22:56,799
+tastes fine you're just tasting the milk
+
+622
+00:22:54,440 --> 00:22:59,080
+yeah pretty much but I was able to get I
+
+623
+00:22:56,799 --> 00:23:02,360
+was able to get decent lime there like
+
+624
+00:22:59,080 --> 00:23:03,279
+from I do we're going to go now pull
+
+625
+00:23:02,360 --> 00:23:06,520
+some
+
+626
+00:23:03,279 --> 00:23:09,000
+Alita um yeah you know pretty impressive
+
+627
+00:23:06,520 --> 00:23:12,240
+so far I'm knock this out
+
+628
+00:23:09,000 --> 00:23:14,120
+yep so we got some SE Alita natural this
+
+629
+00:23:12,240 --> 00:23:16,880
+is really kind of that test of I was
+
+630
+00:23:14,120 --> 00:23:19,279
+never able to get SE to taste the way I
+
+631
+00:23:16,880 --> 00:23:21,200
+like it to taste on a gaja so let's see
+
+632
+00:23:19,279 --> 00:23:24,240
+if we can get it to taste good but I'm
+
+633
+00:23:21,200 --> 00:23:26,039
+already I'm already pretty impressed uh
+
+634
+00:23:24,240 --> 00:23:27,960
+you get all that profiling and
+
+635
+00:23:26,039 --> 00:23:32,320
+temperature stability and that just
+
+636
+00:23:27,960 --> 00:23:32,320
+solves all the all the problems with the
+
+637
+00:23:32,880 --> 00:23:37,440
+machine you know these light roasts are
+
+638
+00:23:35,080 --> 00:23:37,440
+hard to
+
+639
+00:23:37,520 --> 00:23:41,360
+pull here's the true
+
+640
+00:23:41,559 --> 00:23:47,159
+test if this can make say tastes good I
+
+641
+00:23:44,880 --> 00:23:49,720
+will instantly build
+
+642
+00:23:47,159 --> 00:23:53,320
+one be care be careful what you asked
+
+643
+00:23:49,720 --> 00:23:57,279
+for yeah let's go one to one to
+
+644
+00:23:53,320 --> 00:23:59,720
+three so you set to one to three and c
+
+645
+00:23:57,279 --> 00:24:01,679
+yeah so will will it wait for the
+
+646
+00:23:59,720 --> 00:24:04,480
+temperature drop before it pulls or or
+
+647
+00:24:01,679 --> 00:24:06,840
+no oh okay so we we gota wait for it to
+
+648
+00:24:04,480 --> 00:24:06,840
+drop a
+
+649
+00:24:07,400 --> 00:24:12,159
+little yep well we were steaming right
+
+650
+00:24:10,279 --> 00:24:13,880
+before this so that's why yep so it's a
+
+651
+00:24:12,159 --> 00:24:15,200
+way hotter steam it's still a single
+
+652
+00:24:13,880 --> 00:24:16,200
+boiler yeah still single boiler you
+
+653
+00:24:15,200 --> 00:24:17,960
+still run into the single boiler
+
+654
+00:24:16,200 --> 00:24:19,840
+challenges where switching between the
+
+655
+00:24:17,960 --> 00:24:22,840
+two uh is going to be the big one of the
+
+656
+00:24:19,840 --> 00:24:24,240
+biggest P pain points um but cool thing
+
+657
+00:24:22,840 --> 00:24:26,320
+here is you actually get that real- time
+
+658
+00:24:24,240 --> 00:24:28,200
+temp read out so you can you can just
+
+659
+00:24:26,320 --> 00:24:29,720
+you know be careful before you pull a
+
+660
+00:24:28,200 --> 00:24:33,200
+shot you don't want to be running all
+
+661
+00:24:29,720 --> 00:24:36,880
+the steam through your Puck um but you
+
+662
+00:24:33,200 --> 00:24:40,320
+know so far uh this is a lot more data
+
+663
+00:24:36,880 --> 00:24:41,960
+and a lot more uh you know data points
+
+664
+00:24:40,320 --> 00:24:43,240
+on what's Happening to your coffee so
+
+665
+00:24:41,960 --> 00:24:45,760
+there's no more counting the seconds
+
+666
+00:24:43,240 --> 00:24:47,320
+after the light turns off are so
+
+667
+00:24:45,760 --> 00:24:48,919
+familiar with yeah all right it's no
+
+668
+00:24:47,320 --> 00:24:51,080
+longer going to steam I say we just go
+
+669
+00:24:48,919 --> 00:24:55,080
+for it yeah let's go for it 3 two 1
+
+670
+00:24:51,080 --> 00:24:55,080
+go londinium style
+
+671
+00:24:56,039 --> 00:25:01,320
+shot wow got that pre uh initial
+
+672
+00:24:59,880 --> 00:25:04,159
+saturation and then now it's going to be
+
+673
+00:25:01,320 --> 00:25:06,279
+like that lever sty gra is
+
+674
+00:25:04,159 --> 00:25:07,640
+ridiculous I mean that looks like you
+
+675
+00:25:06,279 --> 00:25:09,720
+know what it looks like on the desent
+
+676
+00:25:07,640 --> 00:25:13,559
+where there's that bloom phase and then
+
+677
+00:25:09,720 --> 00:25:15,880
+there we go our flow is at around 3 m/
+
+678
+00:25:13,559 --> 00:25:19,039
+second which is good this is this is
+
+679
+00:25:15,880 --> 00:25:20,440
+going to taste really good then wow
+
+680
+00:25:19,039 --> 00:25:24,159
+that's that's looking good that's
+
+681
+00:25:20,440 --> 00:25:25,399
+looking like a proper I forg my scale
+
+682
+00:25:24,159 --> 00:25:26,640
+before we did it but looks like but
+
+683
+00:25:25,399 --> 00:25:28,600
+that's still giving us that real yeah
+
+684
+00:25:26,640 --> 00:25:30,000
+that's still giving us that readout so
+
+685
+00:25:28,600 --> 00:25:32,520
+you know we were just cross referencing
+
+686
+00:25:30,000 --> 00:25:34,159
+the weights here but that's that's yeah
+
+687
+00:25:32,520 --> 00:25:35,480
+I mean that looks like what it would
+
+688
+00:25:34,159 --> 00:25:37,240
+look like on any other machine when
+
+689
+00:25:35,480 --> 00:25:39,000
+you're pulling there oh the temperature
+
+690
+00:25:37,240 --> 00:25:41,960
+does you know kind of go up I guess it's
+
+691
+00:25:39,000 --> 00:25:44,520
+still targeting like higher temps
+
+692
+00:25:41,960 --> 00:25:46,960
+regardless but all right all right let's
+
+693
+00:25:44,520 --> 00:25:48,799
+let's try this out so um you know I
+
+694
+00:25:46,960 --> 00:25:50,240
+don't even need to taste this to say
+
+695
+00:25:48,799 --> 00:25:52,120
+this is going to look this is going to
+
+696
+00:25:50,240 --> 00:25:55,399
+taste a lot better than a normal gaja
+
+697
+00:25:52,120 --> 00:25:57,200
+classic shot and we got that Purge too
+
+698
+00:25:55,399 --> 00:25:58,679
+so this is really like a like a lever at
+
+699
+00:25:57,200 --> 00:26:00,039
+this point where where it's giving that
+
+700
+00:25:58,679 --> 00:26:04,480
+Purge and now it's going to give us that
+
+701
+00:26:00,039 --> 00:26:06,799
+dry dry Puck well much drier than normal
+
+702
+00:26:04,480 --> 00:26:08,279
+that's still going to knock out easily
+
+703
+00:26:06,799 --> 00:26:10,520
+the other shot we pulled was just easy
+
+704
+00:26:08,279 --> 00:26:11,840
+you just knock it out and of course this
+
+705
+00:26:10,520 --> 00:26:13,240
+is not to say that you should judge the
+
+706
+00:26:11,840 --> 00:26:14,840
+quality of your shots like how easy they
+
+707
+00:26:13,240 --> 00:26:16,360
+are to knock out don't do that oh but
+
+708
+00:26:14,840 --> 00:26:18,200
+that's easy look at that still knocked
+
+709
+00:26:16,360 --> 00:26:20,640
+out super easy it's like if you were to
+
+710
+00:26:18,200 --> 00:26:23,480
+put all your skill points into quality
+
+711
+00:26:20,640 --> 00:26:24,799
+right performance and nothing else right
+
+712
+00:26:23,480 --> 00:26:26,840
+you know it's still a Goa classic still
+
+713
+00:26:24,799 --> 00:26:28,240
+Goa classic so you know when you take
+
+714
+00:26:26,840 --> 00:26:30,600
+the puck out you still got to deal with
+
+715
+00:26:28,240 --> 00:26:32,799
+the gaja classic build a lot of flex
+
+716
+00:26:30,600 --> 00:26:34,520
+everywhere but I don't care about that
+
+717
+00:26:32,799 --> 00:26:38,720
+if the coffee tastes good all right
+
+718
+00:26:34,520 --> 00:26:38,720
+let's give this The Taste give taste
+
+719
+00:26:39,279 --> 00:26:45,880
+it really good yeah Panama
+
+720
+00:26:43,799 --> 00:26:46,960
+Gesa I'm going to take let me I'm sad
+
+721
+00:26:45,880 --> 00:26:48,360
+I'm not going to have that coffee again
+
+722
+00:26:46,960 --> 00:26:53,440
+for a
+
+723
+00:26:48,360 --> 00:26:55,440
+while light roast solved on on gaja
+
+724
+00:26:53,440 --> 00:26:56,840
+classic coffee smells great those are
+
+725
+00:26:55,440 --> 00:26:58,799
+these are these like more complex
+
+726
+00:26:56,840 --> 00:27:01,919
+delicate coffees are always hard to pull
+
+727
+00:26:58,799 --> 00:27:05,279
+with single boilers so we'll
+
+728
+00:27:01,919 --> 00:27:07,440
+see yeah get that defined acidity a lot
+
+729
+00:27:05,279 --> 00:27:08,760
+of complexities there um there was a
+
+730
+00:27:07,440 --> 00:27:10,960
+thing you know with the normal Goda
+
+731
+00:27:08,760 --> 00:27:13,559
+classic you you don't have any of that
+
+732
+00:27:10,960 --> 00:27:15,840
+control so I always felt like pulling
+
+733
+00:27:13,559 --> 00:27:17,440
+out the complexities of and Delicacies
+
+734
+00:27:15,840 --> 00:27:19,840
+of lighter roast coffees was always
+
+735
+00:27:17,440 --> 00:27:21,279
+always kind of a challenge so this
+
+736
+00:27:19,840 --> 00:27:23,240
+because we actually had the bloom we
+
+737
+00:27:21,279 --> 00:27:25,200
+actually had the the the flow rate you
+
+738
+00:27:23,240 --> 00:27:27,840
+know a targeted flow rate with that ramp
+
+739
+00:27:25,200 --> 00:27:30,960
+up like all those properties is is
+
+740
+00:27:27,840 --> 00:27:33,320
+allowing us to actually pull these you
+
+741
+00:27:30,960 --> 00:27:35,440
+know harder things to pull out of these
+
+742
+00:27:33,320 --> 00:27:37,799
+lighter roasts like we're actually able
+
+743
+00:27:35,440 --> 00:27:39,200
+to make these taste great on on a
+
+744
+00:27:37,799 --> 00:27:40,960
+machine like this which is quite amazing
+
+745
+00:27:39,200 --> 00:27:42,880
+right because the only other machine
+
+746
+00:27:40,960 --> 00:27:44,799
+that I know of that you can do this on
+
+747
+00:27:42,880 --> 00:27:45,880
+is like a flare 58 right FL 58 some of
+
+748
+00:27:44,799 --> 00:27:47,559
+those manual machines will let you do
+
+749
+00:27:45,880 --> 00:27:49,039
+this but if you really want to get up to
+
+750
+00:27:47,559 --> 00:27:51,360
+this this type of thing right you got to
+
+751
+00:27:49,039 --> 00:27:53,200
+modify brael do Bo you got to start you
+
+752
+00:27:51,360 --> 00:27:55,080
+know start there get it decent and all
+
+753
+00:27:53,200 --> 00:27:57,000
+that if you really want to make some of
+
+754
+00:27:55,080 --> 00:27:59,039
+these lighter roast coffees shine I
+
+755
+00:27:57,000 --> 00:28:01,120
+would say like like having blooming is a
+
+756
+00:27:59,039 --> 00:28:03,200
+really like fill and and all that is
+
+757
+00:28:01,120 --> 00:28:08,000
+really really helpful
+
+758
+00:28:03,200 --> 00:28:11,360
+but man that's tasting fantastic um yeah
+
+759
+00:28:08,000 --> 00:28:13,039
+U just just surprising to to taste that
+
+760
+00:28:11,360 --> 00:28:15,039
+quality out of Goda classic of course
+
+761
+00:28:13,039 --> 00:28:16,519
+you know very modified Goda classic and
+
+762
+00:28:15,039 --> 00:28:19,080
+costs a lot more than a normal Goda
+
+763
+00:28:16,519 --> 00:28:20,760
+classic but quite amazing so that's just
+
+764
+00:28:19,080 --> 00:28:23,279
+what matters right steaming problem
+
+765
+00:28:20,760 --> 00:28:26,760
+solved able to actually pull light roast
+
+766
+00:28:23,279 --> 00:28:28,039
+temperatures are pretty stable which is
+
+767
+00:28:26,760 --> 00:28:29,559
+like it's all great
+
+768
+00:28:28,039 --> 00:28:31,600
+um of course still you got to deal with
+
+769
+00:28:29,559 --> 00:28:33,080
+the single boiler life which which is
+
+770
+00:28:31,600 --> 00:28:34,679
+fine but you know I think those trade
+
+771
+00:28:33,080 --> 00:28:35,880
+outs are worth it right like if if you
+
+772
+00:28:34,679 --> 00:28:37,360
+once you get the machine set up we're
+
+773
+00:28:35,880 --> 00:28:38,360
+pulling shot to shot dealing with this
+
+774
+00:28:37,360 --> 00:28:39,720
+is completely fine you're going to need
+
+775
+00:28:38,360 --> 00:28:41,480
+to deal with that problem anyway when
+
+776
+00:28:39,720 --> 00:28:43,720
+you have a single boiler with modified
+
+777
+00:28:41,480 --> 00:28:45,799
+or not yeah uh just like one final note
+
+778
+00:28:43,720 --> 00:28:47,000
+about this is that you don't have to do
+
+779
+00:28:45,799 --> 00:28:49,320
+this to a Goda classic if you don't want
+
+780
+00:28:47,000 --> 00:28:51,559
+to um it it works for the Goda classic
+
+781
+00:28:49,320 --> 00:28:53,519
+Goa classic Pro but also um the all the
+
+782
+00:28:51,559 --> 00:28:56,480
+features are supported on the melio syia
+
+783
+00:28:53,519 --> 00:28:58,519
+as right now so if you want to have a
+
+784
+00:28:56,480 --> 00:29:00,720
+project where you build build your own
+
+785
+00:28:58,519 --> 00:29:02,919
+nicer espresso machine uh go with the
+
+786
+00:29:00,720 --> 00:29:06,120
+Ralia don't make the mistake I made okay
+
+787
+00:29:02,919 --> 00:29:07,080
+do that instead um yeah uh there are
+
+788
+00:29:06,120 --> 00:29:07,960
+tons of people in the community
+
+789
+00:29:07,080 --> 00:29:09,320
+experimenting with putting on other
+
+790
+00:29:07,960 --> 00:29:12,279
+machines have seen on like a $100
+
+791
+00:29:09,320 --> 00:29:15,840
+delongi for that's like meme stuff right
+
+792
+00:29:12,279 --> 00:29:16,919
+there absolutely I've seen it on uh
+
+793
+00:29:15,840 --> 00:29:18,760
+there are a couple people that have done
+
+794
+00:29:16,919 --> 00:29:20,840
+it on those old kitchen aid machines
+
+795
+00:29:18,760 --> 00:29:22,840
+from the 2000s the pro uh that are
+
+796
+00:29:20,840 --> 00:29:23,840
+essentially two Goa stuck together uh
+
+797
+00:29:22,840 --> 00:29:26,960
+those are pretty cool so that way we
+
+798
+00:29:23,840 --> 00:29:27,960
+have a dual boiler gaja we know so cool
+
+799
+00:29:26,960 --> 00:29:31,159
+um
+
+800
+00:29:27,960 --> 00:29:33,000
+the creator of PCB Vos shout out vase um
+
+801
+00:29:31,159 --> 00:29:35,600
+if I'm pronouncing that right uh did it
+
+802
+00:29:33,000 --> 00:29:37,720
+to his Starbucks Serena machine where he
+
+803
+00:29:35,600 --> 00:29:41,200
+placed the pressure gauge on it with the
+
+804
+00:29:37,720 --> 00:29:43,159
+display and it looks super super cool um
+
+805
+00:29:41,200 --> 00:29:44,880
+so yeah if you have Curiosities about
+
+806
+00:29:43,159 --> 00:29:46,480
+this you can join the Discord and look
+
+807
+00:29:44,880 --> 00:29:48,000
+through everyone's Forum posts and see
+
+808
+00:29:46,480 --> 00:29:50,399
+what what they're up to it's super cool
+
+809
+00:29:48,000 --> 00:29:53,600
+stuff yeah but how's that taste how's
+
+810
+00:29:50,399 --> 00:29:55,919
+that tasting now oh it's so good I will
+
+811
+00:29:53,600 --> 00:29:57,120
+just say I cannot pull that I cannot
+
+812
+00:29:55,919 --> 00:29:58,919
+make that coffee taste the way that's
+
+813
+00:29:57,120 --> 00:30:00,320
+tast taste with a stock goet classic or
+
+814
+00:29:58,919 --> 00:30:01,640
+like it's really hard I got to pull out
+
+815
+00:30:00,320 --> 00:30:03,760
+like you know much more expensive
+
+816
+00:30:01,640 --> 00:30:04,919
+Grinders to to actually do that like at
+
+817
+00:30:03,760 --> 00:30:06,679
+that point it's like you know I'm use I
+
+818
+00:30:04,919 --> 00:30:10,159
+have to use a grinder to compensate for
+
+819
+00:30:06,679 --> 00:30:13,039
+the machine's flaws this here this can
+
+820
+00:30:10,159 --> 00:30:15,600
+scale with all of these Grinders because
+
+821
+00:30:13,039 --> 00:30:17,399
+you have access to that profiling so I
+
+822
+00:30:15,600 --> 00:30:20,399
+think that's really really amazing right
+
+823
+00:30:17,399 --> 00:30:22,480
+you can put this next to a 98 flat and
+
+824
+00:30:20,399 --> 00:30:25,080
+pull fast flow shots it's going to be
+
+825
+00:30:22,480 --> 00:30:27,880
+able to actually keep up which which is
+
+826
+00:30:25,080 --> 00:30:28,760
+amazing at least for espresso only you
+
+827
+00:30:27,880 --> 00:30:30,200
+know if you're willing to put the time
+
+828
+00:30:28,760 --> 00:30:32,240
+and effort into building one of these I
+
+829
+00:30:30,200 --> 00:30:35,080
+I think this is very very worthwhile to
+
+830
+00:30:32,240 --> 00:30:37,480
+explore um of course read all the
+
+831
+00:30:35,080 --> 00:30:40,960
+documentation join the community all of
+
+832
+00:30:37,480 --> 00:30:43,399
+that you know big disclaimer there but
+
+833
+00:30:40,960 --> 00:30:45,320
+you know do was it worth it for you oh
+
+834
+00:30:43,399 --> 00:30:47,640
+1,000% yeah
+
+835
+00:30:45,320 --> 00:30:49,960
+absolutely if you have the skills to do
+
+836
+00:30:47,640 --> 00:30:52,480
+it and you have the time and frankly the
+
+837
+00:30:49,960 --> 00:30:54,519
+cash um uh I I say go for it it's a
+
+838
+00:30:52,480 --> 00:30:56,639
+lotun yeah yeah I mean I think this is a
+
+839
+00:30:54,519 --> 00:30:59,559
+lot of fun and I think the coffee coming
+
+840
+00:30:56,639 --> 00:31:01,440
+off of it is really really tasty I mean
+
+841
+00:30:59,559 --> 00:31:03,720
+I I just you know like the last two
+
+842
+00:31:01,440 --> 00:31:05,880
+shots we pulled uh with are some of the
+
+843
+00:31:03,720 --> 00:31:08,600
+coffees that are much more difficult to
+
+844
+00:31:05,880 --> 00:31:10,080
+pull um and you know you you if you ask
+
+845
+00:31:08,600 --> 00:31:11,200
+people online hey should I be pulling
+
+846
+00:31:10,080 --> 00:31:12,519
+some of these coffees with the gaja
+
+847
+00:31:11,200 --> 00:31:14,519
+classic they probably tell you no but if
+
+848
+00:31:12,519 --> 00:31:16,080
+you did a modification like this you can
+
+849
+00:31:14,519 --> 00:31:17,480
+bring out all those complexities in
+
+850
+00:31:16,080 --> 00:31:19,360
+these coffees and extract some of these
+
+851
+00:31:17,480 --> 00:31:21,679
+lighter coffees we're able to solve the
+
+852
+00:31:19,360 --> 00:31:23,519
+problem with the with the steaming so
+
+853
+00:31:21,679 --> 00:31:25,960
+very very cool project and I want to
+
+854
+00:31:23,519 --> 00:31:27,320
+thank Riley for spending the time and
+
+855
+00:31:25,960 --> 00:31:29,760
+effort to actually build one of these
+
+856
+00:31:27,320 --> 00:31:32,480
+but also bring it over and and talk talk
+
+857
+00:31:29,760 --> 00:31:37,080
+to us all about it so really sh you know
+
+858
+00:31:32,480 --> 00:31:40,559
+big shout outs uh here and very cool all
+
+859
+00:31:37,080 --> 00:31:40,559
+right thanks guys see you
+
+860
+00:31:43,440 --> 00:31:46,440
+around
+

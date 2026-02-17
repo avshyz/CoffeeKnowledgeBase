@@ -1,0 +1,1112 @@
+1
+00:00:00,000 --> 00:00:06,480
+hello today i'm talking about 64
+
+2
+00:00:02,639 --> 00:00:09,360
+millimeter ssp unimodal version one yes
+
+3
+00:00:06,480 --> 00:00:11,360
+there is a unimodal version one but
+
+4
+00:00:09,360 --> 00:00:13,440
+first of all let me talk about the
+
+5
+00:00:11,360 --> 00:00:15,759
+garbage naming scheme that ssp has
+
+6
+00:00:13,440 --> 00:00:17,279
+really let's kind of go over the 64
+
+7
+00:00:15,759 --> 00:00:19,359
+millimeter like what exists in the 64
+
+8
+00:00:17,279 --> 00:00:21,520
+millimeter world i may be wrong right
+
+9
+00:00:19,359 --> 00:00:24,800
+here but let's give a try so there are
+
+10
+00:00:21,520 --> 00:00:26,800
+basically two styles of burrs that ssp
+
+11
+00:00:24,800 --> 00:00:29,599
+makes there is the 64 millimeter high
+
+12
+00:00:26,800 --> 00:00:32,399
+uniformity chronicle espresso then you
+
+13
+00:00:29,599 --> 00:00:35,440
+have 64 millimeter unimodal which is
+
+14
+00:00:32,399 --> 00:00:38,000
+really brew or multi-purpose the issue
+
+15
+00:00:35,440 --> 00:00:40,239
+is the two words brew and multi-purpose
+
+16
+00:00:38,000 --> 00:00:42,879
+here's how you differentiate or here is
+
+17
+00:00:40,239 --> 00:00:45,520
+how you can try to differentiate both of
+
+18
+00:00:42,879 --> 00:00:48,559
+these are unimodal bur sets the issue
+
+19
+00:00:45,520 --> 00:00:50,559
+here is that multi-purpose and brew are
+
+20
+00:00:48,559 --> 00:00:52,079
+kind of interchangeable it seems what
+
+21
+00:00:50,559 --> 00:00:55,440
+you have to figure out is if it's
+
+22
+00:00:52,079 --> 00:00:58,160
+version one or version two so basically
+
+23
+00:00:55,440 --> 00:01:00,559
+ssp from my understanding came out with
+
+24
+00:00:58,160 --> 00:01:02,640
+the 64 millimeter unimodal espresso
+
+25
+00:01:00,559 --> 00:01:04,400
+version one those used to be called 64
+
+26
+00:01:02,640 --> 00:01:06,320
+millimeter brew
+
+27
+00:01:04,400 --> 00:01:08,320
+and then i think optional somebody
+
+28
+00:01:06,320 --> 00:01:11,520
+messed around with them and now we have
+
+29
+00:01:08,320 --> 00:01:14,080
+64 millimeter multi-purpose which is
+
+30
+00:01:11,520 --> 00:01:16,400
+unimodal version 2 which can also be
+
+31
+00:01:14,080 --> 00:01:18,720
+referred to as brew and that's really
+
+32
+00:01:16,400 --> 00:01:21,920
+what most of the retailers like fellow
+
+33
+00:01:18,720 --> 00:01:25,119
+and all these other guys carry is mainly
+
+34
+00:01:21,920 --> 00:01:28,000
+multi-purpose unimodal version 2 which
+
+35
+00:01:25,119 --> 00:01:29,280
+is the latest upgraded design of the
+
+36
+00:01:28,000 --> 00:01:30,960
+u-modal burst
+
+37
+00:01:29,280 --> 00:01:32,640
+i think i am correct there now how you
+
+38
+00:01:30,960 --> 00:01:34,159
+can also additionally differentiate and
+
+39
+00:01:32,640 --> 00:01:38,479
+this is where things get
+
+40
+00:01:34,159 --> 00:01:41,040
+really confusing is red speed the coding
+
+41
+00:01:38,479 --> 00:01:43,200
+so when you see somebody online talking
+
+42
+00:01:41,040 --> 00:01:44,720
+about when they get ssp red speed birds
+
+43
+00:01:43,200 --> 00:01:46,159
+i will tell you that does not mean
+
+44
+00:01:44,720 --> 00:01:48,320
+anything because you can actually get
+
+45
+00:01:46,159 --> 00:01:50,880
+pretty much all the ssp burs in red
+
+46
+00:01:48,320 --> 00:01:54,320
+speed what matters is really the
+
+47
+00:01:50,880 --> 00:01:56,240
+geometry is it the unimodal version one
+
+48
+00:01:54,320 --> 00:01:58,640
+or the universal version two or is it
+
+49
+00:01:56,240 --> 00:02:01,280
+high uniformity because with all three
+
+50
+00:01:58,640 --> 00:02:03,600
+of those you can get them in red speed
+
+51
+00:02:01,280 --> 00:02:04,960
+you can get them in silver night and you
+
+52
+00:02:03,600 --> 00:02:07,680
+can get them in all these other random
+
+53
+00:02:04,960 --> 00:02:09,679
+coatings so that is the issue and when
+
+54
+00:02:07,680 --> 00:02:11,599
+you see people talking online about hey
+
+55
+00:02:09,679 --> 00:02:13,440
+i got ssp words in my grinder you should
+
+56
+00:02:11,599 --> 00:02:17,120
+really ask them which ones with that out
+
+57
+00:02:13,440 --> 00:02:19,440
+of the way let's talk about ssp unimodal
+
+58
+00:02:17,120 --> 00:02:21,440
+version one i'm going to now refer
+
+59
+00:02:19,440 --> 00:02:23,520
+multi-purpose as v2 and i'm going to
+
+60
+00:02:21,440 --> 00:02:26,640
+refer to these as v1 what are the
+
+61
+00:02:23,520 --> 00:02:28,640
+differences between v1 and v2 basically
+
+62
+00:02:26,640 --> 00:02:30,959
+the differences are down to the outer
+
+63
+00:02:28,640 --> 00:02:32,879
+surface or the outer cutting edge in cup
+
+64
+00:02:30,959 --> 00:02:35,599
+they're actually quite similar these are
+
+65
+00:02:32,879 --> 00:02:37,840
+both incredibly high clarity burs but
+
+66
+00:02:35,599 --> 00:02:40,560
+there are some caveats let me kind of
+
+67
+00:02:37,840 --> 00:02:42,879
+give you guys the analogy the breakdown
+
+68
+00:02:40,560 --> 00:02:45,840
+as to what is different between version
+
+69
+00:02:42,879 --> 00:02:47,760
+one and version two so this is a fun
+
+70
+00:02:45,840 --> 00:02:49,599
+analogy for those of you who are also
+
+71
+00:02:47,760 --> 00:02:51,440
+into headphones or all of you audio
+
+72
+00:02:49,599 --> 00:02:53,519
+files as you may notice i'm also an
+
+73
+00:02:51,440 --> 00:02:55,200
+audiophile which is also terrible but in
+
+74
+00:02:53,519 --> 00:02:57,280
+my opinion version 1 and version 2 are
+
+75
+00:02:55,200 --> 00:02:59,120
+like the definition of neutral the
+
+76
+00:02:57,280 --> 00:03:00,480
+difference is that the definition of
+
+77
+00:02:59,120 --> 00:03:02,640
+neutral is dependent on who you're
+
+78
+00:03:00,480 --> 00:03:04,560
+talking to so i would say the version 1
+
+79
+00:03:02,640 --> 00:03:07,360
+definition of neutral is your audio
+
+80
+00:03:04,560 --> 00:03:09,440
+engineer neutral which is super flat
+
+81
+00:03:07,360 --> 00:03:11,519
+just in the coffee context it is
+
+82
+00:03:09,440 --> 00:03:13,519
+incredibly clear it's like this is what
+
+83
+00:03:11,519 --> 00:03:16,159
+the coffee should taste like getting a
+
+84
+00:03:13,519 --> 00:03:18,400
+very basic true to representation of
+
+85
+00:03:16,159 --> 00:03:20,400
+what things should taste like version 2
+
+86
+00:03:18,400 --> 00:03:22,640
+are like the enthusiasts definition of
+
+87
+00:03:20,400 --> 00:03:24,480
+neutral where neutral is not actually so
+
+88
+00:03:22,640 --> 00:03:27,440
+flat because if it was flat it would be
+
+89
+00:03:24,480 --> 00:03:30,239
+super boring v2 are really well super
+
+90
+00:03:27,440 --> 00:03:32,159
+clear as well but i feel like version 2
+
+91
+00:03:30,239 --> 00:03:34,080
+are just a little bit sweeter there's
+
+92
+00:03:32,159 --> 00:03:36,400
+like some little coloring in it as some
+
+93
+00:03:34,080 --> 00:03:39,440
+of you a headphone enthusiast would say
+
+94
+00:03:36,400 --> 00:03:40,959
+so to elaborate a bit more on that is
+
+95
+00:03:39,440 --> 00:03:42,799
+you know these are both like analytical
+
+96
+00:03:40,959 --> 00:03:45,280
+burst sets the difference is that
+
+97
+00:03:42,799 --> 00:03:48,159
+version one have a higher skill cap you
+
+98
+00:03:45,280 --> 00:03:50,720
+could actually get a clearer cup than v2
+
+99
+00:03:48,159 --> 00:03:52,640
+the difference is that v2 is so much
+
+100
+00:03:50,720 --> 00:03:55,040
+easier to dial in so these are both
+
+101
+00:03:52,640 --> 00:03:56,720
+still fast flowing high extracting burrs
+
+102
+00:03:55,040 --> 00:03:58,720
+that really like longer ratios like
+
+103
+00:03:56,720 --> 00:04:00,720
+those one to three espressos and in
+
+104
+00:03:58,720 --> 00:04:02,319
+filter they are both amazing so in my
+
+105
+00:04:00,720 --> 00:04:05,200
+opinion i'm getting the same exact
+
+106
+00:04:02,319 --> 00:04:07,680
+effects with version one as version two
+
+107
+00:04:05,200 --> 00:04:09,680
+is just super sharp crisp acidity
+
+108
+00:04:07,680 --> 00:04:11,360
+presentation on your tongue you
+
+109
+00:04:09,680 --> 00:04:13,599
+understand what the coffee is supposed
+
+110
+00:04:11,360 --> 00:04:16,000
+to taste like but oftentimes i'm finding
+
+111
+00:04:13,599 --> 00:04:18,799
+multi-purpose or v2 to just be a little
+
+112
+00:04:16,000 --> 00:04:21,600
+bit sweeter both of these are just
+
+113
+00:04:18,799 --> 00:04:24,880
+really really clear burs dialing in
+
+114
+00:04:21,600 --> 00:04:26,800
+version one is a pain um it is a lot of
+
+115
+00:04:24,880 --> 00:04:28,400
+effort like you actually have to get
+
+116
+00:04:26,800 --> 00:04:30,000
+good if you aren't good
+
+117
+00:04:28,400 --> 00:04:31,520
+these will punish you it will enhance
+
+118
+00:04:30,000 --> 00:04:32,800
+all the good properties of whatever
+
+119
+00:04:31,520 --> 00:04:34,800
+you're doing but it'll also enhance all
+
+120
+00:04:32,800 --> 00:04:37,600
+the bad properties so if you prep wrong
+
+121
+00:04:34,800 --> 00:04:40,240
+if you pour weirdly all of those user
+
+122
+00:04:37,600 --> 00:04:42,479
+errors will actually be enhanced more
+
+123
+00:04:40,240 --> 00:04:44,479
+which kind of sucks i actually much
+
+124
+00:04:42,479 --> 00:04:47,680
+prefer the cups when you get it right in
+
+125
+00:04:44,479 --> 00:04:49,120
+v1 over v2 but i'll be honest here if i
+
+126
+00:04:47,680 --> 00:04:52,639
+never tasted view if i never had them
+
+127
+00:04:49,120 --> 00:04:54,320
+side by side v2 would already be clear
+
+128
+00:04:52,639 --> 00:04:56,479
+enough it would be everything that i
+
+129
+00:04:54,320 --> 00:04:58,560
+would be looking for in a burst at least
+
+130
+00:04:56,479 --> 00:05:01,440
+for the money version one will allow you
+
+131
+00:04:58,560 --> 00:05:03,680
+to basically push what is the clearest
+
+132
+00:05:01,440 --> 00:05:05,840
+presentation of coffee that you can
+
+133
+00:05:03,680 --> 00:05:07,919
+possibly get especially in the 64
+
+134
+00:05:05,840 --> 00:05:09,840
+millimeter size in my opinion it's kind
+
+135
+00:05:07,919 --> 00:05:11,360
+of a double-edged sword is that well
+
+136
+00:05:09,840 --> 00:05:12,800
+really it's difficult to dial in but
+
+137
+00:05:11,360 --> 00:05:14,240
+second is that i don't know if that's
+
+138
+00:05:12,800 --> 00:05:16,240
+actually something that you really want
+
+139
+00:05:14,240 --> 00:05:18,400
+like i don't know if you actually want a
+
+140
+00:05:16,240 --> 00:05:20,880
+cup that is so clear because sometimes
+
+141
+00:05:18,400 --> 00:05:22,880
+with these incredible high clarity cups
+
+142
+00:05:20,880 --> 00:05:24,880
+it's just like acidic it's like i don't
+
+143
+00:05:22,880 --> 00:05:26,960
+know it doesn't taste good it's like
+
+144
+00:05:24,880 --> 00:05:28,720
+cool i can taste everything but
+
+145
+00:05:26,960 --> 00:05:31,280
+i don't know if that's an enjoyable cup
+
+146
+00:05:28,720 --> 00:05:33,680
+and oftentimes i would probably pick the
+
+147
+00:05:31,280 --> 00:05:36,160
+version 2 burst set simply because it is
+
+148
+00:05:33,680 --> 00:05:37,360
+just easier to use and also because
+
+149
+00:05:36,160 --> 00:05:39,199
+they're not as clear like they're
+
+150
+00:05:37,360 --> 00:05:41,440
+already very clear but they're not as
+
+151
+00:05:39,199 --> 00:05:43,280
+clear as version one they they have like
+
+152
+00:05:41,440 --> 00:05:45,280
+kind of like a roundness and sweetness
+
+153
+00:05:43,280 --> 00:05:48,320
+to them to get well a really clear-cut
+
+154
+00:05:45,280 --> 00:05:51,280
+but also very enjoyable but this has the
+
+155
+00:05:48,320 --> 00:05:52,880
+potential to go even more than that and
+
+156
+00:05:51,280 --> 00:05:54,320
+i think that is something to really
+
+157
+00:05:52,880 --> 00:05:55,440
+consider when i was messing around with
+
+158
+00:05:54,320 --> 00:05:57,840
+the grind size here really trying to
+
+159
+00:05:55,440 --> 00:05:59,520
+dial it in oftentimes i would taste
+
+160
+00:05:57,840 --> 00:06:01,600
+kind of bitterness or astringencies like
+
+161
+00:05:59,520 --> 00:06:03,600
+maybe i was pushing it a little too much
+
+162
+00:06:01,600 --> 00:06:05,120
+but i would basically do the same thing
+
+163
+00:06:03,600 --> 00:06:08,080
+with v2
+
+164
+00:06:05,120 --> 00:06:10,080
+mp and like i would get a tasty cup
+
+165
+00:06:08,080 --> 00:06:12,560
+the thing is is when i got it right on
+
+166
+00:06:10,080 --> 00:06:15,440
+version one it was insane it's like oh
+
+167
+00:06:12,560 --> 00:06:18,160
+my wow now i know why these are good so
+
+168
+00:06:15,440 --> 00:06:19,600
+basically when you dial this in properly
+
+169
+00:06:18,160 --> 00:06:21,759
+and you you're gonna spend a lot of time
+
+170
+00:06:19,600 --> 00:06:23,600
+and effort to do that when you get it in
+
+171
+00:06:21,759 --> 00:06:26,000
+right you're getting a cup that is even
+
+172
+00:06:23,600 --> 00:06:29,199
+clearer than multi-purpose and i would
+
+173
+00:06:26,000 --> 00:06:31,440
+even argue more sweet where you just get
+
+174
+00:06:29,199 --> 00:06:33,199
+a perfect presentation it's you know
+
+175
+00:06:31,440 --> 00:06:35,680
+very analytical burst it's like you just
+
+176
+00:06:33,199 --> 00:06:37,280
+get that clear presentation of what the
+
+177
+00:06:35,680 --> 00:06:39,360
+notes on the coffee taste like but
+
+178
+00:06:37,280 --> 00:06:41,280
+generally speaking the differences are
+
+179
+00:06:39,360 --> 00:06:43,919
+kind of i would say in the sweetness of
+
+180
+00:06:41,280 --> 00:06:46,000
+multi-purpose v2 oftentimes has a little
+
+181
+00:06:43,919 --> 00:06:47,680
+bit of well coloring to it and i think
+
+182
+00:06:46,000 --> 00:06:50,560
+that's actually probably more enjoyable
+
+183
+00:06:47,680 --> 00:06:53,039
+to most people is you don't necessarily
+
+184
+00:06:50,560 --> 00:06:55,599
+always want to be drinking battery acid
+
+185
+00:06:53,039 --> 00:06:57,520
+and v1s are a great way to taste a lot
+
+186
+00:06:55,599 --> 00:06:59,440
+of battery acid and that's something
+
+187
+00:06:57,520 --> 00:07:01,520
+that's preferable to a lot of people but
+
+188
+00:06:59,440 --> 00:07:04,000
+v2 kind of take the edge off of things a
+
+189
+00:07:01,520 --> 00:07:06,479
+little bit rounder nice sweetness to it
+
+190
+00:07:04,000 --> 00:07:08,960
+but also very sharp acidic presentation
+
+191
+00:07:06,479 --> 00:07:10,960
+of coffee and i think that's really why
+
+192
+00:07:08,960 --> 00:07:13,120
+people like v2 is they are chasing a
+
+193
+00:07:10,960 --> 00:07:15,039
+very clear cup so because the outer
+
+194
+00:07:13,120 --> 00:07:17,440
+cutting surfaces are different on
+
+195
+00:07:15,039 --> 00:07:19,680
+version one and version two uh version
+
+196
+00:07:17,440 --> 00:07:22,080
+one can actually lock if you i think if
+
+197
+00:07:19,680 --> 00:07:23,599
+you actually go really really close for
+
+198
+00:07:22,080 --> 00:07:25,440
+espresso so you just wanna be very
+
+199
+00:07:23,599 --> 00:07:27,120
+careful of that but i think for most
+
+200
+00:07:25,440 --> 00:07:29,199
+folks you're probably better off picking
+
+201
+00:07:27,120 --> 00:07:30,800
+v2 unless you really want a challenge
+
+202
+00:07:29,199 --> 00:07:32,720
+say i guess a interesting thing to think
+
+203
+00:07:30,800 --> 00:07:35,120
+about is if you're a beginner and if you
+
+204
+00:07:32,720 --> 00:07:36,960
+learn how to dial in with v1 you punish
+
+205
+00:07:35,120 --> 00:07:38,560
+yourself maybe you're a masochist
+
+206
+00:07:36,960 --> 00:07:40,080
+your dialing in skills would be
+
+207
+00:07:38,560 --> 00:07:42,160
+absolutely amazing if you could dial
+
+208
+00:07:40,080 --> 00:07:43,280
+these in you could dial in anything i
+
+209
+00:07:42,160 --> 00:07:45,759
+think that's a very interesting
+
+210
+00:07:43,280 --> 00:07:47,440
+challenge or a way to teach yourself but
+
+211
+00:07:45,759 --> 00:07:49,360
+mostly i would recommend these for
+
+212
+00:07:47,440 --> 00:07:50,720
+enthusiasts or people trying to rnd you
+
+213
+00:07:49,360 --> 00:07:52,479
+spend a lot of time and effort dialing
+
+214
+00:07:50,720 --> 00:07:54,160
+these birds in and once you get it in
+
+215
+00:07:52,479 --> 00:07:56,479
+right you're like whoa wait i did it
+
+216
+00:07:54,160 --> 00:07:58,240
+right and you can tell in the cups like
+
+217
+00:07:56,479 --> 00:07:59,680
+you can actively tell in your cups that
+
+218
+00:07:58,240 --> 00:08:02,160
+you your cups are getting better and
+
+219
+00:07:59,680 --> 00:08:03,759
+better and better as you get the grind
+
+220
+00:08:02,160 --> 00:08:06,479
+size correct as you get the profiles
+
+221
+00:08:03,759 --> 00:08:08,800
+down and it's really adjusting your
+
+222
+00:08:06,479 --> 00:08:10,960
+skills to these specific burs i think
+
+223
+00:08:08,800 --> 00:08:12,479
+that's actually very very fun um and i
+
+224
+00:08:10,960 --> 00:08:14,639
+would really consider that if especially
+
+225
+00:08:12,479 --> 00:08:15,919
+considering these burrs are quite cheap
+
+226
+00:08:14,639 --> 00:08:18,560
+in the grand scheme of things for what
+
+227
+00:08:15,919 --> 00:08:20,560
+they do uh i would really argue that for
+
+228
+00:08:18,560 --> 00:08:22,560
+the money like when these are at peak
+
+229
+00:08:20,560 --> 00:08:25,120
+dialed in i would really think these
+
+230
+00:08:22,560 --> 00:08:26,960
+would cost a lot more than how much they
+
+231
+00:08:25,120 --> 00:08:28,479
+do cost so yeah you know do you really
+
+232
+00:08:26,960 --> 00:08:30,240
+want to be punched in the face by your
+
+233
+00:08:28,479 --> 00:08:31,840
+user errors or do you even want to be
+
+234
+00:08:30,240 --> 00:08:33,440
+punched in the face with such a clear
+
+235
+00:08:31,840 --> 00:08:35,760
+cup that is actually something you
+
+236
+00:08:33,440 --> 00:08:37,760
+should think about but i think for most
+
+237
+00:08:35,760 --> 00:08:39,440
+people just pick v2 you will have a much
+
+238
+00:08:37,760 --> 00:08:41,200
+easier time and you'll also get a cup
+
+239
+00:08:39,440 --> 00:08:43,599
+that is very very clear and very
+
+240
+00:08:41,200 --> 00:08:44,959
+enjoyable a little bit sweeter at times
+
+241
+00:08:43,599 --> 00:08:46,640
+but if you're up to the challenge and
+
+242
+00:08:44,959 --> 00:08:49,600
+you want to basically test how good you
+
+243
+00:08:46,640 --> 00:08:51,760
+are at this coffee stuff v1 are actually
+
+244
+00:08:49,600 --> 00:08:53,920
+an incredibly interesting choice to
+
+245
+00:08:51,760 --> 00:08:56,480
+think about especially considering the
+
+246
+00:08:53,920 --> 00:08:58,959
+cost so these birds are generally sub
+
+247
+00:08:56,480 --> 00:09:00,399
+200 especially on the used market you'll
+
+248
+00:08:58,959 --> 00:09:03,040
+most likely find the silver knight
+
+249
+00:09:00,399 --> 00:09:05,360
+version of v1 and of course make sure
+
+250
+00:09:03,040 --> 00:09:08,560
+you are buying v1 because most retailers
+
+251
+00:09:05,360 --> 00:09:10,720
+do sell v2 or multi-purpose but the only
+
+252
+00:09:08,560 --> 00:09:12,399
+place i can think of right now or the
+
+253
+00:09:10,720 --> 00:09:14,480
+two places i can think of right now for
+
+254
+00:09:12,399 --> 00:09:17,120
+you to actually get them is you can hit
+
+255
+00:09:14,480 --> 00:09:18,800
+up ssp themselves just email them or
+
+256
+00:09:17,120 --> 00:09:21,760
+help you help the guy checks your
+
+257
+00:09:18,800 --> 00:09:24,720
+instagram message or you can buy a lagom
+
+258
+00:09:21,760 --> 00:09:26,880
+p64 and pick it with the unimodal
+
+259
+00:09:24,720 --> 00:09:28,640
+version one but i think for most folks
+
+260
+00:09:26,880 --> 00:09:31,040
+uh you probably would be better off
+
+261
+00:09:28,640 --> 00:09:33,600
+going with a setup like this which is a
+
+262
+00:09:31,040 --> 00:09:35,680
+df64 with the unimodal version ones like
+
+263
+00:09:33,600 --> 00:09:37,120
+find used you know version ones to stick
+
+264
+00:09:35,680 --> 00:09:38,720
+them in uh the guy lending me these
+
+265
+00:09:37,120 --> 00:09:40,399
+might actually be selling his so let me
+
+266
+00:09:38,720 --> 00:09:42,240
+know if you want to buy the burs in here
+
+267
+00:09:40,399 --> 00:09:44,080
+i can put you in contact with spencer
+
+268
+00:09:42,240 --> 00:09:45,200
+he's the owner of this burst set in here
+
+269
+00:09:44,080 --> 00:09:47,760
+but otherwise that's all i want to talk
+
+270
+00:09:45,200 --> 00:09:49,760
+about today which is universal one super
+
+271
+00:09:47,760 --> 00:09:51,920
+interesting burst set just very
+
+272
+00:09:49,760 --> 00:09:54,399
+analytical very clear but they can
+
+273
+00:09:51,920 --> 00:09:56,000
+punish you and all of your user errors
+
+274
+00:09:54,399 --> 00:09:58,080
+will be shown but i think if you're up
+
+275
+00:09:56,000 --> 00:09:59,680
+to the challenge you will be vastly
+
+276
+00:09:58,080 --> 00:10:00,959
+rewarded but that's all i want to talk
+
+277
+00:09:59,680 --> 00:10:05,440
+about today let me know if you have any
+
+278
+00:10:00,959 --> 00:10:05,440
+questions and i will see you around
+
