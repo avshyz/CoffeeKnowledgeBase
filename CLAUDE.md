@@ -22,10 +22,10 @@
 ## Data flow
 
 ```
-raw_transcripts/*.srt → (LLM extraction) → /tmp/brianquan-rewrite-*.json → recipies/*.md
+raw_transcripts/*.srt → (LLM extraction) → extracted_json/*.json → recipies/*.md
 ```
 
-Intermediate JSON files in `/tmp/brianquan-rewrite-{category}-{batch}.json` are the source of truth. Regenerate markdown with `python3 /tmp/gen_recipes_split.py`.
+JSON files in `extracted_json/brianquan-rewrite-{category}-{batch}.json` are the source of truth. Regenerate markdown with `python3 gen_recipes_split.py`.
 
 ## Recipe format
 

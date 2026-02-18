@@ -1,0 +1,58 @@
+[
+  {
+    "video_title": "Ultralight Roast Thailand Coffee!",
+    "video_id": "0YAaWVVPfW8",
+    "brewer": "Orea 01",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": "Not specified (described as could go finer)",
+    "temp": "205F (~96C)",
+    "time": "~2 minutes total brew time",
+    "pours": 3,
+    "notes": "1. Use X1 paper filter.\n2. Grind and shake grounds to aerate (especially if fresh).\n3. Pour 60g aggressively for bloom, then agitate the bed.\n4. Let bloom sit for 1 minute.\n5. At 1 minute, pour fast from center outward at 15+ ml/s, flooding the bed to push fines and boulders to the edges.\n6. When the bed almost drains, repeat the same fast center-out pour up to 240g total.\n7. Swirl and tap.\n8. Total brew time ~2 minutes.\n9. Could grind finer and push harder for more extraction.",
+    "tags": ["pourover", "flat-bottom", "orea", "high-agitation"]
+  },
+  {
+    "video_title": "Your Cafe NEEDS This Brewer - Ground Control Wins Best New Product SCA 2024",
+    "video_id": "saZgDh-uiZk",
+    "brewer": "Ground Control",
+    "dose": null,
+    "yield": "3L",
+    "ratio": null,
+    "grind": "About a drip setting (finer than typical cold brew)",
+    "temp": "60F (line temperature; machine mixes cold water with hot to achieve this)",
+    "time": "Under 10 minutes total; Cycle 1: 175 seconds, Cycle 2: 40 seconds, Cycle 3: 30 seconds",
+    "pours": null,
+    "notes": "1. Set up 3 brew cycles: Cycle 1 at 175 seconds, Cycle 2 at 40 seconds, Cycle 3 at 30 seconds.\n2. Set brew temperature to 60F.\n3. The machine automatically mixes cold water with boiler water (204F) to reach the target temperature.\n4. Set stirring intensity to fast for even agitation.\n5. Grind at approximately a drip setting -- much finer than traditional cold brew, made possible by the vacuum-assisted filtration and fine paper filter.\n6. Later cycles use shorter brew times because most extraction happens in the first cycle.\n7. Target TDS ~2.2 at ~20% extraction.",
+    "tags": ["cold-brew", "immersion"]
+  },
+  {
+    "video_title": "she bought a roaster just for these coffees ft. Stronghold S7X (Mayo Hi-Track brew)",
+    "video_id": "rRWT51wEqHc",
+    "brewer": "Mayo Hi-Track",
+    "dose": "10g",
+    "yield": "160g",
+    "ratio": "1:16",
+    "grind": "3.1 on ZP6",
+    "temp": "92-95C",
+    "time": "~2 minutes",
+    "pours": 3,
+    "notes": "1. Use nonwoven filter.\n2. Grind at 3.1 on ZP6 (finer than the 4.0 used for Z1 at same dose).\n3. Pour 60g quickly to bloom, then agitate with a stir stick or the back of a spoon (use a melodrip stir stick if available).\n4. Let bloom sit for about 1 minute.\n5. Pour aggressively from center outward, same pattern as the Z1 sweet recipe.\n6. Final pour up to ~160g total.\n7. Swirl and tap.\n8. Total brew time ~2 minutes.\n9. This produces a more dynamic, acidity-forward cup with more texture compared to flat-bottom zero-bypass brewers at the same dose.",
+    "tags": ["pourover", "cone", "high-agitation"]
+  },
+  {
+    "video_title": "zero bypass brewer that actually tastes good ft. SEY Jijon Collab Coffee",
+    "video_id": "-URJai83m88",
+    "brewer": "Melodrip Column",
+    "dose": "23g",
+    "yield": "~425g",
+    "ratio": "1:18.5",
+    "grind": "11 on EK (coarse)",
+    "temp": "95C bloom, 99C main pours",
+    "time": "5-10 minutes (target ~4 min preferred)",
+    "pours": 5,
+    "notes": "1. Use the small paper filter, folded so the crease sits halfway between the center and the edge.\n2. Assemble the column onto the cone: apply downward pressure, wiggle side to side, rotate 90 degrees, wiggle again, then press down firmly to ensure a good seal.\n3. Level the bed flat (no central divot).\n4. Pour 100g bloom at 95C.\n5. Agitate gently with a stir stick -- not crazy.\n6. Let bloom sit for at least 1 minute.\n7. Crank kettle to 99C.\n8. Pour 150g with bare kettle agitation.\n9. Then place melodrip lift on top.\n10. Pour 3 melodrip pulses of approximately 60g, 60g, and 55g (low agitation, pour slowly).\n11. The higher the water column, the faster the flow.\n12. Fines migrate to the top due to low agitation.\n13. Target TDS ~1.33-1.35, ~21-22% extraction.\n14. The column produces a harmonious, tied-together cup with more acidity forwardness than a flat-bottom no-bypass brewer like the Pulsar.",
+    "tags": ["pourover", "cone", "zero-bypass", "melodrip", "low-agitation"]
+  }
+]

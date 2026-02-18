@@ -1,0 +1,191 @@
+[
+  {
+    "video_title": "Brewing Emerging Origins of Coffee",
+    "video_id": "jtmxH3ED9Nw",
+    "brewer": "Timemore Crystal Eye + Melodrip",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": "Medium-fine (high clarity 98mm grinder, shorter contact time target)",
+    "temp": "90C",
+    "time": "~2:15",
+    "notes": "1. Use fast-flow paper filters (XBoom or similar).\n2. Set kettle to 90C and turn off before brewing.\n3. Pour 60g bloom fast (~15ml/s).\n4. Wet WDT to saturate all grounds.\n5. Let bloom sit until 1:00.\n6. Melodrip at ~5-8ml/s in circular pattern close to the bed up to ~170g.\n7. When water almost fully drains through, melodrip again at ~5-8ml/s in same circular pattern to 240g.\n8. Circular motion near bed pushes fines to edges of brewer (similar effect to swirling).\n9. Keep ratio at 1:15-1:16 for newer-origin coffees; do not stretch ratio too high.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "wet-wdt",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "Coffee that tastes like pizza",
+    "video_id": "yHIOpJGSAqc",
+    "brewer": "V60 + Melodrip",
+    "dose": "15g",
+    "yield": "262g",
+    "ratio": "1:17.5",
+    "grind": "Fine (slow-fed beans into high clarity grinder)",
+    "temp": null,
+    "time": null,
+    "notes": "1. Slow-feed beans into grinder for best particle distribution.\n2. Brew melodrip V60 with low agitation at 1:17.5 ratio to 262g.\n3. No detailed pour structure given in video (tasting/review focus).\n4. Use standard melodrip V60 technique: bloom ~60g, melodrip in circular motion close to bed for remaining pours.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "DEFINITIVE BEST OF PANAMA V-04 TASTING",
+    "video_id": "A3Hc85cOhww",
+    "brewer": "Timemore Crystal Eye + Melodrip",
+    "dose": "15g",
+    "yield": "245ml",
+    "ratio": "1:16.3",
+    "grind": null,
+    "temp": "94C (kettle off, declining between pours)",
+    "time": "~2:35",
+    "notes": "1. Set kettle to 94C and turn off before brewing.\n2. Bloom with 60g, wet WDT to agitate and saturate grounds.\n3. Let bloom sit.\n4. Use melodrip for three pours total with lower agitation.\n5. Let kettle decline in temperature naturally between pours for increased sweetness.\n6. Pour up to 245ml.\n7. Total brew time ~2:35.\n8. Flow is fast and consistent.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "DISCORD Collab Ecuador Gesha Natural - Monta Coffee (Leesburg, VA) Pour Over Brew Guide",
+    "video_id": "tMlzMcInX7g",
+    "brewer": "V60 01 + Melodrip",
+    "dose": "15g",
+    "yield": "255ml",
+    "ratio": "1:17",
+    "grind": "Pretty fine (can use same fineness as SEY-style recipes)",
+    "temp": "96C (kettle off, declining between pours)",
+    "time": "~3:20-3:30",
+    "notes": "1. Use fast-flow paper filters (XBoom cone or Cafec T90).\n2. Set kettle to 96C and turn off.\n3. Pour 60g bloom fast.\n4. Wet WDT to saturate all grounds.\n5. Let bloom sit until 1:00.\n6. Melodrip at 5-7ml/s in circular pattern close to bed up to 170g.\n7. Let kettle drop temperature between pours.\n8. When bed almost fully drains (~1:45-2:00), melodrip at 5-7ml/s to 255g (1:17).\n9. Total brew time ~3:20-3:30.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "wet-wdt",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "Hario V60 Mugen: Noob Friendly Pour-Over Dripper (Hario recipe)",
+    "video_id": "F3oAq1d9ff4",
+    "brewer": "V60 Mugen",
+    "dose": "20g",
+    "yield": "240g",
+    "ratio": "1:12",
+    "grind": null,
+    "temp": "205F (~96C)",
+    "time": "~2:30",
+    "notes": "1. Use standard O2 V60 filter folded and placed into Mugen (filter sticks to interior walls).\n2. No bloom.\n3. Single pour of 240g in concentric circles from center outward.\n4. No special technique needed.\n5. Let drain completely.\n6. Brew time ~2:30.",
+    "pours": 1,
+    "tags": [
+      "pourover",
+      "v60",
+      "single-pour"
+    ]
+  },
+  {
+    "video_title": "Hario V60 Mugen: Noob Friendly Pour-Over Dripper (Brad's hybrid recipe)",
+    "video_id": "F3oAq1d9ff4",
+    "brewer": "V60 Mugen",
+    "dose": "20g",
+    "yield": "300g",
+    "ratio": "1:15",
+    "grind": null,
+    "temp": null,
+    "time": null,
+    "notes": "1. Place Kalita 155 or Stagg X flat-bottom filter into Mugen dripper (turns it into a Kalita/Origami-style hybrid).\n2. Bloom to 60g, let sit.\n3. Pour to 220g.\n4. Pour to 300g.\n5. Flows faster than standard V60 filter.\n6. Produces more sweetness and smoother body compared to single-pour method.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "v60",
+      "hybrid"
+    ]
+  },
+  {
+    "video_title": "How I Brew Light Roast V60 Pour Over (SEY)",
+    "video_id": "_oruhRlA39Q",
+    "brewer": "V60 01",
+    "dose": "15g",
+    "yield": "270ml",
+    "ratio": "1:18",
+    "grind": "Very fine (using Cafec T90 fast-flow paper filters)",
+    "temp": "100C (off the boil)",
+    "time": null,
+    "notes": "1. Use Cafec T90 medium-dark roast fast-flow paper filters on V60 01.\n2. Brew at 100C off the boil for maximum acidity.\n3. Three pours: Pour 50g bloom, wet WDT (Waffle Leaf tool) to saturate all grounds, let bloom ~1 minute.\n4. Pour to ~150g with high kettle agitation, wet WDT again in circular pattern.\n5. When water level drops near bed, aggressive pour to 270g (1:18+).\n6. Wet WDT again, then big swirl and tap to push fines to edges.\n7. Target 20-21% EY as baseline.\n8. High kettle agitation provides sweetness; manual wet WDT provides acidity and clarity.\n9. Grind very fine since T90 filters prevent clogging.\n10. Alternatively: grind coarser and compensate with more aggressive wet WDT agitation for similar extraction.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "v60",
+      "high-agitation",
+      "wet-wdt"
+    ]
+  },
+  {
+    "video_title": "How I Brew SEY Coffee (V60 edition)",
+    "video_id": "_rRn8V_x1Pc",
+    "brewer": "V60 (02 size preferred for swirling space)",
+    "dose": "20g",
+    "yield": "340ml",
+    "ratio": "1:17",
+    "grind": "Fine",
+    "temp": "100C (off the boil)",
+    "time": "3:00-3:30 total (including 1 min bloom)",
+    "notes": "1. Use Cafec T90 fast-flow paper filters.\n2. Brew at 100C off the boil.\n3. Pour 60g bloom with aggressive kettle agitation.\n4. Wet WDT to saturate all grounds.\n5. Let bloom sit until 1:00.\n6. At 1:00, aggressive pour to 160-170g with high kettle agitation, close to dripper.\n7. At ~1:30, aggressive pour to 340g, very close to dripper.\n8. Swirl and tap.\n9. Fines get pushed to edges of T90 paper filters.\n10. 1:17 ratio is the starting point for most grinders.\n11. Total brew time ~3:00-3:30.\n12. Keep kettle on base between pours to maintain temperature.\n13. Can scale recipe up or down by dripper size.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "v60",
+      "high-agitation",
+      "wet-wdt"
+    ]
+  },
+  {
+    "video_title": "How to Brew Dank and Funky Processed Coffees (high agitation / high clarity)",
+    "video_id": "RopFTZ4swu8",
+    "brewer": "V60 / UFO Dripper",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": "Normal filter grind on 98mm flat / EK (high clarity burr set)",
+    "temp": "92-93C (198F) recommended",
+    "time": "~240s",
+    "notes": "1. High clarity grinder + high agitation approach (shown as contrast; less preferred for processed coffees).\n2. Pour 60g bloom with wet WDT, let bloom sit ~60s.\n3. Aggressive pour at ~15-20ml/s to ~170g.\n4. Aggressive pour to 255g.\n5. Swirl and tap.\n6. Three pours total.\n7. Processing can turn bitter with this approach; acidity is more forward but finish can be harsh and drying.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "v60",
+      "high-agitation",
+      "wet-wdt"
+    ]
+  },
+  {
+    "video_title": "How to Brew Dank and Funky Processed Coffees (low agitation / blender burrs)",
+    "video_id": "RopFTZ4swu8",
+    "brewer": "V60 / UFO Dripper",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": "Normal filter grind on hand grinder / Comandante (lower clarity, blender-style burrs)",
+    "temp": "92-93C (198F) recommended; turn kettle off and let decline",
+    "time": "~230s",
+    "notes": "1. Preferred approach for deeply processed / co-fermented coffees.\n2. Use lower clarity / blender burr grinder (hand grinder, Comandante) rather than high clarity (EK, ZP6, SSP).\n3. Pour 60g bloom, minimal agitation, let bloom sit ~30s.\n4. Slow center pour at ~2-3ml/s to ~170g.\n5. Slow center pour to 255g.\n6. No swirl.\n7. Three pours total.\n8. Lower temperature is the single biggest impact variable for processed coffees.\n9. Lower agitation produces rounder, sweeter cup; processing stays pleasant rather than turning bitter.\n10. Coffee is loud enough from processing to punch through without aggressive extraction.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "v60",
+      "low-agitation"
+    ]
+  }
+]

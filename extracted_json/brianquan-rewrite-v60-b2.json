@@ -1,0 +1,92 @@
+[
+  {
+    "video_title": "New Years V60 Recipe Brew + Giveaway!!!",
+    "video_id": "bG_EDTTVbgA",
+    "brewer": "V60",
+    "dose": "20g",
+    "yield": "340g",
+    "ratio": "1:17",
+    "grind": "Medium-fine (finer side, grinder-dependent)",
+    "temp": "95-98C",
+    "time": "~3-3.5 min total",
+    "pours": 3,
+    "notes": "1. Use a fast-flowing paper filter (e.g., Cafec Abaca).\n2. Bloom with 60g, then agitate the slurry with a wet WDT tool (larger size, really push it around).\n3. Let the bloom sit for about 1 minute.\n4. Pour quickly and close to the bed up to 170g.\n5. Wait for the slurry to draw down to around 130-145g.\n6. Do another big fast pour up to 340g.\n7. Swirl and tap.\n8. Total draw-down finishes around 3 to 3.5 minutes.",
+    "tags": [
+      "pourover",
+      "v60",
+      "high-agitation",
+      "wet-wdt"
+    ]
+  },
+  {
+    "video_title": "One of the rarest coffees - Thailand Passionfruit Roasting & Brewing ft. Pack of Newbery Street",
+    "video_id": "npYKvXUbLXE",
+    "brewer": "V60",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": null,
+    "temp": null,
+    "time": "~2 min 30 sec total",
+    "pours": null,
+    "notes": "1. Pre-ground immediately after roasting to degas, then let grounds rest briefly before brewing.\n2. Bloom for about 50 seconds (extended bloom to help with freshness/gas).\n3. Pour quickly to reach 240g total at a 1:16 ratio.\n4. Total brew time approximately 2 minutes 30 seconds.\n5. Minimal detail given on pour structure; the coffee was brewed extremely fresh (minutes off roast) as a quick evaluation brew.",
+    "tags": [
+      "pourover",
+      "v60"
+    ]
+  },
+  {
+    "video_title": "PEPE VS PEPE V60",
+    "video_id": "C6Sq_896Bz4",
+    "brewer": "V60 (Pepe edition)",
+    "dose": null,
+    "yield": "225g",
+    "ratio": null,
+    "grind": "Ground on X-Bloom",
+    "temp": null,
+    "time": "~2:45 total",
+    "pours": 4,
+    "notes": "1. Bloom with 30g, wait 30 seconds.\n2. Pour to 90g at around 0:45.\n3. Pour to 150g at around 1:00.\n4. Pour to 225g final yield.\n5. Let drain completely.\n6. Brew finishes around 2:45.",
+    "tags": [
+      "pourover",
+      "v60"
+    ]
+  },
+  {
+    "video_title": "POUR OVER GUIDE: Asia Roasting Project Coffees (Sweet brews)",
+    "video_id": "KGaL1w5487Y",
+    "brewer": "V60",
+    "dose": "15g",
+    "yield": "250g",
+    "ratio": "1:17",
+    "grind": "Finer side but not ultra-fine; slightly coarser than ultra-light roast grind",
+    "temp": "92C",
+    "time": "~3-4 min total",
+    "pours": 3,
+    "notes": "1. Bloom to 60g with a slow flow rate and low agitation.\n2. Let the bloom sit for about 1 minute.\n3. When the slurry draws down to around 130g, do the second pour to 150g at a slow flow rate.\n4. When it draws down again, do the third pour to 250g, still pouring slowly.\n5. Give a light swirl and a light tap.\n6. Let it drain.\n7. The key is low agitation throughout and slow flow rate to maximize sweetness.\n8. No wet WDT.\n9. Cone-shaped drippers preferred.",
+    "tags": [
+      "pourover",
+      "v60",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "POUR OVER GUIDE: Asia Roasting Project Coffees (Transparency brews)",
+    "video_id": "KGaL1w5487Y",
+    "brewer": "V60",
+    "dose": "15g",
+    "yield": "270-285g",
+    "ratio": "1:18-1:19",
+    "grind": "Slightly coarser than the sweet-brew grind to compensate for larger ratio",
+    "temp": "90C",
+    "time": "~3-4 min total",
+    "pours": 2,
+    "notes": "1. Bloom to 60g with a slow flow rate and low agitation.\n2. Let the bloom sit for about 1 minute.\n3. After bloom, do a single very slow continuous pour all the way to 270-285g.\n4. Pour even slower than the sweet-brew method.\n5. Do not swirl or tap at the end; just let the water drain through naturally.\n6. The larger ratio and lower temperature push transparency, allowing you to taste the roast profile more clearly.\n7. Best suited for brighter, cleaner coffees (e.g. Face Up, Mojo).\n8. Cone-shaped drippers preferred.",
+    "tags": [
+      "pourover",
+      "v60",
+      "low-agitation",
+      "transparency"
+    ]
+  }
+]

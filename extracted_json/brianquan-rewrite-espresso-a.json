@@ -1,0 +1,199 @@
+[
+  {
+    "video_title": "3 Fun Espresso Profiles (How to Pull / Adapted from the Decent DE1) ft. Flair 58 & Uniterra Nomad (Blooming Espresso)",
+    "video_id": "2SvbWV8UvnQ",
+    "brewer": "Flair 58 / Uniterra Nomad",
+    "dose": null,
+    "yield": null,
+    "ratio": "1:3 to 1:5",
+    "grind": "Slightly finer than normal espresso",
+    "temp": null,
+    "time": "10-30 second bloom phase, then full extraction",
+    "notes": "1. Grind slightly finer than normal espresso.\n2. Fill chamber with hot water, push lever down to 5-6 bars.\n3. Stop pressing and release lever. Let the puck bloom for 10-30 seconds (some drops will come through into the cup).\n4. After bloom phase, push lever back down, ramping up to 8-9 bars.\n5. Continue pressing through full extraction, allowing natural puck degradation and pressure decline.\n6. Pull long (1:3 to 1:5 ratio). Longer ratios work well with this profile.\n7. Best suited for light roasts. Very forgiving profile; anywhere between 5-10 bars during extraction is acceptable.",
+    "tags": [
+      "espresso",
+      "lever",
+      "manual",
+      "blooming"
+    ]
+  },
+  {
+    "video_title": "3 Fun Espresso Profiles (How to Pull / Adapted from the Decent DE1) ft. Flair 58 & Uniterra Nomad (Londinium / Dipper)",
+    "video_id": "2SvbWV8UvnQ",
+    "brewer": "Flair 58 / Uniterra Nomad",
+    "dose": null,
+    "yield": null,
+    "ratio": "1:2 to 1:3",
+    "grind": "Normal espresso (slightly coarser than blooming)",
+    "temp": null,
+    "time": null,
+    "notes": "1. Grind at normal espresso or slightly coarser than blooming profile.\n2. Push lever down to ~3 bars and hold for pre-infusion.\n3. Watch for first drops appearing in the cup.\n4. Once first drops emerge, ramp up pressure to 8-9 bars.\n5. Hold pressure, then allow natural pressure decline as puck degrades.\n6. Works at 1:2 for milk drinks or pull longer to 1:3 for straight drinking.\n7. Adjust pre-infusion duration for roast level: shorter for darker roasts, longer for lighter roasts.\n8. Versatile across roast levels. Produces good body, pairs well with lattes.",
+    "tags": [
+      "espresso",
+      "lever",
+      "manual"
+    ]
+  },
+  {
+    "video_title": "3 Fun Espresso Profiles (How to Pull / Adapted from the Decent DE1) ft. Flair 58 & Uniterra Nomad (Rao Allonge)",
+    "video_id": "2SvbWV8UvnQ",
+    "brewer": "Uniterra Nomad",
+    "dose": null,
+    "yield": "70-90g",
+    "ratio": "1:5 to 1:7",
+    "grind": "Relatively coarse espresso grind",
+    "temp": null,
+    "time": null,
+    "notes": "1. Grind coarser than normal espresso.\n2. Ramp up to 8-9 bars peak pressure.\n3. Let pressure naturally decline as puck degrades (coarser grind means higher flow rate).\n4. Pull very long: target 1:5 to 1:7 ratio (70-90g out).\n5. If grind is too coarse and shot finishes early, extend further into sprover territory (1:11 to 1:13).\n6. Produces a larger drink with espresso-like body and crema but with excellent clarity.\n7. Best suited for light roasts.",
+    "tags": [
+      "espresso",
+      "lever",
+      "manual"
+    ]
+  },
+  {
+    "video_title": "Acaia Lunar Integration with Decent Espresso DE1 (w/Quirks)",
+    "video_id": "0vJXFI6aurY",
+    "brewer": "Decent DE1",
+    "dose": "18g",
+    "yield": "36g",
+    "ratio": "1:2",
+    "grind": null,
+    "temp": null,
+    "time": null,
+    "notes": "1. Turn on Lunar scale and DE1 machine. Ensure Bluetooth is enabled on the Lunar (on by default).\n2. On the DE1, go to Settings > Search section. Force search if scale doesn't appear.\n3. Tap the small checkbox on the left side of the screen to connect (not center or right).\n4. Confirm Bluetooth indicator light appears on the Lunar.\n5. Set Lunar to auto-tare and flow mode.\n6. Place cup on scale; it auto-tares.\n7. Set stop-at-weight to 36g (1:2 ratio with 18g dose).\n8. Start the shot. Machine auto-tares the scale when extraction begins.\n9. Scale detects first drop and begins timing.\n10. Machine stops automatically at target weight.\n11. Do not bump or press on the cup during extraction; extra force on the scale triggers the stop.",
+    "tags": [
+      "espresso"
+    ]
+  },
+  {
+    "video_title": "Counterintuitive Espresso - Dark Roast Ristretto Edition",
+    "video_id": "Xm4d6TyUMqs",
+    "brewer": "Decent DE1",
+    "dose": null,
+    "yield": null,
+    "ratio": "~1:2 or less (ristretto)",
+    "grind": "Very fine",
+    "temp": "High (counterintuitively high for dark roast)",
+    "time": null,
+    "notes": "1. Grind very fine (ristretto-level).\n2. Set temperature high (counterintuitively, not low as typically recommended for dark roasts).\n3. Use a lever-style profile: ~4.5 ml/s flow during pre-infusion until 3-4 bars pressure is reached, then ramp pressure up and lower flow.\n4. Pull a short ratio (~1:2 or less).\n5. Works best with slower-flowing conical burr grinders (Niche Zero, hand grinders, Lagom Mini). With fast-flowing flat burrs (SSP, DF64), cannot grind as fine; results are less textured.\n6. High temperature extracts sweetness and creaminess from the dark roast, bypassing bitterness. Result should taste like sweet cream with heavy crema texture.\n7. If shot tastes bitter, shorten the ratio further (use less water).",
+    "tags": [
+      "espresso",
+      "lever"
+    ]
+  },
+  {
+    "video_title": "Decent Espresso DE1 Filter 2.1 in the Cafe! Ft. SUITED (New York)",
+    "video_id": "Z0ql1tAMzvI",
+    "brewer": "Decent DE1",
+    "dose": "18g",
+    "yield": "54g concentrate (diluted to 270-290g)",
+    "ratio": "1:3",
+    "grind": null,
+    "temp": null,
+    "time": "2.5-4 minutes",
+    "notes": "1. Wet a 56mm paper filter and place it at the bottom of the portafilter basket.\n2. Dose 18g of coffee. WDT to break up clumps and distribute evenly.\n3. Tamp very lightly (~5 bars of pressure; just enough to level the bed).\n4. Place a larger paper filter on top of the puck (paper filter sandwich).\n5. Lock portafilter into machine. Select Filter 2.1 profile.\n6. Profile runs a three-stage pre-infusion at very low pressure, slowly massaging the coffee, then ramps up at a minimal rate.\n7. Set scale stop at ~54g output. Total brew time is 2.5-4 minutes.\n8. After extraction, dilute the 54g concentrate with hot water to 270-290g total.\n9. Stir to mix oils throughout.\n10. Extractions range from 22-26%. Adjust dilution ratio to taste.",
+    "tags": [
+      "espresso",
+      "filter-2.1"
+    ]
+  },
+  {
+    "video_title": "Dialing In Espresso on the Decent Espresso DE1 (Approach, Tips, + Ramblings)",
+    "video_id": "A4saVBslgEA",
+    "brewer": "Decent DE1",
+    "dose": "18g",
+    "yield": "36g",
+    "ratio": "1:2",
+    "grind": null,
+    "temp": null,
+    "time": "~35-40 seconds",
+    "notes": "1. Select Londinium R v3 profile on the DE1.\n2. Profile stages: fill phase, infuse (pre-infusion), pressure ramp up to 9 bars, hold, then decline to 5.5 bars.\n3. Dose 18g, target 36g out.\n4. Dial in by adjusting grind to match the pressure curve displayed on the DE1 screen (mimic the target data).\n5. If pressure peaks too high or too early, grind coarser. If pressure doesn't reach target, grind finer.\n6. Once grind is dialed to match the pressure curve, adjust temperature to fine-tune flavor.\n7. Total shot time approximately 35-40 seconds.",
+    "tags": [
+      "espresso"
+    ]
+  },
+  {
+    "video_title": "Do Cheap Espresso Makers Make Sense? Ft. Staresso Mini",
+    "video_id": "BL5UtppzKrg",
+    "brewer": "Staresso Mini",
+    "dose": "10g",
+    "yield": "30-40g",
+    "ratio": "1:3 to 1:4",
+    "grind": "Coarser than espresso, finer than filter",
+    "temp": "Off-boil water",
+    "time": null,
+    "notes": "1. Place 10g of dark roast coffee in the pressurized basket.\n2. Tamp with the included cup (prep barely matters due to pressurized basket).\n3. Screw the basket assembly onto the bottom of the machine.\n4. Fill chamber with off-boil water (~80ml capacity, fill to marking line). Do not preheat the chamber for dark roast (preheating makes it taste bad).\n5. Screw the top pump assembly on.\n6. Begin pumping. Build pressure gradually.\n7. Stop pumping when you feel the pressure has decreased (puck is spent).\n8. Target ~30-40g out (1:3 to 1:4 ratio).\n9. Use dark roast coffee only; the pressurized basket mutes clarity, making light roasts taste bad but giving dark roasts good texture and crema.\n10. Too fine a grind creates excessive pressure and the water will spray out. Stay coarser than espresso, finer than filter.",
+    "tags": [
+      "espresso",
+      "portable",
+      "manual"
+    ]
+  },
+  {
+    "video_title": "ENDGAME PICOPRESSO Ft. SWORKSDESIGN Pressure Gauge, Billet Basket, Tamper & More!",
+    "video_id": "n_Dy5fTnoog",
+    "brewer": "Picopresso",
+    "dose": "17g",
+    "yield": "30g",
+    "ratio": "~1:1.8",
+    "grind": null,
+    "temp": null,
+    "time": null,
+    "notes": "1. Use Sworks 49mm billet basket (high-flow option) in the Picopresso.\n2. Dose 17g. WDT for distribution.\n3. Tamp with Sworks pancake tamper.\n4. Install Sworks pressure gauge for visual pressure feedback.\n5. Preheat by running hot water through the group head before loading coffee.\n6. Target 6-8 bars of pressure.\n7. Use slow, controlled pressure profiling while pumping (do not pump aggressively).\n8. Pull to ~30g out.",
+    "tags": [
+      "espresso",
+      "portable",
+      "manual"
+    ]
+  },
+  {
+    "video_title": "EXPO SEESAWING (Uniterra Nomad)",
+    "video_id": "b-87jOz-0Xk",
+    "brewer": "Uniterra Nomad",
+    "dose": "15g",
+    "yield": "45g",
+    "ratio": "1:3",
+    "grind": "JX Pro, setting dialed in (not specified)",
+    "temp": "Boiling",
+    "time": null,
+    "notes": "1. Prepare water: mix distilled water with magnesium sulfate and baking soda (target 60 GH / 20 alkalinity).\n2. Preheat the Nomad by running boiling water through it before loading coffee.\n3. Dose 15g. Use WDT with a 49mm funnel for distribution.\n4. Load boiling water from a portable kettle into the reservoir.\n5. Begin seesawing. Target 7-8 bars pressure.\n6. Pull to 45g out (1:3 ratio).\n7. Flow rate around 3 ml/s during extraction.",
+    "tags": [
+      "espresso",
+      "lever",
+      "manual"
+    ]
+  },
+  {
+    "video_title": "FIXING THE GAGGIA CLASSIC PRO | Gaggiuino Impressions",
+    "video_id": "ERGxo8fYc5g",
+    "brewer": "Gaggia Classic Pro (Gaggiuino)",
+    "dose": "20g",
+    "yield": "60g",
+    "ratio": "1:3",
+    "grind": null,
+    "temp": null,
+    "time": null,
+    "notes": "1. Select a profile on the Gaggiuino touchscreen (blooming espresso or Londinium available as preloaded profiles).\n2. Set dose (20g) and ratio (1:3) on the screen. Hardware scales in drip tray enable gravimetric stop at 60g.\n3. Dose 20g. Standard puck prep.\n4. Press the physical brew button to start the shot.\n5. The Gaggiuino mod controls pressure and temperature automatically according to the selected profile.\n6. Monitor pressure, weight, and temperature in real time on the display graph.\n7. Machine stops automatically at target weight.\n8. For blooming profile: machine fills to target pressure, pauses (bloom phase with pump cycling), then ramps to extraction pressure.\n9. For Londinium profile: initial saturation, then lever-style ramp and decline, flow around 3 ml/s.\n10. Wait for boiler temperature to drop back to brew range after steaming before pulling the next shot (still a single boiler).",
+    "tags": [
+      "espresso",
+      "blooming"
+    ]
+  },
+  {
+    "video_title": "How I'm pulling espresso now ft. Monta Gesha Collab",
+    "video_id": "XF3FVW6q0aI",
+    "brewer": "Decent DE1 (Mavam Mach Two)",
+    "dose": "17g",
+    "yield": "60g",
+    "ratio": "~1:3.5",
+    "grind": "Coarse for espresso (high-flow basket)",
+    "temp": "91-92C group head (88-89C at puck)",
+    "time": "~18 seconds",
+    "notes": "1. Use a high-flow extraction basket (Spirit).\n2. Dose 17g. Standard WDT, normal tamping.\n3. Set group head temperature to 91-92C (~88-89C at puck). Lower temperature preferred for more sweetness and less muddiness.\n4. Pre-infuse at 2 bars with ~3-3.5 ml/s flow for about 4-5 seconds.\n5. Ramp to full pump pressure: 6 bars (~5 bars at puck). Full-pressure flow out is ~4-6 ml/s.\n6. At ~50g output, drop back down to 2 bars (~4 ml/s flow).\n7. End at 60g. Profile is low-high-low.\n8. Total shot time approximately 18 seconds.\n9. Longer ratio (17:60 vs previous 18:54) lowers TDS, making light roasts more palatable and less harsh.\n10. Coarser grind size at lower pressures promotes even extraction and reduces channeling.",
+    "tags": [
+      "espresso",
+      "turbo"
+    ]
+  }
+]

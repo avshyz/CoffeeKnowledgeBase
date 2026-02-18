@@ -1,0 +1,95 @@
+[
+  {
+    "video_title": "How to Make Very Sweet Iced Coffee",
+    "video_id": "nF-84TWjL4Y",
+    "brewer": "Hario Switch (Mugen)",
+    "dose": "18g",
+    "yield": "175g water + ~80-90g ice",
+    "ratio": "~1:10 water (plus ice dilution)",
+    "grind": "Finer than normal hot pourover (9 on their grinder vs 12 for hot)",
+    "temp": "92C",
+    "time": "~4 minutes total",
+    "pours": 3,
+    "notes": "1. Place ~80-90g ice (about 4 cubes) into a chilled serving vessel.\n2. Use Cafec T90 filters.\n3. Start with the switch closed.\n4. Pour to 70g at 9-10 ml/s to saturate all grounds quickly.\n5. Let immerse for 2 minutes.\n6. At 2 minutes, open the switch to release.\n7. Let it drain slightly, then pour the second pour at a softer flow rate (~5-6 ml/s) with a high kettle position to reduce agitation while maintaining decent flow.\n8. Pour a final small pour up to 175g total water.\n9. Let draw down fully (~4 min total).\n10. Give the serving vessel with ice a shake to mix, then decant immediately.\n11. Pre-chilling the glass and ice helps preserve ice integrity and reduce over-dilution.",
+    "tags": [
+      "pourover",
+      "switch",
+      "hybrid",
+      "immersion",
+      "iced",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "How to: Dynamic and High Clarity V60",
+    "video_id": "JpfFHv0KTrs",
+    "brewer": "Timemore Crystal Eye 01",
+    "dose": "15g",
+    "yield": "250g",
+    "ratio": "1:16 to 1:17",
+    "grind": "Quite fine; ~5-5.5 on ZP6 for paper filters, under 5 for nonwoven. On Flatmax LM: setting 8 for paper, 7 for nonwoven",
+    "temp": "94C (94-98C range; kettle off during brew for natural temp decline)",
+    "time": "~3:20-3:30 on paper filters; ~2:20-2:30 on nonwoven",
+    "pours": 3,
+    "notes": "1. Use fast-flowing paper filters (e.g. Cafec T90) or nonwoven filters.\n2. Set kettle to 94C, then turn kettle OFF before brewing for natural temperature decline.\n3. Pour 1 (bloom): Pour 60g quickly at 12-15 ml/s.\n4. Immediately wet WDT -- push coffee from edges inward, agitate, and swirl slightly to ensure full saturation.\n5. Wait until 60 seconds.\n6. Pour 2: At 1:00, use melodrip held very close to the coffee bed.\n7. Pour in circular motions to create a spinning/swirling effect that pushes fines to the sides.\n8. Pour up to ~170g at ~12 ml/s.\n9. The circular motion close to the bed simulates swirling the brewer.\n10. Pour 3: When water has nearly drained to the bed, do the final melodrip pour in the same close circular motion up to 245-250g.\n11. Let draw down fully.\n12. The bed should look flat with fines and chaff pushed to the upper edges -- this indicates correct technique.\n13. Do not swirl or tap the brewer.",
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "wet-wdt",
+      "high-agitation"
+    ]
+  },
+  {
+    "video_title": "How to: High Clarity and Big Body V60 ft. Flower Child Coffee",
+    "video_id": "HF2kCe5DRR0",
+    "brewer": "V60 (02 size)",
+    "dose": "17g",
+    "yield": "~306-323g",
+    "ratio": "1:18 to 1:19",
+    "grind": "Pretty fine; DF83V with SSP MP burrs at 800 RPM",
+    "temp": "Off boil (~210-211F)",
+    "time": "~5 minutes (can range 4-8 min depending on dose/grind)",
+    "pours": 4,
+    "notes": "1. Use Cafec T92 (high-drag) filters for slow filtration.\n2. Pour 1 (bloom): Just off boil, do a light pre-wet with 1-3 gentle pours to cover the coffee bed.\n3. Gently incorporate water into the bed -- nothing aggressive.\n4. Let bloom for 60-70 seconds to release CO2 and let water soak in.\n5. Pour 2 (secondary bloom): At ~60 seconds, add another small pour (1-3 pours worth) to just cover the bed again.\n6. This gently turns over the coffee.\n7. Let sit for about 30 seconds to another minute.\n8. Pour 3: Using melodrip held as close to the coffee bed as possible, pour slowly at 2-5 ml/s.\n9. Do NOT turn over the coffee slurry -- let the coffee bed act as a secondary filter.\n10. Keep the water level up so the bed stays submerged.\n11. Pour 4: Before the bed fully drains, continue the final ~25% of water fairly quickly after pour 3.\n12. Total target is ~306-323g (1:18 to 1:19 ratio).\n13. The slow T92 filters and low agitation create long brew times (5+ min).\n14. Do not agitate the bed; fines should naturally push to the sides.",
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "LIGHT ROAST POUR OVER: V60 Two Ways - Sibarist and Cafec Light Paper Filters",
+    "video_id": "QKYXmQk_A-U",
+    "brewer": "V60 (02 plastic)",
+    "dose": "20g",
+    "yield": "340g",
+    "ratio": "1:17",
+    "grind": "Fine (Kafatek Flat Max, Shuriken Coarse burrs)",
+    "temp": null,
+    "time": "~4:50 (Sibarist fast filter) / ~9:04 (Cafec Light filter)",
+    "pours": 4,
+    "notes": "1. Same recipe on both filters -- only the filter changes.\n2. Pour 1 (bloom): Pour to 40g, give a slight agitation/stir.\n3. Wait 45 seconds (bloom time).\n4. Pour 2: Pour up to 140g.\n5. Pour 3: Pour up to 240g.\n6. Pour 4: Pour up to 340g.\n7. Each main pour adds ~100g.\n8. With Sibarist Fast filters, expect ~4:50 total brew time.\n9. With Cafec Light filters, expect ~9:04 total brew time due to much slower flow.\n10. Use the same fine grind for both -- the fast Sibarist filter compensates for fine grind with fast flow, while the slow Cafec Light filter creates extended contact time that builds body.",
+    "tags": [
+      "pourover",
+      "v60"
+    ]
+  },
+  {
+    "video_title": "Let's Talk about Thailand Coffee! + Consistent Pour-over Recipe!",
+    "video_id": "Owt8GxDEwb8",
+    "brewer": "Orea",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": "Finer than typical pour-over",
+    "temp": "93C (90-93C range mentioned)",
+    "time": "Finishes before 2 minutes total",
+    "pours": 4,
+    "notes": "1. Pour 1 (bloom): Pour to 50g with some agitation/circulation.\n2. Wait 30 seconds.\n3. Pour 2: At 30 seconds, pour with agitation up to 110g.\n4. Wait until the water draws down near the bed (~50 seconds mark).\n5. Pour 3: Center-pour only (no circulation) up to 180g.\n6. Wait for drawdown.\n7. Pour 4: Center-pour only up to 240g.\n8. From the second pour onward, all pours are center-pour only for consistency.\n9. The entire brew should finish before 2 minutes.\n10. The fine grind compensates for the short contact time.",
+    "tags": [
+      "pourover"
+    ]
+  }
+]

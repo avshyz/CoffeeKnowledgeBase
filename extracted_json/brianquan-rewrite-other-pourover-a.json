@@ -1,0 +1,197 @@
+[
+  {
+    "video_title": "A Quick Look at the Ceado Hoop Coffee Brewer!",
+    "video_id": "Hp4T3gPlGZ8",
+    "brewer": "Ceado Hoop",
+    "dose": "12.5g (first brew), 15g (second brew)",
+    "yield": "230g (first brew), 240g (second brew)",
+    "ratio": "1:18.4 (first brew), 1:16 (second brew)",
+    "grind": null,
+    "temp": null,
+    "time": "~6 minutes",
+    "pours": 2,
+    "notes": "1. Insert AeroPress-size paper filter into the inner basket.\n2. Add coffee to the inner basket and place it inside the outer chamber.\n3. Pour water into the outer rim (not directly onto the coffee bed). Water flows through holes on the side of the inner basket into the coffee bed.\n4. First pour: fill water slowly into the outer rim. Pour carefully to avoid raising the water level too fast, which can cause grounds to escape through the holes into the outer rim.\n5. Second pour: continue filling the outer rim to reach total yield.\n6. Wait for full drawdown, approximately 6 minutes total brew time.\n7. Remove inner basket and serve.",
+    "tags": [
+      "pourover",
+      "immersion",
+      "hybrid",
+      "zero-bypass"
+    ]
+  },
+  {
+    "video_title": "A brew on the Orea Z1!",
+    "video_id": "Sz3girxDeQs",
+    "brewer": "Orea C1",
+    "dose": "15g",
+    "yield": "250ml",
+    "ratio": "1:17.7",
+    "grind": null,
+    "temp": "95°C",
+    "time": "~3-4.5 minutes",
+    "pours": 3,
+    "notes": "1. Brew using Pack (puck-forming paper filter) on the Orea C1.\n2. Pour 50ml bloom and swirl the brewer.\n3. Wait 40 seconds to allow degassing.\n4. Pour to 150ml using Melodrip.\n5. Pour to 250ml using Melodrip.\n6. Wait for full drawdown. Total brew time approximately 3 to 4.5 minutes.\n7. Target TDS: 1.33-1.35.",
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "zero-bypass",
+      "orea",
+      "melodrip"
+    ]
+  },
+  {
+    "video_title": "A truly beautiful coffee - Finca Deborah Anaerobic Natural Panama Gesha collab!",
+    "video_id": "EzBb4OA48wE",
+    "brewer": "Orea C1",
+    "dose": "15g",
+    "yield": null,
+    "ratio": null,
+    "grind": "EK43",
+    "temp": null,
+    "time": "~2 minutes",
+    "pours": 2,
+    "notes": "1. Use Pack (puck-forming paper filter) on the Orea C1 (zero bypass brewer).\n2. Bloom to 60g with heavy agitation by shaking the brewer itself instead of using a WDT tool.\n3. Pour remaining water using aggressive circular pours to push extraction. Fines will rise to the top of the bed.\n4. Total brew time approximately 2 minutes.",
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "zero-bypass",
+      "orea",
+      "high-agitation"
+    ]
+  },
+  {
+    "video_title": "Are Specialty Coffee Drip Bags Any Good？",
+    "video_id": "OQffL8L7kUg",
+    "brewer": "Drip Bag",
+    "dose": "~12-13g (pre-ground in drip bag)",
+    "yield": "200g",
+    "ratio": "1:16.7",
+    "grind": "Pre-ground (not specified)",
+    "temp": "96°C (205°F)",
+    "time": null,
+    "pours": 5,
+    "notes": "1. Open the drip bag and hook the wire arms over the rim of your cup or vessel.\n2. Pour 50g of water at 96°C (205°F) for the bloom. Wait 30 seconds.\n3. Pour 50g (to 100g total).\n4. Pour 50g (to 150g total).\n5. Pour 50g (to 200g total).\n6. Allow to drain completely, then remove the drip bag.",
+    "tags": [
+      "pourover",
+      "drip-bag"
+    ]
+  },
+  {
+    "video_title": "BAY AREA COFFEE MEETUP HIGHLIGHTS",
+    "video_id": "JGYaVPWTj7Q",
+    "brewer": "April Brewer",
+    "dose": "12g",
+    "yield": "200g",
+    "ratio": "1:16.7",
+    "grind": "Comandante 30 clicks (coarse)",
+    "temp": null,
+    "time": "~2 minutes total",
+    "pours": 1,
+    "notes": "1. Close the valve on the April Brewer.\n2. Pour all 200g of water in under 8 seconds: make 5 circles, then pour into the center.\n3. The aggressive pour provides all necessary agitation; do not manually agitate during the steep.\n4. Steep for 50 seconds.\n5. Open the valve and allow full drawdown.\n6. Total brew time approximately 2 minutes.",
+    "tags": [
+      "flat-bottom",
+      "switch",
+      "immersion",
+      "hybrid",
+      "april"
+    ]
+  },
+  {
+    "video_title": "Big Brews Small Brewer",
+    "video_id": "ly2COyPNbtM",
+    "brewer": "Melodrip Column",
+    "dose": "30g",
+    "yield": "480g",
+    "ratio": "1:16",
+    "grind": "Very coarse (~180° off touch on Monolith Flat Max, ~7-8 on ZP6)",
+    "temp": "95°C (90-92°C for medium roasts, 98-100°C for ultra-light roasts)",
+    "time": "~3-4.5 minutes",
+    "pours": 3,
+    "notes": "1. Use the Melodrip Column brewer (zero bypass, similar in size to an 01 V60). Grind much coarser than you think.\n2. Pour 100g bloom with agitation. Heavier agitation during bloom will push more acidity in the cup.\n3. Second pour through Melodrip at approximately 5ml/s flow rate.\n4. Third pour through Melodrip at approximately 5ml/s flow rate, to reach 480g total.\n5. Adjust pour speed to compensate for the coarser grind. Total brew time approximately 3 to 4.5 minutes.",
+    "tags": [
+      "pourover",
+      "cone",
+      "zero-bypass",
+      "melodrip"
+    ]
+  },
+  {
+    "video_title": "Cafec DEEP 27 Recipe For True Bean Enjoyers",
+    "video_id": "6hXQjn98Tck",
+    "brewer": "Cafec Deep 27",
+    "dose": "6g",
+    "yield": "100g",
+    "ratio": "1:16.7",
+    "grind": "Very fine (finer than would work on a normal V60)",
+    "temp": "96-97°C",
+    "time": "~2:00",
+    "pours": 2,
+    "notes": "1. Use Cafec Backup Plus filters. Ensure the paper filter sticks to the sides of the Deep 27 to avoid uneven bypass.\n2. Pour 50g bloom at a high flow rate.\n3. Perform wet WDT with a leaf tool to knock coffee from the edges and agitate the bed. The 27-degree steep angle means flow rate does not change from agitation.\n4. Let sit for approximately 1 minute.\n5. Pour 50g to reach 100g total.\n6. Perform wet WDT again with the leaf tool.\n7. Swirl and tap the brewer.\n8. Wait for full drawdown. Total brew time approximately 2 minutes.\n9. Increase kettle temperature to 96-97°C to compensate for the small dose and high kettle-to-bed distance. You can grind very fine on the Deep 27 without stalling.",
+    "tags": [
+      "pourover",
+      "cone",
+      "wet-wdt"
+    ]
+  },
+  {
+    "video_title": "Chatting About the Perception of Value of Coffee and What I'm Working On! Ft. @HoonsCoffee",
+    "video_id": "rwBy8HUKmjs",
+    "brewer": "Orea V3",
+    "dose": "12g",
+    "yield": "200g",
+    "ratio": "1:16",
+    "grind": "Patra grinder (setting not specified)",
+    "temp": "92°C",
+    "time": "2.5-3 minutes",
+    "pours": 2,
+    "notes": "1. Use the Orea V3 with a 12g dose.\n2. Heat water to 92°C (Starlight CFS water).\n3. Pour 50g bloom.\n4. Slow single pour up to 200g. Emphasize slower pours for sweetness.\n5. Wait for full drawdown. Total brew time approximately 2.5 to 3 minutes.",
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "orea",
+      "single-pour",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "HARIO SWITCH RECIPES - Sweetness and Acidity Forward - Brewing Coffee at the Race Track (Jason's recipe)",
+    "video_id": "_CH-HCQkHcE",
+    "brewer": "Hario Switch",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": "C40 at 30 clicks",
+    "temp": null,
+    "time": "~3:30 total",
+    "pours": 2,
+    "notes": "1. Use Hario standard paper filter. Use water at approximately 80 TDS.\n2. Close the valve on the Hario Switch.\n3. Pour 70g of water.\n4. At 30 seconds, open the valve and let drain.\n5. Close the valve again.\n6. Pour the remaining 170g of water to reach 240g total.\n7. Wait until 3:30 total brew time, then open valve for final drawdown.\n8. Taiwanese-style recipe emphasizing body and sweetness.",
+    "tags": [
+      "pourover",
+      "cone",
+      "switch",
+      "immersion",
+      "hybrid",
+      "hario-switch"
+    ]
+  },
+  {
+    "video_title": "HARIO SWITCH RECIPES - Sweetness and Acidity Forward - Brewing Coffee at the Race Track (Brian's recipe)",
+    "video_id": "_CH-HCQkHcE",
+    "brewer": "Hario Switch",
+    "dose": "20g",
+    "yield": "320g",
+    "ratio": "1:16",
+    "grind": "Very fine (~C40 16 clicks equivalent, Monolith Flat Max)",
+    "temp": "94°C (92-94°C for processed coffees, 96-98°C for washed, 100°C for ultra-light roasts)",
+    "time": "~3:30-3:45 total",
+    "pours": 3,
+    "notes": "1. Use Cafec T90 medium-dark fast-flow paper filters. These maintain fast flow even at very fine grind sizes.\n2. Close the valve on the Hario Switch.\n3. Pour 60g bloom fast at high agitation to ensure all grounds are saturated.\n4. Steep for 1 minute with valve closed. This initial steep provides approximately 20% immersion character (body and sweetness).\n5. At 60 seconds, open the valve and let drain completely.\n6. At approximately 1:15, pour to 160g at a fast flow rate with high agitation.\n7. Pour to 320g at maximum flow rate (Acaia scale maxed out). High agitation pushes fines to the edges of the brewer.\n8. Allow full drawdown. Total brew time approximately 3:30 to 3:45.\n9. The remaining 80% of the brew is V60-style percolation, emphasizing clarity and acidity. Lower temperature rounds out processed coffees and compensates for high extraction from steeping.",
+    "tags": [
+      "pourover",
+      "cone",
+      "switch",
+      "immersion",
+      "hybrid",
+      "hario-switch"
+    ]
+  }
+]

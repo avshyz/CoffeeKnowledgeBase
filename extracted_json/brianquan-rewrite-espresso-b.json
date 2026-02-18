@@ -1,0 +1,185 @@
+[
+  {
+    "video_title": "How to pull SWEET Espresso - Asia Roasting Project Espresso Brew Guide (Sweet Shot)",
+    "video_id": "o0wEQTg_2vQ",
+    "brewer": "Espresso Machine (with profiling)",
+    "dose": "18g",
+    "yield": "43g",
+    "ratio": "1:2.4",
+    "grind": "Espresso fine (adjust pre-infusion time based on burr type)",
+    "temp": null,
+    "time": "~34s (25-35s for 98mm flats/high-extraction burrs, 35-45s for traditional conicals)",
+    "notes": "1. Slow pre-infusion at 2 bars until 2-3g in cup.\n2. Ramp to 5 bars at ~3.5-4 ml/s flow rate.\n3. Ramp down pressure.\n4. Longer pre-infusion tames acidity and emphasizes sweetness.\n5. For fast-flowing high-extraction burrs (98mm flats, SSP Brew, 64MP), keep total shot time under 35s with shorter pre-infusion.\n6. For traditional conicals (Niche Zero, Lagom Mini), extend pre-infusion and total shot time to 35-45s.\n7. If tasting muddiness, reduce pre-infusion time and grind coarser.",
+    "tags": [
+      "espresso"
+    ]
+  },
+  {
+    "video_title": "How to pull SWEET Espresso - Asia Roasting Project Espresso Brew Guide (Clarity Shot)",
+    "video_id": "o0wEQTg_2vQ",
+    "brewer": "Espresso Machine (with profiling)",
+    "dose": "18g",
+    "yield": "60g",
+    "ratio": "1:3.3",
+    "grind": "Same grind as sweet shot",
+    "temp": null,
+    "time": "~32s",
+    "notes": "1. Same profile as sweet shot but double the fill flow rate to ~8 ml/s.\n2. Keep same grind size.\n3. Same ramp pressure (up to 5 bars, then ramp down).\n4. Extended ratio to 1:3.3 for more clarity and transparency.\n5. If tasting muddiness at larger ratios, lower temperature and reduce flow rates.\n6. For machines without profiling, adjust dose up or down and extend ratio instead.",
+    "tags": [
+      "espresso"
+    ]
+  },
+  {
+    "video_title": "I still make espresso？ ft. Mavam Mach Two & Pesado HD Screen at SCA Expo 2025",
+    "video_id": "8Kkxiqux9fY",
+    "brewer": "Mavam Mach Two",
+    "dose": "17g",
+    "yield": "60g",
+    "ratio": "~1:3.5",
+    "grind": "Not specified (espresso fine)",
+    "temp": null,
+    "time": "~17 seconds",
+    "notes": "1. Pesado high-extraction basket and Pesado HD diffusion shower screen installed.\n2. Manual brew mode (left paddle pre-infusion, right paddle full pressure).\n3. Short pre-infusion for 3-4 seconds until first drops appear.\n4. Switch to full pressure.\n5. Begin ramping down pressure at ~50g output.\n6. Shut off at ~60g.",
+    "tags": [
+      "espresso",
+      "turbo"
+    ]
+  },
+  {
+    "video_title": "Lever Battle: La Pavoni Europiccola vs. Olympia Cremina",
+    "video_id": "9Rrrd9T98U8",
+    "brewer": "Olympia Cremina / La Pavoni Europiccola",
+    "dose": "14g",
+    "yield": "28g",
+    "ratio": "1:2",
+    "grind": "Same grind size for both machines",
+    "temp": "~90C group head",
+    "time": "~10s pre-infusion then full shot",
+    "notes": "1. Flush group head before pulling to bring temperature up to ~90C.\n2. Pre-infuse for ~10 seconds (lever up, water enters puck).\n3. Ramp to ~6 bars.\n4. Hold flat at 6 bars.\n5. Let pressure naturally decline as puck degrades.\n6. Pull to 28g.\n7. On Europiccola, hold down boiler cap or portafilter to prevent machine sliding.\n8. Cremina does not require stabilization due to heavier weight.\n9. Same grind size works on both machines due to similar initial flow rates (~17-19 ml/s Europiccola, ~22-23 ml/s Cremina).",
+    "tags": [
+      "espresso",
+      "lever",
+      "manual"
+    ]
+  },
+  {
+    "video_title": "Optimizing the Picopresso",
+    "video_id": "im0-m4tGMPM",
+    "brewer": "Picopresso",
+    "dose": "14g",
+    "yield": "48-54g",
+    "ratio": "~1:3.4 to 1:3.9",
+    "grind": "Fine espresso grind",
+    "temp": "Boiling water, 1-2 flushes to preheat",
+    "time": "Fast (turbo profile)",
+    "notes": "1. Replace stock 18g chamfered basket with IMS 51mm 14g straight-wall basket (from La Pavoni) for even extraction.\n2. Add puck screen on top of puck for even water distribution during aggressive pumping.\n3. WDT recommended.\n4. Pour boiling water into chamber, do 1-2 flushes to preheat (diminishing returns beyond that).\n5. Pump aggressively and continuously (turbo profile).\n6. Aim stream into cup.\n7. Straight-wall basket is the single biggest cup quality improvement.",
+    "tags": [
+      "espresso",
+      "portable",
+      "manual",
+      "turbo"
+    ]
+  },
+  {
+    "video_title": "POV Tutorial ｜ Latte on the Decent Espresso DE1",
+    "video_id": "s9RSFFUaafY",
+    "brewer": "Decent DE1",
+    "dose": "18g",
+    "yield": "36g",
+    "ratio": "1:2",
+    "grind": "Not specified (Niche Zero)",
+    "temp": null,
+    "time": null,
+    "notes": "1. Damien's La Marzocco Leva profile: pre-infusion, ramps to 8 bars, then pressure decline.\n2. Gravimetric stop at 36g via Acaia Lunar Bluetooth connection.\n3. Toothpick WDT, level grounds, tamp with Decent tamper.\n4. Lock portafilter and start shot.\n5. For latte: steam ~6oz whole milk in pitcher while shot pulls (or after).\n6. Use auto-purge after steaming.",
+    "tags": [
+      "espresso",
+      "latte",
+      "milk-drink"
+    ]
+  },
+  {
+    "video_title": "POV：Brewing on the Flair 58 and La Pavoni Europiccola ⧸ Cappuccino + Espresso (Comparison Preview) (La Pavoni)",
+    "video_id": "iU22gK5E0t4",
+    "brewer": "La Pavoni Europiccola",
+    "dose": "14-15g",
+    "yield": "28g",
+    "ratio": "1:2",
+    "grind": "Not specified (Ditting 804 Lab Sweet)",
+    "temp": "85-90C group head",
+    "time": null,
+    "notes": "1. Post-millennium model.\n2. Flush water through group head to bring temperature to 85-90C before pulling.\n3. IMS precision basket, Lob tamper (51mm).\n4. WDT with people's WDT tool.\n5. Pull lever up to introduce water, feel water rush into puck, pre-infuse briefly, then push down.\n6. Single-hole steam wand for cappuccino.\n7. Hold machine steady while pulling (Europiccola slides due to light weight).",
+    "tags": [
+      "espresso",
+      "lever",
+      "manual",
+      "milk-drink"
+    ]
+  },
+  {
+    "video_title": "POV：Brewing on the Flair 58 and La Pavoni Europiccola ⧸ Cappuccino + Espresso (Comparison Preview) (Flair 58)",
+    "video_id": "iU22gK5E0t4",
+    "brewer": "Flair 58",
+    "dose": "18g",
+    "yield": "54g",
+    "ratio": "1:3",
+    "grind": "Not specified (Ditting 804 Lab Sweet)",
+    "temp": "Max (3-light) preheat setting, boiling water from kettle",
+    "time": null,
+    "notes": "1. Set preheating unit to max (3-light).\n2. Leave portafilter in preheating unit to warm.\n3. Fill chamber with boiling water to near top for long ratio.\n4. WDT, tamp with Decent tamper, add puck screen.\n5. Lock portafilter in.\n6. Ramp to 6-8 bars, hold, then let pressure naturally decline as puck degrades.\n7. 90ml chamber capacity allows pulling to 54g+ at 1:3 ratio.",
+    "tags": [
+      "espresso",
+      "lever",
+      "manual"
+    ]
+  },
+  {
+    "video_title": "THUNDIES - Stable Cafelat Robot Temperature!",
+    "video_id": "gaoMg1qYaTM",
+    "brewer": "Cafelat Robot",
+    "dose": "18g",
+    "yield": "75-82g",
+    "ratio": "~1:4",
+    "grind": "Coarse (for espresso context)",
+    "temp": "Boiling (uses Thundies insulated sleeve for piston preheat)",
+    "time": "~1.5 min pre-infusion, then ~30-60s pressing. Total ~2-2.5 min",
+    "notes": "1. Filter 2.0 recipe.\n2. Preheat piston: pour boiling water to fill line in Thundies sleeve, screw onto Robot with piston down, let sit ~1 min to heat piston from ~27C to ~60C+.\n3. Simultaneously preheat portafilter by placing paper filter in bottom and running steam/hot water through it.\n4. Grind coarse.\n5. Load coffee, prep puck.\n6. Pour boiling water into portafilter.\n7. Push lever to first drops, then hold for 1.5 min pre-infusion (bloom).\n8. Push down very gently at ~0.5 bar (pressure gauge barely moves).\n9. Target 75-82g out.\n10. Total shot time ~2-2.5 min.\n11. Can drink straight or dilute over ice.",
+    "tags": [
+      "espresso",
+      "lever",
+      "manual"
+    ]
+  },
+  {
+    "video_title": "The Best Manual Lever Espresso Machine You've Never Heard Of (Uniterra Nomad)",
+    "video_id": "d_5nyGYnENI",
+    "brewer": "Uniterra Nomad",
+    "dose": "14g",
+    "yield": "28g (actual 25.6g)",
+    "ratio": "1:2",
+    "grind": null,
+    "temp": "Boiling water in reservoir, drops to ~88-90C by extraction",
+    "time": null,
+    "notes": "1. 49mm basket, 14g dose.\n2. Pour boiling water into side reservoir (250-300g capacity, enclosed plastic keeps temperature stable, no metal heatsink).\n3. For lighter roasts, preheat by running a blank shot first.\n4. Slide coffee tray in, lock mechanism.\n5. Seesaw pump to introduce water and pre-infuse at 2-3 bars for a few seconds.\n6. Then pump faster to ramp to 8-9 bars (crema zone on pressure gauge).\n7. Modulate pumping to hold pressure.\n8. Pump slower as puck degrades for natural pressure decline.\n9. Pull to target yield.",
+    "tags": [
+      "espresso",
+      "lever",
+      "manual"
+    ]
+  },
+  {
+    "video_title": "The Distilled Water Americano",
+    "video_id": "0HpyRUfXVIY",
+    "brewer": "Espresso Machine (unspecified)",
+    "dose": "18g",
+    "yield": "36g espresso (diluted to 90g at 1:5, or up to 1:10)",
+    "ratio": "1:2 espresso, then dilute",
+    "grind": null,
+    "temp": "150-190F for dilution water",
+    "time": null,
+    "notes": "1. Pull a strong 1:2 espresso (18g in, 36g out).\n2. Keep crema in the shot for texture.\n3. Heat distilled water in kettle to 150-190F.\n4. Pour heated distilled water into espresso to desired dilution.\n5. Sweet spot is ~1:5 total (dilute to ~90g).\n6. Can also pour espresso into pre-measured distilled water.\n7. For iced: use cold or frozen distilled water ice cubes instead.\n8. Easier than dialing in a long-ratio shot directly -- just dial in 1:2 and dilute.",
+    "tags": [
+      "espresso",
+      "americano"
+    ]
+  }
+]

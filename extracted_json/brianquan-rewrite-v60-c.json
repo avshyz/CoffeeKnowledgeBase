@@ -1,0 +1,170 @@
+[
+  {
+    "video_title": "Rapid Chilled Iced Coffee - Vibrant, Complex, & Tasty",
+    "video_id": "rgmwm9-QYto",
+    "brewer": "V60 01",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": null,
+    "temp": "95C",
+    "time": "~2:30",
+    "pours": 3,
+    "notes": "1. Brew as normal hot V60 pour over at 95C, 15g to 240g.\n2. Use standard 3-pour recipe.\n3. Pre-fill a plastic carafe with frozen whiskey stones (one large ball + many small cubes).\n4. Brew directly into carafe over whiskey stones so liquid cools during brewing.\n5. Let sit ~1 min after brew for stones to fully chill the liquid.\n6. Final temp ~60-70F (no dilution).\n7. Alternatively, brew hot into separate carafe, then cool with a coil chiller device submerged in an ice water bath.",
+    "tags": [
+      "pourover",
+      "v60",
+      "iced"
+    ]
+  },
+  {
+    "video_title": "Tasting Our Recipes ft. Flower Child Coffee Servio Botina Collab (Brian's recipe)",
+    "video_id": "7gexfAJE1xA",
+    "brewer": "V60 + Melodrip",
+    "dose": "17g",
+    "yield": "~270g",
+    "ratio": "1:17",
+    "grind": null,
+    "temp": "212F (100C)",
+    "time": "~3:30",
+    "pours": 3,
+    "notes": "1. Use XBloom fast-flow paper filters.\n2. Pour 60g bloom with heavy agitation/stir.\n3. Wet WDT to push grounds into bed.\n4. Let sit ~1 min with kettle off.\n5. Melodrip pour to ~170g at ~10 ml/s, pouring close to the bed in circular motion to push fines to edges.\n6. Let bed nearly drain.\n7. Melodrip pour to ~270g at same rate.\n8. Fines should be trapped along upper edges of filter.",
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "wet-wdt",
+      "high-agitation"
+    ]
+  },
+  {
+    "video_title": "The Future of Indian Coffee ft. Driftaway & Ratnagiri Estate Coffee",
+    "video_id": "RXBcUBOtVpg",
+    "brewer": "V60",
+    "dose": "19.5g",
+    "yield": "335g",
+    "ratio": "1:17",
+    "grind": null,
+    "temp": "208F (~98C)",
+    "time": null,
+    "pours": 3,
+    "notes": "1. Use high agitation V60 recipe.\n2. Pour aggressively with fast flow.\n3. Use standard 3-pour structure: 60g bloom with agitation, then two aggressive pours to 335g.\n4. Pour water very fast to push acidity to the front.\n5. This recipe is used for lighter washed coffees that can handle being pushed hard.",
+    "tags": [
+      "pourover",
+      "v60",
+      "high-agitation"
+    ]
+  },
+  {
+    "video_title": "The Most Expensive Coffee She's Roasted + GIVEAWAY",
+    "video_id": "AcOaWZLUbxs",
+    "brewer": "V60",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": "Not specified (Z1 grinder, high clarity setting)",
+    "temp": "95C",
+    "time": null,
+    "pours": 2,
+    "notes": "1. Use 2-pour high clarity recipe.\n2. Pour 60g bloom, let sit for extended time (coffee was very fresh, needs longer bloom to degas).\n3. Pour remaining water very slowly at ~2-2.5 ml/s through Melodrip or slow kettle pour.\n4. Use zero bypass.\n5. Water column should become visibly clearer as solubles are extracted.\n6. Use low agitation throughout.",
+    "tags": [
+      "pourover",
+      "v60",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "The most expensive & rarest coffee we have brewed - Okinawa Typica Natural - Nakayama Coffee Farm",
+    "video_id": "CrMQjdQEQM4",
+    "brewer": "V60",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": null,
+    "temp": "90C",
+    "time": "~2 minutes",
+    "pours": 2,
+    "notes": "1. Brew at 90C (producer recommends 90-95C, they chose 90C).\n2. Pour bloom with some agitation.\n3. Single slow Melodrip pour for the remainder to target 1:16 ratio.\n4. Use low agitation approach -- not trying to push extraction hard, aiming for the coffee to taste good and express sweetness.\n5. Brew time in the 2-minute range.\n6. Let cool significantly before tasting for best transparency.",
+    "tags": [
+      "pourover",
+      "v60",
+      "low-agitation",
+      "melodrip"
+    ]
+  },
+  {
+    "video_title": "Very ridiculous pour-over recipe and workflow",
+    "video_id": "MC-8mJ6BFnk",
+    "brewer": "V60 + Melodrip",
+    "dose": "13g",
+    "yield": "208g",
+    "ratio": "1:16",
+    "grind": "Medium (VS6 grinder, mixed RPM: 30% at 500 RPM, 70% at 800 RPM)",
+    "temp": "95C",
+    "time": "~4 minutes",
+    "pours": 5,
+    "notes": "1. Pre-brew: sort beans under RGB light for defects/quakers.\n2. Split dose 30/70 and grind each portion at different RPMs on Varia VS6 (30% at 500 RPM, 70% at 800 RPM).\n3. Remove chaff with 400-micron sieve.\n4. Bloom at 1:3 ratio (~39g) with bare kettle pour (slightly aggressive).\n5. Then 4 Melodrip pours of ~4x ratio each up to 1:16 total.\n6. Use low agitation, no swirl, no tap.\n7. Let water bed almost fully drain between pours.\n8. Preheat Melodrip with boiling water before use.\n9. Post-brew: pour ~2 additional ratios of water through spent bed into separate vessel for optional bypass dilution if brew is too concentrated.",
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "What Do Taiwan Coffees Taste Like?",
+    "video_id": "HAn0XxbPmrs",
+    "brewer": "V60",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": null,
+    "temp": "94C",
+    "time": "~3 minutes",
+    "pours": 3,
+    "notes": "1. Use Cafe Abaca filter.\n2. Set kettle at 94C (92-94C range for Taiwan coffees).\n3. Pour bloom, let sit for extended time if coffee is fresh (e.g. roasted within days).\n4. Melodrip remaining pours with low agitation, letting the coffee express itself.\n5. Brew to 1:17 ratio (15g to 255g).\n6. Let cool significantly before tasting for best transparency.",
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "What Does a 90+ Point Coffee Taste Like?",
+    "video_id": "2pMxSPuFvfg",
+    "brewer": "XBloom",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": null,
+    "temp": "95C",
+    "time": "~3:30 (including 1 min bloom)",
+    "pours": 2,
+    "notes": "1. Brew on XBloom (pre-ground pod, no separate grinder needed).\n2. Pour 60ml bloom at 95C.\n3. Use extended 1-minute bloom because coffee was very fresh (roasted same morning) -- fresh roasts need longer bloom to degas.\n4. Let XBloom complete remaining pour automatically.\n5. Total brew ~3:30.",
+    "tags": [
+      "pourover",
+      "v60"
+    ]
+  },
+  {
+    "video_title": "extremely high clarity v60 recipe | stream highlight",
+    "video_id": "DOXNRuFojKM",
+    "brewer": "V60 + Melodrip",
+    "dose": "15g",
+    "yield": "255-270g",
+    "ratio": "1:17+",
+    "grind": "52 on a 60mm flat burr grinder at 60 RPM (very fine for V60)",
+    "temp": "100C (boiling)",
+    "time": "~3:30-5+ minutes total brew time",
+    "pours": 3,
+    "notes": "1. Use Cafec T90 filters.\n2. Grind very fine (can push finer than normal because Melodrip manages fines).\n3. Set kettle to 100C to compensate for heat loss through Melodrip.\n4. Preheat Melodrip with boiling water.\n5. Pour 60g bloom, use WDT stick to push dry grounds into bed and agitate.\n6. Let bloom ~1 min.\n7. Melodrip pour to ~170g, varying height/distance/angle to control agitation and push fines to edges.\n8. Let water bed almost fully drain.\n9. Melodrip pour to 255-270g.\n10. Do not swirl or tap -- just let it drain.\n11. Fines pushed to sides of brewer = done correctly.\n12. Produces sweetness-forward, harmonious cup with acidity shifted to mid/back palate.",
+    "tags": [
+      "pourover",
+      "v60",
+      "melodrip",
+      "wet-wdt",
+      "low-agitation"
+    ]
+  }
+]

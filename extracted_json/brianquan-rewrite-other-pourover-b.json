@@ -1,0 +1,174 @@
+[
+  {
+    "video_title": "High vs. Low Agitation Pour Over Recipe Tasting ft. UFO Dripper (High Agitation)",
+    "video_id": "QTUZ7ZR_kOI",
+    "brewer": "UFO Dripper",
+    "dose": "12g",
+    "yield": "214ml",
+    "ratio": "1:17.8",
+    "grind": "Finer than usual",
+    "temp": "Kettle naturally declining (not specified exact)",
+    "time": "~3:00-3:30, up to 4 min depending on roast",
+    "pours": 3,
+    "notes": "1. Grind finer than usual for UFO.\n2. Let kettle temp naturally decline (do not reheat between pours).\n3. Pour 1 (bloom): Pour ~60g with heavy, aggressive kettle agitation.\n4. Wet WDT with tool to knock grounds off walls and agitate bed.\n5. Wait ~1 minute.\n6. Pour 2: Pour ~72g with heavy direct kettle agitation, pouring fast center-out.\n7. Pour 3: Pour ~72g same aggressive style to reach ~214g.\n8. Swirl and tap at end.\n9. Total brew ~3:00-3:30.",
+    "tags": [
+      "pourover",
+      "ufo",
+      "high-agitation",
+      "wet-wdt"
+    ]
+  },
+  {
+    "video_title": "High vs. Low Agitation Pour Over Recipe Tasting ft. UFO Dripper (Low Agitation / Melodrip)",
+    "video_id": "QTUZ7ZR_kOI",
+    "brewer": "UFO Dripper",
+    "dose": "12g",
+    "yield": "214ml",
+    "ratio": "1:17.8",
+    "grind": "Finer than usual",
+    "temp": "Kettle naturally declining (not specified exact)",
+    "time": "~3:00-3:30",
+    "pours": 3,
+    "notes": "1. Same grind and dose as high agitation version.\n2. Let kettle temp naturally decline.\n3. Pour 1 (bloom): Pour ~65g with less aggressive agitation.\n4. Wet WDT gently.\n5. Wait ~1 minute.\n6. Pour 2: Melodrip pour ~80g at ~2-3ml/s in concentric circles, very slow and gentle.\n7. Pour 3: Melodrip pour ~68g at same slow rate to reach ~214g.\n8. Total brew ~3:00-3:30.\n9. Produces a sweeter, rounder, more body-forward cup compared to the high agitation version.",
+    "tags": [
+      "pourover",
+      "ufo",
+      "low-agitation",
+      "wet-wdt",
+      "melodrip"
+    ]
+  },
+  {
+    "video_title": "Hopefully very good hario switch recipe ft. Mirra and Goodswitch",
+    "video_id": "LGW7nR36x90",
+    "brewer": "Hario Switch",
+    "dose": "15g",
+    "yield": "240-250ml",
+    "ratio": "1:16 to 1:17",
+    "grind": "Fine (not specified exact)",
+    "temp": "90-94C (start at 94C, let kettle drop to 92C)",
+    "time": "~3 min total",
+    "pours": 3,
+    "notes": "1. Use fast-flow filters (Cafec T90 or Xloom).\n2. Close valve.\n3. Pour 1 (bloom): Pour 60ml fast with high agitation.\n4. Wet WDT to agitate bed.\n5. Steep with valve closed for 60 seconds.\n6. Open valve at 1:00, let water drain through.\n7. Pour 2: Melodrip pour (fat drops, ~5ml/s) to 160-170g.\n8. Pour 3: Melodrip pour to 240-250g.\n9. Total brew ~3:00.",
+    "tags": [
+      "pourover",
+      "cone",
+      "switch",
+      "immersion",
+      "hybrid",
+      "hario-switch",
+      "wet-wdt",
+      "melodrip"
+    ]
+  },
+  {
+    "video_title": "How to Brew Funky Beans",
+    "video_id": "WT44R310RAI",
+    "brewer": "Orea V3",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": "Medium-fine",
+    "temp": "94C",
+    "time": "~3:30",
+    "pours": 3,
+    "notes": "1. For co-fermented/funky coffees.\n2. Use Orea without negotiator, Kalita Wave bottom filter.\n3. Pour 1 (bloom): Pour 60g in a circular motion.\n4. Wait 30 seconds.\n5. Pour 2: Slow center pour at ~4ml/s to 140g.\n6. Keep pour in the center for low agitation.\n7. Pour 3: At ~1:15, center pour to 240g at same slow rate.\n8. One circle pour for bloom, two center pours.\n9. Target TDS below 1.3 for a clean, tea-like cup that tames processing funk.",
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "orea",
+      "low-agitation"
+    ]
+  },
+  {
+    "video_title": "How to Make a Great Pour Over",
+    "video_id": "gIX5nSjjxcE",
+    "brewer": "Moonwake Dripper",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": "Medium-coarse, 2 revolutions from burr touch on included hand grinder",
+    "temp": "94C (90-96C for light roasts)",
+    "time": null,
+    "pours": 4,
+    "notes": "1. Pour 1 (bloom): Pour 50g.\n2. Wait 45 seconds.\n3. Pour 2: Center-out circular pour to 110g.\n4. Target flow rate 5-7 on Acaia scale.\n5. Wait for water level to drop near the coffee bed (but never below it).\n6. Pour 3: Center-out circular pour to 180g.\n7. Wait for water to drop near bed again.\n8. Pour 4: Center-out circular pour to 240g.\n9. Never let water level drop below the coffee bed between pours.",
+    "tags": [
+      "pourover",
+      "cone"
+    ]
+  },
+  {
+    "video_title": "Illegal April Brewer Technology",
+    "video_id": "1OiCY-AkqTM",
+    "brewer": "April Brewer",
+    "dose": "24g",
+    "yield": "340g",
+    "ratio": "1:15",
+    "grind": "7.5 on EK (SSP Red Speed pre-2015 cast burrs)",
+    "temp": null,
+    "time": "~4:00-4:30",
+    "pours": 3,
+    "notes": "1. Use Kalita 155 filters.\n2. Three equal pours of ~113g each.\n3. Pour 1: Pour 40g in a circle, then remaining ~73g as a center pour to reach ~113g.\n4. Pour 2: Same pattern -- 40g circle, then center pour to ~226g total.\n5. Pour 3: Same pattern to ~340g total.\n6. Brew time ~4:00-4:30.\n7. Also tested with a 3D-printed negotiator insert (reduces bypass, increases extraction).",
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "april"
+    ]
+  },
+  {
+    "video_title": "Let's Talk About Indian Coffee! Ft. Kaveri Coffee",
+    "video_id": "BfcTKtwMi_0",
+    "brewer": "South Indian Filter (Sophie 72)",
+    "dose": "26g",
+    "yield": "~156g concentrate (1:6 ratio)",
+    "ratio": "1:6 (concentrate, diluted 1:2 with milk)",
+    "grind": "Fine, almost espresso fine",
+    "temp": "198F (~92C)",
+    "time": "8-10 minutes drip time",
+    "pours": 2,
+    "notes": "1. No paper filter.\n2. Grind fine, almost espresso fine.\n3. Pour 1: Add 62g water, swirl vigorously to saturate all grounds.\n4. Pour 2: Add remaining water to reach 1:6 ratio (~156g total).\n5. Close lid.\n6. Let drip for 8-10 minutes.\n7. To serve traditionally: Mix resulting concentrate (decoction) with boiled milk at 1:2 ratio (1 part coffee to 2 parts milk).\n8. Pour back and forth between tumbler and davra to cool and aerate.",
+    "tags": [
+      "pourover",
+      "immersion"
+    ]
+  },
+  {
+    "video_title": "MEGA COLLAB COFFEE BREWING / how to brew processed and clean coffees ft. UFO Dripper",
+    "video_id": "pfu6-VfGxIg",
+    "brewer": "UFO Dripper v2",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": "Medium-fine (Timemore 01 at 5.8)",
+    "temp": "96C (93-96C range for honeys/naturals)",
+    "time": "~2:30 total",
+    "pours": 3,
+    "notes": "1. For processed coffees (anaerobic naturals, honeys).\n2. Let kettle temp naturally decline between pours (do not reheat).\n3. Pour 1 (bloom): Pour 60g.\n4. Wet WDT to agitate bed.\n5. Wait ~45-60 seconds.\n6. Pour 2: Aggressive fast kettle pour to 170g.\n7. Pour 3: Aggressive fast kettle pour to 255g.\n8. Swirl and tap at end.\n9. Total brew ~2:30.",
+    "tags": [
+      "pourover",
+      "ufo",
+      "wet-wdt",
+      "high-agitation"
+    ]
+  },
+  {
+    "video_title": "Making her roast light ft. UFO & Melodrip",
+    "video_id": "O14N40ZvddQ",
+    "brewer": "UFO Dripper + Melodrip",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": "Fine (EK43 with 98mm lab brew burrs)",
+    "temp": "205F / ~96C (96-98C range; up temp if not preheating Melodrip)",
+    "time": "3.5-4 minutes",
+    "pours": 3,
+    "notes": "1. Grind fine for high extraction.\n2. Pour 1 (bloom): Pour 60g.\n3. Wet WDT with one big motion plus swirl.\n4. Wait to 0:60.\n5. Pour 2: Melodrip pour in concentric circles to 150-170g.\n6. Pour 3: Melodrip pour to 255g, reaching this around the 2:00 mark.\n7. Swirl.\n8. Total brew 3:30-4:00.\n9. Finer grind + longer contact time benefits lab brew burrs.",
+    "tags": [
+      "pourover",
+      "ufo",
+      "melodrip",
+      "wet-wdt",
+      "high-agitation"
+    ]
+  }
+]

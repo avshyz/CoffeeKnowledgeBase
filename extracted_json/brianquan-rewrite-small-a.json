@@ -1,0 +1,106 @@
+[
+  {
+    "video_title": "Can You Brew Coffee in Your Car?",
+    "video_id": "U8fwgVBYw0A",
+    "brewer": "AeroPress Clear",
+    "dose": "15g",
+    "yield": "260g",
+    "ratio": "1:17.3",
+    "grind": "slightly finer than pour over",
+    "temp": "boiling",
+    "time": "~5:00 steep",
+    "notes": "1. Place paper filters in flow control cap.\n2. Add 15g coffee to AeroPress.\n3. Pour boiling water to 260g with high agitation.\n4. Stir slightly with spoon.\n5. Cap with plunger.\n6. Steep ~5:00.\n7. Swirl at ~2:00.\n8. Plunge slowly over ~1 minute.\n9. Do not steep beyond 5:00 at this ratio — going 7-10 minutes yields diminishing returns with smaller conical burrs.",
+    "tags": [
+      "aeropress",
+      "immersion"
+    ],
+    "category": "AeroPress"
+  },
+  {
+    "video_title": "Celebrating My 25th Birthday by Giving Away SEY!",
+    "video_id": "wW2v69IAMoU",
+    "brewer": "AeroPress",
+    "dose": "15g",
+    "yield": "250ml",
+    "ratio": "1:16.7",
+    "grind": "slightly finer than pour over",
+    "temp": "boiling",
+    "time": "~5:00 steep + ~1:00 plunge",
+    "notes": "1. Insert paper filter into Prismo attachment.\n2. Preheat AeroPress with boiling water, then discard.\n3. Add 15g coffee, level the bed.\n4. Pour 250ml boiling water over grounds with slight agitation.\n5. Stir with spoon to bottom of bed.\n6. Insert plunger.\n7. Steep 5:00.\n8. Swirl slightly at ~2:00.\n9. After 5:00, plunge slowly over ~1 minute.\n10. Prismo prevents dripping during steep.\n11. Let cool to slightly above room temp before drinking for best acidity.\n12. Produces high TDS (~1.67-1.74), high extraction immersion brew.",
+    "tags": [
+      "aeropress",
+      "immersion",
+      "prismo"
+    ],
+    "category": "AeroPress"
+  },
+  {
+    "video_title": "How I Brew SEY Coffee (Aeropress edition) ｜ Stream Highlight",
+    "video_id": "FjRzKyALHFg",
+    "brewer": "AeroPress",
+    "dose": "14-15g",
+    "yield": "240-250ml",
+    "ratio": "1:17",
+    "grind": "slightly finer than pour over",
+    "temp": "100C (boiling)",
+    "time": "5 min steep, plunge at 4:30-4:45",
+    "notes": "1. Insert paper filter into flow control cap (Prismo).\n2. Add 14-15g coffee, level the bed.\n3. Pour 240-250ml boiling water aggressively for initial saturation.\n4. Cap with a small mug or cup to retain heat.\n5. Steep 5:00.\n6. Optionally swirl at ~2:30 to reincorporate grounds.\n7. At 4:30-4:45, begin plunging at a constant, slow rate (~30 seconds).\n8. Do not steep past 7:00 or flavors become bitter and thin.\n9. Do not push above 1:17 ratio on most burr sets or it tastes thin/ashy.\n10. Let cool to just above room temperature before drinking.",
+    "tags": [
+      "aeropress",
+      "immersion",
+      "prismo"
+    ],
+    "category": "AeroPress"
+  },
+  {
+    "video_title": "dank hotel coffee setup ft. AeroPress Clear + Flow Control Cap",
+    "video_id": "RDtM5N20Wyg",
+    "brewer": "AeroPress Clear",
+    "dose": "15g",
+    "yield": "270g",
+    "ratio": "1:18",
+    "grind": null,
+    "temp": "Boiling (~205F / ~96C, collapsible kettle max)",
+    "time": "5-10 minutes steep, then slow press",
+    "notes": "1. Insert paper filters into flow control cap.\n2. Preheat AeroPress with boiling water, then discard.\n3. Add 15g coffee.\n4. Pour boiling water to 270g at a fast flow rate.\n5. Agitate briefly with cupping spoon.\n6. Cap or cover AeroPress to retain heat.\n7. Steep 5-10 minutes.\n8. Press down slowly.\n9. Flow control cap prevents leakage during steep.\n10. Works well with lightly roasted coffees.",
+    "tags": [
+      "aeropress",
+      "immersion"
+    ],
+    "category": "AeroPress"
+  },
+  {
+    "video_title": "rare pepe brewing",
+    "video_id": "EI-Huzu5QsY",
+    "brewer": "Origami",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": "Slightly finer than normal (Comandante hand grinder, exact clicks unspecified)",
+    "temp": "205F (96C)",
+    "time": "~2.5 minutes",
+    "pours": 3,
+    "notes": "1. Rinse filter.\n2. Add 15g coffee, level the bed.\n3. Pour 1: 60g bloom with aggressive agitation close to the bed.\n4. Stir/agitate the bloom thoroughly for saturated, dark slurry.\n5. Bloom for 1:00.\n6. Pour 2: At 1:00, pour ~100g close to the bed with aggressive agitation, then swirl.\n7. Pour 3: Pour remaining water to 255g with a heavy hand.\n8. One swirl and one tap at end.\n9. Total brew time ~2:30.",
+    "tags": [
+      "origami",
+      "pourover"
+    ],
+    "category": "Origami"
+  },
+  {
+    "video_title": "Fellow Aiden ft. our good friend Nick Terzulli!",
+    "video_id": "Q-C8VzKqhSw",
+    "brewer": "Fellow Aiden",
+    "dose": "20-22g",
+    "yield": null,
+    "ratio": "1:17",
+    "grind": null,
+    "temp": null,
+    "time": null,
+    "notes": "1. Use Advanced Mode.\n2. Set ratio to 1:17.\n3. Configure bloom at 1:3 ratio for 60 seconds.\n4. Set 3 single-serve pulses with 23 seconds between each pulse.\n5. Decline temperature through each pulse.\n6. Use #2 cone filter in single-serve basket.\n7. Switch shower head to single-serve mode.\n8. Weigh 20-22g coffee, level the bed, and start the profile.\n9. Can push extraction beyond 22%.",
+    "tags": [
+      "batch-brew"
+    ],
+    "category": "Moccamaster / Batch Brew"
+  }
+]

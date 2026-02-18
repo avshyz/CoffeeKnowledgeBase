@@ -1,0 +1,183 @@
+[
+  {
+    "video_title": "Mango Gesha AF - Newbery Brewing with Pack",
+    "video_id": "-5GV8Xo0zls",
+    "brewer": "Ora 01",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": "Comandante MK3 at ~23 clicks (no red clicks)",
+    "temp": "93-94°C",
+    "time": "~2 minutes",
+    "notes": "1. Rinse filter and preheat brewer.\n2. Add 15g coffee, level the bed.\n3. At 0:00, slowly pour 50g in a circle.\n4. Wait 35 seconds.\n5. At 0:35, pour to 110g with a center pour.\n6. Pour to 180g with a center pour.\n7. Pour to 255g with a center pour.\n8. Total brew time ~2 minutes.",
+    "pours": 4,
+    "tags": [
+      "pourover"
+    ]
+  },
+  {
+    "video_title": "Metal Dripper Solid",
+    "video_id": "iU2Ulwn97Ek",
+    "brewer": "Varia Flow Dripper",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": "Very fine (high extraction)",
+    "temp": null,
+    "time": null,
+    "notes": "1. Use the fast-flow bottom plate. Insert Oasi (low bypass insert).\n2. Place Kalita 185 filter in dripper.\n3. Rinse filter and preheat brewer (double-wall stainless steel retains heat well).\n4. Add 15g coffee, level the bed.\n5. Pour 60g bloom. Wait ~1 minute.\n6. Pour second pour aggressively.\n7. Pour third pour to 255g total.\n8. Three pours total. The constant, steady flow rate from the fast-flow bottom combined with the low bypass insert produces weighty acidity and bigger body.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "flat-bottom"
+    ]
+  },
+  {
+    "video_title": "My April Brewer Recipe! (Patrick Rolf Original)",
+    "video_id": "oc-GIe7683Q",
+    "brewer": "April Brewer",
+    "dose": "12g",
+    "yield": "200g",
+    "ratio": "1:16.7",
+    "grind": "Coarse (not specified numerically)",
+    "temp": null,
+    "time": "~2:00-2:30",
+    "notes": "1. Rinse filter and preheat brewer. Use April filters or Kalita 155.\n2. Add 12g coffee, level the bed.\n3. At 0:00, pour 30g in a circle, then immediately pour 70g in the center (100g total in ~10 seconds, kettle at full tilt).\n4. Wait until 0:30.\n5. At 0:30, repeat: 30g circle pour then 70g center pour (200g total).\n6. Let drain. Total brew time ~2:00-2:30.\n7. No bloom. Two identical fast pours. Very fast pouring agitates the bed in lieu of manual agitation.",
+    "pours": 2,
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "april"
+    ]
+  },
+  {
+    "video_title": "My April Brewer Recipe! (Brian's Modified)",
+    "video_id": "oc-GIe7683Q",
+    "brewer": "April Brewer",
+    "dose": "12g",
+    "yield": "200g",
+    "ratio": "1:16.7",
+    "grind": "Coarse (not specified numerically)",
+    "temp": null,
+    "time": "~2:20-2:25",
+    "notes": "1. Rinse filter and preheat brewer. Use April filters or Kalita 155.\n2. Add 12g coffee, level the bed.\n3. At 0:00, pour 50g in a circle (fast).\n4. Let bloom for 30 seconds.\n5. At 0:30, pour another 50g circle pour.\n6. At 0:45, pour 30g circle then 70g center (standard Patrick pour pattern to 200g total).\n7. Let drain. Total brew time ~2:20-2:25.\n8. TDS ~1.4+ (vs ~1.37 for Patrick recipe). More apparent acidity up front while retaining harmonious body and sweetness from the Patrick-style final pour.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "april"
+    ]
+  },
+  {
+    "video_title": "My Daily Driver：April Dripper",
+    "video_id": "mwP1AqiGtIs",
+    "brewer": "April Brewer",
+    "dose": "12g",
+    "yield": "200g",
+    "ratio": "1:16.7",
+    "grind": "Relatively coarse",
+    "temp": null,
+    "time": "~2:00",
+    "notes": "1. Rinse filter and preheat brewer. Use April filters for doses 14g and below; switch to Kalita 185 for 15g+ doses.\n2. Add 12g coffee, level the bed.\n3. At 0:00, pour 30g in a circle, then immediately pour 70g in the center (100g total in ~10 seconds, kettle at full tilt). No bloom.\n4. At 0:35, repeat: 30g circle pour then 70g center pour (200g total).\n5. Let drain. Total brew time ~2:00.\n6. No manual agitation needed; the aggressive fast pour provides agitation.",
+    "pours": 2,
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "april"
+    ]
+  },
+  {
+    "video_title": "ONE OF THE COFFEES OF THE YEAR",
+    "video_id": "SmAMnNiYpV4",
+    "brewer": "UFO Dripper v2",
+    "dose": "15g",
+    "yield": "258g",
+    "ratio": "1:16+",
+    "grind": "Medium-fine (OD Gen 2 at ~4.x setting)",
+    "temp": "208°F (~98°C)",
+    "time": "~3-3:30",
+    "notes": "1. Fold a Sibarist Orea filter and place in UFO Dripper v2.\n2. Rinse filter and preheat brewer.\n3. Add 15g coffee, level the bed.\n4. At 0:00, pour 60g. Perform wet WDT to push grounds in.\n5. Let bloom for ~1 minute (longer bloom for complex coffees).\n6. Pour aggressively to ~170g. The UFO's geometry and angles facilitate very fast flow.\n7. Pour to ~258g. Swirl and tap.\n8. Let drain. Total brew time ~3:00-3:30.\n9. Use slightly lower temperature (~208°F instead of 212°F/100°C) to round out high-end coffees rather than maximizing extraction.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "ufo",
+      "wet-wdt",
+      "high-agitation"
+    ]
+  },
+  {
+    "video_title": "Our New Favorite Dripper (Harry's Recipe)",
+    "video_id": "zzpbmsLVbHo",
+    "brewer": "S Works Dripper",
+    "dose": "14g",
+    "yield": "240g",
+    "ratio": "1:17",
+    "grind": "Coarse (SSP 98mm flat burrs)",
+    "temp": "96°C",
+    "time": "~3:30 target",
+    "notes": "1. Select fastest-flow screen (10mm). Attach Oasi (low bypass negotiator insert). Use S Works proprietary fast-flow filter paper.\n2. Close the needle valve fully.\n3. Add 14g coffee.\n4. At 0:00, pour to 60g with high agitation to shoot fines out.\n5. At ~0:20, open valve slightly (just enough to see it start draining).\n6. At ~0:45, pour slow, light 60g pour to 120g. Swirl after pouring.\n7. Pour another slow 60g to 180g. Swirl after pouring.\n8. Pour final 60g to 240g. Swirl after pouring.\n9. If flowing too slow, close valve to cut off remaining drip.\n10. Target total brew time ~3:30. The 20-second steeped bloom provides efficient saturation without muddying the cup. The needle valve artificially slows flow for more contact time without grinding finer.",
+    "pours": 4,
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "switch",
+      "s-works",
+      "high-agitation"
+    ]
+  },
+  {
+    "video_title": "POV：Timemore Sculptor 064S Overview⁸Usage + Modified April Coffee Brewer Recipe",
+    "video_id": "IJlPzK2-BGQ",
+    "brewer": "April Brewer v1",
+    "dose": "12g",
+    "yield": "200g",
+    "ratio": "1:16.7",
+    "grind": "Setting 11-13 on Timemore Sculptor 064S (fine for filter)",
+    "temp": null,
+    "time": "~2:00-2:30",
+    "notes": "1. Rinse filter and preheat brewer.\n2. Add 12g coffee, level the bed.\n3. At 0:00, pour 50g circle pour (slightly slower than the Patrick-style full-tilt pour).\n4. Let bloom for 30 seconds.\n5. At 0:30, pour another 50g circle pour.\n6. At ~1:00, pour 30g circle then 70g center (standard Patrick pour) to reach 200g total.\n7. Let drain. Total brew time ~2:00-2:30.\n8. TDS ~1.4+ (vs ~1.3-1.4 for standard April recipe). More apparent acidity and a more interesting cup than the stock recipe.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "april"
+    ]
+  },
+  {
+    "video_title": "SWORKSDESIGN Bottomless Dripper",
+    "video_id": "2z4hl_YiJ98",
+    "brewer": "S Works Bottomless Dripper",
+    "dose": "12g",
+    "yield": "175g",
+    "ratio": "1:14.6",
+    "grind": "Normal/medium pour-over grind size",
+    "temp": null,
+    "time": "~3 minutes total",
+    "notes": "1. Insert negotiated paper filter. Select fastest-flow screen for the bottom and leave bottom fully open.\n2. Close needle valve fully.\n3. Add 12g coffee.\n4. At 0:00, pour immediately to 50g.\n5. At ~0:20, slightly open needle valve (just until draining starts, not fully open).\n6. At 0:30, center pour to 100g, then spiral outward to 130g.\n7. At 1:00, pour to 175g.\n8. Target finish around 3 minutes. The needle valve controls flow rate for prolonged contact time without grinding finer, adding sweetness and complexity while maintaining clarity.\n9. If brew is flowing too slow, close valve to cut off. If too fast, tighten needle valve.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "switch",
+      "s-works"
+    ]
+  },
+  {
+    "video_title": "Same Grind Size Different Expression - Pour-Over Brewing with Pack ft. Momentem and Orea V4",
+    "video_id": "2S7mF6Fre6A",
+    "brewer": "Orea V4",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": "Same grind size as Pack's recipe (Momentum grinder)",
+    "temp": "90°C",
+    "time": "~2:20-2:30",
+    "notes": "1. Rinse filter and preheat Orea V4.\n2. Add 15g coffee, level the bed. Turn kettle off intentionally (do not reheat).\n3. At 0:00, pour 60g in a circle pour.\n4. Let bloom for 1 minute.\n5. At ~1:00, kettle pour to 170g.\n6. At ~1:20-1:30, melodrip pour to 240g (fast melodrip, concentric circles).\n7. Let drain. Total brew time ~2:20-2:30.\n8. TDS ~1.3-1.4. More acidity-forward and intense expression compared to Pack's lower-extraction center-pour recipe.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "flat-bottom",
+      "orea",
+      "melodrip"
+    ]
+  }
+]

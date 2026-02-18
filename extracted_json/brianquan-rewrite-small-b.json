@@ -1,0 +1,106 @@
+[
+  {
+    "video_title": "The Best Moccamaster.",
+    "video_id": "5bjrk2dA4yY",
+    "brewer": "Moccamaster Supreme",
+    "dose": "18g",
+    "yield": "375g",
+    "ratio": "1:20.8",
+    "grind": "Pretty coarse (P100 grinder)",
+    "temp": null,
+    "time": "A few minutes",
+    "notes": "1. 18g coffee, Melitta #2 filter.\n2. Fill water to 4-cup line (~375g).\n3. Grind pretty coarse.\n4. Push button.\n5. Machine percolates water up through tank and sprays over grounds.\n6. Brew completes in a few minutes.\n7. Half/full pot switch available.\n8. Drip-stop feature when carafe is removed.\n9. Grind may need to be slightly finer if brew runs too fast.",
+    "tags": [
+      "batch-brew",
+      "moccamaster"
+    ],
+    "category": "Moccamaster / Batch Brew"
+  },
+  {
+    "video_title": "ADVANCED BRIPING",
+    "video_id": "_IOKQpixkiY",
+    "brewer": "Bripe",
+    "dose": "5g",
+    "yield": "35-40g",
+    "ratio": "1:7 to 1:8",
+    "grind": "Espresso fine",
+    "temp": "~200°F (93°C)",
+    "time": null,
+    "notes": "1. 5g coffee ground espresso fine.\n2. Place Bripe on stand.\n3. Level the bed of grounds.\n4. Pour boiling water in up to 35-40g.\n5. Temperature will drop to ~180°F.\n6. Use quad-jet torch to heat Bripe, modulating flame on and off to maintain ~200°F.\n7. At 200°F you'll see boiling and grounds agitating for higher extraction.\n8. For dark roasts, go lower temp (~195°F).\n9. Don't hold at 200°F too long or you get burnt taste.\n10. Once heated, stir.\n11. Let cool to 140-160°F before sipping.\n12. Metal filter lets fines through, giving gritty body.\n13. Can also pour into a cup to sip the top layer with fewer grounds.",
+    "tags": [
+      "bripe",
+      "immersion",
+      "concentrate"
+    ],
+    "category": "Other"
+  },
+  {
+    "video_title": "Actually good cold brew - Brezi Cold Coffee Machine ft. Simba",
+    "video_id": "5CeFgyz--CI",
+    "brewer": "Brezi",
+    "dose": "16g",
+    "yield": null,
+    "ratio": "1:10 to 1:12",
+    "grind": "~660-700 micron",
+    "temp": "70°C bloom, then 5°C cold brew",
+    "time": "~10 minutes total",
+    "notes": "1. Custom brew profile for ultra-light roasts.\n2. Set bloom ratio to 1:3, bloom temp to 70°C (max), bloom flow to 7 (max) to quickly saturate grounds.\n3. Set brew temp to 5°C (lowest).\n4. Total ratio 1:10 to 1:12 (longer/more dilute is better for light roasts).\n5. Uses 155-size paper filters (close to Z1 filter size).\n6. Compensate for colder brew temp with slightly finer grind to reduce ice melting.\n7. Machine blooms hot, then rapidly drops temperature and brews cold.\n8. Total brew time ~10 minutes.\n9. Default light preset doesn't bloom aggressively enough for ultra-light roasts; use custom mode instead.",
+    "tags": [
+      "cold-brew",
+      "concentrate"
+    ],
+    "category": "Other"
+  },
+  {
+    "video_title": "First time trying soup",
+    "video_id": "0tfQ7K-ec_g",
+    "brewer": "OXO Brew",
+    "dose": "22g",
+    "yield": "105g",
+    "ratio": "1:5",
+    "grind": null,
+    "temp": "93°C",
+    "time": "~20 seconds brew time",
+    "notes": "1. AeroPress paper filter on bottom, tamp the coffee bed.\n2. Place second AeroPress paper filter on top (paper filter sandwich).\n3. Fill with 93°C water to ~105g.\n4. Lightly saturate the puck first, then full press.\n5. Brew time ~15-20 seconds of pumping.\n6. Produces high TDS concentrate (4-7+ TDS).\n7. Can dilute with water to open up flavors and acidity.\n8. Produces a dry puck.\n9. Pressure is under 1 bar.",
+    "tags": [
+      "concentrate"
+    ],
+    "category": "Other"
+  },
+  {
+    "video_title": "My Ultimate Bripe Routine Ft. Kafatek Monolith Flat + EKG Stagg",
+    "video_id": "-xfDtgri1Do",
+    "brewer": "Bripe",
+    "dose": "7g",
+    "yield": "35g",
+    "ratio": "1:5",
+    "grind": "Fairly coarse espresso grind (Kafatek Monolith Flat)",
+    "temp": "212°F (boiling) water poured in, then torch heated to 205-210°F; cool to 160-140°F before drinking",
+    "time": null,
+    "notes": "1. 7g coffee ground at a fairly coarse espresso setting.\n2. RDT recommended with large flat burr grinders.\n3. Set kettle to 212°F (boiling).\n4. Grind into the Bripe.\n5. Pour 35g boiling water over grounds in a circular pattern to saturate all grounds.\n6. Use quad-jet torch at max power to heat Bripe to 205-210°F.\n7. Once heated, give it a stir.\n8. Let cool to 160-140°F before sipping.\n9. Finer grind and higher temp optimize extraction for lighter roasts.\n10. Ensure torch is fully charged.",
+    "tags": [
+      "bripe",
+      "immersion",
+      "concentrate"
+    ],
+    "category": "Other"
+  },
+  {
+    "video_title": "she bought a roaster just for these coffees ft. Stronghold S7X",
+    "video_id": "rRWT51wEqHc",
+    "brewer": "Orea Z1",
+    "dose": "10g",
+    "yield": "160g",
+    "ratio": "1:16",
+    "grind": "4 on ZP6",
+    "temp": "94-95°C",
+    "time": "~2 minutes",
+    "notes": "1. Z1 sweet recipe.\n2. 10g coffee, grind at 4 on ZP6.\n3. Water at 94-95°C (lower temps recommended for fermentation-forward coffees).\n4. Pour ~60g bloom with aggressive agitation, let sit for 1 minute.\n5. Pour two more times to reach 160g total, dumping a lot of water in.\n6. One swirl.\n7. Total brew time ~2 minutes.\n8. For cone brewers with nonwoven filters, grind finer (~3.1 on ZP6) with same pouring pattern.",
+    "pours": 3,
+    "tags": [
+      "pourover",
+      "zero-bypass"
+    ],
+    "category": "Other"
+  }
+]

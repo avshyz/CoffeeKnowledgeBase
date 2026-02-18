@@ -1,0 +1,72 @@
+[
+  {
+    "video_title": "Stellar Washed Coffee - Moonwake Raquel Lasso Colombian Gesha Collab",
+    "video_id": "KcMW4K97I28",
+    "brewer": "Bacas Dripper",
+    "dose": "15g",
+    "yield": "250g",
+    "ratio": "1:16.7",
+    "grind": "Pretty fine (finer than typical pour over)",
+    "temp": "97-98C, let kettle drop naturally between pours",
+    "time": null,
+    "pours": 3,
+    "notes": "1. Use Thai Crystalli filter on Bacas.\n2. Pour 60g fast for bloom.\n3. Wet WDT immediately.\n4. Let bloom open up fully.\n5. Second pour via melodrip to ~170g at 8-10 ml/s, spinning the melodrip close to the bed to create momentum.\n6. Let kettle temperature drop naturally (do not reheat) to get a rounder, sweeter profile.\n7. Third pour at ~2 min mark, right when water is about to exit the bed, pour up to 250g.\n8. Grind pretty fine; brew times can run up to 4-5 min and still taste good.",
+    "tags": ["pourover", "wet-wdt", "melodrip"]
+  },
+  {
+    "video_title": "Sweet and high clarity Orea Z1 recipes (Sweet/Harmonious)",
+    "video_id": "3g-f4DICwpg",
+    "brewer": "Orea Z1",
+    "dose": "15g",
+    "yield": "263g",
+    "ratio": "1:17.5",
+    "grind": "6 on 078 (medium-coarse for this style)",
+    "temp": "94C start, drops to 88C by end",
+    "time": "~4 min",
+    "pours": 3,
+    "notes": "1. Flatten the bed before brewing.\n2. Pour 60g very fast (~12 ml/s, about 7 seconds).\n3. Let bloom and drain; do not reheat kettle, let temperature drop naturally.\n4. At ~1 min, pour fast to ~170g.\n5. Do not fill past the lip of the Z1.\n6. Wait for bed to nearly drain.\n7. Pour final amount to 263g.\n8. Total brew finishes around 4 min.\n9. Kettle drops about 6C over the brew.\n10. This produces a sweetness-forward, harmonious cup.\n11. Dynamics emerge as coffee cools.",
+    "tags": ["pourover", "flat-bottom", "zero-bypass", "orea", "high-agitation"]
+  },
+  {
+    "video_title": "Sweet and high clarity Orea Z1 recipes (High Clarity/Acidity)",
+    "video_id": "3g-f4DICwpg",
+    "brewer": "Orea Z1",
+    "dose": "15g",
+    "yield": "255g",
+    "ratio": "1:17",
+    "grind": "6 on 078 (same as sweet recipe)",
+    "temp": "94C start, let drop naturally",
+    "time": "~3:30",
+    "pours": 2,
+    "notes": "1. Flatten the bed before brewing.\n2. Pour 60g very fast for bloom.\n3. Let bloom drain.\n4. Add 20-40g in a quick circle to build the water layer.\n5. Then pour very slowly at ~2-4 ml/s, matching the drain rate to keep the water level constant.\n6. Do not let the water column rise or fall; maintain the same level throughout.\n7. Continue this continuous slow pour until you reach 255g.\n8. The bed will get visibly clearer as you extract.\n9. Total brew ~3:30.\n10. This produces a high-clarity, high-acidity, juicy cup.\n11. Adapted from a Doug recipe.",
+    "tags": ["pourover", "flat-bottom", "zero-bypass", "orea", "low-agitation"]
+  },
+  {
+    "video_title": "The OG Dank bean ft. Simba",
+    "video_id": "QuZI0M6RLPU",
+    "brewer": "UFO Dripper",
+    "dose": "15g",
+    "yield": "240ml",
+    "ratio": "1:16",
+    "grind": "5 on ZP6 (fine)",
+    "temp": "192F (89C)",
+    "time": "~1:15 total brew time",
+    "pours": 2,
+    "notes": "1. Use UFO dripper for a thicker bed depth and less sharp presentation.\n2. Brew at 192F (89C), lower than usual.\n3. Pour 60g for bloom.\n4. Bloom for ~30 seconds.\n5. Then melodrip slowly with low agitation up to 240g, pouring at ~6-7 ml/s.\n6. Two pours total.\n7. Coffee flows through very fast with virtually no resistance.\n8. Total brew time ~1:15.\n9. Low agitation and lower temperature are key for highly processed or funky coffees to avoid amplifying harsh notes.",
+    "tags": ["pourover", "ufo", "low-agitation", "melodrip"]
+  },
+  {
+    "video_title": "Top coffee competitor roasts and brews his beans / US Brewers 3rd Place ft. Newbery Street",
+    "video_id": "IqSCTj65ck0",
+    "brewer": "Orea",
+    "dose": "15g",
+    "yield": "240g",
+    "ratio": "1:16",
+    "grind": "Medium, ~23 clicks on Commandante",
+    "temp": "94C",
+    "time": "Under 2 minutes total brew time",
+    "pours": 4,
+    "notes": "1. Use Orea with circle paper filter and negotiator to reduce bypass and increase extraction consistency.\n2. All pours are center pours.\n3. Pour 1 (bloom): pour 50g fast with circular motion in ~7-8 seconds.\n4. Wait 30 seconds.\n5. Pour 2: center pour fast to 110g in ~5 seconds (~12-13 ml/s), high agitation.\n6. Pour 3: at ~50 seconds, center pour more slowly to 180g (~8-7 ml/s).\n7. Pour 4: at ~1:20, center pour slowly to 240g.\n8. Total brew time under 2 minutes.",
+    "tags": ["pourover", "flat-bottom", "orea", "high-agitation", "center-pour", "negotiator"]
+  }
+]
