@@ -13,7 +13,7 @@
 - Aggressive pour to 240-255g, as fast as possible
 - Let drain. ~3:30-3:45 total
 
-Variant: Melodrip
+Variant: Melodrip — more clarity, more delicate
 - All pours after the bloom use gentle MD (~5ml/s)
 - 94C, kettle off (let drop to 92C)
 - ~3:00 total

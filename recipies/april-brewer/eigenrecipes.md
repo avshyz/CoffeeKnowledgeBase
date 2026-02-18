@@ -10,7 +10,7 @@
 - 0:30-0:35 ➡️ 200g: same pattern — 30g circle, 70g center
 - No bloom. Let drain. ~2:00 total
 
-Variant: Bloom (Brian's Modified)
+Variant: Bloom (Brian's Modified) — more acidity
 - 0:00 ➡️ 50g circle pour
 - 0:30 ➡️ 50g circle pour
 - 0:45 ➡️ 100g: 30g circle + 70g center (Patrick pour) to 200g

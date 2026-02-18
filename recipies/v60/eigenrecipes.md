@@ -25,7 +25,7 @@ For processed coffees, drop temp to 92-93C.
 - When water nearly drains ➡️ 240-255g, same MD pattern
 - No swirl, no tap
 
-Variant: High agitation
+Variant: High agitation — more sweetness, more body
 - MD at 10-12ml/s instead of 5-8ml/s
 
 Fine grind. 90-96C, kettle off (declining between pours). Fast-flow filters (T90, XBloom).

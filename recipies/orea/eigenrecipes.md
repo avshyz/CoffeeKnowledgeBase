@@ -13,10 +13,10 @@ Models: All (O1, V3/V4, Z1)
 - When bed nearly drains ➡️ target yield, center pour
 - Swirl. ~2 min total
 
-Variant: Declining temp (Z1)
+Variant: Declining temp (Z1) — more sweetness
 - Turn kettle off after bloom — do not reheat
 - Temp drops ~6C over the brew
-- Adds sweetness. Dynamics emerge as coffee cools
+- Dynamics emerge as coffee cools
 
 Variant: Progressive slowdown (bypass brewers)
 - First pour has circulation, rest are center-only
