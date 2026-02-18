@@ -34,7 +34,7 @@
 
 | Parameter | Value |
 |-----------|-------|
-| Brewer | Orea C1 |
+| Brewer | Orea Z1 |
 | Dose | 15g |
 | Yield | 250ml |
 | Ratio | 1:17.7 |
@@ -42,7 +42,7 @@
 | Time | ~3-4.5 minutes |
 | Pours | 3 |
 
-> **Notes:** 1. Brew using Pack (puck-forming paper filter) on the Orea C1.
+> **Notes:** 1. Brew using Pack (puck-forming paper filter) on the Orea Z1.
 2. Pour 50ml bloom and swirl the brewer.
 3. Wait 40 seconds to allow degassing.
 4. Pour to 150ml using Melodrip.
@@ -57,13 +57,13 @@
 
 | Parameter | Value |
 |-----------|-------|
-| Brewer | Orea C1 |
+| Brewer | Orea Z1 |
 | Dose | 15g |
 | Grind | EK43 |
 | Time | ~2 minutes |
 | Pours | 2 |
 
-> **Notes:** 1. Use Pack (puck-forming paper filter) on the Orea C1 (zero bypass brewer).
+> **Notes:** 1. Use Pack (puck-forming paper filter) on the Orea Z1 (zero bypass brewer).
 2. Bloom to 60g with heavy agitation by shaking the brewer itself instead of using a WDT tool.
 3. Pour remaining water using aggressive circular pours to push extraction. Fines will rise to the top of the bed.
 4. Total brew time approximately 2 minutes.

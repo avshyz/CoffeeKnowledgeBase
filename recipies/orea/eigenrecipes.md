@@ -1,35 +1,30 @@
 # Orea Eigenrecipes
 
-All Orea models are flat-bottom. Key split: **zero-bypass** (Z1, C1) vs **bypass** (O1, V3, V4).
+All Orea models are flat-bottom. Key split: **zero-bypass** (Z1) vs **bypass** (O1, V3, V4).
 
 ---
 
-**Fast Center-Pour (Standard Orea)**
-Models: O1, V3/V4 (bypass brewers)
-15g / 240-255ml (1:16-1:17)
-- 50g bloom with agitation (~7-8s)
-- 0:30 ➡️ 110g, fast center pour (12-13ml/s)
-- ~0:50 ➡️ 180g, center pour (slower)
-- ~1:20 ➡️ 240-255g, center pour (slower still)
-- Under 2 min total
+**Fast Aggressive Orea**
+Models: All (O1, V3/V4, Z1)
+15g / 240-263ml (1:16-1:17.5)
+- 50-60g bloom, fast pour with agitation
+- 0:30-1:00 ➡️ ~110-170g, fast center pour (12-13ml/s)
+- When bed nearly drains ➡️ center pour
+- When bed nearly drains ➡️ target yield, center pour
+- Swirl. ~2 min total
 
-Fine-medium grind. 93-94C. First pour has circulation, rest are center-only.
-Progressively slower pours = consistent, repeatable.
-[Source 1](https://youtube.com/watch?v=Owt8GxDEwb8) [Source 2](https://youtube.com/watch?v=-5GV8Xo0zls) [Source 3](https://youtube.com/watch?v=IqSCTj65ck0)
+Variant: Declining temp (Z1)
+- Turn kettle off after bloom — do not reheat
+- Temp drops ~6C over the brew
+- Adds sweetness. Dynamics emerge as coffee cools
 
----
+Variant: Progressive slowdown (bypass brewers)
+- First pour has circulation, rest are center-only
+- Each pour gets progressively slower
+- More consistent, repeatable
 
-**Z1 Sweet (Fast + Declining Temp)**
-Models: Z1 (zero-bypass). Also works on O1.
-15g / 255-263ml (1:17-1:17.5)
-- 60g bloom, very fast (~12ml/s, ~7 seconds). Agitate bed
-- Kettle off — do not reheat. Let temp decline naturally
-- ~1:00 ➡️ ~170g, fast pour
-- When bed nearly drains ➡️ target yield, fast pour
-- Swirl. ~2-4 min total
-
-94C start, drops ~6C over brew. Sweetness-forward, harmonious. Dynamics emerge as coffee cools.
-[Source 1](https://youtube.com/watch?v=3g-f4DICwpg) [Source 2](https://youtube.com/watch?v=0YAaWVVPfW8) [Source 3](https://youtube.com/watch?v=rRWT51wEqHc)
+Fine-medium grind. 93-94C.
+[Source 1](https://youtube.com/watch?v=Owt8GxDEwb8) [Source 2](https://youtube.com/watch?v=3g-f4DICwpg) [Source 3](https://youtube.com/watch?v=0YAaWVVPfW8) [Source 4](https://youtube.com/watch?v=-5GV8Xo0zls) [Source 5](https://youtube.com/watch?v=IqSCTj65ck0) [Source 6](https://youtube.com/watch?v=rRWT51wEqHc)
 
 ---
 
@@ -62,7 +57,7 @@ For processed/funky coffees: tames funk, tea-like cup. Target TDS below 1.3.
 ---
 
 **Melodrip Orea**
-Models: Z1/C1 (zero-bypass) and V4 (bypass) — works on both
+Models: Z1 (zero-bypass) and V4 (bypass) — works on both
 15g / 240-250ml (1:16-1:17.7)
 - 50-60g bloom + swirl
 - 1:00 ➡️ ~150-170g, melodrip
