@@ -8,12 +8,15 @@
 - `raw_transcripts/` — 375 SRT subtitle files. Filename pattern: `Title [videoID].en.srt`.
 - `recipies/` — extracted recipes as markdown, split by brewer:
   - `recipes.md` — index with links to all brewer files
-  - `v60/` — V60 recipes clustered by style: `high-agitation.md`, `low-agitation.md`, `misc.md` (standard + iced), with `index.md`
-  - `decent-de1.md`, `orea.md`, `april-brewer.md`, `ufo-dripper.md` — brewers with 5+ recipes get their own file
-  - `espresso-lever.md` — lever machines (Flair, La Pavoni, Cafelat Robot, etc.)
-  - `espresso-portable.md` — portable espresso (Picopresso, Staresso, Nomad, etc.)
-  - `espresso-machine.md` — pump/profiling machines (Gaggia, Mavam, generic)
-  - `aeropress.md` — AeroPress recipes
+  - **Directory** when multiple files needed (eigenrecipes + recipes, or category splits): `brewer/eigenrecipes.md` + `recipes.md`
+  - **Flat file** when single file suffices (no eigenrecipes, no categories): `brewer.md`
+  - Directories:
+    - `v60/` — `eigenrecipes.md`, `high-agitation.md`, `low-agitation.md`, `misc.md`
+    - `hario-switch/` — `eigenrecipes.md`, `recipes.md`
+    - `aeropress/` — `eigenrecipes.md`, `recipes.md`
+    - `v60-mugen/` — `eigenrecipes.md`, `recipes.md`
+    - `espresso/` — `lever.md`, `portable.md`, `machine.md`
+  - Flat files: `orea.md`, `decent-de1.md`, `april-brewer.md`, `ufo-dripper.md`, `cafec-deep-27.md`
   - `misc-pourover.md` — pourover recipes from brewers with <5 recipes
 
 ## Data flow
