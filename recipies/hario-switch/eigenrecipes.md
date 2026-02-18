@@ -1,11 +1,11 @@
 # Hario Switch Eigenrecipes
 
-3 core Switch recipes. The hybrid recipes use the switch for a steeped bloom, then transition to V60-style percolation.
+3 core Switch recipes. The hybrid recipe uses the switch for a steeped bloom, then transitions to V60-style percolation.
 
 ---
 
-**Switch Hybrid — High Agitation**
-15g / 240-255ml (1:16)
+**Switch Hybrid**
+15g / 240-255ml (1:16-1:17)
 - Valve closed. 60g bloom, aggressive pour. WWDT
 - Steep 1 min with valve closed
 - 1:00 ➡️ open valve, let drain
@@ -13,23 +13,14 @@
 - Aggressive pour to 240-255g, as fast as possible
 - Let drain. ~3:30-3:45 total
 
-Fine grind. 94C (92-94 processed, 96-98 washed, 100 ultra-light). T90 fast-flow filters.
-The 1 min steep = ~20% immersion (body/sweetness). The rest = V60 percolation (clarity/acidity).
-[Source](https://youtube.com/watch?v=_CH-HCQkHcE)
-
----
-
-**Switch Hybrid — Melodrip**
-15g / 240-255ml (1:16-1:17)
-- Valve closed. 60g bloom, fast pour. WWDT
-- Steep 1 min with valve closed
-- 1:00 ➡️ open valve, let drain
-- MD pour (~5ml/s) to 160-170g
-- MD pour to 240-255g
+Variant: Melodrip
+- All pours after the bloom use gentle MD (~5ml/s)
+- 94C, kettle off (let drop to 92C)
 - ~3:00 total
 
-Fine grind. 94C, kettle off (let drop to 92C). T90 or XBloom filters.
-[Source](https://youtube.com/watch?v=LGW7nR36x90)
+Fine grind. 94C (92-94 processed, 96-98 washed, 100 ultra-light). T90 fast-flow filters.
+The 1 min steep = ~20% immersion (body/sweetness). The rest = V60 percolation (clarity/acidity).
+[Source 1](https://youtube.com/watch?v=_CH-HCQkHcE) [Source 2](https://youtube.com/watch?v=LGW7nR36x90)
 
 ---
 

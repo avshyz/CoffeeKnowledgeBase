@@ -1,30 +1,25 @@
 # April Brewer Eigenrecipes
 
-3 core recipes. The signature technique is the "Patrick pour": 30g circle + 70g center at full tilt (~100g in 10s).
+2 core recipes. The signature technique is the "Patrick pour": 30g circle + 70g center at full tilt (~100g in 10s).
 
 ---
 
-**April Percolation — Patrick Rolf**
+**April Percolation**
 12g / 200ml (1:16.7)
 - 0:00 ➡️ 100g: 30g circle pour then 70g center pour, kettle full tilt (~10s)
 - 0:30-0:35 ➡️ 200g: same pattern — 30g circle, 70g center
 - No bloom. Let drain. ~2:00 total
 
-Coarse grind. April filters (or Kalita 155). No manual agitation — aggressive pour does the work.
-Baseline April recipe. TDS ~1.37. Clean, balanced.
-[Source 1](https://youtube.com/watch?v=oc-GIe7683Q) [Source 2](https://youtube.com/watch?v=mwP1AqiGtIs)
-
----
-
-**April Percolation — Brian's Modified**
-12g / 200ml (1:16.7)
+Variant: Bloom (Brian's Modified)
 - 0:00 ➡️ 50g circle pour
 - 0:30 ➡️ 50g circle pour
 - 0:45 ➡️ 100g: 30g circle + 70g center (Patrick pour) to 200g
 - Let drain. ~2:20 total
+- Pushes more acidity up front while retaining body and sweetness. TDS ~1.4+
 
-Coarse grind. The added bloom pushes more acidity up front while retaining body and sweetness. TDS ~1.4+.
-[Source 1](https://youtube.com/watch?v=oc-GIe7683Q) [Source 2](https://youtube.com/watch?v=IJlPzK2-BGQ)
+Coarse grind. April filters (or Kalita 155). No manual agitation — aggressive pour does the work.
+Baseline TDS ~1.37. Clean, balanced.
+[Source 1](https://youtube.com/watch?v=oc-GIe7683Q) [Source 2](https://youtube.com/watch?v=mwP1AqiGtIs) [Source 3](https://youtube.com/watch?v=IJlPzK2-BGQ)
 
 ---
 
