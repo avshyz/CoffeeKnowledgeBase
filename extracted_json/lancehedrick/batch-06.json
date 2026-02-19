@@ -1,0 +1,47 @@
+[
+  {
+    "video_title": "Dialing In Pourovers: A Very Good Guide, Maybe the Best",
+    "video_id": "c34qcTTOLZY",
+    "brewer": "V60",
+    "dose": null,
+    "yield": null,
+    "ratio": "1:17",
+    "grind": "Coarse - bigger than table sugar, large particles",
+    "temp": "95°C",
+    "time": null,
+    "pours": 2,
+    "notes": "1. Use proper water (at minimum a Brita filter, ideally RO or demineralized).\n2. Grind coarse - proper coarse, like big particles, not medium.\n3. Bloom with 3x the weight of coffee (e.g., 60g bloom for 20g dose).\n4. Bloom for 45 seconds to 1 minute as a starting point.\n5. Pour the remaining water in a single second pour to reach 1:17 ratio.\n6. Watch the drawdown - if too fast, add manual agitation to second pour or split into two pours.\n7. For decaf, drop ratio to 1:15 and lower temperature to max 89°C.\n8. For old/stale coffee, drop ratio to 1:15.\n9. Fewer pours preferred to reduce agitation, fines migration, and filter clogging.\n10. Do not go above 95°C even for super light roasts - less bitterness than 99°C with similar positive attributes.\n11. Lower temperature for darker roasts.",
+    "tags": ["v60", "pourover", "baseline-recipe", "coarse-grind", "low-agitation"],
+    "youtuber": "lancehedrick"
+  },
+  {
+    "video_title": "Pourover Lesson for Advanced Brewers",
+    "video_id": "2mrLiE4ilXw",
+    "brewer": "V60",
+    "dose": null,
+    "yield": null,
+    "ratio": "1:17",
+    "grind": "Coarse",
+    "temp": "95°C",
+    "time": null,
+    "pours": 2,
+    "notes": "1. Grind coarse.\n2. Bloom with ~50g water for a ~15g dose (roughly 1:3 bloom ratio).\n3. Experiment with bloom time: 30 seconds, 1 minute, or 2 minutes depending on the coffee.\n4. Fresher/gassier coffees benefit from longer bloom times (up to 2 minutes) to fully degas.\n5. After bloom, pour remaining water (~200g) in a single pour to reach total ~250g.\n6. Do not add extra agitation after bloom - let the bed settle naturally.\n7. Longer bloom times increase extraction yield and reduce high-and-dry grounds on walls.\n8. For the S-bloom variation: use colder water for the bloom to preserve volatile aromatics, then hot water for the main pour - but extend bloom time to compensate for slower degassing.\n9. For decaf, keep bloom short since CO2 is already mostly gone; lower temperature; go finer.\n10. Fewer pours = less fines migration = cleaner cup.",
+    "tags": ["v60", "pourover", "advanced", "blooming", "s-bloom"],
+    "youtuber": "lancehedrick"
+  },
+  {
+    "video_title": "BUDGET GAME CHANGER?: Wacaco Picopresso Giga Chad",
+    "video_id": "yZnQ67SyUYg",
+    "brewer": "Wacaco Picopresso",
+    "dose": "15g",
+    "yield": "35g",
+    "ratio": "1:2.3",
+    "grind": "Espresso fine",
+    "temp": null,
+    "time": null,
+    "pours": null,
+    "notes": "1. Preheat the Picopresso by filling with hot water and letting it sit while grinding coffee, then dump water out.\n2. Dose 15g of coffee into the basket using the included funnel.\n3. Tamp evenly with the included palm tamper (or SARS self-leveling tamper).\n4. Secure the unit and fill water reservoir with hot water.\n5. Pump quickly at first to fill the chamber and build initial pressure.\n6. Hold at 2-3 bar for a brief pre-infusion.\n7. Ramp up pressure to approximately 9 bar by pumping.\n8. Maintain 9 bar with small half-pumps to minimize pressure loss between strokes.\n9. As extraction progresses, allow pressure to naturally decline toward 5 bar.\n10. Stop when reaching target yield of ~35g.\n11. Optional: use SARS precision basket and screen combo for more clarity and flavor separation (stock basket gives more texture-forward shots).\n12. Optional: use paper filter under puck to reduce astringency (less effective than on 58mm baskets due to deeper puck).",
+    "tags": ["picopresso", "wacaco", "espresso", "portable", "manual-lever", "pressure-profiling"],
+    "youtuber": "lancehedrick"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "video_title": "MOST EFFICIENT BREWER: The Tricolate Review, Recipe, and Hack",
+    "video_id": "2-Epwdqm1xg",
+    "brewer": "Tricolate",
+    "dose": "15g",
+    "yield": "330g",
+    "ratio": "1:22",
+    "grind": "Fine (finer than typical pourover, to maximize extraction)",
+    "temp": "Boiling",
+    "time": null,
+    "pours": 3,
+    "notes": "1. Place flat filter in the Tricolate base dish.\n2. Add 15g coffee on top of the filter, shake to level, then use a thin WDT tool (0.25mm needles) to de-clump and flatten the bed — avoid puncturing the filter.\n3. Place the dispersion disc on top of the coffee bed.\n4. Bloom with ~45g water (3x coffee weight), ensure all water passes through the disc, give a very slight swirl. Do not over-swirl.\n5. Let bloom sit for 2 minutes to fully saturate the grounds.\n6. Pour ~142g of water (second pour) through the dispersion disc.\n7. Allow to drain, then pour the remaining ~142g of water (third pour) — fresh solvent increases extraction.\n8. Allow full drawdown.\n9. Expect TDS around 1.2–1.3 at this 1:22 ratio with a good grinder.",
+    "tags": ["tricolate", "pourover", "no-bypass", "high-extraction", "high-ratio"],
+    "youtuber": "lancehedrick"
+  },
+  {
+    "video_title": "NEW WAY TO BREW COFFEE: Percolative Immersion",
+    "video_id": "aR3tgBsSwmM",
+    "brewer": "Tricolate (with Hario Switch valve base)",
+    "dose": "25g",
+    "yield": "350g",
+    "ratio": "1:14",
+    "grind": "~400 microns (fine, espresso-to-filter range)",
+    "temp": "Boiling",
+    "time": "~10 minutes total",
+    "pours": 2,
+    "notes": "1. Remove the Hario Switch rubber ball-valve base from a V60 Switch and press it into the bottom of the Tricolate (tight fit — bend and twist it down until level).\n2. Place a flat filter on top of the valve base inside the Tricolate.\n3. Add 25g coffee ground at ~400 microns. Use a thin WDT tool (0.25mm needles) to de-clump and level the bed.\n4. Place the dispersion disc on top.\n5. Ensure the switch is CLOSED (ball sealing the hole — no drip-through).\n6. Pour 175g boiling water (first half). The sealed valve creates immersion — water stays above the bed.\n7. Steep for 4 minutes (full immersion phase).\n8. OPEN the switch — allow the full 175g to drain through the bed (percolation phase).\n9. CLOSE the switch again once drained.\n10. Pour the remaining 175g of fresh boiling water.\n11. Steep for another 4 minutes (second immersion).\n12. OPEN the switch and allow full drawdown.\n13. Expect ~25% extraction yield, TDS over 2.0. Intensely sweet, heavy body, high clarity, acidic.",
+    "tags": ["tricolate", "hario-switch", "immersion", "pourover", "percolative-immersion", "hybrid", "high-extraction"],
+    "youtuber": "lancehedrick"
+  },
+  {
+    "video_title": "HOW TO DIAL IN: Coffee Shots",
+    "video_id": "YrVhYRyd_Gg",
+    "brewer": "Espresso machine (any, used as no-bypass percolation brewer)",
+    "dose": "18g",
+    "yield": "300-345g",
+    "ratio": "~1:17 to 1:19",
+    "grind": "Coarse for espresso (much coarser than typical espresso)",
+    "temp": "89-91°C (192-194°F)",
+    "time": "~45 seconds",
+    "pours": null,
+    "notes": "1. Based on Matt Perger's 2013 WBC coffee shot recipe.\n2. Cut a paper filter disc (2.5 inch / ~63mm hole cutter) and place it at the bottom of the 58mm basket to hold back fines and oils.\n3. Dose 18g of coffee ground much coarser than espresso (like a coarse pourover).\n4. Do NOT tamp — only tap to flatten the bed and collapse air pockets.\n5. Place a metal mesh puck screen on top of the coffee bed for even water distribution.\n6. Use 8-10 seconds pre-infusion if your machine supports it.\n7. Pull the shot targeting ~345g out in approximately 45 seconds (adjust grind coarser if too slow).\n8. The shot should run at very low pressure (~1-2 bar) due to coarse grind.\n9. Skim off crema from the cup — it adds bitterness.\n10. Stir well to integrate extraction layers.\n11. Result is a clean, filter-style cup of coffee made on an espresso machine in under a minute.",
+    "tags": ["espresso-machine", "coffee-shot", "filter-style", "pourover", "no-bypass", "low-pressure"],
+    "youtuber": "lancehedrick"
+  },
+  {
+    "video_title": "FUNNEST ESPRESSO MACHINE...ONLY $235?: Uniterra Nomad Review",
+    "video_id": "HwNJi3DU1L4",
+    "brewer": "Uniterra Nomad",
+    "dose": "14g",
+    "yield": "~140g",
+    "ratio": "~1:10",
+    "grind": "Coarser than espresso (sprover grind)",
+    "temp": "~90-93°C (lower than boiling)",
+    "time": null,
+    "pours": null,
+    "notes": "1. Remove the True Crema Valve from the Nomad basket (unscrew it) — not needed for sprovers.\n2. Grind 14g of coffee at a coarser-than-espresso setting (sprover range).\n3. Load into the Nomad basket and tamp.\n4. Fill the water reservoir with water at ~90-93°C (not boiling — lower temp for sprovers).\n5. Lock in the basket, place a cup underneath.\n6. Pump the seesaw lever gently, keeping pressure low at around 1-2 bar.\n7. Maintain low pressure throughout — just gentle seesaw pumping.\n8. Stop when you reach approximately 140g of liquid output.\n9. Result is a sprover (long, filter-like shot from an espresso device) with clean, drinkable body.",
+    "tags": ["uniterra-nomad", "lever", "sprover", "espresso", "manual", "portable"],
+    "youtuber": "lancehedrick"
+  }
+]

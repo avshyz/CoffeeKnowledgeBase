@@ -1,5 +1,28 @@
 # V60 - Other (5 recipes)
 
+### Rapid Chilled Iced Coffee - Vibrant, Complex, & Tasty
+[Watch on YouTube](https://youtube.com/watch?v=rgmwm9-QYto)
+
+**Tags:** `pourover`, `v60`, `iced`
+
+| Parameter | Value |
+|-----------|-------|
+| Brewer | V60 01 |
+| Dose | 15g |
+| Yield | 240g |
+| Ratio | 1:16 |
+| Temp | 95C |
+| Time | ~2:30 |
+| Pours | 3 |
+
+> **Notes:** 1. Brew as normal hot V60 pour over at 95C, 15g to 240g.
+2. Use standard 3-pour recipe.
+3. Pre-fill a plastic carafe with frozen whiskey stones (one large ball + many small cubes).
+4. Brew directly into carafe over whiskey stones so liquid cools during brewing.
+5. Let sit ~1 min after brew for stones to fully chill the liquid.
+6. Final temp ~60-70F (no dilution).
+7. Alternatively, brew hot into separate carafe, then cool with a coil chiller device submerged in an ice water bath.
+
 ### LIGHT ROAST POUR OVER: V60 Two Ways - Sibarist and Cafec Light Paper Filters
 [Watch on YouTube](https://youtube.com/watch?v=QKYXmQk_A-U)
 
@@ -85,26 +108,3 @@
 3. Use extended 1-minute bloom because coffee was very fresh (roasted same morning) -- fresh roasts need longer bloom to degas.
 4. Let XBloom complete remaining pour automatically.
 5. Total brew ~3:30.
-
-### Rapid Chilled Iced Coffee - Vibrant, Complex, & Tasty
-[Watch on YouTube](https://youtube.com/watch?v=rgmwm9-QYto)
-
-**Tags:** `pourover`, `v60`, `iced`
-
-| Parameter | Value |
-|-----------|-------|
-| Brewer | V60 01 |
-| Dose | 15g |
-| Yield | 240g |
-| Ratio | 1:16 |
-| Temp | 95C |
-| Time | ~2:30 |
-| Pours | 3 |
-
-> **Notes:** 1. Brew as normal hot V60 pour over at 95C, 15g to 240g.
-2. Use standard 3-pour recipe.
-3. Pre-fill a plastic carafe with frozen whiskey stones (one large ball + many small cubes).
-4. Brew directly into carafe over whiskey stones so liquid cools during brewing.
-5. Let sit ~1 min after brew for stones to fully chill the liquid.
-6. Final temp ~60-70F (no dilution).
-7. Alternatively, brew hot into separate carafe, then cool with a coil chiller device submerged in an ice water bath.

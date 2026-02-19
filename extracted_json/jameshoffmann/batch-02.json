@@ -1,0 +1,47 @@
+[
+  {
+    "video_title": "The Neapolitan Coffee Maker",
+    "video_id": "NPl1723r9cQ",
+    "brewer": "Neapolitan",
+    "dose": "22g",
+    "yield": "250g",
+    "ratio": "1:11",
+    "grind": null,
+    "temp": "100C (boiling)",
+    "time": "~7 minutes",
+    "pours": null,
+    "notes": "1. Fill the water boiler chamber to the line with water (about 250g). Can use fresh boiled water to skip wait time.\n2. Fill the coffee basket with ground coffee (~22g). Do not compact, but fill it generously (about 90g/L ratio).\n3. Insert the coffee basket gently into the water boiler chamber - lower it carefully to avoid pushing water back out.\n4. Place the collection carafe/spout piece on top.\n5. Set on a gentle flame (relatively low heat, avoid rapid boil).\n6. Wait for water to boil. Steam will escape from a small hole in the water chamber, indicating the water is at boiling point.\n7. Cut the heat. Grab the entire assembly and flip it upside down so that the boiling water is now on top, filtering down through the coffee.\n8. Wait approximately 7 minutes for the brew to complete - water drips through the coffee into the lower carafe.\n9. Optionally remove the water tank section from the top.\n10. Place the lid on and serve. Optionally use a paper cone ('cuppiello') on the spout to preserve volatiles.",
+    "tags": ["neapolitan", "pourover", "stovetop", "italian", "classics"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "The Manument: The Swiss Watch Of Lever Espresso Machines",
+    "video_id": "aHz2rU_xK3g",
+    "brewer": "Monument Lever",
+    "dose": "16g",
+    "yield": "32-34g",
+    "ratio": "1:2 to 1:2.1",
+    "grind": null,
+    "temp": "Adjustable, ~93C (machine dial adjustable to 0.1C)",
+    "time": null,
+    "pours": null,
+    "notes": "1. Switch machine on (instant heat technology - green light means ready).\n2. Prepare 16g of coffee in the 55mm portafilter. Use a dosing ring and needle distribution tool.\n3. Tamp the coffee and lock the portafilter into the group head.\n4. Pull the lever down to charge the heating chamber with water, which rapidly heats.\n5. Open the flow control lever on the side to a low setting (e.g., position 1) for pre-infusion. Water fills the space above the coffee at atmospheric pressure.\n6. Watch the lever begin to rise as water is pressed through the coffee. The light goes blue when target pressure is reached (~9 bars peak from dual spring system).\n7. Once pressure is reached, ensure the flow control lever is open above the espresso flow rate (the coffee puck becomes the restrictor).\n8. Allow espresso to flow with declining pressure profile - pressure naturally decreases through the shot, reducing channeling risk.\n9. Aim for 32-34g output.\n10. Discharge remaining pressure after the shot completes. Wait for the green light to confirm the system is clear.",
+    "tags": ["monument", "lever", "espresso", "spring lever", "flow control", "pre-infusion"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "A Coffee Kickstarter Cautionary Tale",
+    "video_id": "hnSUFXfRddE",
+    "brewer": "Coffee Jack",
+    "dose": "14.5g",
+    "yield": "~43g",
+    "ratio": "1:3",
+    "grind": "Fine (espresso range, but not too fine for best results)",
+    "temp": "Boiling (preheat essential, single preheat brings temp to ~91-92C)",
+    "time": null,
+    "pours": null,
+    "notes": "1. Preheat the unit: fill with boiling water, let it stabilize (~81-82C without preheat), then dump and refill with boiling water (reaches ~91-92C). Double preheating not necessary.\n2. Grind ~14.5g of coffee. Use a dosing ring if available to avoid mess.\n3. Distribute with a needle tool and tamp the coffee in the basket (remove the pressurized portafilter valve if using a good grinder).\n4. Lock the portafilter into the unit and fill with fresh boiling water.\n5. Begin pre-infusion: pump 3-4 times slowly (~4ml per pump = 12-16ml of water onto the coffee).\n6. Allow a relatively long pre-infusion pause for lighter roasted coffees.\n7. Resume pumping. Feel for resistance building as pressure increases. The over-pressure valve bleeds back above 9 bars.\n8. Aim for approximately a 3:1 ratio (~43g output).\n9. Avoid brewing at very high pressures for best results.",
+    "tags": ["coffee jack", "portable espresso", "espresso", "manual", "hand-powered"],
+    "youtuber": "jameshoffmann"
+  }
+]

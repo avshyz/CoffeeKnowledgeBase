@@ -1,0 +1,32 @@
+[
+  {
+    "video_title": "The Ultimate AeroPress Technique (Episode #3)",
+    "video_id": "j6VlT_jUVPc",
+    "brewer": "AeroPress",
+    "dose": "11g",
+    "yield": "200g",
+    "ratio": "1:18 (55g/L)",
+    "grind": "Fine — finer than pourover, close to espresso range",
+    "temp": "Boiling for light roasts; 90-95°C medium; 85°C dark",
+    "time": "~3 minutes total (2 min steep + 30s settle + 30s press)",
+    "pours": 1,
+    "notes": "1. Pull plunger out, place paper filter in cap — no need to rinse.\n2. Lock cap onto chamber, place on sturdy mug or carafe.\n3. Grind fine (near espresso range for light roasts; coarser for darker roasts).\n4. Add coffee to AeroPress chamber.\n5. Start timer, pour 200g water as quickly as possible to saturate all grounds evenly.\n6. Move off scale and wait 2 minutes.\n7. At 2:00, hold both piston and base, give a gentle swirl to knock floating grounds down.\n8. Wait 30 seconds for grounds to settle.\n9. At 2:30, press gently and evenly — don't lean in, stay comfortable.\n10. Press takes ~30 seconds for 200ml brew.\n11. Once fully pressed, pull plunger back slightly to prevent drips.\n12. For darker roasts: use 60-65g/L ratio (e.g. 12-13g to 200g water), lower temp, coarser grind.\n13. Too bitter = grind coarser or lower temp. Too sour = grind finer or raise temp.",
+    "tags": ["aeropress", "immersion", "standard method", "james hoffmann method", "light roast", "1-pour"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "The Ultimate Clever Dripper Technique",
+    "video_id": "RpOdennxP24",
+    "brewer": "Clever Dripper",
+    "dose": "15g",
+    "yield": "250g",
+    "ratio": "1:16.7 (60-65g/L)",
+    "grind": "Medium-fine — similar to 2-cup V60, finer than typical immersion",
+    "temp": "Boiling (off the boil)",
+    "time": "~3.5-4 minutes (2 min steep + 30s settle + ~1 min drawdown)",
+    "pours": 1,
+    "notes": "1. Use Melitta-style #4 paper filter (Filtropa or Melitta brand).\n2. Fold filter edge, place in brewer, rinse with hot water.\n3. Grind coffee medium-fine (finer than expected for immersion — close to 2-cup V60 setting).\n4. KEY: Do NOT add coffee first — add water first, then coffee (Workshop Coffee technique).\n5. Pour 250g boiling water into empty Clever Dripper.\n6. Add ground coffee on top of water.\n7. Give a gentle stir to ensure no dry pockets — don't overdo it.\n8. Steep for 2 minutes (lid not necessary — no appreciable benefit found).\n9. At 2:00, break the crust: stir gently or give brewer a shake to settle grounds.\n10. Wait 30 seconds for grounds to sink and form an even bed.\n11. Place Clever on mug/carafe to release stopper and begin drawdown.\n12. Drawdown takes ~1 minute (water-first method is up to 2x faster than coffee-first).\n13. First liquid out may look weak — that's trapped water outside the filter, normal.\n14. Don't push paper down to avoid dilution — it disrupts drawdown.\n15. Longer steep (even 2 extra minutes) won't hurt — very forgiving brewer.",
+    "tags": ["clever dripper", "immersion", "steep and release", "paper filter", "water-first method", "james hoffmann method"],
+    "youtuber": "jameshoffmann"
+  }
+]

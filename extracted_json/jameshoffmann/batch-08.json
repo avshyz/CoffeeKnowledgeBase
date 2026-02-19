@@ -1,0 +1,62 @@
+[
+  {
+    "video_title": "The Chemex",
+    "video_id": "ikt-X5x7yoc",
+    "brewer": "Chemex",
+    "dose": "30g",
+    "yield": "500g",
+    "ratio": "1:16.7",
+    "grind": "Same as V60 or very slightly coarser — do not overcompensate for paper resistance",
+    "temp": "Boiling",
+    "time": "4-5 minutes",
+    "pours": 2,
+    "notes": "1. Place Chemex paper with thick triple-ply side aligned with the spout/air channel.\n2. Rinse paper thoroughly — Chemex papers are ~3x heavier than V60 papers and can impart paper taste.\n3. Add 30g coffee ground at same setting as V60 (do not grind much coarser to compensate for paper resistance).\n4. Bloom with 60-90g water (2:1 to 3:1 ratio to coffee dose).\n5. Wait at least 45 seconds for bloom.\n6. Pour remaining water using same phased technique as V60.\n7. At the end, stir gently and swirl to create a flat bed for even drawdown.\n8. Expect 4-5 minute total brew time for 500ml — this is longer than V60 due to thicker paper, and that's fine.\n9. Ensure the paper doesn't collapse against the glass and seal the air channel — keep thick side tight against the spout gap.\n10. Optional: use a chopstick (stainless steel preferred) placed between paper and glass to prevent airlock if paper seals to glass.",
+    "tags": ["chemex", "pourover", "paper filter", "manual brew"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "Recipe: A Coffee Amaro (In 30 Minutes)",
+    "video_id": "4LO8IpK3C3U",
+    "brewer": "Cream Whipper (ISI)",
+    "dose": "40g",
+    "yield": "~150g finished amaro",
+    "ratio": null,
+    "grind": "Very fine, close to espresso",
+    "temp": "Room temperature infusion",
+    "time": "30 minutes total",
+    "pours": null,
+    "notes": "1. Add 200g bourbon whiskey to a cream whipper.\n2. Grind 40g coffee very fine (near espresso) and add to the whipper.\n3. Swirl to combine, charge with one N2O cream charger, leave for 5 minutes.\n4. Rapidly discharge pressure, then strain through a sieve. Discard grounds.\n5. Milk wash: add ~55g whole milk to a bowl, slowly pour coffee-bourbon into milk while stirring. Milk will curdle — this removes harsh bitterness.\n6. Strain through sieve, then filter through paper (V60 filter works). Gently twist/squeeze paper to speed up. Yields ~150g clarified liquid.\n7. Add botanicals to cream whipper: 1.5g dried bitter orange peel, gentian root, 1 crushed allspice berry, 0.5g cassia bark (grated), 0.5g nutmeg (grated), 0.5g minced vanilla.\n8. Charge with N2O, shake, discharge aggressively. Charge again, wait 5 minutes.\n9. Discharge and filter through paper one final time to remove spice bits.\n10. Add 60g Demerara syrup (2:1 sugar to water) and 25g clean water.\n11. Bottle and store in fridge (not freezer — ~20% ABV will freeze solid). Drink fresh — coffee flavor degrades over time.\n12. To serve: pour over a large ice cube, add 2-3 drops of 20% saline solution, stir gently, garnish with expressed orange zest.",
+    "tags": ["amaro", "cocktail", "coffee cocktail", "cream whipper", "infusion", "milk wash"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "Recipe: Coffee Soda #1",
+    "video_id": "f1vmP-QAA8Y",
+    "brewer": "V60",
+    "dose": "75g/L (heavier than usual)",
+    "yield": "~440ml filter coffee base",
+    "ratio": "1:13.3",
+    "grind": "Standard V60 grind",
+    "temp": "Boiling",
+    "time": null,
+    "pours": null,
+    "notes": "1. Brew V60 at 75g/L (heavier than normal) using standard V60 technique — target ~1.5% TDS for intensity.\n2. Let filter coffee cool completely.\n3. Prepare 2:1 Demerara syrup (2 parts light brown sugar, 1 part water, heat until dissolved, cool).\n4. Add 60g simple syrup to ~440ml filter coffee (about 40g sugar per 500ml total).\n5. Add a few drops of chocolate bitters (Malagasy was too citrusy; a subtler chocolate bitter worked best).\n6. Add 2-3 drops of 20% saline solution (20g salt in 80g water).\n7. Chill mixture to ~2°C in freezer (monitor with probe thermometer).\n8. Transfer to a squeezable plastic bottle, remove as much air as possible.\n9. Carbonate with CO2 (SodaStream or carbonation rig). Depressurize and re-pressurize to purge air and maximize CO2.\n10. Chill again briefly after carbonation.\n11. Serve cold — drink fresh within a day or two, as coffee flavor degrades. Not pasteurized, not shelf-stable.",
+    "tags": ["v60", "pourover", "coffee soda", "carbonated", "cold drink", "recipe"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "Recipe: Coffee Soda #1",
+    "video_id": "f1vmP-QAA8Y",
+    "brewer": "Espresso Machine",
+    "dose": "19g",
+    "yield": "~215ml diluted espresso base",
+    "ratio": "1:2.1 (espresso), then diluted to ~1.5% TDS",
+    "grind": "Espresso fine",
+    "temp": null,
+    "time": null,
+    "pours": null,
+    "notes": "1. Pull a double espresso: 19g in, ~40g out (~9.5% TDS).\n2. Paper-filter the espresso through an unrinsed V60 paper to remove all suspended material and crema (prevents excessive foaming during carbonation).\n3. Dilute filtered espresso with clean mineral water to ~1.5% TDS (approximately 180g water added to ~34g filtered espresso).\n4. Add 30g Demerara simple syrup (2:1) to ~215g diluted espresso (targeting ~8% sugar).\n5. Add a few drops of subtle chocolate bitters.\n6. Add 2-3 drops of 20% saline solution.\n7. Chill to ~2°C.\n8. Carbonate with CO2 — squeeze air out of bottle first, pressurize, depressurize to purge air, re-pressurize.\n9. Chill briefly again and serve cold.\n10. Drink fresh — coffee degrades over time. Hoffmann preferred the espresso-based version for its intensity and bitterness.",
+    "tags": ["espresso", "coffee soda", "carbonated", "cold drink", "recipe"],
+    "youtuber": "jameshoffmann"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "video_title": "Kokekaffe and the Tias Kettle",
+    "video_id": "j1Es-3HtEPc",
+    "brewer": "Kokekaffe Kettle",
+    "dose": "70g",
+    "yield": "1000g",
+    "ratio": "1:14.3",
+    "grind": null,
+    "temp": "Boiling, then cool slightly (light roast: ~1 min off boil; dark roast: 3-5 min off boil)",
+    "time": "4-5 minutes steep",
+    "pours": null,
+    "notes": "1. Fill kettle with cold, clean, soft water (1 liter).\n2. Use 70g of coffee per liter of water.\n3. Bring water to a boil on the stove.\n4. Once boiled, let it cool slightly — for light roasts wait about 1 minute off the boil; for darker roasts wait 3-5 minutes.\n5. Add coffee to the water.\n6. Stir so the grounds are fully saturated.\n7. Leave to steep for 4-5 minutes.\n8. Give it another gentle stir.\n9. Scoop off anything undesirable floating on the surface.\n10. Pour through the built-in spout strainer into cups.",
+    "tags": ["kokekaffe", "cowboy coffee", "steeped coffee", "immersion", "stovetop", "scandinavian"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "The Ultimate French Press Technique",
+    "video_id": "st571DYYTR8",
+    "brewer": "French Press",
+    "dose": "30g",
+    "yield": "500g",
+    "ratio": "1:16.7",
+    "grind": "Medium (not super coarse)",
+    "temp": "Boiling",
+    "time": "4 minutes steep + 5-8 minutes settling (total ~9-12 minutes)",
+    "pours": 1,
+    "notes": "1. Grind coffee at a medium setting — not super coarse as most people recommend.\n2. Use 60-70g per liter as a starting ratio (e.g., 30g coffee to 500g water).\n3. Boil fresh, clean, soft water.\n4. Pour all water onto the grounds in one pour.\n5. Let it sit undisturbed for 4 minutes.\n6. After 4 minutes, stir the crust on top with a spoon — most grounds will fall away.\n7. Scoop off any remaining foam and floating bits with two spoons and discard.\n8. Wait at least 5 more minutes (up to 7-8) without touching. Grounds and sediment settle to the bottom.\n9. Place the plunger in but do NOT plunge all the way down — just rest it on the surface to act as a strainer.\n10. Gently pour the coffee into your cup, leaving sediment undisturbed at the bottom.\n11. Result: a clean, silt-free, delicious French press cup.",
+    "tags": ["french press", "cafetiere", "immersion", "james hoffmann method"],
+    "youtuber": "jameshoffmann"
+  }
+]

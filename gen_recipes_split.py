@@ -56,6 +56,34 @@ YOUTUBERS = {
             'portable_keywords': ['picopresso', 'staresso', 'mypressi', 'nomad', 'oxo'],
         },
     },
+    'lancehedrick': {
+        'display_name': 'Lance Hedrick',
+        'json_files': {
+            'all': [f'batch-{i:02d}' for i in range(1, 15)],
+        },
+        'force_own_file': {'AeroPress', 'Hario Switch', 'Clever Dripper'},
+        'has_eigenrecipes': set(),
+        'category_splits': {},
+        'misc_split': {
+            'espresso_tags': {'espresso', 'lever', 'manual', 'turbo', 'blooming', 'sprover'},
+            'lever_keywords': ['pavoni', 'londinium', 'cremina', 'cafelat', 'flair', 'robot', 'strietman'],
+            'portable_keywords': ['picopresso', 'staresso', 'mypressi', 'nomad', 'neo'],
+        },
+    },
+    'jameshoffmann': {
+        'display_name': 'James Hoffmann',
+        'json_files': {
+            'all': [f'batch-{i:02d}' for i in range(1, 15)],
+        },
+        'force_own_file': {'AeroPress', 'Hario Switch', 'French Press', 'Moka Pot'},
+        'has_eigenrecipes': set(),
+        'category_splits': {},
+        'misc_split': {
+            'espresso_tags': {'espresso', 'lever', 'manual', 'turbo', 'blooming'},
+            'lever_keywords': ['pavoni', 'londinium', 'cremina', 'cafelat', 'flair', 'robot', 'monument', 'rok'],
+            'portable_keywords': ['picopresso', 'staresso', 'mypressi', 'nomad', 'cafflano', 'coffee jack', '9barista'],
+        },
+    },
 }
 
 # ── Shared helpers ────────────────────────────────────────────────────────────
@@ -110,10 +138,38 @@ def normalize_brewer(b, tags=None):
         return 'S Works Dripper'
     if 'melodrip column' in bl:
         return 'Melodrip Column'
-    if 'aeropress' in bl:
+    if 'aeropress' in bl or 'aero press' in bl:
         return 'AeroPress'
     if 'deep 27' in bl or 'deep27' in bl:
         return 'Cafec Deep 27'
+    if 'french press' in bl:
+        return 'French Press'
+    if 'clever' in bl:
+        return 'Clever Dripper'
+    if 'chemex' in bl:
+        return 'Chemex'
+    if 'tricolate' in bl:
+        return 'Tricolate'
+    if 'moka' in bl or 'neapolitan' in bl or 'kokekaffe' in bl:
+        return 'Moka Pot'
+    if 'kono' in bl:
+        return 'Kono Dripper'
+    if 'delter' in bl:
+        return 'Delter Press'
+    if 'monument' in bl:
+        return 'Monument Lever'
+    if 'rok' in bl and len(bl) < 10:
+        return 'ROK GC'
+    if '9barista' in bl:
+        return '9Barista'
+    if 'oxo' in bl or 'rapid brewer' in bl:
+        return 'OXO Rapid Brewer'
+    if 'profitec' in bl or 'strietman' in bl or ('espresso' in bl and 'machine' not in bl and len(bl) > 20):
+        return 'Espresso Machine (generic)'
+    if 'espresso' in bl:
+        return 'Espresso Machine (generic)'
+    if 'cupping' in bl:
+        return 'Cupping'
     return b
 
 

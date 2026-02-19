@@ -1,0 +1,62 @@
+[
+  {
+    "video_title": "Better than cold brew: How to make iced filter coffee",
+    "video_id": "PApBycDrPo0",
+    "brewer": "V60",
+    "dose": "32.5g",
+    "yield": "500ml",
+    "ratio": "1:15.4",
+    "grind": "A little finer than usual pour over",
+    "temp": "Boiling",
+    "time": "2.5-3 minutes",
+    "pours": null,
+    "notes": "1. Use 65g of coffee per litre of water (5g more than usual pour over ratio).\n2. Grind a little finer than you normally would for pour over.\n3. Split the total brew weight: 40% ice, 60% hot water (e.g., for 500ml brew use 200g ice and 300ml hot water).\n4. Place ice in the decanter/server below the dripper.\n5. Bloom with 2-3x the weight of coffee as water.\n6. Let bloom for at least 45 seconds.\n7. Continue pouring, trying to stretch the total brew time to 2.5-3 minutes.\n8. After the brew finishes, stir once in a circular motion, then once in the opposite direction, and let it draw down.\n9. Swirl the decanter thoroughly to melt any remaining ice pieces.\n10. Pour over fresh ice cubes in a glass and serve.\n11. If ice pieces remain after brewing, you used too much ice — use less ice and more brew water next time for better extraction.",
+    "tags": ["v60", "pourover", "iced", "japanese-style", "filter", "cold"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "First Look: New ROK GC Espresso Maker and Grinder",
+    "video_id": "HdsqF83x9rA",
+    "brewer": "ROK GC",
+    "dose": "16g",
+    "yield": "40g",
+    "ratio": "1:2.5",
+    "grind": "Fine espresso grind",
+    "temp": "Boiling (as hot as possible)",
+    "time": null,
+    "pours": null,
+    "notes": "1. Preheat the ROK thoroughly — pull a blank shot with hot water to get heat into the unit and portafilter.\n2. Grind 16g of coffee very fine for espresso.\n3. Tamp and lock the portafilter in (note: locks right-to-center, opposite of most machines).\n4. Pour boiling water into the top immediately — do not let it sit and cool.\n5. Raise the arms to begin pre-infusion.\n6. Pre-infuse for at least 15 seconds.\n7. Press the arms down to pull the shot, targeting about 40g of liquid espresso.\n8. Brew on scales for accuracy.\n9. Once desired espresso volume is reached, stop — but do not remove the portafilter yet.\n10. After drinking, bring the cup back and give a final squeeze to push all remaining liquid out for a cleaner puck knockout.\n11. Second or third shots will typically be better than the first due to the machine retaining heat.",
+    "tags": ["rok", "rok gc", "espresso", "lever", "manual"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "First Look Review: Flair Espresso Maker",
+    "video_id": "kZV-tnx6BN8",
+    "brewer": "Flair Espresso",
+    "dose": "15g",
+    "yield": "~60g",
+    "ratio": "1:4",
+    "grind": "Fine espresso grind (Baratza Encore, finest setting)",
+    "temp": "Boiling",
+    "time": null,
+    "pours": null,
+    "notes": "1. Grind coffee fine for espresso — even a Baratza Encore on its finest setting can produce reasonable results.\n2. Dose into the portafilter using the included funnel.\n3. Tamp with the included tamper.\n4. Place the shower screen on top.\n5. Preheat the brew chamber — this is essential. Get it as hot as possible for the best results.\n6. Fill the preheated chamber to the line with boiling water (about 60g).\n7. Insert the plunger (pressure gauge version recommended for feedback).\n8. Press down the lever to pull the shot.\n9. Use the pressure gauge to monitor extraction pressure — the Flair can easily achieve 9+ bars through lever physics.\n10. Aim for good texture and mouthfeel, adjusting grind finer for higher extraction.\n11. Pairing with a better grinder will yield significantly better results.",
+    "tags": ["flair", "flair espresso", "espresso", "lever", "manual", "portable"],
+    "youtuber": "jameshoffmann"
+  },
+  {
+    "video_title": "The Truth About V60 Filter Papers",
+    "video_id": "0uggibTY0AE",
+    "brewer": "V60",
+    "dose": "30g",
+    "yield": "500ml",
+    "ratio": "1:16.7",
+    "grind": null,
+    "temp": null,
+    "time": null,
+    "pours": null,
+    "notes": "1. Use 30g of coffee to 500ml of water.\n2. Rinse the filter paper before brewing.\n3. Bloom with hot water and stir.\n4. Pour the remaining water in as quickly as possible.\n5. Stir for the drawdown.\n6. Let it draw down completely.\n7. Note: Different V60 filter papers (original Japanese boxed, second Japanese factory loose-packed, and Dutch shrink-wrapped) produce different brew times and can affect taste. The Dutch-made papers brew noticeably slower and have a more distinct paper taste.",
+    "tags": ["v60", "pourover", "filter"],
+    "youtuber": "jameshoffmann"
+  }
+]
