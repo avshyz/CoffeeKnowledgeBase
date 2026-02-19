@@ -10,7 +10,10 @@
     "temp": "Low temp declining profile (group head at 80C), ULC (Ultra Low Contact) profile",
     "time": "~25 seconds (dialed-in shot)",
     "notes": "1. Use the ULC (Ultra Low Contact) temperature-declining profile on the Decent DE1.\n2. Dose 20g for washed coffees (or 18g if reducing dose).\n3. Grind very fine on a large flat burr grinder -- start at the finest setting (bean marker on M98 V) and go 2 full steps coarser if the first shot chokes.\n4. The profile runs at max fill flow rate, so a very fine grind is needed.\n5. Set the stop-at weight to 60g for a 1:3 ratio.\n6. If the first shot runs too long (~1 minute) or the pressure spikes to 12 bars uncapped, grind coarser.\n7. The dialed-in shot should show a peak around 8 bars, constant flow, and finish in about 25 seconds.\n8. Slow-feed the grinder if desired -- it shifts particle distribution by about one grind step.\n9. The ULC profile is harder to dial in than a standard lever profile but produces very clean, clear results at low temperature.",
-    "tags": ["espresso"]
+    "tags": [
+      "espresso"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "Why I Bought a Vintage Lever Espresso Machine in 2021 / La Pavoni Europiccola Review",
@@ -23,7 +26,12 @@
     "temp": null,
     "time": "~40 seconds",
     "notes": "1. Use a 14g IMS precision basket (51mm).\n2. Fill the boiler fully before turning on the machine.\n3. Wait for the green power light to turn off, indicating the boiler is up to temperature.\n4. Flush hot water through the group head (lift lever, let water pass through without a portafilter) to ensure the group is fully heated.\n5. Bleed residual water from the boiler by briefly opening the steam valve before pulling.\n6. Grind 14g, do a quick RDT, distribute, and tamp.\n7. Lock the portafilter in straight, then twist to secure -- hold the machine body to keep it stable.\n8. Lift the lever fully to introduce water into the puck.\n9. Hold the lever up for a 10-second static pre-infusion (do nothing, just let water saturate).\n10. Then gradually pull the lever down to build pressure -- you will feel resistance from the puck.\n11. As the puck degrades toward the end, the lever becomes easier to push; let the pressure naturally decline.\n12. Target about 28-29g out in roughly 40 seconds.\n13. Keep one hand on the boiler cap to stabilize the machine while pulling.\n14. Have a spare cup ready to catch drips after removing the portafilter, as residual pressure will push out liquid.",
-    "tags": ["espresso", "lever", "manual"]
+    "tags": [
+      "espresso",
+      "lever",
+      "manual"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "a truly mind blowing coffee experience ft. Simba",
@@ -36,7 +44,10 @@
     "temp": "205F",
     "time": "3 pours total; ~1 minute immersion bloom, then 2 more pours",
     "notes": "1. Use the S Works Dripper with a Melodrip lift for agitation.\n2. Dose 15g.\n3. Heat water to 205F.\n4. Grind on ZP6 (medium-fine for pourover).\n5. Place dripper on server with Melodrip lift underneath.\n6. Pour 60g of water for an immersion bloom -- let it steep for about 1 minute with no agitation.\n7. After the bloom, pour in two additional pours at roughly 5 ml/s to reach a total of 255g.\n8. Keep agitation low throughout -- the immersion bloom provides enough extraction.\n9. After reaching target weight, let it draw down fully.\n10. Knock out any remaining water.\n11. The low-agitation approach with immersion bloom emphasizes sweetness and high clarity.",
-    "tags": ["manual"]
+    "tags": [
+      "manual"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "friendship ended with espresso",
@@ -49,7 +60,10 @@
     "temp": "~200F (~93C)",
     "time": "Pump as fast as possible until done",
     "notes": "1. Cut Orea Z1 paper filters (or similar) to fit the OXO basket -- one for the bottom, one slightly smaller for the top.\n2. Place the bottom paper filter in the basket.\n3. Dose 20g of espresso-fine ground coffee into the basket.\n4. Give it a shake to level, then tamp.\n5. Place the smaller paper filter on top of the tamped puck (paper filter sandwich).\n6. Pour 100g of water (around 200F) into the OXO reservoir all at once.\n7. Put the cap on, place over your cup, and pump the lever as fast as possible until all liquid has been pushed through.\n8. Remove the basket when done.\n9. You will get roughly 60-80g of concentrated liquid out.\n10. Taste the concentrate straight for maximum impact, then dilute with water to taste -- adding water opens up nuance and detail.\n11. The paper filter sandwich eliminates crema, producing a clean, high-clarity concentrate.\n12. You can adjust water input to 110g for a slightly more stretched-out result.",
-    "tags": ["manual"]
+    "tags": [
+      "manual"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "how to not hate espresso ft. Flair 58 | Stream Highlight",
@@ -62,6 +76,13 @@
     "temp": "90C kettle (86-88C group head equivalent on Decent)",
     "time": "~15 seconds",
     "notes": "1. This is a turbo blooming shot.\n2. Use a high-flow basket (Wafo Spirit) with a 102mm flat burr grinder.\n3. Dose 17g.\n4. Heat kettle to 90C.\n5. Pour water into the Flair chamber.\n6. Push down the lever gently to introduce water at about 2 bars of pressure for roughly 1 second (the bloom/saturation phase).\n7. Immediately ramp up pressure by pushing the lever down hard to about 6 bars.\n8. As the puck saturates and degrades, you will feel resistance drop -- ease off the lever slightly and let the pressure decline naturally while flow increases.\n9. The shot finishes in about 15 seconds, yielding around 71g (1:4 ratio).\n10. The pressure and flow lines should cross as the puck degrades.\n11. If using a lower-clarity burr set (e.g., conical), slow the shot down by 5-10 seconds and use slightly higher temperature.\n12. If the finish tastes harsh or ashy, reduce temperature.\n13. If it tastes underextracted or hollow, increase temperature or slow the flow.\n14. On the Decent DE1, the equivalent profile is 1-second saturation at low pressure, then a strong ramp up (turbo boom).\n15. This style produces acidity-forward, high-clarity espresso with minimal crema.",
-    "tags": ["espresso", "lever", "manual", "turbo", "blooming"]
+    "tags": [
+      "espresso",
+      "lever",
+      "manual",
+      "turbo",
+      "blooming"
+    ],
+    "youtuber": "brianquan"
   }
 ]

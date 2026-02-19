@@ -15,7 +15,8 @@
       "lever",
       "manual",
       "blooming"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "3 Fun Espresso Profiles (How to Pull / Adapted from the Decent DE1) ft. Flair 58 & Uniterra Nomad (Londinium / Dipper)",
@@ -32,7 +33,8 @@
       "espresso",
       "lever",
       "manual"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "3 Fun Espresso Profiles (How to Pull / Adapted from the Decent DE1) ft. Flair 58 & Uniterra Nomad (Rao Allonge)",
@@ -49,7 +51,8 @@
       "espresso",
       "lever",
       "manual"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "Acaia Lunar Integration with Decent Espresso DE1 (w/Quirks)",
@@ -64,7 +67,8 @@
     "notes": "1. Turn on Lunar scale and DE1 machine. Ensure Bluetooth is enabled on the Lunar (on by default).\n2. On the DE1, go to Settings > Search section. Force search if scale doesn't appear.\n3. Tap the small checkbox on the left side of the screen to connect (not center or right).\n4. Confirm Bluetooth indicator light appears on the Lunar.\n5. Set Lunar to auto-tare and flow mode.\n6. Place cup on scale; it auto-tares.\n7. Set stop-at-weight to 36g (1:2 ratio with 18g dose).\n8. Start the shot. Machine auto-tares the scale when extraction begins.\n9. Scale detects first drop and begins timing.\n10. Machine stops automatically at target weight.\n11. Do not bump or press on the cup during extraction; extra force on the scale triggers the stop.",
     "tags": [
       "espresso"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "Counterintuitive Espresso - Dark Roast Ristretto Edition",
@@ -80,7 +84,8 @@
     "tags": [
       "espresso",
       "lever"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "Decent Espresso DE1 Filter 2.1 in the Cafe! Ft. SUITED (New York)",
@@ -96,7 +101,8 @@
     "tags": [
       "espresso",
       "filter-2.1"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "Dialing In Espresso on the Decent Espresso DE1 (Approach, Tips, + Ramblings)",
@@ -111,7 +117,8 @@
     "notes": "1. Select Londinium R v3 profile on the DE1.\n2. Profile stages: fill phase, infuse (pre-infusion), pressure ramp up to 9 bars, hold, then decline to 5.5 bars.\n3. Dose 18g, target 36g out.\n4. Dial in by adjusting grind to match the pressure curve displayed on the DE1 screen (mimic the target data).\n5. If pressure peaks too high or too early, grind coarser. If pressure doesn't reach target, grind finer.\n6. Once grind is dialed to match the pressure curve, adjust temperature to fine-tune flavor.\n7. Total shot time approximately 35-40 seconds.",
     "tags": [
       "espresso"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "Do Cheap Espresso Makers Make Sense? Ft. Staresso Mini",
@@ -128,7 +135,8 @@
       "espresso",
       "portable",
       "manual"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "ENDGAME PICOPRESSO Ft. SWORKSDESIGN Pressure Gauge, Billet Basket, Tamper & More!",
@@ -145,7 +153,8 @@
       "espresso",
       "portable",
       "manual"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "EXPO SEESAWING (Uniterra Nomad)",
@@ -162,7 +171,8 @@
       "espresso",
       "lever",
       "manual"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "FIXING THE GAGGIA CLASSIC PRO | Gaggiuino Impressions",
@@ -178,7 +188,8 @@
     "tags": [
       "espresso",
       "blooming"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "How I'm pulling espresso now ft. Monta Gesha Collab",
@@ -194,6 +205,7 @@
     "tags": [
       "espresso",
       "turbo"
-    ]
+    ],
+    "youtuber": "brianquan"
   }
 ]

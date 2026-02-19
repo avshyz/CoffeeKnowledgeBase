@@ -14,7 +14,8 @@
       "batch-brew",
       "moccamaster"
     ],
-    "category": "Moccamaster / Batch Brew"
+    "category": "Moccamaster / Batch Brew",
+    "youtuber": "brianquan"
   },
   {
     "video_title": "ADVANCED BRIPING",
@@ -32,7 +33,8 @@
       "immersion",
       "concentrate"
     ],
-    "category": "Other"
+    "category": "Other",
+    "youtuber": "brianquan"
   },
   {
     "video_title": "Actually good cold brew - Brezi Cold Coffee Machine ft. Simba",
@@ -49,7 +51,8 @@
       "cold-brew",
       "concentrate"
     ],
-    "category": "Other"
+    "category": "Other",
+    "youtuber": "brianquan"
   },
   {
     "video_title": "First time trying soup",
@@ -65,7 +68,8 @@
     "tags": [
       "concentrate"
     ],
-    "category": "Other"
+    "category": "Other",
+    "youtuber": "brianquan"
   },
   {
     "video_title": "My Ultimate Bripe Routine Ft. Kafatek Monolith Flat + EKG Stagg",
@@ -83,7 +87,8 @@
       "immersion",
       "concentrate"
     ],
-    "category": "Other"
+    "category": "Other",
+    "youtuber": "brianquan"
   },
   {
     "video_title": "she bought a roaster just for these coffees ft. Stronghold S7X",
@@ -101,6 +106,7 @@
       "pourover",
       "zero-bypass"
     ],
-    "category": "Other"
+    "category": "Other",
+    "youtuber": "brianquan"
   }
 ]

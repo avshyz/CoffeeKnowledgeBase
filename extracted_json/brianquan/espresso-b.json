@@ -12,7 +12,8 @@
     "notes": "1. Slow pre-infusion at 2 bars until 2-3g in cup.\n2. Ramp to 5 bars at ~3.5-4 ml/s flow rate.\n3. Ramp down pressure.\n4. Longer pre-infusion tames acidity and emphasizes sweetness.\n5. For fast-flowing high-extraction burrs (98mm flats, SSP Brew, 64MP), keep total shot time under 35s with shorter pre-infusion.\n6. For traditional conicals (Niche Zero, Lagom Mini), extend pre-infusion and total shot time to 35-45s.\n7. If tasting muddiness, reduce pre-infusion time and grind coarser.",
     "tags": [
       "espresso"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "How to pull SWEET Espresso - Asia Roasting Project Espresso Brew Guide (Clarity Shot)",
@@ -27,7 +28,8 @@
     "notes": "1. Same profile as sweet shot but double the fill flow rate to ~8 ml/s.\n2. Keep same grind size.\n3. Same ramp pressure (up to 5 bars, then ramp down).\n4. Extended ratio to 1:3.3 for more clarity and transparency.\n5. If tasting muddiness at larger ratios, lower temperature and reduce flow rates.\n6. For machines without profiling, adjust dose up or down and extend ratio instead.",
     "tags": [
       "espresso"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "I still make espresso？ ft. Mavam Mach Two & Pesado HD Screen at SCA Expo 2025",
@@ -43,7 +45,8 @@
     "tags": [
       "espresso",
       "turbo"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "Lever Battle: La Pavoni Europiccola vs. Olympia Cremina",
@@ -60,7 +63,8 @@
       "espresso",
       "lever",
       "manual"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "Optimizing the Picopresso",
@@ -78,7 +82,8 @@
       "portable",
       "manual",
       "turbo"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "POV Tutorial ｜ Latte on the Decent Espresso DE1",
@@ -95,7 +100,8 @@
       "espresso",
       "latte",
       "milk-drink"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "POV：Brewing on the Flair 58 and La Pavoni Europiccola ⧸ Cappuccino + Espresso (Comparison Preview) (La Pavoni)",
@@ -113,7 +119,8 @@
       "lever",
       "manual",
       "milk-drink"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "POV：Brewing on the Flair 58 and La Pavoni Europiccola ⧸ Cappuccino + Espresso (Comparison Preview) (Flair 58)",
@@ -130,7 +137,8 @@
       "espresso",
       "lever",
       "manual"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "THUNDIES - Stable Cafelat Robot Temperature!",
@@ -147,7 +155,8 @@
       "espresso",
       "lever",
       "manual"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "The Best Manual Lever Espresso Machine You've Never Heard Of (Uniterra Nomad)",
@@ -164,7 +173,8 @@
       "espresso",
       "lever",
       "manual"
-    ]
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "The Distilled Water Americano",
@@ -180,6 +190,7 @@
     "tags": [
       "espresso",
       "americano"
-    ]
+    ],
+    "youtuber": "brianquan"
   }
 ]

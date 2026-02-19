@@ -10,7 +10,11 @@
     "temp": "150-190F for dilution water",
     "time": null,
     "notes": "1. Pull a 1:2 espresso (18g in, 36g out) at 6-9 bar.\n2. Keep the crema in the shot.\n3. Heat distilled water in a kettle to 150-190F.\n4. Pour heated distilled water into the espresso to dilute at a ratio between 1:5 and 1:10 total (e.g. 90g total for 1:5, or 180g total for 1:10).\n5. Alternatively, pour the distilled water into the cup first and pull the espresso directly into it.\n6. For iced: chill distilled water in the fridge, pull espresso into the cold water.\n7. For best results, freeze distilled water into ice cubes and use those for iced americanos.",
-    "tags": ["espresso", "americano"]
+    "tags": [
+      "espresso",
+      "americano"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "The Londinium R24 Lever Espresso Machine (Traditional)",
@@ -23,7 +27,11 @@
     "temp": null,
     "time": null,
     "notes": "1. Turn machine on at least 1 hour before pulling shots to allow full heat-up.\n2. Set pre-infusion pressure via the app (0-6 bar; ~3 bar for traditional, up to 6 bar for turbo).\n3. Pull the lever down to initiate a high flow rate fill and pre-infusion.\n4. Wait until 2-3g appear in the cup.\n5. Push the lever up to engage the spring, which ramps pressure toward ~9 bar and then naturally declines.\n6. Have a spare cup ready for cup-swapping to catch residual drip after the shot finishes.\n7. For consistency, keep pre-infusion pressure and lever-down time the same between shots.",
-    "tags": ["espresso", "lever"]
+    "tags": [
+      "espresso",
+      "lever"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "The Londinium R24 Lever Espresso Machine (Turbo)",
@@ -36,7 +44,12 @@
     "temp": null,
     "time": null,
     "notes": "1. Set pre-infusion pressure to 6 bar via the app.\n2. Pull the lever down for pre-infusion.\n3. Once a few grams appear in the cup, push the lever up.\n4. The shot will flow fast due to the coarser grind and high pre-infusion pressure.\n5. Pull to 54g.\n6. Cup-swap immediately to catch residual drip.\n7. Let residual pressure release before removing the portafilter.",
-    "tags": ["espresso", "lever", "turbo"]
+    "tags": [
+      "espresso",
+      "lever",
+      "turbo"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "The Most Underrated Decent Espresso DE1 Profile (Default)",
@@ -49,7 +62,10 @@
     "temp": null,
     "time": null,
     "notes": "1. Use the 'Default' pressure profile on the Decent DE1.\n2. The profile runs at 4 ml/s flow rate until pressure exceeds 4 bar, then ramps pressure up to 8.6 bar, then declines to 6 bar.\n3. Pull to 36g out.\n4. No special puck prep needed beyond standard WDT and tamp.\n5. Grind fine enough that the machine builds pressure normally.\n6. Best suited for medium to medium-dark roasts; for very light roasts, consider a blooming or Londinium-style profile instead.",
-    "tags": ["espresso"]
+    "tags": [
+      "espresso"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "The Mypressi Twist is Wild. (Traditional Shot)",
@@ -62,7 +78,11 @@
     "temp": "~86-90C (after preheating chamber with boiling water)",
     "time": "25 seconds",
     "notes": "1. Insert an N2O charger into the handle and screw tight to puncture and charge the system.\n2. Preheat the brew chamber by pouring boiling water into it, letting it sit, then dumping it out.\n3. Repeat preheat 2-3 times to get the chamber to ~86C.\n4. While preheating, prep 14g into the 53mm basket using WDT and tamp.\n5. Lock the basket onto the brew chamber.\n6. Pour boiling water into the chamber (do not fill completely for a 1:2 shot).\n7. Lock the top on quickly to retain heat.\n8. Hold the device level and pull the trigger to begin extraction.\n9. Aim for 28-30g out in about 25 seconds.\n10. Cup-swap when done.\n11. Use remaining nitrogen to purge water through the puck for a dry puck.",
-    "tags": ["espresso", "portable"]
+    "tags": [
+      "espresso",
+      "portable"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "The Mypressi Twist is Wild. (Turbo Bloom)",
@@ -75,7 +95,12 @@
     "temp": "~86-90C (after preheating chamber with boiling water)",
     "time": "~20-25 seconds",
     "notes": "1. Preheat and prep as for the traditional shot.\n2. Fill the chamber with more water (up to ~90ml capacity).\n3. Lock everything in quickly.\n4. Press the trigger for about 1 second to introduce water into the puck, then release to let pressure drop and allow a bloom.\n5. After the bloom pause, press the trigger again fully and hold to push the rest of the water through.\n6. Aim for 62-70g out.\n7. Grind slightly coarser or add more water if yield is too low.\n8. Keep the device level to avoid uneven extraction.",
-    "tags": ["espresso", "portable", "turbo"]
+    "tags": [
+      "espresso",
+      "portable",
+      "turbo"
+    ],
+    "youtuber": "brianquan"
   },
   {
     "video_title": "The Sprover (Espresso Machine Pour Over Style Coffee)",
@@ -88,6 +113,10 @@
     "temp": "90-92C (198F)",
     "time": "40-60 seconds (about 1 minute)",
     "notes": "1. Use a coarse grind in the AeroPress-to-V60 range.\n2. Note that coarser grinds take up more basket space, so consider down-dosing slightly if headroom is tight.\n3. Standard puck prep (WDT and tamp, though tamping is less critical).\n4. Set flow rate to 4.5 ml/s.\n5. Set temperature to ~90-92C.\n6. Pull a 1:12 ratio shot (18g in, 216g out).\n7. Pressure should stay under 1-1.5 bar throughout the entire extraction.\n8. Total shot time should be 40-60 seconds.\n9. Watch for over-extraction risk with this fast flow through coarse grinds -- lower temperature if the cup tastes harsh.\n10. Best suited for light roast coffees.",
-    "tags": ["espresso", "sprover"]
+    "tags": [
+      "espresso",
+      "sprover"
+    ],
+    "youtuber": "brianquan"
   }
 ]
