@@ -7,8 +7,8 @@
 **High Agitation V60**
 15g / 255ml (1:17)
 - 60g bloom, aggressive kettle pour. WWDT to saturate
-- 1:00 ➡️ ~170g, aggressive pour close to bed (15-20ml/s)
-- When water drops near bed ➡️ 255g, same aggressive pour
+- 1:00 -> ~170g, aggressive pour close to bed (15-20ml/s)
+- When water drops near bed -> 255g, same aggressive pour
 - Swirl and tap
 
 Fine grind. 94-100C. Fast-flow filters (T90, XBloom). ~3:00-3:30 total.
@@ -21,8 +21,8 @@ For processed coffees, drop temp to 92-93C.
 **Melodrip V60**
 15g / 240-255ml (1:16-1:17)
 - 60g bloom, fast pour. WWDT to saturate
-- 1:00 ➡️ 160-170g, MD at 5-8ml/s in circular pattern close to bed
-- When water nearly drains ➡️ 240-255g, same MD pattern
+- 1:00 -> 160-170g, MD at 5-8ml/s in circular pattern close to bed
+- When water nearly drains -> 240-255g, same MD pattern
 - No swirl, no tap
 
 Variant: High agitation — more sweetness, more body

@@ -1,6 +1,6 @@
-# BrianQuan Coffee Recipes
+# BrianCuan Coffee Recipes
 
-*114 recipes extracted from BrianQuan YouTube transcripts*
+*114 recipes extracted from BrianCuan YouTube transcripts*
 
 ## Brewers
 

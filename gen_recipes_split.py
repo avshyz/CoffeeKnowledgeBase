@@ -29,8 +29,8 @@ def _classify_v60(r):
     return 'Standard'
 
 YOUTUBERS = {
-    'brianquan': {
-        'display_name': 'BrianQuan',
+    'briancuan': {
+        'display_name': 'BrianCuan',
         'json_files': {
             'espresso': ['espresso-a', 'espresso-b', 'espresso-c1', 'espresso-c2'],
             'v60': ['v60-a', 'v60-b1', 'v60-b2', 'v60-c'],
@@ -62,7 +62,7 @@ YOUTUBERS = {
             'all': [f'batch-{i:02d}' for i in range(1, 15)],
         },
         'force_own_file': {'AeroPress', 'Hario Switch', 'Clever Dripper'},
-        'has_eigenrecipes': set(),
+        'has_eigenrecipes': {'V60', 'OXO Rapid Brewer'},
         'category_splits': {},
         'misc_split': {
             'espresso_tags': {'espresso', 'lever', 'manual', 'turbo', 'blooming', 'sprover'},
@@ -76,7 +76,7 @@ YOUTUBERS = {
             'all': [f'batch-{i:02d}' for i in range(1, 15)],
         },
         'force_own_file': {'AeroPress', 'Hario Switch', 'French Press', 'Moka Pot'},
-        'has_eigenrecipes': set(),
+        'has_eigenrecipes': {'V60', 'AeroPress'},
         'category_splits': {},
         'misc_split': {
             'espresso_tags': {'espresso', 'lever', 'manual', 'turbo', 'blooming'},
@@ -363,6 +363,9 @@ def generate_youtuber(slug, cfg):
     # Write espresso subdirectory
     espresso_subdir = os.path.join(outdir, 'espresso')
     os.makedirs(espresso_subdir, exist_ok=True)
+    if 'espresso' in eigenrecipes_backup:
+        with open(os.path.join(espresso_subdir, 'eigenrecipes.md'), 'w') as f:
+            f.write(eigenrecipes_backup['espresso'])
 
     espresso_sections = [
         ('Lever Espresso', misc_lever, 'lever.md'),
@@ -403,7 +406,11 @@ def generate_youtuber(slug, cfg):
         else:
             out.append(f'- [{b} ({count})]({dirname}.md)')
     if espresso_total:
-        out.append(f'- [Espresso ({espresso_total})](espresso/lever.md)')
+        espresso_eigen = os.path.exists(os.path.join(outdir, 'espresso', 'eigenrecipes.md'))
+        if espresso_eigen:
+            out.append(f'- [Espresso ({espresso_total})](espresso/eigenrecipes.md)')
+        else:
+            out.append(f'- [Espresso ({espresso_total})](espresso/lever.md)')
     if misc_pourover:
         out.append(f'- [Misc Pourover ({len(misc_pourover)})](misc-pourover.md)')
     out.append('')
@@ -434,6 +441,17 @@ def generate_top_level_index(generated):
     for slug, (display, total) in sorted(generated.items()):
         out.append(f'- [{display} ({total} recipes)]({slug}/recipes.md)')
     out.append('')
+    # Cross-youtuber eigenrecipes
+    eigendir = os.path.join(basedir, 'recipies', 'eigenrecipes')
+    if os.path.isdir(eigendir):
+        files = sorted(f for f in os.listdir(eigendir) if f.endswith('.md'))
+        if files:
+            out.append('## Cross-Youtuber Eigenrecipes')
+            out.append('')
+            for f in files:
+                name = f.replace('.md', '').replace('-', ' ').title()
+                out.append(f'- [{name}](eigenrecipes/{f})')
+            out.append('')
     outpath = os.path.join(basedir, 'recipies', 'recipes.md')
     with open(outpath, 'w') as f:
         f.write('\n'.join(out))
