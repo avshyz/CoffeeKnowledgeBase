@@ -7,5 +7,7 @@
 ## Cross-Youtuber Eigenrecipes
 
 - [Aeropress](eigenrecipes/aeropress.md)
+- [Espresso Machine Generic](eigenrecipes/espresso-machine-generic.md)
 - [Espresso](eigenrecipes/espresso.md)
+- [Hario Switch](eigenrecipes/hario-switch.md)
 - [V60](eigenrecipes/v60.md)

@@ -37,8 +37,8 @@ YOUTUBERS = {
             'other-pourover': ['other-pourover-a', 'other-pourover-b', 'other-pourover-c', 'other-pourover-d1', 'other-pourover-d2'],
             'small': ['small-a', 'small-b'],
         },
-        'force_own_file': {'Hario Switch', 'Cafec Deep 27', 'V60 Mugen', 'AeroPress'},
-        'has_eigenrecipes': {'V60', 'Hario Switch', 'AeroPress', 'V60 Mugen', 'April Brewer', 'Orea', 'UFO Dripper'},
+        'force_own_file': {'Hario Switch', 'Cafec Deep 27', 'V60 Mugen', 'AeroPress', 'Decent DE1'},
+        'has_eigenrecipes': {'V60', 'Hario Switch', 'AeroPress', 'V60 Mugen', 'April Brewer', 'Orea', 'UFO Dripper', 'Decent DE1'},
         'category_splits': {
             'V60': {
                 'classify_fn': _classify_v60,
@@ -61,8 +61,8 @@ YOUTUBERS = {
         'json_files': {
             'all': [f'batch-{i:02d}' for i in range(1, 15)],
         },
-        'force_own_file': {'AeroPress', 'Hario Switch', 'Clever Dripper'},
-        'has_eigenrecipes': {'V60', 'OXO Rapid Brewer'},
+        'force_own_file': {'AeroPress', 'Hario Switch', 'Clever Dripper', 'Espresso Machine (generic)'},
+        'has_eigenrecipes': {'V60', 'OXO Rapid Brewer', 'AeroPress', 'Hario Switch', 'Espresso Machine (generic)'},
         'category_splits': {},
         'misc_split': {
             'espresso_tags': {'espresso', 'lever', 'manual', 'turbo', 'blooming', 'sprover'},
@@ -75,8 +75,8 @@ YOUTUBERS = {
         'json_files': {
             'all': [f'batch-{i:02d}' for i in range(1, 15)],
         },
-        'force_own_file': {'AeroPress', 'Hario Switch', 'French Press', 'Moka Pot'},
-        'has_eigenrecipes': {'V60', 'AeroPress'},
+        'force_own_file': {'AeroPress', 'Hario Switch', 'French Press', 'Moka Pot', 'Espresso Machine (generic)'},
+        'has_eigenrecipes': {'V60', 'AeroPress', 'Espresso Machine (generic)', 'Moka Pot'},
         'category_splits': {},
         'misc_split': {
             'espresso_tags': {'espresso', 'lever', 'manual', 'turbo', 'blooming'},
