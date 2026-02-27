@@ -190,7 +190,7 @@
 4. Grind coarse.
 5. Load coffee, prep puck.
 6. Pour boiling water into portafilter.
-7. Push lever to first drops, then hold for 1.5 min pre-infusion (bloom).
+7. Push lever to first drops, then let it sit for 1.5 min bloom (hands off — no active holding needed).
 8. Push down very gently at ~0.5 bar (pressure gauge barely moves).
 9. Target 75-82g out.
 10. Total shot time ~2-2.5 min.

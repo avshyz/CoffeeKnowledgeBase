@@ -14,7 +14,7 @@
 > **Notes:** 1. SOUP = espresso-strength coffee brewed without meaningful pressure, aiming for filter-like clarity.
 2. Lift robot arms and barely let water soak the puck without pressure — no fill rate on lever machines, so you go straight to soak.
 3. Soak gently for a few seconds until full bottom of basket is coated with liquid (use a mirror to check).
-4. Then push through at ~6 g/s flow rate.
+4. Then push through continuously at ~6 g/s flow rate — do not stop or pause mid-press. Calculate water amount so you can press right through to target yield without stopping.
 5. Keep pressure as low as possible — ideally under 0.5 bar, no more than ~1 bar.
 6. If bald spots appear during soak, the shot will be astringent — ensure full saturation.
 7. Fast soak + immediate high flow = more puck resistance (bad). Gentle soak + then high flow = less resistance (good).
